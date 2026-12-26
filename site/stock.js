@@ -39,39 +39,37 @@ async function fetchHyperliquidCandles(){
     return rows.map(x => ({t: x.t, o: +x.o, c: +x.c, h: +x.h, l: +x.l, v: +x.v}));
   } finally { clearTimeout(timer); }
 }
-function drawKline(canvas, candles){
-  const dpr = Math.min(2, window.devicePixelRatio || 1);
-  const W = canvas.width, H = canvas.height;
-  canvas.style.aspectRatio = W + "/" + H;
-  const ctx = canvas.getContext("2d");
-  ctx.scale(1,1); ctx.clearRect(0,0,W,H);
-  const padL = 8, padR = 74, padT = 16, padB = 30;
-  const hi = Math.max(...candles.map(c => c.h)), lo = Math.min(...candles.map(c => c.l));
-  const span = (hi - lo) || 1, top = hi + span * 0.06, bot = lo - span * 0.06;
-  const x = i => padL + (i + 0.5) * (W - padL - padR) / candles.length;
-  const y = v => padT + (top - v) / (top - bot) * (H - padT - padB);
-  ctx.font = "12px 'IBM Plex Mono', monospace";
-  for(let g = 0; g <= 4; g++){
-    const v = bot + (top - bot) * g / 4, yy = y(v);
-    ctx.strokeStyle = "#ece8df"; ctx.beginPath(); ctx.moveTo(padL, yy); ctx.lineTo(W - padR, yy); ctx.stroke();
-    ctx.fillStyle = "#8f897d"; ctx.fillText(v >= 100 ? v.toFixed(0) : v.toFixed(2), W - padR + 8, yy + 4);
-  }
-  const bw = Math.max(2, (W - padL - padR) / candles.length * 0.62);
-  candles.forEach((c, i) => {
-    const up = c.c >= c.o, col = up ? "#12994f" : "#d64541";
-    ctx.strokeStyle = col; ctx.fillStyle = col;
-    ctx.beginPath(); ctx.moveTo(x(i), y(c.h)); ctx.lineTo(x(i), y(c.l)); ctx.stroke();
-    const y1 = y(Math.max(c.o, c.c)), y2 = y(Math.min(c.o, c.c));
-    ctx.fillRect(x(i) - bw/2, y1, bw, Math.max(1.5, y2 - y1));
+/* K 线：Lightweight Charts（TradingView 开源库，页面保留 NOTICE 并链接 tradingview.com） */
+let kSeries = null;
+function initKline(){
+  const el = $("kline");
+  if(!window.LightweightCharts){ el.textContent = "图表库没加载出来，刷新试试。"; return false; }
+  const chart = LightweightCharts.createChart(el, {
+    height: 380, autoSize: true,
+    layout: { background: { color: "#ffffff" }, textColor: "#8f897d",
+      fontFamily: "'IBM Plex Mono', monospace", fontSize: 12 },
+    grid: { vertLines: { color: "#f3efe6" }, horzLines: { color: "#ece8df" } },
+    rightPriceScale: { borderColor: "#e3ddd0" },
+    timeScale: { borderColor: "#e3ddd0", timeVisible: true, secondsVisible: false },
   });
-  const fmtT = t => { const d = new Date(t); return (d.getMonth()+1) + "-" + String(d.getDate()).padStart(2,"0") + " " + String(d.getHours()).padStart(2,"0") + ":00"; };
-  ctx.fillStyle = "#8f897d";
-  ctx.fillText(fmtT(candles[0].t), padL, H - 8);
-  const last = fmtT(candles[candles.length-1].t);
-  ctx.fillText(last, W - padR - ctx.measureText(last).width, H - 8);
-  return candles[candles.length-1].c;
+  kSeries = chart.addCandlestickSeries({
+    upColor: "#12994f", downColor: "#d64541",
+    wickUpColor: "#12994f", wickDownColor: "#d64541", borderVisible: false,
+  });
+  return true;
 }
-function drawVol(canvas, series){
+function setKline(candles){
+  if(!kSeries) return;
+  const seen = new Set(), data = [];
+  candles.forEach(c => {
+    const t = Math.floor(c.t / 1000);
+    if(seen.has(t)) return; seen.add(t);
+    data.push({ time: t, open: c.o, high: c.h, low: c.l, close: c.c });
+  });
+  data.sort((a,b) => a.time - b.time);
+  kSeries.setData(data);
+}
+function drawVol(canvas, series, leftLabel){
   const W = canvas.width, H = canvas.height, ctx = canvas.getContext("2d");
   ctx.clearRect(0,0,W,H);
   const padL = 8, padR = 8, padT = 18, padB = 24;
@@ -80,11 +78,11 @@ function drawVol(canvas, series){
   series.forEach((v, i) => {
     const h = v / max * (H - padT - padB);
     ctx.fillStyle = i === series.length - 1 ? "#c77400" : "#2456a6";
-    ctx.fillRect(padL + i*bw + bw*0.16, H - padB - h, bw*0.68, h);
+    ctx.fillRect(padL + i*bw + bw*0.16, H - padB - h, Math.max(1, bw*0.68), h);
   });
   ctx.font = "12px 'IBM Plex Mono', monospace"; ctx.fillStyle = "#8f897d";
-  ctx.fillText("最高 " + max.toFixed(1) + " 亿", padL, 13);
-  ctx.fillText("30 天前", padL, H - 6);
+  ctx.fillText("最高 " + (max/1.12).toFixed(1) + " 亿", padL, 13);
+  ctx.fillText(leftLabel, padL, H - 6);
   const s = "今天"; ctx.fillText(s, W - padR - ctx.measureText(s).width, H - 6);
 }
 
@@ -103,35 +101,126 @@ function drawVol(canvas, series){
   ls.short_share = Math.round((1 - ls.long_share) * 1000) / 1000;
   const funding = row ? row.funding_8h_pct : Math.round((rnd() * 0.07 - 0.02) * 10000) / 10000;
   $("st-name").textContent = row ? row.name : "（名单外代码，示例值）";
+
+  /* 成交量对照：币圈 24h vs 美股单日（TradingView 口径）。
+     SOXL/ANT/NVDA 复用 heat.json volume_compare，其余读 stocks.json 的
+     tradfi_turnover_yi_usd（示例），名单外代码用确定性示例值。 */
+  let tradfiYi = row && row.tradfi_turnover_yi_usd != null ? row.tradfi_turnover_yi_usd : null;
+  try{
+    const heat = await load("heat.json");
+    const vc = (heat.volume_compare || []).find(x => x.ticker === TICKER);
+    if(vc && vc.tradfi_yi_usd != null) tradfiYi = vc.tradfi_yi_usd;
+  }catch(e){ console.error(e); }
+  if(tradfiYi == null) tradfiYi = Math.round(total / (0.05 + rnd() * 0.45) * 10) / 10;
+  const vcShare = tradfiYi > 0 ? total / tradfiYi * 100 : 0;
+  const vcShareTxt = vcShare >= 100 ? String(Math.round(vcShare))
+    : vcShare.toFixed(1).replace(/\.0$/, "");
+
+  /* 编辑部式大标题：按币圈成交占美股的比例生成（美股一侧为示例值，页面有示例徽章） */
+  const headline =
+    vcShare >= 150 ? TICKER + "，币圈炒得比美股还热" :
+    vcShare >= 100 ? TICKER + "，币圈成交已经超过美股" :
+    vcShare >= 70  ? TICKER + "，币圈成交快赶上美股了" :
+    vcShare >= 60  ? TICKER + "，币圈成交顶得上美股大半" :
+    vcShare >= 40  ? TICKER + "，币圈成交顶得上美股一半" :
+    vcShare >= 15  ? TICKER + "，币圈成交约是美股的 " + vcShareTxt + "%" :
+    vcShare >= 5   ? TICKER + "，币圈成交只占美股的 " + vcShareTxt + "%" :
+                     TICKER + "，币圈这边还只是美股的零头";
+  $("st-headline").textContent = headline;
+  document.title = headline + " · 币圈美股在买啥？";
+  $("st-kicker").innerHTML = "股票详情" +
+    (row ? " · 全网第 " + row.rank + " 名" : "") +
+    ' · <a href="stocks.html">全部股票</a>';
   $("st-meta").textContent = row
-    ? `全网第 ${row.rank} 名 · 名次变化 ${row.rank_change_24h > 0 ? "↑" + row.rank_change_24h : row.rank_change_24h < 0 ? "↓" + (-row.rank_change_24h) : "—"}（比 24 小时前）· 数据时间 2026-12-24 15:05（北京时间，示例）`
+    ? `${row.name} · 全网第 ${row.rank} 名 · 名次变化 ${row.rank_change_24h > 0 ? "↑" + row.rank_change_24h : row.rank_change_24h < 0 ? "↓" + (-row.rank_change_24h) : "—"}（比 24 小时前）· 数据时间 2026-12-24 15:05（北京时间，示例）`
     : "不在示例名单里，下面是版式示例值；真实版按代码读 data/tickers/" + TICKER + ".json。";
+
+  const vcMax = Math.max(total, tradfiYi);
+  $("st-volcompare").innerHTML = `
+  <div class="vol-compare st-vc">
+    <div class="vc-head">
+      <h3 class="col-title">成交量对照 · 币圈 vs 美股</h3>
+      <span class="news-sample-stamp">美股一侧为示例值 · 接入 TradingView 后替换</span>
+    </div>
+    <div class="vc-stats">
+      <div class="vc-stat">
+        <span class="vc-stat-label"><span class="col-tag tag-crypto">币圈美股</span>24h 成交额</span>
+        <span class="vc-stat-num">${fmt(total)}<span class="vc-stat-unit">亿 USDT</span></span>
+        <span class="vc-stat-note">五家合计 · 24 小时滚动</span>
+      </div>
+      <div class="vc-share">
+        <span class="vc-share-num">≈${vcShareTxt}%</span>
+        <span class="vc-share-label">${vcShare >= 100 ? "币圈已超过美股单日成交" : "币圈约占美股单日成交"}</span>
+      </div>
+      <div class="vc-stat vc-stat-tradfi">
+        <span class="vc-stat-label"><span class="col-tag tag-tradfi">传统金融</span>美股单日成交额</span>
+        <span class="vc-stat-num">${fmt(tradfiYi, 1)}<span class="vc-stat-unit">亿美元（示例）</span></span>
+        <span class="vc-stat-note">TradingView 口径</span>
+      </div>
+    </div>
+    <div class="vc-bars st-vc-bars">
+      <div class="vc-barline"><span class="vc-side vc-side-crypto">币圈</span>
+        <span class="vc-track"><span class="vc-fill vc-fill-crypto" style="width:${(total/vcMax*100).toFixed(1)}%"></span></span>
+        <span class="vc-val">${fmt(total)} 亿</span></div>
+      <div class="vc-barline"><span class="vc-side vc-side-tradfi">美股</span>
+        <span class="vc-track"><span class="vc-fill vc-fill-tradfi" style="width:${(tradfiYi/vcMax*100).toFixed(1)}%"></span></span>
+        <span class="vc-val">${fmt(tradfiYi, 1)} 亿美元</span></div>
+    </div>
+    <p class="chart-note vc-note">口径：币圈为 24 小时滚动成交额（含夜盘/周末），美股为单日成交额（TradingView 口径，当前为示例值），两边时段不完全对齐；USDT 与 USD 按 1:1 对照，未做汇率折算。双条按真实比例等比画。</p>
+  </div>`;
   $("st-stats").innerHTML = [
     [fmt(total) + " 亿", "24h 成交额（USDT）"],
     [row ? row.share_pct.toFixed(2) + "%" : "—", "占币圈美股全市场"],
+    [row && row.market_cap_yi != null ? fmtMarketCap(row.market_cap_yi) + " 美元" : "—",
+     (row && row.cap_kind === "基金规模" ? "基金规模（ETF 无市值）" : "市值") + "（示例）"],
     [(funding >= 0 ? "+" : "") + funding.toFixed(4) + "%", "资金费（8 小时口径）"],
     [(ls.long_share * 100).toFixed(1) + "%", "多头账户占比（" + ls.venue + "）"],
   ].map(([v,l]) => `<div class="stat-cell"><span class="sv" style="font-size:24px">${esc(v)}</span><span class="sl">${esc(l)}</span></div>`).join("");
 
   /* K 线：先示例占位，再尝试 Hyperliquid 真线 */
-  const kCanvas = $("kline");
-  drawKline(kCanvas, sampleCandles());
+  initKline();
+  setKline(sampleCandles());
   $("kline-note").textContent = "示例 K 线（版式演示）。正在尝试读取 Hyperliquid 小时线…";
   try{
     const candles = await fetchHyperliquidCandles();
-    drawKline(kCanvas, candles);
+    setKline(candles);
     $("kline-note").textContent = "Hyperliquid 小时线（浏览器直连读取）。这是 Hyperliquid 上的合约价，不是美股交易所的成交价；盘前、盘后和周末也能看到。";
   }catch(e){
-    $("kline-note").textContent = "示例 K 线（版式演示）：Hyperliquid 小时线这次没读到（" + TICKER + " 可能不在 xyz 市场或网络不通），真实版读到后标明「Hyperliquid 合约价，不是美股交易所成交价」。";
+    $("kline-note").textContent = "示例 K 线（版式演示）：Hyperliquid 小时线这次没读到（" + TICKER + " 可能不在 xyz 市场或网络不通）。真实线为 Hyperliquid 合约价，不是美股交易所成交价。";
     console.error(e);
   }
 
-  /* 成交额趋势（示例 30 天） */
+  /* 成交额趋势：7 / 30 / 365 天三档（示例序列，365 档为自合约上线起） */
   const base = total || 1;
-  const series = Array.from({length: 30}, (_, i) =>
-    Math.round(base * (0.45 + 0.55 * (i / 29)) * (0.7 + rnd() * 0.7) * 100) / 100);
-  series[29] = total;
-  drawVol($("voltrend"), series);
+  function volSeries(days){
+    const r = seeded(TICKER + "-vol-" + days);
+    const n = days === 365 ? 180 : days; /* 示例：合约上线约半年 */
+    const s = Array.from({length: n}, (_, i) =>
+      Math.round(base * (0.3 + 0.7 * (i / Math.max(1, n - 1))) * (0.65 + r() * 0.75) * 100) / 100);
+    s[n - 1] = total;
+    return s;
+  }
+  function showVol(days){
+    document.querySelectorAll(".vol-tabs button").forEach(b =>
+      b.classList.toggle("on", +b.dataset.days === days));
+    $("vol-title").textContent = days === 365
+      ? "成交额趋势 · 自合约上线起（示例）"
+      : "近 " + days + " 天成交额（示例）";
+    drawVol($("voltrend"), volSeries(days),
+      days === 365 ? "合约上线" : days + " 天前");
+  }
+  document.querySelectorAll(".vol-tabs button").forEach(b =>
+    b.addEventListener("click", () => showVol(+b.dataset.days)));
+  showVol(30);
+
+  /* 分析师观点与财报：只放链接，不放数字 */
+  const tk = encodeURIComponent(TICKER);
+  $("st-links").innerHTML = [
+    ["StockAnalysis 财报与分析师", "https://stockanalysis.com/stocks/" + tk + "/financials/"],
+    ["Finviz 报价与分析师观点", "https://finviz.com/quote.ashx?t=" + tk],
+    ["SEC EDGAR filings 检索", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&ticker=" + tk + "&type=10-K"],
+  ].map(([label, url]) =>
+    `<a href="${url}" target="_blank" rel="noopener">${esc(TICKER)} · ${label} ↗</a>`).join("<br>");
 
   /* 各家分布（示例份额） */
   let weights = VENUE_ORDER.map(() => 0.3 + rnd());

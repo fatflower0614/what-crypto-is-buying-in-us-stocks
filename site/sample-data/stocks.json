@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-12-24 15:05 +08:00",
  "sample": true,
- "sample_note": "示例数据：前10总额为2026-12-24快照，11名以后为版式示例；集中度按188.0亿总量计算",
+ "sample_note": "示例数据：前10总额为2026-12-24快照，11名以后为版式示例；集中度按188.0亿总量计算；market_cap_yi 为市值示例（亿美元，ETF 为基金规模），量级示意，真实版由后端按 companiesmarketcap/StockAnalysis 等来源填；tradfi_turnover_yi_usd 为该股美股单日成交额示例（亿美元，TradingView 口径，tradfi_sample=true），SOXL/ANT/NVDA 与 heat.json volume_compare 一致，真实版由后端按代码从 TradingView scanner 取成交额填",
  "source_status": {
   "sample": "ok"
  },
@@ -12,6 +12,12 @@
   "top20_pct": 87.9,
   "top30_pct": 92.6,
   "top50_pct": 96.1
+ },
+ "cap_concentration": {
+  "top10_pct": 74.5,
+  "top20_pct": 91.1,
+  "top30_pct": 96.7,
+  "top50_pct": 99.8
  },
  "items": [
   {
@@ -28,7 +34,11 @@
     "short_share": 0.441
    },
    "funding_8h_pct": 0.0049,
-   "share_pct": 25.16
+   "share_pct": 25.16,
+   "market_cap_yi": 150,
+   "cap_kind": "基金规模",
+   "tradfi_turnover_yi_usd": 96.5,
+   "tradfi_sample": true
   },
   {
    "rank": 2,
@@ -44,7 +54,11 @@
     "short_share": 0.533
    },
    "funding_8h_pct": 0.048,
-   "share_pct": 20.44
+   "share_pct": 20.44,
+   "market_cap_yi": 9500,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 21.6,
+   "tradfi_sample": true
   },
   {
    "rank": 3,
@@ -60,7 +74,11 @@
     "short_share": 0.524
    },
    "funding_8h_pct": 0.0548,
-   "share_pct": 7.66
+   "share_pct": 7.66,
+   "market_cap_yi": 45000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 182.4,
+   "tradfi_sample": true
   },
   {
    "rank": 4,
@@ -76,7 +94,11 @@
     "short_share": 0.559
    },
    "funding_8h_pct": 0.0785,
-   "share_pct": 5.96
+   "share_pct": 5.96,
+   "market_cap_yi": 450,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 21.0,
+   "tradfi_sample": true
   },
   {
    "rank": 5,
@@ -92,7 +114,11 @@
     "short_share": 0.336
    },
    "funding_8h_pct": -0.0355,
-   "share_pct": 4.67
+   "share_pct": 4.67,
+   "market_cap_yi": 25,
+   "cap_kind": "基金规模",
+   "tradfi_turnover_yi_usd": 14.5,
+   "tradfi_sample": true
   },
   {
    "rank": 6,
@@ -108,7 +134,11 @@
     "short_share": 0.6
    },
    "funding_8h_pct": 0.0222,
-   "share_pct": 3.7
+   "share_pct": 3.7,
+   "market_cap_yi": 16000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 9.8,
+   "tradfi_sample": true
   },
   {
    "rank": 7,
@@ -124,7 +154,11 @@
     "short_share": 0.4
    },
    "funding_8h_pct": 0.0388,
-   "share_pct": 3.63
+   "share_pct": 3.63,
+   "market_cap_yi": 1800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 86.5,
+   "tradfi_sample": true
   },
   {
    "rank": 8,
@@ -140,7 +174,11 @@
     "short_share": 0.343
    },
    "funding_8h_pct": 0.0243,
-   "share_pct": 3.57
+   "share_pct": 3.57,
+   "market_cap_yi": 8,
+   "cap_kind": "基金规模",
+   "tradfi_turnover_yi_usd": 6.8,
+   "tradfi_sample": true
   },
   {
    "rank": 9,
@@ -156,7 +194,11 @@
     "short_share": 0.529
    },
    "funding_8h_pct": -0.0035,
-   "share_pct": 2.29
+   "share_pct": 2.29,
+   "market_cap_yi": 3800,
+   "cap_kind": "基金规模",
+   "tradfi_turnover_yi_usd": 128.9,
+   "tradfi_sample": true
   },
   {
    "rank": 10,
@@ -172,7 +214,11 @@
     "short_share": 0.592
    },
    "funding_8h_pct": -0.033,
-   "share_pct": 1.62
+   "share_pct": 1.62,
+   "market_cap_yi": 1100,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 63.8,
+   "tradfi_sample": true
   },
   {
    "rank": 11,
@@ -188,7 +234,11 @@
     "short_share": 0.565
    },
    "funding_8h_pct": -0.0065,
-   "share_pct": 1.19
+   "share_pct": 1.19,
+   "market_cap_yi": 14000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 141.7,
+   "tradfi_sample": true
   },
   {
    "rank": 12,
@@ -204,7 +254,11 @@
     "short_share": 0.32
    },
    "funding_8h_pct": 0.038,
-   "share_pct": 1.12
+   "share_pct": 1.12,
+   "market_cap_yi": 3800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 74.1,
+   "tradfi_sample": true
   },
   {
    "rank": 13,
@@ -220,7 +274,11 @@
     "short_share": 0.36
    },
    "funding_8h_pct": -0.0177,
-   "share_pct": 1.06
+   "share_pct": 1.06,
+   "market_cap_yi": 4200,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 58.4,
+   "tradfi_sample": true
   },
   {
    "rank": 14,
@@ -236,7 +294,11 @@
     "short_share": 0.366
    },
    "funding_8h_pct": 0.02,
-   "share_pct": 1.01
+   "share_pct": 1.01,
+   "market_cap_yi": 6500,
+   "cap_kind": "基金规模",
+   "tradfi_turnover_yi_usd": 119.2,
+   "tradfi_sample": true
   },
   {
    "rank": 15,
@@ -252,7 +314,11 @@
     "short_share": 0.544
    },
    "funding_8h_pct": 0.0345,
-   "share_pct": 0.91
+   "share_pct": 0.91,
+   "market_cap_yi": 900,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 38.0,
+   "tradfi_sample": true
   },
   {
    "rank": 16,
@@ -268,7 +334,11 @@
     "short_share": 0.425
    },
    "funding_8h_pct": 0.054,
-   "share_pct": 0.88
+   "share_pct": 0.88,
+   "market_cap_yi": 1100,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 24.0,
+   "tradfi_sample": true
   },
   {
    "rank": 17,
@@ -284,7 +354,11 @@
     "short_share": 0.599
    },
    "funding_8h_pct": 0.0332,
-   "share_pct": 0.85
+   "share_pct": 0.85,
+   "market_cap_yi": 17000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 42.0,
+   "tradfi_sample": true
   },
   {
    "rank": 18,
@@ -300,7 +374,11 @@
     "short_share": 0.322
    },
    "funding_8h_pct": 0.025,
-   "share_pct": 0.78
+   "share_pct": 0.78,
+   "market_cap_yi": 16000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 55.0,
+   "tradfi_sample": true
   },
   {
    "rank": 19,
@@ -316,7 +394,11 @@
     "short_share": 0.447
    },
    "funding_8h_pct": 0.0322,
-   "share_pct": 0.74
+   "share_pct": 0.74,
+   "market_cap_yi": 39000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 95.0,
+   "tradfi_sample": true
   },
   {
    "rank": 20,
@@ -332,7 +414,11 @@
     "short_share": 0.439
    },
    "funding_8h_pct": 0.0181,
-   "share_pct": 0.69
+   "share_pct": 0.69,
+   "market_cap_yi": 36000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 78.0,
+   "tradfi_sample": true
   },
   {
    "rank": 21,
@@ -348,7 +434,11 @@
     "short_share": 0.552
    },
    "funding_8h_pct": -0.0132,
-   "share_pct": 0.63
+   "share_pct": 0.63,
+   "market_cap_yi": 24000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 62.0,
+   "tradfi_sample": true
   },
   {
    "rank": 22,
@@ -364,7 +454,11 @@
     "short_share": 0.457
    },
    "funding_8h_pct": -0.0035,
-   "share_pct": 0.57
+   "share_pct": 0.57,
+   "market_cap_yi": 32000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 48.0,
+   "tradfi_sample": true
   },
   {
    "rank": 23,
@@ -380,7 +474,11 @@
     "short_share": 0.511
    },
    "funding_8h_pct": 0.042,
-   "share_pct": 0.53
+   "share_pct": 0.53,
+   "market_cap_yi": 4200,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 28.0,
+   "tradfi_sample": true
   },
   {
    "rank": 24,
@@ -396,7 +494,11 @@
     "short_share": 0.518
    },
    "funding_8h_pct": -0.0173,
-   "share_pct": 0.48
+   "share_pct": 0.48,
+   "market_cap_yi": 1600,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 32.0,
+   "tradfi_sample": true
   },
   {
    "rank": 25,
@@ -412,7 +514,11 @@
     "short_share": 0.488
    },
    "funding_8h_pct": -0.017,
-   "share_pct": 0.46
+   "share_pct": 0.46,
+   "market_cap_yi": 220,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 18.0,
+   "tradfi_sample": true
   },
   {
    "rank": 26,
@@ -428,7 +534,11 @@
     "short_share": 0.377
    },
    "funding_8h_pct": 0.0261,
-   "share_pct": 0.44
+   "share_pct": 0.44,
+   "market_cap_yi": 1600,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 22.0,
+   "tradfi_sample": true
   },
   {
    "rank": 27,
@@ -444,7 +554,11 @@
     "short_share": 0.554
    },
    "funding_8h_pct": 0.0035,
-   "share_pct": 0.43
+   "share_pct": 0.43,
+   "market_cap_yi": 900,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 16.0,
+   "tradfi_sample": true
   },
   {
    "rank": 28,
@@ -460,7 +574,11 @@
     "short_share": 0.38
    },
    "funding_8h_pct": 0.0529,
-   "share_pct": 0.39
+   "share_pct": 0.39,
+   "market_cap_yi": 1200,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 14.0,
+   "tradfi_sample": true
   },
   {
    "rank": 29,
@@ -476,7 +594,11 @@
     "short_share": 0.426
    },
    "funding_8h_pct": 0.0524,
-   "share_pct": 0.36
+   "share_pct": 0.36,
+   "market_cap_yi": 1800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 12.0,
+   "tradfi_sample": true
   },
   {
    "rank": 30,
@@ -492,7 +614,11 @@
     "short_share": 0.392
    },
    "funding_8h_pct": 0.0118,
-   "share_pct": 0.35
+   "share_pct": 0.35,
+   "market_cap_yi": 700,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 8.0,
+   "tradfi_sample": true
   },
   {
    "rank": 31,
@@ -508,7 +634,11 @@
     "short_share": 0.6
    },
    "funding_8h_pct": 0.0476,
-   "share_pct": 0.32
+   "share_pct": 0.32,
+   "market_cap_yi": 1800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 20.0,
+   "tradfi_sample": true
   },
   {
    "rank": 32,
@@ -524,7 +654,11 @@
     "short_share": 0.556
    },
    "funding_8h_pct": -0.0059,
-   "share_pct": 0.29
+   "share_pct": 0.29,
+   "market_cap_yi": 2000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 11.0,
+   "tradfi_sample": true
   },
   {
    "rank": 33,
@@ -540,7 +674,11 @@
     "short_share": 0.604
    },
    "funding_8h_pct": -0.016,
-   "share_pct": 0.27
+   "share_pct": 0.27,
+   "market_cap_yi": 480,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 9.0,
+   "tradfi_sample": true
   },
   {
    "rank": 34,
@@ -556,7 +694,11 @@
     "short_share": 0.589
    },
    "funding_8h_pct": -0.0087,
-   "share_pct": 0.24
+   "share_pct": 0.24,
+   "market_cap_yi": 650,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 12.0,
+   "tradfi_sample": true
   },
   {
    "rank": 35,
@@ -572,7 +714,11 @@
     "short_share": 0.38
    },
    "funding_8h_pct": 0.0004,
-   "share_pct": 0.23
+   "share_pct": 0.23,
+   "market_cap_yi": 2100,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 13.0,
+   "tradfi_sample": true
   },
   {
    "rank": 36,
@@ -588,7 +734,11 @@
     "short_share": 0.425
    },
    "funding_8h_pct": 0.0073,
-   "share_pct": 0.22
+   "share_pct": 0.22,
+   "market_cap_yi": 1400,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 14.0,
+   "tradfi_sample": true
   },
   {
    "rank": 37,
@@ -604,7 +754,11 @@
     "short_share": 0.581
    },
    "funding_8h_pct": 0.0566,
-   "share_pct": 0.2
+   "share_pct": 0.2,
+   "market_cap_yi": 3200,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 16.0,
+   "tradfi_sample": true
   },
   {
    "rank": 38,
@@ -620,7 +774,11 @@
     "short_share": 0.579
    },
    "funding_8h_pct": 0.0587,
-   "share_pct": 0.19
+   "share_pct": 0.19,
+   "market_cap_yi": 8800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 26.0,
+   "tradfi_sample": true
   },
   {
    "rank": 39,
@@ -636,7 +794,11 @@
     "short_share": 0.351
    },
    "funding_8h_pct": -0.015,
-   "share_pct": 0.18
+   "share_pct": 0.18,
+   "market_cap_yi": 6800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 18.0,
+   "tradfi_sample": true
   },
   {
    "rank": 40,
@@ -652,7 +814,11 @@
     "short_share": 0.451
    },
    "funding_8h_pct": 0.0594,
-   "share_pct": 0.16
+   "share_pct": 0.16,
+   "market_cap_yi": 4800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 15.0,
+   "tradfi_sample": true
   },
   {
    "rank": 41,
@@ -668,7 +834,11 @@
     "short_share": 0.361
    },
    "funding_8h_pct": 0.0454,
-   "share_pct": 0.15
+   "share_pct": 0.15,
+   "market_cap_yi": 3200,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 22.0,
+   "tradfi_sample": true
   },
   {
    "rank": 42,
@@ -684,7 +854,11 @@
     "short_share": 0.55
    },
    "funding_8h_pct": 0.0343,
-   "share_pct": 0.14
+   "share_pct": 0.14,
+   "market_cap_yi": 9800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 24.0,
+   "tradfi_sample": true
   },
   {
    "rank": 43,
@@ -700,7 +874,11 @@
     "short_share": 0.521
    },
    "funding_8h_pct": 0.0557,
-   "share_pct": 0.14
+   "share_pct": 0.14,
+   "market_cap_yi": 160,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 3.6,
+   "tradfi_sample": true
   },
   {
    "rank": 44,
@@ -716,7 +894,11 @@
     "short_share": 0.547
    },
    "funding_8h_pct": 0.0546,
-   "share_pct": 0.13
+   "share_pct": 0.13,
+   "market_cap_yi": 120,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 0.8,
+   "tradfi_sample": true
   },
   {
    "rank": 45,
@@ -732,7 +914,11 @@
     "short_share": 0.375
    },
    "funding_8h_pct": 0.0066,
-   "share_pct": 0.12
+   "share_pct": 0.12,
+   "market_cap_yi": 180,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 0.7,
+   "tradfi_sample": true
   },
   {
    "rank": 46,
@@ -748,7 +934,11 @@
     "short_share": 0.342
    },
    "funding_8h_pct": 0.0177,
-   "share_pct": 0.11
+   "share_pct": 0.11,
+   "market_cap_yi": 90,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 5.0,
+   "tradfi_sample": true
   },
   {
    "rank": 47,
@@ -764,7 +954,11 @@
     "short_share": 0.571
    },
    "funding_8h_pct": 0.0307,
-   "share_pct": 0.1
+   "share_pct": 0.1,
+   "market_cap_yi": 160,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 1.3,
+   "tradfi_sample": true
   },
   {
    "rank": 48,
@@ -780,7 +974,11 @@
     "short_share": 0.422
    },
    "funding_8h_pct": 0.0086,
-   "share_pct": 0.09
+   "share_pct": 0.09,
+   "market_cap_yi": 45,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 2.3,
+   "tradfi_sample": true
   },
   {
    "rank": 49,
@@ -796,7 +994,11 @@
     "short_share": 0.464
    },
    "funding_8h_pct": 0.0289,
-   "share_pct": 0.09
+   "share_pct": 0.09,
+   "market_cap_yi": 60,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 3.4,
+   "tradfi_sample": true
   },
   {
    "rank": 50,
@@ -812,7 +1014,11 @@
     "short_share": 0.464
    },
    "funding_8h_pct": 0.0496,
-   "share_pct": 0.09
+   "share_pct": 0.09,
+   "market_cap_yi": 110,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 9.0,
+   "tradfi_sample": true
   },
   {
    "rank": 51,
@@ -828,7 +1034,11 @@
     "short_share": 0.577
    },
    "funding_8h_pct": 0.0513,
-   "share_pct": 0.08
+   "share_pct": 0.08,
+   "market_cap_yi": 18,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 4.5,
+   "tradfi_sample": true
   },
   {
    "rank": 52,
@@ -844,7 +1054,11 @@
     "short_share": 0.619
    },
    "funding_8h_pct": 0.0563,
-   "share_pct": 0.07
+   "share_pct": 0.07,
+   "market_cap_yi": 900,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 7.0,
+   "tradfi_sample": true
   },
   {
    "rank": 53,
@@ -860,7 +1074,11 @@
     "short_share": 0.459
    },
    "funding_8h_pct": 0.0558,
-   "share_pct": 0.06
+   "share_pct": 0.06,
+   "market_cap_yi": 280,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 6.0,
+   "tradfi_sample": true
   },
   {
    "rank": 54,
@@ -876,7 +1094,11 @@
     "short_share": 0.517
    },
    "funding_8h_pct": 0.0329,
-   "share_pct": 0.06
+   "share_pct": 0.06,
+   "market_cap_yi": 320,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 10.0,
+   "tradfi_sample": true
   },
   {
    "rank": 55,
@@ -892,7 +1114,11 @@
     "short_share": 0.447
    },
    "funding_8h_pct": 0.028,
-   "share_pct": 0.06
+   "share_pct": 0.06,
+   "market_cap_yi": 110,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 5.0,
+   "tradfi_sample": true
   },
   {
    "rank": 56,
@@ -908,7 +1134,11 @@
     "short_share": 0.331
    },
    "funding_8h_pct": 0.0174,
-   "share_pct": 0.05
+   "share_pct": 0.05,
+   "market_cap_yi": 130,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 0.5,
+   "tradfi_sample": true
   },
   {
    "rank": 57,
@@ -924,7 +1154,11 @@
     "short_share": 0.368
    },
    "funding_8h_pct": 0.0589,
-   "share_pct": 0.05
+   "share_pct": 0.05,
+   "market_cap_yi": 260,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 0.9,
+   "tradfi_sample": true
   },
   {
    "rank": 58,
@@ -940,7 +1174,11 @@
     "short_share": 0.365
    },
    "funding_8h_pct": 0.0246,
-   "share_pct": 0.05
+   "share_pct": 0.05,
+   "market_cap_yi": 550,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 0.4,
+   "tradfi_sample": true
   },
   {
    "rank": 59,
@@ -956,7 +1194,11 @@
     "short_share": 0.435
    },
    "funding_8h_pct": 0.0423,
-   "share_pct": 0.04
+   "share_pct": 0.04,
+   "market_cap_yi": 320,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 0.3,
+   "tradfi_sample": true
   },
   {
    "rank": 60,
@@ -972,7 +1214,11 @@
     "short_share": 0.569
    },
    "funding_8h_pct": 0.0296,
-   "share_pct": 0.04
+   "share_pct": 0.04,
+   "market_cap_yi": 650,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 0.8,
+   "tradfi_sample": true
   }
  ]
 }

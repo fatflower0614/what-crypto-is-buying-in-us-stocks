@@ -9,6 +9,10 @@ const VENUE_COLORS = Object.fromEntries(VENUE_ORDER.map((v,i)=>[v, cssVar("--cha
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt = (v, d=2) => Number(v).toLocaleString("zh-CN",{minimumFractionDigits:d,maximumFractionDigits:d});
+/* 市值（亿美元）→ 万亿/亿 两档显示；无值返回 — */
+const fmtMarketCap = (yi) => yi == null ? "—"
+  : yi >= 10000 ? fmt(yi/10000) + " 万亿"
+  : fmt(yi, yi >= 100 ? 0 : 1) + " 亿";
 
 async function load(name){
   const r = await fetch(DATA_BASE + name, {cache:"no-store"});

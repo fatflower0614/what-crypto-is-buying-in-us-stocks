@@ -26,19 +26,24 @@ document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})(
 <main class="wrap">
 
   <section class="page-hero">
-    <p class="news-kicker">全部股票 · 按 24h 成交额</p>
+    <p class="news-kicker" id="basis-kicker">全部股票 · 按 24h 成交额</p>
     <h1>币圈美股，一共在买这几百只</h1>
-    <p class="lead-dek hero-dek">默认列出成交额前 50，前 50 以外也能搜。黄金、白银、原油和外汇不算股票，不进这个名单；未上市公司在 <a href="preipo.html">pre-IPO</a> 单独一块。</p>
+    <p class="lead-dek hero-dek" id="basis-dek">默认列出成交额前 50，前 50 以外也能搜。黄金、白银、原油和外汇不算股票，不进这个名单；未上市公司在 <a href="preipo.html">pre-IPO</a> 单独一块。</p>
     <div class="stat-strip" id="conc-strip"><div class="stat-cell"><span class="sv">—</span><span class="sl">集中度读取中…</span></div></div>
   </section>
   <section class="card" style="border-top:3px solid var(--c-teal)">
     <div class="toolbar">
+      <div class="basis-switch" role="group" aria-label="排名口径切换">
+        <button type="button" data-basis="volume" class="on" aria-pressed="true">按币圈成交额</button>
+        <button type="button" data-basis="cap" aria-pressed="false">按市值</button>
+        <button type="button" data-basis="tv" aria-pressed="false">按 TradingView 交易量</button>
+      </div>
       <label class="search-box"><span class="s-ico">⌕</span><input id="q" type="search" placeholder="搜代码或公司名，如 NVDA / 英伟达" aria-label="搜索股票"></label>
       <span class="toolbar-note" id="count-note">读取中…</span>
-      <span class="news-sample-stamp">示例数据 · 11 名以后为版式示例</span>
+      <span class="news-sample-stamp" id="basis-stamp">示例数据 · 11 名以后为版式示例</span>
     </div>
     <div class="table-scroll"><div id="stocks-table">读取中…</div></div>
-    <p class="card-foot">前 10 总额为 2026-12-24 约 15:05（北京时间）快照；集中度按当天 188.0 亿总量计算，接入真数据后按当天重算。多空为账户数，不是资金金额；资金费统一为 8 小时口径。点代码进详情页。</p>
+    <p class="card-foot" id="basis-foot">前 10 总额为 2026-12-24 约 15:05（北京时间）快照；集中度按当天 188.0 亿总量计算，接入真数据后按当天重算。多空为账户数，不是资金金额；资金费统一为 8 小时口径。点代码进详情页。</p>
   </section>
 
 </main>

@@ -42,6 +42,71 @@ function renderHero(overview, news){
   }
 }
 
+/* 成交量对照带：币圈美股 24h 总量 vs 美股全市场单日成交额（TradingView 口径，示例）。
+   比例条按真实比例等比画（币圈约占 3.9%，就是一小段），另加放大示意并明确标注非等比，
+   不偷偷拉长。个股小对照：同一只股票币圈成交 vs 美股成交。 */
+function renderVolumeCompare(overview, heat){
+  const box = $("vol-compare");
+  const tv = heat && heat.tradfi_total_volume;
+  const cryptoYi = overview && overview.total_yi;
+  if(!tv || !(tv.turnover_yi_usd > 0) || !(cryptoYi > 0)){
+    missing(box, "成交量对照数据"); return;
+  }
+  const tradfiYi = tv.turnover_yi_usd;
+  const share = cryptoYi / tradfiYi * 100;
+  const shareTxt = share >= 1 ? share.toFixed(1) : share.toFixed(2);
+  const zoom = 10; /* 放大倍数，仅示意 */
+  const rows = (heat.volume_compare || []).map(it => {
+    const max = Math.max(it.crypto_yi, it.tradfi_yi_usd);
+    const ratio = it.crypto_yi / it.tradfi_yi_usd * 100;
+    return `<div class="vc-row">
+      <a class="tk-link vc-tk" href="${detailUrl(it.ticker)}">${logoHtml(it.ticker)}<span class="chip-tk">${esc(it.ticker)}</span></a>
+      <div class="vc-bars">
+        <div class="vc-barline"><span class="vc-side vc-side-crypto">币圈</span>
+          <div class="vc-track"><div class="vc-fill vc-fill-crypto" style="width:${(it.crypto_yi/max*100).toFixed(1)}%"></div></div>
+          <span class="vc-val">${fmt(it.crypto_yi)} 亿</span></div>
+        <div class="vc-barline"><span class="vc-side vc-side-tradfi">美股</span>
+          <div class="vc-track"><div class="vc-fill vc-fill-tradfi" style="width:${(it.tradfi_yi_usd/max*100).toFixed(1)}%"></div></div>
+          <span class="vc-val">${fmt(it.tradfi_yi_usd,1)} 亿美元</span></div>
+      </div>
+      <span class="vc-ratio${ratio>=100?" vc-ratio-over":""}">币圈 ≈ 美股的 ${ratio>=100?Math.round(ratio):ratio.toFixed(1)}%</span>
+    </div>`;
+  }).join("");
+  box.innerHTML = `
+    <div class="vc-head">
+      <h3 class="col-title">成交量对照 · 币圈 vs 美股全市场</h3>
+      ${tv.sample ? '<span class="news-sample-stamp">美股一侧为示例值 · 接入 TradingView 后替换</span>' : ""}
+    </div>
+    <div class="vc-stats">
+      <div class="vc-stat vc-stat-crypto">
+        <span class="vc-stat-label"><span class="col-tag tag-crypto">币圈美股</span>24h 成交额</span>
+        <span class="vc-stat-num">${fmt(cryptoYi,1)}<span class="vc-stat-unit">亿 USDT</span></span>
+        <span class="vc-stat-note">12-24 快照 · 五家合计</span>
+      </div>
+      <div class="vc-share">
+        <span class="vc-share-num">${shareTxt}%</span>
+        <span class="vc-share-label">币圈约占美股全市场</span>
+      </div>
+      <div class="vc-stat vc-stat-tradfi">
+        <span class="vc-stat-label"><span class="col-tag tag-tradfi">传统金融</span>美股全市场单日成交额</span>
+        <span class="vc-stat-num">${Number(tradfiYi).toLocaleString()}<span class="vc-stat-unit">亿美元${tv.sample?"（示例）":""}</span></span>
+        <span class="vc-stat-note">TradingView 口径</span>
+      </div>
+    </div>
+    <div class="vc-prop" role="img" aria-label="等比条：币圈美股成交额约占美股全市场的 ${shareTxt}%">
+      <div class="vc-prop-crypto" style="width:${share.toFixed(2)}%"></div>
+      <span class="vc-prop-label">等比条：青色一小段就是币圈的 ${shareTxt}%，其余为美股全市场</span>
+    </div>
+    <div class="vc-zoom">
+      <span class="vc-zoom-tag">放大 ${zoom} 倍示意（非等比）</span>
+      <div class="vc-zoom-track"><div class="vc-zoom-fill" style="width:${Math.min(100, share*zoom).toFixed(1)}%"></div></div>
+      <span class="vc-zoom-note">把青色段放大 ${zoom} 倍才看得清——真实比例以上面等比条为准。</span>
+    </div>
+    ${rows ? `<p class="sub-table-title vc-rows-title">个股对照：同一只股票，两边各成交多少（美股一侧示例）</p>
+    <div class="vc-rows">${rows}</div>` : ""}
+    <p class="col-note vc-note">口径：币圈为 24 小时滚动成交额（含夜盘与周末），美股为单日成交额，两边时段不完全对齐；USDT 与 USD 按 1:1 对照，未做汇率折算。美股全市场为 TradingView scanner 按成交额（股数×股价）汇总、过滤 OTC 与仙股后的口径${tv.sample?"，当前为示例值":""}。ANT 在币圈的成交已超过其美股成交（示例），NVDA 则只有美股的零头——币圈炒的是杠杆和新标的，不是复制美股。</p>`;
+}
+
 /* 对照：左币圈前10，右传统金融两榜 */
 async function renderCompare(top10, heat){
   const tradfiSet = new Set([...heat.wsb_mentions, ...heat.tradfi_turnover].map(x => x.ticker));
@@ -120,7 +185,6 @@ async function renderTop10(top10){
   }).join("");
   $("top10-list").innerHTML = head + rows;
 }
-
 /* 交易所：环形图 + 30天堆叠柱/合计线 */
 function donut(venues){
   const R=78, r=50, cx=90, cy=90; let a=-Math.PI/2, paths="";
@@ -245,6 +309,8 @@ async function renderNews(n){
   Promise.allSettled([overviewP, newsP]).then(([o,n]) =>
     renderHero(o.status==="fulfilled" ? o.value : null, n.status==="fulfilled" ? n.value : null));
   const top10P = load("top10.json"), heatP = load("heat.json");
+  Promise.all([overviewP, heatP]).then(([o,h]) => renderVolumeCompare(o,h))
+    .catch(e => { missing($("vol-compare"), "成交量对照数据"); console.error(e); });
   top10P.then(renderTop10).catch(e => { missing($("top10-list"), "前 10 数据"); console.error(e); });
   Promise.all([top10P, heatP]).then(([t,h]) => renderCompare(t,h))
     .catch(e => { missing($("compare-crypto"), "对照数据"); missing($("compare-tradfi"), "对照数据"); console.error(e); });

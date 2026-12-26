@@ -6,6 +6,32 @@
     "apewisdom": "sample",
     "tradingview": "sample"
   },
+  "tradfi_total_volume": {
+    "turnover_yi_usd": 4850,
+    "sample": true,
+    "source": "TradingView scanner（示例值）",
+    "note": "美股全市场单日成交额示例：真实版由后端用 TradingView scanner 按成交额（股数×股价）汇总，过滤 OTC 与仙股后求和；与币圈 24h 滚动成交额对照时注意时段口径不同（美股单日 vs 币圈 24 小时滚动，含周末/夜盘），USDT 与 USD 按 1:1 对照、未做汇率折算。"
+  },
+  "volume_compare": [
+    {
+      "ticker": "SOXL",
+      "crypto_yi": 47.31,
+      "tradfi_yi_usd": 96.5,
+      "sample": true
+    },
+    {
+      "ticker": "ANT",
+      "crypto_yi": 38.43,
+      "tradfi_yi_usd": 21.6,
+      "sample": true
+    },
+    {
+      "ticker": "NVDA",
+      "crypto_yi": 14.41,
+      "tradfi_yi_usd": 182.4,
+      "sample": true
+    }
+  ],
   "wsb_mentions": [
     {
       "rank": 1,

@@ -26,26 +26,34 @@ document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})(
 <main class="wrap">
 
   <section class="page-hero">
-    <p class="news-kicker">股票详情 · <a href="stocks.html">全部股票</a></p>
-    <div class="stock-head" style="margin-top:16px">
+    <p class="news-kicker" id="st-kicker">股票详情 · <a href="stocks.html">全部股票</a></p>
+    <div class="stock-head" style="margin-top:18px">
       <span id="st-logo"></span>
-      <div>
-        <h1 class="stock-title" style="margin-top:0"><span id="st-ticker">—</span><span class="st-name" id="st-name"></span></h1>
+      <div class="stock-head-main">
+        <p class="stock-idline"><span id="st-ticker">—</span><span class="st-name" id="st-name"></span></p>
+        <h1 class="stock-headline" id="st-headline">读取中…</h1>
         <p class="stock-meta" id="st-meta">读取中…</p>
       </div>
       <span class="news-sample-stamp" style="margin-left:auto">示例数据 · 接入真实数据后替换</span>
     </div>
+    <div id="st-volcompare"></div>
     <div class="stat-strip" id="st-stats"></div>
   </section>
   <section class="card" style="border-top:3px solid var(--c-blue)">
     <div class="detail-grid">
       <div class="detail-main">
         <h3 class="rail-title">K 线 · 小时线</h3>
-        <div class="chart-box"><canvas id="kline" width="860" height="380" role="img" aria-label="小时K线图"></canvas></div>
+        <div class="chart-box"><div id="kline" style="height:380px" role="img" aria-label="小时K线图"></div></div>
         <p class="chart-note" id="kline-note">正在尝试读取 Hyperliquid 小时线…</p>
-        <h3 class="rail-title" style="margin-top:30px">近 30 天成交额（示例）</h3>
-        <div class="chart-box"><canvas id="voltrend" width="860" height="220" role="img" aria-label="近30天成交额柱状图"></canvas></div>
-        <p class="chart-note">柱状图为每天 24h 成交额，单位亿 USDT。真实版提供 7 / 30 天与「自合约上线起」三档。</p>
+        <p class="chart-note">图上价格是 <b>Hyperliquid 合约价，不是美股交易所成交价</b>。图表库：<a href="https://www.tradingview.com/" target="_blank" rel="noopener">TradingView</a> Lightweight Charts™（NOTICE：Copyright © TradingView, Inc.，按 Apache License 2.0 使用）。</p>
+        <h3 class="rail-title" style="margin-top:30px"><span id="vol-title">近 30 天成交额（示例）</span></h3>
+        <div class="vol-tabs" role="tablist" aria-label="成交额趋势范围">
+          <button type="button" data-days="7">7 天</button>
+          <button type="button" data-days="30" class="on">30 天</button>
+          <button type="button" data-days="365">365 天</button>
+        </div>
+        <div class="chart-box"><canvas id="voltrend" width="860" height="220" role="img" aria-label="成交额趋势柱状图"></canvas></div>
+        <p class="chart-note" id="vol-note">柱状图为每天 24h 成交额，单位亿 USDT，今天一根高亮。365 天那档按「自合约上线起」算，多数美股合约上线不到一年。</p>
         <h3 class="rail-title" style="margin-top:30px">个股新闻（示例）</h3>
         <div id="st-news"></div>
       </div>
@@ -72,10 +80,11 @@ document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})(
           <p class="chart-note">资金费为正时多头付给空头，为负相反；按仓位名义价值（本金 × 杠杆）计算，结算次数向下取整。费率按当前费率估算，实际每期会变。</p>
         </div>
         <div class="rail-block">
-          <h3 class="rail-title">链接</h3>
-          <p class="doc" style="font-size:14px;line-height:2">
-            <a href="data.html">数据与口径 / 映射表下载</a><br>
-            <span style="color:var(--ink-3)">分析师观点与财报只放链接（接入后补：StockAnalysis / Finviz / SEC）</span>
+          <h3 class="rail-title">分析师观点与财报（外链）</h3>
+          <p class="doc" id="st-links" style="font-size:14px;line-height:2"></p>
+          <p class="chart-note">财报只放链接，不放财报数字。ETF 等无财报的标的，外链页面可能没有对应内容。</p>
+          <p class="doc" style="font-size:14px;line-height:2;margin-top:10px">
+            <a href="data.html">数据与口径 / 映射表下载</a>
           </p>
         </div>
       </aside>
@@ -90,6 +99,7 @@ document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})(
     <p class="footer-note">当前页面为示例数据版（2026-12-24 快照 + 示例值），不构成投资建议。</p>
   </div>
 </footer>
+<script src="assets/lightweight-charts.standalone.production.js"></script>
 <script src="common.js"></script>
 <script src="stock.js"></script>
 <script>renderTickerStrip();</script>
