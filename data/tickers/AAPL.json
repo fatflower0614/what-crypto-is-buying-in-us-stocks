@@ -2,18 +2,18 @@
  "rank": 24,
  "ticker": "AAPL",
  "name": "Apple Inc.",
- "total_yi": 0.1105,
- "contract_yi": 0.097,
+ "total_yi": 0.112,
+ "contract_yi": 0.0986,
  "tokenized_yi": 0.0134,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4485,
-  "short_share": 0.5515
+  "long_share": 0.449,
+  "short_share": 0.551
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.63,
+ "share_pct": 0.66,
  "market_cap_yi": 50233.4,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 44.69,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.03,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -79,9 +79,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 6.2129e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 4.97032e-05
   },
   {
    "venue": "OKX",

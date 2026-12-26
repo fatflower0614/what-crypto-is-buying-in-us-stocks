@@ -1,19 +1,19 @@
 {
- "rank": 21,
+ "rank": 20,
  "ticker": "MSTU",
  "name": "MSTU",
- "total_yi": 0.1418,
- "contract_yi": 0.1411,
- "tokenized_yi": 0.0008,
+ "total_yi": 0.1396,
+ "contract_yi": 0.1389,
+ "tokenized_yi": 0.0007,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.608,
-  "short_share": 0.392
+  "long_share": 0.61,
+  "short_share": 0.39
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.81,
+ "share_pct": 0.82,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

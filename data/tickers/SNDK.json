@@ -2,18 +2,18 @@
  "rank": 5,
  "ticker": "SNDK",
  "name": "Sandisk Corporation",
- "total_yi": 1.0021,
- "contract_yi": 0.9858,
- "tokenized_yi": 0.0162,
+ "total_yi": 0.9364,
+ "contract_yi": 0.9211,
+ "tokenized_yi": 0.0152,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7397,
-  "short_share": 0.2603
+  "long_share": 0.7414,
+  "short_share": 0.2586
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 5.73,
+ "share_pct": 5.48,
  "market_cap_yi": 995.6,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 45.05,
@@ -48,16 +48,16 @@
   null,
   null,
   null,
-  1.0
+  0.94
  ],
  "by_venue_yi": {
-  "Binance": 0.53,
-  "OKX": 0.36,
-  "Bitget": 0.07,
+  "Binance": 0.5,
+  "OKX": 0.34,
+  "Bitget": 0.06,
   "trade.xyz": 0.04,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -461,6 +461,6 @@
   null,
   null,
   null,
-  1.0
+  0.94
  ]
 }

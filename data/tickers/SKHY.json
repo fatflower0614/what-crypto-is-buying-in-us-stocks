@@ -2,18 +2,18 @@
  "rank": 15,
  "ticker": "SKHY",
  "name": "SKHY",
- "total_yi": 0.2526,
- "contract_yi": 0.2457,
- "tokenized_yi": 0.0069,
+ "total_yi": 0.2373,
+ "contract_yi": 0.2306,
+ "tokenized_yi": 0.0067,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6533,
-  "short_share": 0.3467
+  "long_share": 0.6503,
+  "short_share": 0.3497
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.44,
+ "share_pct": 1.39,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
@@ -48,16 +48,16 @@
   null,
   null,
   null,
-  0.25
+  0.24
  ],
  "by_venue_yi": {
-  "Binance": 0.17,
+  "Binance": 0.16,
   "OKX": 0.02,
-  "Bitget": 0.05,
+  "Bitget": 0.04,
   "trade.xyz": 0.02,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -461,6 +461,6 @@
   null,
   null,
   null,
-  0.25
+  0.24
  ]
 }

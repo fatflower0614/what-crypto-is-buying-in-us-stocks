@@ -1,19 +1,19 @@
 {
- "rank": 10,
+ "rank": 9,
  "ticker": "SPCX",
  "name": "Space Exploration Technologies Corp",
- "total_yi": 0.5501,
- "contract_yi": 0.5244,
- "tokenized_yi": 0.0257,
+ "total_yi": 0.5513,
+ "contract_yi": 0.5259,
+ "tokenized_yi": 0.0254,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5786,
-  "short_share": 0.4214
+  "long_share": 0.5776,
+  "short_share": 0.4224
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 3.15,
+ "share_pct": 3.23,
  "market_cap_yi": 21071.0,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 68.8,
@@ -51,13 +51,13 @@
   0.55
  ],
  "by_venue_yi": {
-  "Binance": 0.31,
+  "Binance": 0.32,
   "OKX": 0.07,
   "Bitget": 0.05,
   "trade.xyz": 0.11,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

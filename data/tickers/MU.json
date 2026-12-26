@@ -2,18 +2,18 @@
  "rank": 7,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 0.685,
- "contract_yi": 0.6704,
- "tokenized_yi": 0.0146,
+ "total_yi": 0.6604,
+ "contract_yi": 0.6463,
+ "tokenized_yi": 0.0141,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6654,
-  "short_share": 0.3346
+  "long_share": 0.6653,
+  "short_share": 0.3347
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 3.92,
+ "share_pct": 3.87,
  "market_cap_yi": 8595.1,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 118.6,
@@ -48,16 +48,16 @@
   null,
   null,
   null,
-  0.68
+  0.66
  ],
  "by_venue_yi": {
-  "Binance": 0.46,
-  "OKX": 0.13,
+  "Binance": 0.45,
+  "OKX": 0.12,
   "Bitget": 0.05,
   "trade.xyz": 0.04,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -461,6 +461,6 @@
   null,
   null,
   null,
-  0.68
+  0.66
  ]
 }

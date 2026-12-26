@@ -1,19 +1,19 @@
 {
- "rank": 9,
+ "rank": 10,
  "ticker": "KORU",
  "name": "Direxion Daily MSCI South Korea Bull 3X ETF",
- "total_yi": 0.5594,
- "contract_yi": 0.5541,
- "tokenized_yi": 0.0053,
+ "total_yi": 0.5298,
+ "contract_yi": 0.5278,
+ "tokenized_yi": 0.0021,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7797,
-  "short_share": 0.2203
+  "long_share": 0.7775,
+  "short_share": 0.2225
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 3.2,
+ "share_pct": 3.1,
  "market_cap_yi": 8.6,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 1.82,
@@ -48,16 +48,16 @@
   null,
   null,
   null,
-  0.56
+  0.53
  ],
  "by_venue_yi": {
-  "Binance": 0.38,
-  "OKX": 0.07,
+  "Binance": 0.37,
+  "OKX": 0.06,
   "Bitget": 0.08,
   "trade.xyz": 0.02,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -85,15 +85,15 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0001972119057681,
+   "rate_raw": -0.0002713970989667,
    "interval_hours": 8,
-   "rate_8h": -0.0001972119057681
+   "rate_8h": -0.0002713970989667
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.36554e-05,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 0.0001092432
+   "rate_8h": 5e-05
   }
  ],
  "turnover_history_yi": [
@@ -461,6 +461,6 @@
   null,
   null,
   null,
-  0.56
+  0.53
  ]
 }

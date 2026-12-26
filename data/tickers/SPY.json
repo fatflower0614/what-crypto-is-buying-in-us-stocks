@@ -2,18 +2,18 @@
  "rank": 13,
  "ticker": "SPY",
  "name": "State Street SPDR S&P 500 ETF",
- "total_yi": 0.3218,
- "contract_yi": 0.3192,
+ "total_yi": 0.3233,
+ "contract_yi": 0.3206,
  "tokenized_yi": 0.0027,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4706,
-  "short_share": 0.5294
+  "long_share": 0.4716,
+  "short_share": 0.5284
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.84,
+ "share_pct": 1.89,
  "market_cap_yi": 7845.7,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 207.25,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

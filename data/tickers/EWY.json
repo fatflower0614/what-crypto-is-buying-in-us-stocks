@@ -1,15 +1,15 @@
 {
- "rank": 20,
+ "rank": 21,
  "ticker": "EWY",
  "name": "iShares MSCI South Korea ETF",
- "total_yi": 0.144,
- "contract_yi": 0.1427,
- "tokenized_yi": 0.0013,
+ "total_yi": 0.1396,
+ "contract_yi": 0.1383,
+ "tokenized_yi": 0.0012,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5041,
-  "short_share": 0.4959
+  "long_share": 0.5077,
+  "short_share": 0.4923
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -53,11 +53,11 @@
  "by_venue_yi": {
   "Binance": 0.11,
   "OKX": 0.01,
-  "Bitget": 0.01,
+  "Bitget": 0.0,
   "trade.xyz": 0.02,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

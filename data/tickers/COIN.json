@@ -2,18 +2,18 @@
  "rank": 6,
  "ticker": "COIN",
  "name": "Coinbase Global, Inc. Class A",
- "total_yi": 0.8452,
- "contract_yi": 0.8071,
- "tokenized_yi": 0.0381,
+ "total_yi": 0.8383,
+ "contract_yi": 0.8006,
+ "tokenized_yi": 0.0377,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5903,
-  "short_share": 0.4097
+  "long_share": 0.5982,
+  "short_share": 0.4018
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.83,
+ "share_pct": 4.91,
  "market_cap_yi": 269.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 5.96,
@@ -48,7 +48,7 @@
   null,
   null,
   null,
-  0.85
+  0.84
  ],
  "by_venue_yi": {
   "Binance": 0.41,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.31,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -79,9 +79,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 4.76953e-05,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 0.0003815624
+   "rate_8h": 5e-05
   },
   {
    "venue": "Bitget",
@@ -91,9 +91,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001354958113716,
+   "rate_raw": 6.78982644147e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0001354958113716
+   "rate_8h": 6.78982644147e-05
   }
  ],
  "turnover_history_yi": [
@@ -461,6 +461,6 @@
   null,
   null,
   null,
-  0.85
+  0.84
  ]
 }

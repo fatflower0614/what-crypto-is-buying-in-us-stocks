@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -17,7 +17,7 @@
   {
    "rank": 1,
    "ticker": "SPY",
-   "mentions": 24,
+   "mentions": 25,
    "rank_change_24h": 0
   },
   {
@@ -40,21 +40,21 @@
   },
   {
    "rank": 5,
-   "ticker": "MSTR",
-   "mentions": 11,
-   "rank_change_24h": 1
+   "ticker": "SPCX",
+   "mentions": 10,
+   "rank_change_24h": 5
   },
   {
    "rank": 6,
-   "ticker": "IT",
-   "mentions": 9,
-   "rank_change_24h": 1
+   "ticker": "MSTR",
+   "mentions": 10,
+   "rank_change_24h": 0
   },
   {
    "rank": 7,
-   "ticker": "SPCX",
-   "mentions": 9,
-   "rank_change_24h": 3
+   "ticker": "IT",
+   "mentions": 8,
+   "rank_change_24h": 0
   },
   {
    "rank": 8,
@@ -66,7 +66,7 @@
    "rank": 9,
    "ticker": "HP",
    "mentions": 8,
-   "rank_change_24h": 363
+   "rank_change_24h": 360
   },
   {
    "rank": 10,
@@ -146,20 +146,20 @@
  "volume_compare": [
   {
    "ticker": "SOXL",
-   "crypto_yi": 2.61,
+   "crypto_yi": 2.58,
    "tradfi_yi_usd": 44.39,
    "sample": false
   },
   {
    "ticker": "ANT",
-   "crypto_yi": 2.11,
+   "crypto_yi": 2.03,
    "tradfi_yi_usd": 163.37,
    "sample": false
   },
   {
-   "ticker": "MSTR",
-   "crypto_yi": 1.72,
-   "tradfi_yi_usd": 22.58,
+   "ticker": "NVDA",
+   "crypto_yi": 1.7,
+   "tradfi_yi_usd": 165.69,
    "sample": false
   }
  ]

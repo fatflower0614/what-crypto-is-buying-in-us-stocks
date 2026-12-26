@@ -2,18 +2,18 @@
  "rank": 1,
  "ticker": "SOXL",
  "name": "Direxion Daily Semiconductor Bull 3X ETF",
- "total_yi": 2.6137,
- "contract_yi": 2.54,
- "tokenized_yi": 0.0737,
+ "total_yi": 2.576,
+ "contract_yi": 2.5059,
+ "tokenized_yi": 0.0701,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7438,
-  "short_share": 0.2562
+  "long_share": 0.7447,
+  "short_share": 0.2553
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 14.95,
+ "share_pct": 15.09,
  "market_cap_yi": 158.1,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 44.39,
@@ -48,16 +48,16 @@
   null,
   null,
   null,
-  2.61
+  2.58
  ],
  "by_venue_yi": {
-  "Binance": 1.28,
-  "OKX": 0.78,
-  "Bitget": 0.47,
+  "Binance": 1.27,
+  "OKX": 0.76,
+  "Bitget": 0.46,
   "trade.xyz": 0.08,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -91,9 +91,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.11587e-05,
+   "rate_raw": -1.84168e-05,
    "interval_hours": 1,
-   "rate_8h": 8.92696e-05
+   "rate_8h": -0.0001473344
   }
  ],
  "turnover_history_yi": [
@@ -461,6 +461,6 @@
   null,
   null,
   null,
-  2.61
+  2.58
  ]
 }

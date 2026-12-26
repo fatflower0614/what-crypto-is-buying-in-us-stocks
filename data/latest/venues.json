@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -14,26 +14,26 @@
   "okx_strip": "ok"
  },
  "basis": "前10合计口径",
- "top10_total_yi": 12.39,
+ "top10_total_yi": 12.09,
  "venues": [
   {
    "name": "Binance",
-   "share_pct": 58.5,
-   "turnover_yi": 7.25,
-   "total_turnover_yi": 10.84,
+   "share_pct": 58.7,
+   "turnover_yi": 7.09,
+   "total_turnover_yi": 10.61,
    "intro": "美股永续 + bStocks 代币化现货，量最大的一家。",
    "top_tickers": [
     {
      "ticker": "MSTR",
-     "turnover_yi": 1.38
+     "turnover_yi": 1.34
     },
     {
      "ticker": "SOXL",
-     "turnover_yi": 1.28
+     "turnover_yi": 1.27
     },
     {
      "ticker": "ANT",
-     "turnover_yi": 1.11
+     "turnover_yi": 1.08
     }
    ],
    "profile": {
@@ -46,18 +46,18 @@
   },
   {
    "name": "OKX",
-   "share_pct": 21.6,
-   "turnover_yi": 2.68,
-   "total_turnover_yi": 3.17,
+   "share_pct": 21.4,
+   "turnover_yi": 2.59,
+   "total_turnover_yi": 3.07,
    "intro": "美股永续 + X 前缀代币化现货。",
    "top_tickers": [
     {
      "ticker": "SOXL",
-     "turnover_yi": 0.78
+     "turnover_yi": 0.76
     },
     {
      "ticker": "ANT",
-     "turnover_yi": 0.53
+     "turnover_yi": 0.5
     },
     {
      "ticker": "NVDA",
@@ -74,18 +74,18 @@
   },
   {
    "name": "Bitget",
-   "share_pct": 11.1,
-   "turnover_yi": 1.37,
-   "total_turnover_yi": 1.97,
+   "share_pct": 11.0,
+   "turnover_yi": 1.33,
+   "total_turnover_yi": 1.91,
    "intro": "RWA 永续 + rToken 现货，rToken 只算平台成交。",
    "top_tickers": [
     {
      "ticker": "SOXL",
-     "turnover_yi": 0.47
+     "turnover_yi": 0.46
     },
     {
      "ticker": "ANT",
-     "turnover_yi": 0.19
+     "turnover_yi": 0.18
     },
     {
      "ticker": "NVDA",
@@ -102,9 +102,9 @@
   },
   {
    "name": "trade.xyz",
-   "share_pct": 8.8,
-   "turnover_yi": 1.09,
-   "total_turnover_yi": 1.51,
+   "share_pct": 8.9,
+   "turnover_yi": 1.08,
+   "total_turnover_yi": 1.48,
    "intro": "Hyperliquid 上的 HIP-3 市场，单独列。",
    "top_tickers": [
     {
@@ -146,13 +146,13 @@
  ],
  "history_30d": [
   {
-   "Binance": 10.84,
-   "OKX": 3.17,
-   "Bitget": 1.97,
-   "trade.xyz": 1.51,
+   "Binance": 10.61,
+   "OKX": 3.07,
+   "Bitget": 1.91,
+   "trade.xyz": 1.48,
    "Bybit": 0.0,
    "date": "2026-12-26",
-   "total_yi": 17.49
+   "total_yi": 17.07
   }
  ]
 }

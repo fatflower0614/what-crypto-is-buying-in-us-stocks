@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -13,8 +13,8 @@
   "headline": "template",
   "okx_strip": "ok"
  },
- "headline_answer": "今天币圈美股成交最多的是 SOXL、ANT、MSTR，前十只合计占了全市场约 71%。",
- "total_yi": 17.48,
+ "headline_answer": "今天币圈美股成交最多的是 SOXL、ANT、NVDA，前十只合计占了全市场约 71%。",
+ "total_yi": 17.08,
  "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，USD1 不计；含 rToken/bStocks/xStocks/X 前缀代币化现货",
  "top10_share_pct": 70.8,
  "ticker_count": 3141,
@@ -23,37 +23,31 @@
   {
    "symbol": "BTC",
    "label": "BTC 永续",
-   "turnover_yi": 190.5,
+   "turnover_yi": 187.8,
    "kind": "crypto"
   },
   {
    "symbol": "ETH",
    "label": "ETH 永续",
-   "turnover_yi": 127.0,
+   "turnover_yi": 124.6,
    "kind": "crypto"
   },
   {
    "symbol": "HYPE",
    "label": "HYPE 永续",
-   "turnover_yi": 3.7,
+   "turnover_yi": 3.6,
    "kind": "crypto"
   },
   {
    "symbol": "SOXL",
    "label": "SOXL",
-   "turnover_yi": 2.61,
+   "turnover_yi": 2.58,
    "kind": "stock"
   },
   {
    "symbol": "ANT",
    "label": "ANT",
-   "turnover_yi": 2.11,
-   "kind": "stock"
-  },
-  {
-   "symbol": "MSTR",
-   "label": "MSTR",
-   "turnover_yi": 1.72,
+   "turnover_yi": 2.03,
    "kind": "stock"
   },
   {
@@ -63,21 +57,27 @@
    "kind": "stock"
   },
   {
+   "symbol": "MSTR",
+   "label": "MSTR",
+   "turnover_yi": 1.67,
+   "kind": "stock"
+  },
+  {
    "symbol": "SNDK",
    "label": "SNDK",
-   "turnover_yi": 1.0,
+   "turnover_yi": 0.94,
    "kind": "stock"
   },
   {
    "symbol": "COIN",
    "label": "COIN",
-   "turnover_yi": 0.85,
+   "turnover_yi": 0.84,
    "kind": "stock"
   },
   {
    "symbol": "XAU",
    "label": "黄金",
-   "turnover_yi": 1.0,
+   "turnover_yi": 0.9,
    "kind": "commodity"
   },
   {

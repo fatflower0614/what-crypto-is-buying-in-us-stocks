@@ -1,19 +1,19 @@
 {
- "rank": 4,
+ "rank": 3,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 1.7032,
- "contract_yi": 1.6474,
- "tokenized_yi": 0.0558,
+ "total_yi": 1.7004,
+ "contract_yi": 1.647,
+ "tokenized_yi": 0.0533,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7283,
-  "short_share": 0.2717
+  "long_share": 0.7281,
+  "short_share": 0.2719
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 9.74,
+ "share_pct": 9.96,
  "market_cap_yi": 34039.2,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 165.69,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.14,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

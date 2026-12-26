@@ -2,18 +2,18 @@
  "rank": 47,
  "ticker": "COHR",
  "name": "Coherent Corp.",
- "total_yi": 0.0239,
- "contract_yi": 0.0237,
+ "total_yi": 0.0229,
+ "contract_yi": 0.0227,
  "tokenized_yi": 0.0003,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5124,
-  "short_share": 0.4876
+  "long_share": 0.5154,
+  "short_share": 0.4846
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.14,
+ "share_pct": 0.13,
  "market_cap_yi": 507.0,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 7.44,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -91,9 +91,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -9.29718e-05,
+   "rate_raw": -1.77163e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0007437744
+   "rate_8h": -0.0001417304
   }
  ],
  "turnover_history_yi": [

@@ -2,14 +2,14 @@
  "rank": 23,
  "ticker": "BMNR",
  "name": "BitMine Immersion Technologies Inc",
- "total_yi": 0.1152,
- "contract_yi": 0.1087,
- "tokenized_yi": 0.0065,
+ "total_yi": 0.1125,
+ "contract_yi": 0.1062,
+ "tokenized_yi": 0.0063,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5569,
-  "short_share": 0.4431
+  "long_share": 0.5529,
+  "short_share": 0.4471
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -48,7 +48,7 @@
   null,
   null,
   null,
-  0.12
+  0.11
  ],
  "by_venue_yi": {
   "Binance": 0.07,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 20:40 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -91,9 +91,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 0.0001210527,
+   "rate_raw": 5.42071e-05,
    "interval_hours": 1,
-   "rate_8h": 0.0009684216
+   "rate_8h": 0.0004336568
   }
  ],
  "turnover_history_yi": [
@@ -461,6 +461,6 @@
   null,
   null,
   null,
-  0.12
+  0.11
  ]
 }
