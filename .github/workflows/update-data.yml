@@ -1,0 +1,34 @@
+name: update-data
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # every 3h (UTC); offset to avoid top-of-hour congestion
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Fetch and aggregate
+        env:
+          # Optional LLM headline; leave unset for template fallback.
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+        run: python3 backend/update_data.py
+      - run: python3 backend/validate.py
+      - name: Commit data changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "[data] update $(date -u +%F' '%H:%M) UTC"
+          git push
