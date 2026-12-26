@@ -130,7 +130,7 @@
         <td class="tk"><a class="tk-link" href="${detailUrl(it.ticker)}">${logoHtml(it.ticker)}${esc(it.ticker)}</a></td>
         <td class="name">${esc(it.name)}</td>
         ${mid}
-        <td class="n"><span class="chg ${f>=0?"up":"down"}">${f>=0?"+":""}${f.toFixed(4)}%</span></td>
+        <td class="n">${f == null ? "暂无" : `<span class="chg ${f>=0?"up":"down"}">${f>=0?"+":""}${f.toFixed(4)}%</span>`}</td>
         <td><div class="mini-bar" style="width:${barW.toFixed(0)}%" title="合约 ${fmt(it.contract_yi)} 亿 · 代币化 ${fmt(it.tokenized_yi)} 亿">
           <div class="seg-contract" style="width:${cw.toFixed(1)}%"></div><div class="seg-token" style="width:${(100-cw).toFixed(1)}%"></div></div></td>
         <td class="n" style="white-space:nowrap">${ls ? `多 ${(ls.long_share*100).toFixed(0)}% · 空 ${(ls.short_share*100).toFixed(0)}%` : "暂无"}</td>

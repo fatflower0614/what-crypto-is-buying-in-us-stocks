@@ -1,0 +1,66 @@
+# backend — 数据流水线
+
+Muse 接手后端（原 DSH）。按 PRD v1.2 第 6/7 节口径与 `site/README.md` 的
+数据结构写；Grokbot 正在改 PRD，本实现与 PRD 有出入时以新 PRD 为准再同步。
+
+## 运行
+
+```bash
+pip install requests
+python3 backend/update_data.py            # 写 data/latest/ 等
+python3 backend/validate.py               # 对照 site/sample-data 结构校验
+python3 backend/update_data.py --skip-long-short   # 冒烟测试，跳过逐只多空请求
+```
+
+每 3 小时由 `.github/workflows/update-data.yml` 自动跑并提交 `data/`。
+注意：workflow 文件首次推送可能需要仓库管理员权限（GitHub 对 workflow
+文件的写入有额外限制）；本地已建好，推送时若被拒需波奇塔确认。
+
+## 口径（PRD §6，写死在代码里）
+
+- Binance 永续：`underlyingType==EQUITY` + 映射表；USDT+USDC（1:1），USD1 不计；
+  双 host 兜底（`fapi.binance.com` 451 时切 `www.binance.com/fapi`）。
+  ANT 只算 `ANTUSDT`，`ANTHROPICUSDT` 已结算不计。
+- Binance bStocks / OKX X 前缀 / Bybit xStocks / Bitget rToken：代币化现货
+  计入主排名并单独拆分。rToken 只用 v3 `platformTurnover24h`。
+- OKX 永续成交额 = `vol24h * ctVal * last`；现货用 `volCcy24h`。
+- Bitget 永续筛选 `isRwa==YES`；Bybit 筛选 `symbolType` stock/ETF/xstocks；
+  trade.xyz 用 Hyperliquid `metaAndAssetCtxs`（dex=xyz）的 `dayNtlVlm`。
+- 映射以 `docs/tradfi_ticker_map.csv` 为准：只有 market=US、kind=股票或ETF
+  进主排名；未上市进 pre-IPO 单独汇总；港/韩/台/指数/商品/外汇排除；
+  已下架/结算中排除。映射表没有的新上市合约（Binance EQUITY、Bitget RWA、
+  Bybit stock）按基础代码临时纳入，等映射表补行。
+- 多空是账户数比例，取该股成交额最大一家的；trade.xyz 无多空，取不到为
+  null（前端显示「暂无」）。资金费统一折算 8 小时，原始费率与周期保留在
+  `data/tickers/<代码>.json` 的 `funding[]`。
+- TradingView：NASDAQ/NYSE/AMEX、股价 ≥5 美元、股票+基金，成交额 =
+  股价×股数；市值取 `market_cap_basic`，ETF 取 `aum` 并标「基金规模」。
+  ApeWisdom 取 WSB 提及榜。
+- 每源独立失败：`source_status` 写明 missing 原因，其余源照常出数；
+  全部源失败时不写文件、退出码 1。缺失不拿旧数冒充。
+
+## 今日答案 / 头条
+
+默认模板生成（只用算出的事实）。设环境变量后走 LLM（OpenAI 兼容接口）：
+`LLM_API_KEY`（GitHub Secrets）、`LLM_MODEL`、`LLM_BASE_URL`
+（默认 DeepSeek）。输出校验：代码必须来自事实、数字必须能在事实里找到、
+长度受限；校验不过自动退回模板。key 永不写进代码。
+
+## 输出
+
+`data/latest/{overview,top10,stocks,heat,venues,preipo,news,reports}.json`、
+`data/tickers/<代码>.json`（前 50）、`data/history/YYYY-MM-DD.json`（每日
+快照，名次变化与 30 天趋势靠它累积）、`data/reports/YYYY-MM-DD.md`（日报
+存根）。news 的 items/events/voices 不由流水线编造：保留上一版文件内容，
+等新闻/X 来源接入后填充；lead 头条每轮重新生成，配图字段保留。
+
+## 已知缺口
+
+- Bybit 接口对部分地区 IP 返回 403（本机实测被 CloudFront 拦）；GitHub
+  Actions 出口若同样被拦，Bybit 会以 missing 出现在 source_status，
+  总量与占比会少这一家——上线前要在 Actions 里实测一次。
+- 30 天趋势/名次变化要靠 history 快照逐日累积，头几天为空（不补假数）。
+- 交易所 profile 的最高杠杆只有 Bitget/trade.xyz 能从接口取，其余为 null。
+- 新闻条目、今日大事、大佬栏目（X）尚未接来源，现为保留上一版/空。
+- 前端两处写死待改：首页环形图中心数字写死 147.96 亿；资金费为 null
+  时 `app.js` 会报错（后端已尽量用别家费率兜底并标 funding_venue）。

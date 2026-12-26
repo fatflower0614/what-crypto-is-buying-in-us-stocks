@@ -99,7 +99,7 @@ function drawVol(canvas, series, leftLabel){
     ? row.long_short_accounts
     : {venue: "Binance", long_share: Math.round((0.4 + rnd() * 0.25) * 1000) / 1000};
   ls.short_share = Math.round((1 - ls.long_share) * 1000) / 1000;
-  const funding = row ? row.funding_8h_pct : Math.round((rnd() * 0.07 - 0.02) * 10000) / 10000;
+  const funding = (row && row.funding_8h_pct != null) ? row.funding_8h_pct : Math.round((rnd() * 0.07 - 0.02) * 10000) / 10000;
   $("st-name").textContent = row ? row.name : "（名单外代码，示例值）";
 
   /* 成交量对照：币圈 24h vs 美股单日（TradingView 口径）。

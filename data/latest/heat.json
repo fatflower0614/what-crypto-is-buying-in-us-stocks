@@ -1,0 +1,166 @@
+{
+ "generated_at": "2026-12-26 18:49 +08:00",
+ "sample": false,
+ "source_status": {
+  "binance_perp": "ok",
+  "binance_bstocks": "ok",
+  "okx": "ok",
+  "bitget": "ok",
+  "bybit": "missing: HTTPError: 403 Client Error: Forbidden for url: https://api.bybit.com/v5/market/instruments-info?category=linear&limit=1000",
+  "tradexyz": "ok",
+  "tradingview": "ok",
+  "apewisdom": "ok",
+  "headline": "template",
+  "okx_strip": "ok"
+ },
+ "wsb_mentions": [
+  {
+   "rank": 1,
+   "ticker": "SPY",
+   "mentions": 25,
+   "rank_change_24h": 0
+  },
+  {
+   "rank": 2,
+   "ticker": "AGI",
+   "mentions": 17,
+   "rank_change_24h": 60
+  },
+  {
+   "rank": 3,
+   "ticker": "NVDA",
+   "mentions": 15,
+   "rank_change_24h": -1
+  },
+  {
+   "rank": 4,
+   "ticker": "AMD",
+   "mentions": 14,
+   "rank_change_24h": 7
+  },
+  {
+   "rank": 5,
+   "ticker": "MSTR",
+   "mentions": 11,
+   "rank_change_24h": 1
+  },
+  {
+   "rank": 6,
+   "ticker": "IT",
+   "mentions": 9,
+   "rank_change_24h": 1
+  },
+  {
+   "rank": 7,
+   "ticker": "SPCX",
+   "mentions": 9,
+   "rank_change_24h": 1
+  },
+  {
+   "rank": 8,
+   "ticker": "QQQ",
+   "mentions": 9,
+   "rank_change_24h": -4
+  },
+  {
+   "rank": 9,
+   "ticker": "HP",
+   "mentions": 8,
+   "rank_change_24h": 367
+  },
+  {
+   "rank": 10,
+   "ticker": "DTE",
+   "mentions": 7,
+   "rank_change_24h": -5
+  }
+ ],
+ "tradfi_turnover": [
+  {
+   "rank": 1,
+   "ticker": "SPY",
+   "turnover_yi_usd": 207.25,
+   "rank_change_24h": null
+  },
+  {
+   "rank": 2,
+   "ticker": "NVDA",
+   "turnover_yi_usd": 165.69,
+   "rank_change_24h": null
+  },
+  {
+   "rank": 3,
+   "ticker": "ANT",
+   "turnover_yi_usd": 163.37,
+   "rank_change_24h": null
+  },
+  {
+   "rank": 4,
+   "ticker": "QQQ",
+   "turnover_yi_usd": 125.53,
+   "rank_change_24h": null
+  },
+  {
+   "rank": 5,
+   "ticker": "MU",
+   "turnover_yi_usd": 118.6,
+   "rank_change_24h": null
+  },
+  {
+   "rank": 6,
+   "ticker": "SPCX",
+   "turnover_yi_usd": 68.8,
+   "rank_change_24h": null
+  },
+  {
+   "rank": 7,
+   "ticker": "TSLA",
+   "turnover_yi_usd": 54.16,
+   "rank_change_24h": null
+  },
+  {
+   "rank": 8,
+   "ticker": "SNDK",
+   "turnover_yi_usd": 45.05,
+   "rank_change_24h": null
+  },
+  {
+   "rank": 9,
+   "ticker": "AAPL",
+   "turnover_yi_usd": 44.69,
+   "rank_change_24h": null
+  },
+  {
+   "rank": 10,
+   "ticker": "SOXL",
+   "turnover_yi_usd": 44.39,
+   "rank_change_24h": null
+  }
+ ],
+ "tradfi_total_volume": {
+  "turnover_yi_usd": 3764.9,
+  "sample": false,
+  "source": "TradingView scanner",
+  "note": "美股全市场单日成交额：NASDAQ/NYSE/AMEX、股价≥5 美元、股票+基金，按成交额（股数×股价）汇总；与币圈 24h 滚动成交额时段口径不同，USDT 与 USD 按 1:1 对照。"
+ },
+ "volume_compare": [
+  {
+   "ticker": "SOXL",
+   "crypto_yi": 2.7,
+   "tradfi_yi_usd": 44.39,
+   "sample": false
+  },
+  {
+   "ticker": "ANT",
+   "crypto_yi": 2.28,
+   "tradfi_yi_usd": 163.37,
+   "sample": false
+  },
+  {
+   "ticker": "NVDA",
+   "crypto_yi": 1.75,
+   "tradfi_yi_usd": 165.69,
+   "sample": false
+  }
+ ]
+}

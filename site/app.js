@@ -179,14 +179,14 @@ async function renderTop10(top10){
       </div>
       <div class="t10-total"><span class="v">${fmt(it.total_yi)}</span><span class="u"> 亿 USDT</span></div>
       <div class="t10-ls">${lsHtml}</div>
-      <div class="funding ${f>=0?"pos":"neg"}">${f>=0?"+":""}${f.toFixed(4)}%<span class="u">8 小时</span></div>
+      ${f == null ? `<div class="funding">暂无</div>` : `<div class="funding ${f>=0?"pos":"neg"}">${f>=0?"+":""}${f.toFixed(4)}%<span class="u">8 小时</span></div>`}
       <div class="t10-spark">${sparkline(it.turnover_30d_yi)}</div>
     </div>`;
   }).join("");
   $("top10-list").innerHTML = head + rows;
 }
 /* 交易所：环形图 + 30天堆叠柱/合计线 */
-function donut(venues){
+function donut(venues, top10TotalYi){
   const R=78, r=50, cx=90, cy=90; let a=-Math.PI/2, paths="";
   for(const v of venues){
     const sweep = v.share_pct/100*Math.PI*2, a2=a+sweep, large=sweep>Math.PI?1:0;
@@ -197,7 +197,7 @@ function donut(venues){
   }
   return `<svg width="180" height="180" viewBox="0 0 180 180" role="img" aria-label="各交易所贡献占比环形图">${paths}
     <text x="90" y="86" text-anchor="middle" font-size="12" style="fill:var(--ink-3)">前10合计</text>
-    <text x="90" y="106" text-anchor="middle" font-size="15" font-weight="600" style="fill:var(--blue-deep)" font-family="IBM Plex Mono,monospace">147.96 亿</text></svg>`;
+    <text x="90" y="106" text-anchor="middle" font-size="15" font-weight="600" style="fill:var(--blue-deep)" font-family="IBM Plex Mono,monospace">${top10TotalYi != null ? fmt(top10TotalYi) : "—"} 亿</text></svg>`;
 }
 function stackedChart(data, names){
   const W=640,H=250,padL=8,padB=22,padT=14;
@@ -227,7 +227,7 @@ function stackedChart(data, names){
 }
 async function renderVenues(){
   const v = await load("venues.json");
-  $("donut").innerHTML = donut(v.venues);
+  $("donut").innerHTML = donut(v.venues, v.top10_total_yi);
   $("venue-legend").innerHTML = v.venues.map(x=>`
     <div class="venue-legend-row"><span class="sw" style="background:${VENUE_COLORS[x.name]}"></span>
     <span class="vn">${esc(x.name)}</span><span class="vs">${x.share_pct.toFixed(1)}%</span>

@@ -58,12 +58,29 @@ function tickerChip(t){
   const vol = (t && t.turnover_yi != null) ? `<span class="chip-vol">${fmt(t.turnover_yi)} 亿</span>` : "";
   return `<a class="ticker-chip" href="${detailUrl(tk)}">${logoHtml(tk,"logo-sm")}<span class="chip-tk">${esc(tk)}</span>${vol}</a>`;
 }
+/* 数据标签由 overview.json 的 sample/generated_at 驱动：示例才标示例，真数据标数据时间 */
+function applyDataMeta(o){
+  const when = String(o.generated_at||"").replace(" +08:00","");
+  document.querySelectorAll(".sample-flag").forEach(el=>{
+    el.textContent = o.sample ? `示例数据 · ${when.slice(0,10)}` : `数据时间 · ${when}（北京时间）`;
+  });
+  document.querySelectorAll(".footer-note").forEach(el=>{
+    el.textContent = o.sample
+      ? `当前页面为示例数据版（${when.slice(0,10)} 快照 + 示例值），不构成投资建议。`
+      : `数据时间 ${when}（北京时间），每 2 到 4 小时更新；缺失的源会标明，不构成投资建议。`;
+  });
+  const hs = $("hero-sample-note");
+  if(hs) hs.textContent = o.sample ? "当前为示例数据，真实数据文件接入后替换" : "真实数据 · 缺失的源见口径说明";
+  const tk = document.querySelector(".ticker");
+  if(tk) tk.setAttribute("aria-label", o.sample ? "滚动行情条（示例数据）" : "滚动行情条");
+}
 /* 滚动行情条（各页共用；股票项可点进详情页） */
 async function renderTickerStrip(){
   const track = $("ticker-track");
   if(!track) return;
   try{
     const overview = await load("overview.json");
+    applyDataMeta(overview);
     const items = overview.ticker_strip || [];
     if(!items.length) throw new Error("ticker empty");
     const kindLabel = {crypto:"永续·四家合计", stock:"24h成交额", commodity:"商品"};
