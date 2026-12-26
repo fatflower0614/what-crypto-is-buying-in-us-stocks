@@ -1,19 +1,19 @@
 {
- "rank": 50,
+ "rank": 47,
  "ticker": "CEG",
  "name": "Constellation Energy Corporation",
- "total_yi": 0.0187,
- "contract_yi": 0.0187,
+ "total_yi": 0.0176,
+ "contract_yi": 0.0176,
  "tokenized_yi": 0.0,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5308,
-  "short_share": 0.4692
+  "long_share": 0.5168,
+  "short_share": 0.4832
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.11,
+ "share_pct": 0.14,
  "market_cap_yi": 986.8,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 2.68,
@@ -55,20 +55,20 @@
   "OKX": 0.0,
   "Bitget": 0.0,
   "trade.xyz": 0.0,
-  "Bybit": 0.0
+  "Gate": 0.0
  },
- "generated_at": "2026-12-26 20:40 +08:00",
+ "generated_at": "2026-12-26 21:20 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
-  "okx": "ok",
-  "bitget": "ok",
-  "bybit": "missing: HTTPError: 403 Client Error: Forbidden for url: https://api.bybit.com/v5/market/instruments-info?category=linear&limit=1000",
+  "okx": "missing: ReadTimeout: HTTPSConnectionPool(host='www.okx.com', port=443): Read timed out. (read timeout=25)",
+  "bitget": "missing: ReadTimeout: HTTPSConnectionPool(host='api.bitget.com', port=443): Read timed out. (read timeout=25)",
+  "gate": "ok",
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
   "headline": "template",
-  "okx_strip": "ok"
+  "okx_strip": "missing: HTTPSConnectionPool(host='www.okx.com', port=443): Read timed out. (read timeout=25)"
  },
  "funding": [
   {
@@ -78,15 +78,9 @@
    "rate_8h": 0.0
   },
   {
-   "venue": "Bitget",
+   "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
-  },
-  {
-   "venue": "OKX",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
    "rate_8h": 0.0
   }
  ],

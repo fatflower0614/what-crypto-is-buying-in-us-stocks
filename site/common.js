@@ -4,7 +4,7 @@
 "use strict";
 const DATA_BASE = "sample-data/";
 const cssVar = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-const VENUE_ORDER = ["Binance","OKX","Bitget","trade.xyz","Bybit"];
+const VENUE_ORDER = ["Binance","OKX","Bitget","trade.xyz","Gate"];
 const VENUE_COLORS = Object.fromEntries(VENUE_ORDER.map((v,i)=>[v, cssVar("--chart-"+(i+1)) || "#888"]));
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -69,7 +69,7 @@ function dateLine(o){
   const wd = "日一二三四五六"[new Date(Date.UTC(g.y, g.mo-1, g.d)).getUTCDay()];
   return `${g.y}年${g.mo}月${g.d}日 · 星期${wd}`;
 }
-const VENUE_SRC = [["Binance","binance_perp"],["OKX","okx"],["Bitget","bitget"],["trade.xyz","tradexyz"],["Bybit","bybit"]];
+const VENUE_SRC = [["Binance","binance_perp"],["OKX","okx"],["Bitget","bitget"],["trade.xyz","tradexyz"],["Gate","gate"]];
 function missingVenues(o){
   const ss = (o && o.source_status) || {};
   return VENUE_SRC.filter(([,k]) => ss[k] && ss[k] !== "ok").map(([n]) => n);

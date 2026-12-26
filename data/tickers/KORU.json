@@ -1,19 +1,19 @@
 {
- "rank": 10,
+ "rank": 8,
  "ticker": "KORU",
  "name": "Direxion Daily MSCI South Korea Bull 3X ETF",
- "total_yi": 0.5298,
- "contract_yi": 0.5278,
- "tokenized_yi": 0.0021,
+ "total_yi": 0.6242,
+ "contract_yi": 0.6219,
+ "tokenized_yi": 0.0023,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7775,
-  "short_share": 0.2225
+  "long_share": 0.7771,
+  "short_share": 0.2229
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 3.1,
+ "share_pct": 3.67,
  "market_cap_yi": 8.6,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 1.82,
@@ -48,22 +48,22 @@
   null,
   null,
   null,
-  0.53
+  0.62
  ],
  "by_venue_yi": {
-  "Binance": 0.37,
+  "Binance": 0.42,
   "OKX": 0.06,
   "Bitget": 0.08,
-  "trade.xyz": 0.02,
-  "Bybit": 0.0
+  "trade.xyz": 0.04,
+  "Gate": 0.01
  },
- "generated_at": "2026-12-26 20:40 +08:00",
+ "generated_at": "2026-12-26 21:45 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
   "okx": "ok",
   "bitget": "ok",
-  "bybit": "missing: HTTPError: 403 Client Error: Forbidden for url: https://api.bybit.com/v5/market/instruments-info?category=linear&limit=1000",
+  "gate": "ok",
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
@@ -85,15 +85,21 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0002713970989667,
+   "rate_raw": -0.0001868772426749,
    "interval_hours": 8,
-   "rate_8h": -0.0002713970989667
+   "rate_8h": -0.0001868772426749
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 4.28477e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 0.0003427816
+  },
+  {
+   "venue": "Gate",
+   "rate_raw": 0.001455,
+   "interval_hours": 8.0,
+   "rate_8h": 0.001455
   }
  ],
  "turnover_history_yi": [
@@ -461,6 +467,6 @@
   null,
   null,
   null,
-  0.53
+  0.62
  ]
 }

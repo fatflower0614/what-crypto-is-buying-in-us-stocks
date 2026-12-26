@@ -36,8 +36,8 @@ document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})(
   <section class="card doc" style="border-top:3px solid var(--c-blue)">
     <h3>统计范围</h3>
     <ul>
-      <li>交易所：Binance、OKX、Bitget、Bybit 的美股永续 + 各自代币化股票现货；trade.xyz（Hyperliquid HIP-3）计入统计、展示时单独列。不纳入 Coinbase、Robinhood、Kraken、Upbit。</li>
-      <li>代币化股票（Bybit xStocks、OKX X 前缀、Bitget rToken、Binance bStocks）计入股票交易量，但单独标类型；主排名包含 rToken 与 bStocks。</li>
+      <li>交易所：Binance、OKX、Bitget、Gate 的美股永续 + 各自代币化股票现货；trade.xyz（Hyperliquid HIP-3）计入统计、展示时单独列。不纳入 Coinbase、Robinhood、Kraken、Upbit。Bybit 原本在名单里，但它把美国 IP 全拦了，连公开行情都不给看——行吧，我们换 Gate 了。Bybit 你就自己玩吧。</li>
+      <li>代币化股票（Gate xStocks/Ondo、OKX X 前缀、Bitget rToken、Binance bStocks）计入股票交易量，但单独标类型；主排名包含 rToken 与 bStocks。</li>
       <li>BTC、ETH、HYPE 只做滚动行情条参照，不进美股排名和总量；黄金、石油单独标商品，不并进排名和总量；外汇不放。</li>
       <li>USDC 计价合约按 1:1 折 USDT 计入；<b>USD1 不统计</b>。ANT 只统计交易中的 <code>ANTUSDT</code>，已停交易的 <code>ANTHROPICUSDT</code> 不算。NVD 不并进 NVDA。</li>
     </ul>
@@ -51,15 +51,15 @@ document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})(
         <tr><td>OKX 代币化股票</td><td>现货 X 前缀，如 <code>XNVDA-USDT</code></td><td><code>volCcy24h</code></td></tr>
         <tr><td>Bitget RWA 永续</td><td>mix tickers + contracts，<code>isRwa=="YES"</code></td><td><code>usdtVolume</code>（USDT）</td></tr>
         <tr><td>Bitget rToken</td><td>v3 现货 tickers，<code>baseCoin</code> 以 r 开头</td><td><code>platformTurnover24h</code>（平台成交；不能用 v2 字段或 v3 <code>turnover24h</code>，虚高两个数量级）</td></tr>
-        <tr><td>Bybit 美股永续</td><td>linear tickers，<code>symbolType</code> 为 stock / ETF</td><td><code>turnover24h</code>（USDT）</td></tr>
-        <tr><td>Bybit xStocks</td><td>现货 tickers，<code>symbolType=="xstocks"</code></td><td><code>turnover24h</code>（USDT）</td></tr>
+        <tr><td>Gate 美股永续</td><td>futures contracts + tickers，<code>contract_type=="stocks"</code>；<code>is_pre_market</code> 的未上市公司进 pre-IPO，非美上市（如 SKHYNIX、SAMSUNG）排除</td><td><code>volume_24h_quote</code>（USDT；<code>volume_24h</code> 是张数，不能直接乘价）</td></tr>
+        <tr><td>Gate 代币化股票</td><td>现货 xStocks（<code>NVDAX_USDT</code>）与 Ondo（<code>NVDAON_USDT</code>）</td><td><code>quote_volume</code>（USDT）</td></tr>
         <tr><td>trade.xyz</td><td>Hyperliquid <code>metaAndAssetCtxs</code>，<code>dex=xyz</code></td><td><code>dayNtlVlm</code>（USD 名义）</td></tr>
       </tbody>
     </table></div>
     <h3>多空与资金费</h3>
     <ul>
       <li>多空是<b>账户数</b>比例，不是资金金额，页面标明「账户数」。首页每只显示它成交额最大那一家的多空并标来源；取不到显示「暂无」。trade.xyz 与代币化现货没有多空。</li>
-      <li>资金费周期：Binance、OKX、Bybit 8 小时；Bitget 多数 8 小时、少数 4 小时；trade.xyz 按小时。比较前统一折算成 8 小时费率，数据文件同时保留原始费率与结算周期。</li>
+      <li>资金费周期：Binance、OKX 多数 8 小时；Bitget、Gate 多数 8 小时、少数 4 小时；trade.xyz 按小时。比较前统一折算成 8 小时费率，数据文件同时保留原始费率与结算周期。</li>
       <li>计算器：结算次数 = 持有小时 ÷ 结算周期，向下取整；单次资金费 = 仓位名义价值 × 费率；费率为正时多头付给空头。按当前费率估算。</li>
     </ul>
     <h3>传统金融热度与新闻</h3>

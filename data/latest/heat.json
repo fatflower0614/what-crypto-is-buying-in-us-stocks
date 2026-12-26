@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-26 20:40 +08:00",
+ "generated_at": "2026-12-26 21:45 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
   "okx": "ok",
   "bitget": "ok",
-  "bybit": "missing: HTTPError: 403 Client Error: Forbidden for url: https://api.bybit.com/v5/market/instruments-info?category=linear&limit=1000",
+  "gate": "ok",
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
@@ -17,43 +17,43 @@
   {
    "rank": 1,
    "ticker": "SPY",
-   "mentions": 25,
+   "mentions": 26,
    "rank_change_24h": 0
   },
   {
    "rank": 2,
-   "ticker": "AGI",
-   "mentions": 17,
-   "rank_change_24h": 57
+   "ticker": "NVDA",
+   "mentions": 18,
+   "rank_change_24h": 0
   },
   {
    "rank": 3,
-   "ticker": "NVDA",
-   "mentions": 16,
-   "rank_change_24h": -1
+   "ticker": "AMD",
+   "mentions": 13,
+   "rank_change_24h": 8
   },
   {
    "rank": 4,
-   "ticker": "AMD",
-   "mentions": 13,
-   "rank_change_24h": 7
+   "ticker": "AGI",
+   "mentions": 12,
+   "rank_change_24h": 56
   },
   {
    "rank": 5,
    "ticker": "SPCX",
-   "mentions": 10,
+   "mentions": 11,
    "rank_change_24h": 5
   },
   {
    "rank": 6,
-   "ticker": "MSTR",
-   "mentions": 10,
+   "ticker": "IT",
+   "mentions": 9,
    "rank_change_24h": 0
   },
   {
    "rank": 7,
-   "ticker": "IT",
-   "mentions": 8,
+   "ticker": "MSTR",
+   "mentions": 9,
    "rank_change_24h": 0
   },
   {
@@ -64,15 +64,15 @@
   },
   {
    "rank": 9,
-   "ticker": "HP",
-   "mentions": 8,
-   "rank_change_24h": 360
+   "ticker": "DTE",
+   "mentions": 7,
+   "rank_change_24h": -4
   },
   {
    "rank": 10,
-   "ticker": "DTE",
+   "ticker": "PANW",
    "mentions": 7,
-   "rank_change_24h": -5
+   "rank_change_24h": 48
   }
  ],
  "tradfi_turnover": [
@@ -146,19 +146,19 @@
  "volume_compare": [
   {
    "ticker": "SOXL",
-   "crypto_yi": 2.58,
+   "crypto_yi": 2.49,
    "tradfi_yi_usd": 44.39,
    "sample": false
   },
   {
    "ticker": "ANT",
-   "crypto_yi": 2.03,
+   "crypto_yi": 1.93,
    "tradfi_yi_usd": 163.37,
    "sample": false
   },
   {
    "ticker": "NVDA",
-   "crypto_yi": 1.7,
+   "crypto_yi": 1.68,
    "tradfi_yi_usd": 165.69,
    "sample": false
   }

@@ -277,7 +277,7 @@ td.n,th.n{text-align:right;white-space:nowrap}
 }
 
 /* ===== 配色方案（?palette=p1|p2|p3 预览，定版后改 index.html 里默认值一行） =====
-   图表色 --chart-1..5 顺序对应 Binance/OKX/Bitget/trade.xyz/Bybit，app.js 读取。 */
+   图表色 --chart-1..5 顺序对应 Binance/OKX/Bitget/trade.xyz/Gate，app.js 读取。 */
 :root{--chart-1:#b8860b;--chart-2:#3a4452;--chart-3:#15917b;--chart-4:#6558b8;--chart-5:#e07b24}
 
 /* P1 冷静专业：冷灰蓝底、墨蓝字、一个克制的蓝，涨跌用 muted 青/红，图表蓝色阶 */
@@ -483,8 +483,8 @@ html[data-palette="p2"]{
   --contract:#2456a6;--token:#f0a202;
   --long:#12994f;--short:#d64541;--up:#0e8a4c;--down:#d64541;
   --spark:#0f8a7d;
-  /* 交易所品牌色：Binance 琥珀橙 / OKX 黑 / Bitget 青 / trade.xyz 薄荷绿 / Bybit 黄 */
-  --chart-1:#e8830c;--chart-2:#232323;--chart-3:#0aa39a;--chart-4:#2fbf71;--chart-5:#f2c200;
+  /* 交易所品牌色：Binance 琥珀橙 / OKX 黑 / Bitget 青 / trade.xyz 薄荷绿 / Gate 绿（品牌 #17E6A1 太浅，压深保可读） */
+  --chart-1:#e8830c;--chart-2:#232323;--chart-3:#0aa39a;--chart-4:#2fbf71;--chart-5:#0b8a5f;
   --c-blue:#1d4e9e;--c-teal:#0f8a7d;--c-amber:#c77400;--c-plum:#8e4585;--c-green:#12994f;
 }
 /* 刊头与行情条 */

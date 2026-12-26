@@ -1,15 +1,15 @@
 {
- "rank": 50,
+ "rank": 49,
  "ticker": "SKDD",
  "name": "GraniteShares 2x Short SK Hynix Daily ETF",
- "total_yi": 0.0214,
- "contract_yi": 0.0209,
+ "total_yi": 0.0198,
+ "contract_yi": 0.0193,
  "tokenized_yi": 0.0005,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5966,
-  "short_share": 0.4034
+  "long_share": 0.5978,
+  "short_share": 0.4022
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -53,17 +53,17 @@
  "by_venue_yi": {
   "Binance": 0.01,
   "OKX": 0.0,
-  "Bitget": 0.01,
+  "Bitget": 0.0,
   "trade.xyz": 0.0,
-  "Bybit": 0.0
+  "Gate": 0.0
  },
- "generated_at": "2026-12-26 19:48 +08:00",
+ "generated_at": "2026-12-26 21:45 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
   "okx": "ok",
   "bitget": "ok",
-  "bybit": "missing: HTTPError: 403 Client Error: Forbidden for url: https://api.bybit.com/v5/market/instruments-info?category=linear&limit=1000",
+  "gate": "ok",
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
@@ -87,6 +87,12 @@
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
+   "rate_8h": 0.0
+  },
+  {
+   "venue": "Gate",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
    "rate_8h": 0.0
   }
  ],

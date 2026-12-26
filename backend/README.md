@@ -24,13 +24,14 @@ python3 backend/update_data.py --skip-long-short   # 冒烟测试，跳过逐只
   排除。USDT+USDC（1:1），USD1 不计；双 host 兜底（`fapi.binance.com`
   451 时切 `www.binance.com/fapi`）。ANT 只算 `ANTUSDT`，
   `ANTHROPICUSDT` 已结算不计。
-- Binance bStocks / OKX X 前缀 / Bybit xStocks / Bitget rToken：代币化现货
+- Binance bStocks / OKX X 前缀 / Gate xStocks+Ondo / Bitget rToken：代币化现货
   计入主排名并单独拆分。rToken 只用 v3 `platformTurnover24h`。
 - OKX 永续成交额 = `vol24h * ctVal * last`：`vol24h` 是张数、`volCcy24h`
   是币数、`ctVal` 是每张币数（2026-12-26 实测 261 只映射股票永续
   ctVal 全为 1，如 NVDA 289,673 张 = 289,673 币 × $140.82 ≈ 4,079 万美元）。
   现货相反：`volCcy24h` 是计价币（USDT）金额，直接用。
-- Bitget 永续筛选 `isRwa==YES`；Bybit 筛选 `symbolType` stock/ETF/xstocks；
+- Bitget 永续筛选 `isRwa==YES`；Gate 筛选 `contract_type=="stocks"`
+  （479 只，含非美上市与 9 只 `is_pre_market` 未上市公司，后者进 pre-IPO）；
   trade.xyz 用 Hyperliquid `metaAndAssetCtxs`（dex=xyz）的 `dayNtlVlm`。
 - 映射以 `docs/tradfi_ticker_map.csv` 为准，但映射表本身有矛盾，不能只读
   它：未上市公司的行只有 Binance 标了未上市，OKX/Bitget/trade.xyz 都标
@@ -40,8 +41,10 @@ python3 backend/update_data.py --skip-long-short   # 冒烟测试，跳过逐只
   pre-IPO。同一代码在各所 market 标记矛盾（US 与 HK/CN/KR/TW 并存）时
   非美标记优先，除非有已核对的美股行（SKHY ADR）或已知 ADR（JD/BILI）；
   KIOXIA 这类全表标 US 的境外上市股在 `NON_US_OVERRIDE` 里排除。
-  Bitget/Bybit 没有股票/盘前区分字段，未映射的 RWA/stock 合约不再默认
-  当美股纳入（会打印排除名单，等映射表补行）；Binance EQUITY 未映射的
+  Bitget 没有股票/盘前区分字段，未映射的 RWA 合约不再默认当美股纳入
+  （会打印排除名单，等映射表补行）；Gate 没有映射表行，按基础代码对照
+  其他所已证明的美股代码集合分类，非美/未知一律排除（SKHYNIX、SAMSUNG、
+  TENCENT 等 104 只，量约 0.13 亿）；Binance EQUITY 未映射的
   仍按基础代码纳入，因为原始字段已证明是美股上市。
 - 多空是账户数比例，取该股成交额最大一家的；trade.xyz 无多空，取不到为
   null（前端显示「暂无」）。资金费统一折算 8 小时，原始费率与周期保留在
@@ -69,11 +72,16 @@ python3 backend/update_data.py --skip-long-short   # 冒烟测试，跳过逐只
 
 ## 已知缺口
 
-- Bybit 接口对部分地区 IP 返回 403（本机实测被 CloudFront 拦）；GitHub
-  Actions 出口若同样被拦，Bybit 会以 missing 出现在 source_status，
-  总量与占比会少这一家——上线前要在 Actions 里实测一次。
+- Bybit 已于 2026-12-26 移除：它按 IP 国家整站拦截，美国出口（含
+  GitHub Actions）连公开行情接口都 403，官方备用/区域域名同样被拦。
+  第五家换 Gate.io（`api.gateio.ws`；`api.gate.com` 本机不通）。
+  Gate 单位：`volume_24h` 是张数、`volume_24h_base` 是币数
+  （=张数×`quanto_multiplier`，多为 0.01）、`volume_24h_quote` 是
+  USDT 成交额，直接用后者（NVDA 4,442,106 张×0.01=44,421 币
+  ×$140.94≈622 万美元）；现货代币化 `quote_volume` 是 USDT。
+  Gate 多空取 contracts 的 `long_users/short_users` 账户数。
 - 30 天趋势/名次变化要靠 history 快照逐日累积，头几天为空（不补假数）。
-- 交易所 profile 的最高杠杆只有 Bitget/trade.xyz 能从接口取，其余为 null。
+- 交易所 profile 的最高杠杆 Bitget/trade.xyz/Gate 能从接口取，其余为 null；Gate 标的数按实际纳入的美股代码数计（映射表暂无 Gate 行）。
 - 新闻条目、今日大事、大佬栏目（X）尚未接来源，现为保留上一版/空。
 - 前端两处写死待改：首页环形图中心数字写死 147.96 亿；资金费为 null
   时 `app.js` 会报错（后端已尽量用别家费率兜底并标 funding_venue）。

@@ -2,18 +2,18 @@
  "rank": 2,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 2.0342,
- "contract_yi": 2.0077,
- "tokenized_yi": 0.0266,
+ "total_yi": 1.934,
+ "contract_yi": 1.9084,
+ "tokenized_yi": 0.0256,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.1421,
-  "short_share": 0.8579
+  "long_share": 0.1419,
+  "short_share": 0.8581
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 11.91,
+ "share_pct": 11.36,
  "market_cap_yi": 20992.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 163.37,
@@ -48,22 +48,22 @@
   null,
   null,
   null,
-  2.03
+  1.93
  ],
  "by_venue_yi": {
-  "Binance": 1.08,
-  "OKX": 0.5,
-  "Bitget": 0.18,
-  "trade.xyz": 0.28,
-  "Bybit": 0.0
+  "Binance": 0.97,
+  "OKX": 0.46,
+  "Bitget": 0.16,
+  "trade.xyz": 0.24,
+  "Gate": 0.1
  },
- "generated_at": "2026-12-26 20:40 +08:00",
+ "generated_at": "2026-12-26 21:45 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
   "okx": "ok",
   "bitget": "ok",
-  "bybit": "missing: HTTPError: 403 Client Error: Forbidden for url: https://api.bybit.com/v5/market/instruments-info?category=linear&limit=1000",
+  "gate": "ok",
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
@@ -85,12 +85,18 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -1.20807e-05,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": -9.66456e-05
+   "rate_8h": 5e-05
   },
   {
    "venue": "Bitget",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0
+  },
+  {
+   "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0
@@ -461,6 +467,6 @@
   null,
   null,
   null,
-  2.03
+  1.93
  ]
 }

@@ -1,19 +1,19 @@
 {
- "rank": 33,
+ "rank": 34,
  "ticker": "MUU",
  "name": "Direxion Daily MU Bull 2X ETF",
- "total_yi": 0.0498,
- "contract_yi": 0.0483,
+ "total_yi": 0.0462,
+ "contract_yi": 0.0449,
  "tokenized_yi": 0.0014,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6021,
-  "short_share": 0.3979
+  "long_share": 0.5997,
+  "short_share": 0.4003
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.29,
+ "share_pct": 0.27,
  "market_cap_yi": 17.9,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 2.37,
@@ -55,15 +55,15 @@
   "OKX": 0.0,
   "Bitget": 0.0,
   "trade.xyz": 0.0,
-  "Bybit": 0.0
+  "Gate": 0.0
  },
- "generated_at": "2026-12-26 20:40 +08:00",
+ "generated_at": "2026-12-26 21:45 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
   "okx": "ok",
   "bitget": "ok",
-  "bybit": "missing: HTTPError: 403 Client Error: Forbidden for url: https://api.bybit.com/v5/market/instruments-info?category=linear&limit=1000",
+  "gate": "ok",
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
@@ -90,10 +90,16 @@
    "rate_8h": 0.0
   },
   {
+   "venue": "Gate",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0
+  },
+  {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 6.20169e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 0.0004961352
   }
  ],
  "turnover_history_yi": [

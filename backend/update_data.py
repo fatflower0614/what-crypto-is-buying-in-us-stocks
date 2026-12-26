@@ -16,7 +16,7 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 BJ = timezone(timedelta(hours=8))
 YI = 1e8
-VENUES = ["Binance", "OKX", "Bitget", "trade.xyz", "Bybit"]
+VENUES = ["Binance", "OKX", "Bitget", "trade.xyz", "Gate"]
 DEAD_STATUS = {"delisted", "SETTLING", "PENDING_TRADING", "preopen"}
 
 # Unlisted companies traded as perps. The mapping table only marks the
@@ -32,6 +32,9 @@ DEAD_STATUS = {"delisted", "SETTLING", "PENDING_TRADING", "preopen"}
 UNLISTED_OVERRIDE = {
     "OPENAI": "OpenAI", "OURA": "Oura", "MOONSHOT": "Moonshot AI",
     "STRIPE": "Stripe", "POLYMARKET": "Polymarket", "XAI": "xAI",
+    # Gate is_pre_market raw field (checked live 2026-12-26) adds:
+    "ANDURIL": "Anduril", "DANGOTE": "Dangote", "DEEPSEEK": "DeepSeek",
+    "KALSHI": "Kalshi", "NEURALINK": "Neuralink",
 }
 # Tickers whose mapping rows contradict each other on market (US on some
 # venues, HK/CN/KR/TW on others) but which do have a US ADR listing, so the
@@ -43,6 +46,10 @@ US_ADR_EXCEPTION = {"JD", "BILI"}
 NON_US_OVERRIDE = {"KIOXIA"}
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": "Mozilla/5.0 (what-crypto-is-buying backend)"})
+# NOTE: get_json/post_json deliberately use one-off requests, not SESSION:
+# reusing the pooled session through this host's proxy made OKX/Bitget
+# read-timeout after Binance succeeded (2026-12-26, reproducible), while
+# fresh connections answer in ~1s.
 TIMEOUT = 25
 
 
@@ -67,13 +74,15 @@ def yi(v, digits=4):
 
 
 def get_json(url, **kw):
-    r = SESSION.get(url, timeout=kw.pop("timeout", TIMEOUT), **kw)
+    r = requests.get(url, timeout=kw.pop("timeout", TIMEOUT),
+                     headers=SESSION.headers, **kw)
     r.raise_for_status()
     return r.json()
 
 
 def post_json(url, payload, **kw):
-    r = SESSION.post(url, json=payload, timeout=kw.pop("timeout", TIMEOUT), **kw)
+    r = requests.post(url, json=payload, timeout=kw.pop("timeout", TIMEOUT),
+                      headers=SESSION.headers, **kw)
     r.raise_for_status()
     return r.json()
 
@@ -105,6 +114,22 @@ class Mapping:
             t for t, ms in markets.items()
             if "US" in ms and ms - {"US", ""} and t not in verified_us
             and t not in US_ADR_EXCEPTION}
+
+        # Tickers proven US-listed by some venue's mapping row; Gate has no
+        # mapping rows yet, so its contracts classify against this set.
+        self.us_stock_tickers = {r["tradfi_ticker"] for r in self.rows
+                                 if self.classify(r) == "stock"}
+
+    def classify_ticker(self, ticker, pre_market=False):
+        """Classify a bare ticker (Gate: no mapping rows). Raw pre-market
+        flag / unlisted override -> preipo; proven US ticker -> stock;
+        non-US contradiction or unknown -> None (excluded, never assumed
+        US-listed: Gate 'stocks' include SKHYNIX/SAMSUNG/TENCENT etc.)."""
+        if pre_market or ticker in UNLISTED_OVERRIDE:
+            return "preipo"
+        if ticker in self.non_us_tickers or ticker in NON_US_OVERRIDE:
+            return None
+        return "stock" if ticker in self.us_stock_tickers else None
 
     def lookup(self, venue, symbol):
         return self.by_symbol.get((venue, symbol))
@@ -306,50 +331,83 @@ def fetch_bitget(mapping):
                      "unmapped_rwa": unmapped}
 
 
-def fetch_bybit(mapping):
-    records, strip = [], {}
-    for category, kind in (("linear", "contract"), ("spot", "tokenized")):
-        inst = {}
-        cursor = ""
-        for _ in range(10):  # instruments-info paginates
-            params = {"category": category, "limit": 1000}
-            if cursor:
-                params["cursor"] = cursor
-            data = get_json("https://api.bybit.com/v5/market/instruments-info",
-                            params=params)["result"]
-            inst.update({d["symbol"]: d for d in data["list"]})
-            cursor = data.get("nextPageCursor") or ""
-            if not cursor:
-                break
-        tickers = get_json("https://api.bybit.com/v5/market/tickers",
-                           params={"category": category})["result"]["list"]
-        for t in tickers:
-            sym = t["symbol"]
-            usd = fnum(t.get("turnover24h"), 0.0)
-            if category == "linear" and sym in ("BTCUSDT", "ETHUSDT", "HYPEUSDT"):
-                strip[sym[:-4]] = strip.get(sym[:-4], 0) + usd
-            meta = inst.get(sym, {})
-            stype = (meta.get("symbolType") or "").lower()
-            if category == "linear" and stype not in ("stock", "etf"):
-                # fall back to mapping for pre-IPO etc.
-                row = mapping.lookup("Bybit", sym)
-                if mapping.classify(row) != "preipo":
-                    continue
-            if category == "spot" and stype != "xstocks":
-                continue
-            if meta.get("status") not in (None, "Trading"):
-                continue
-            row = mapping.lookup("Bybit", sym)
-            cls = mapping.classify(row)
-            # Unmapped Bybit stock/etf/xstocks symbols are not assumed US
-            # listed (same reasoning as Bitget); mapping must catch up.
-            if cls:
-                ticker = row["tradfi_ticker"]
-            else:
-                continue
-            records.append(rec("Bybit", ticker, usd, kind, sym,
-                               fnum(t.get("fundingRate")), 8, cls))
-    return records, {"strip": strip}
+# Bybit was dropped 2026-12-26: it geo-blocks US IPs at the CloudFront
+# edge (api.bybit.com and every public mirror 403 from both this host and
+# GitHub Actions), so even public market data is unreachable. Gate.io
+# replaces it as the fifth venue.
+GATE_LONG_SHORT = {}  # symbol -> long account share, filled by fetch_gate
+
+
+def fetch_gate(mapping):
+    # Raw fields verified live 2026-12-26 (api.gateio.ws; api.gate.com is
+    # unreachable from this host): 1029 USDT futures contracts, 479 with
+    # contract_type="stocks" (incl. non-US names SKHYNIX/SAMSUNG/TENCENT
+    # and 9 is_pre_market unlisted: OPENAI/MOONSHOT/OURA/POLYMARKET/
+    # ANDURIL/DANGOTE/DEEPSEEK/KALSHI/NEURALINK). Ticker units:
+    # volume_24h = contracts （张）, volume_24h_base = coins
+    # (= volume_24h * quanto_multiplier, NVDA 4,442,106张 x 0.01 =
+    # 44,421币）, volume_24h_quote = USDT turnover (44,421 x $140.94
+    # ~= $6.22M). Use volume_24h_quote directly; never volume_24h * last
+    # (that is the OKX-style 100x unit bug, quanto is 0.01 here).
+    contracts = get_json("https://api.gateio.ws/api/v4/futures/usdt/contracts")
+    tickers = {t["contract"]: t for t in get_json(
+        "https://api.gateio.ws/api/v4/futures/usdt/tickers")}
+    records, strip, max_lev, unknown = [], {}, None, []
+    for c in contracts:
+        sym = c["name"]
+        t = tickers.get(sym, {})
+        usd = fnum(t.get("volume_24h_quote"), 0.0)
+        if sym in ("BTC_USDT", "ETH_USDT", "HYPE_USDT"):
+            strip[sym[:-5]] = strip.get(sym[:-5], 0) + usd
+        if sym == "XAU_USDT":
+            strip["XAU"] = strip.get("XAU", 0) + usd
+        if sym == "CL_USDT":
+            strip["WTI"] = strip.get("WTI", 0) + usd
+        if c.get("contract_type") != "stocks" or c.get("status") != "trading" \
+                or c.get("in_delisting"):
+            continue
+        base = sym[:-5] if sym.endswith("_USDT") else sym
+        cls = mapping.classify_ticker(base, pre_market=bool(c.get("is_pre_market")))
+        if cls is None:
+            unknown.append(sym)  # non-US / unmapped: excluded, counted
+            continue
+        lev = fnum(c.get("leverage_max"))
+        max_lev = max(max_lev or 0, lev or 0) or None
+        long_u, short_u = c.get("long_users") or 0, c.get("short_users") or 0
+        if long_u + short_u > 0:  # account counts, same caliber as others
+            GATE_LONG_SHORT[sym] = long_u / (long_u + short_u)
+        interval_h = (fnum(c.get("funding_interval"), 28800) or 28800) / 3600
+        records.append(rec("Gate", base, usd, "contract", sym,
+                           fnum(t.get("funding_rate")), interval_h, cls))
+    # Spot tokenized stocks: xStocks (base_name "... xStock", symbol
+    # <TICKER>X_USDT) and Ondo tokenized (<TICKER>ON_USDT). quote_volume
+    # is USDT (NVDAX 20,284 USDT at $140.92). Tiny volume (~0.006亿
+    # combined) but same caliber as other venues' tokenized spot.
+    pairs = get_json("https://api.gateio.ws/api/v4/spot/currency_pairs")
+    spot = {t["currency_pair"]: t for t in get_json(
+        "https://api.gateio.ws/api/v4/spot/tickers")}
+    for pair in pairs:
+        name = (pair.get("base_name") or "").lower()
+        base = pair.get("base") or ""
+        if "xstock" in name and base.endswith("X"):
+            ticker = base[:-1]
+        elif "tokenized" in name and base.endswith("ON"):
+            ticker = base[:-2]
+        else:
+            continue
+        if pair.get("quote") != "USDT" or pair.get("trade_status") != "tradable":
+            continue
+        if mapping.classify_ticker(ticker) != "stock":
+            continue
+        records.append(rec("Gate", ticker,
+                           fnum(spot.get(pair["id"], {}).get("quote_volume"), 0.0),
+                           "tokenized", pair["id"]))
+    if unknown:
+        print(f"gate: {len(unknown)} stock contracts excluded "
+              f"(non-US/unmapped): {unknown[:10]}")
+    listings = len({r["ticker"] for r in records if r["cls"] == "stock"})
+    return records, {"strip": strip, "max_leverage": max_lev,
+                     "listings": listings, "unknown_stocks": unknown}
 
 
 def fetch_tradexyz(mapping):
@@ -486,12 +544,8 @@ def long_short(venue, ticker, symbol, mapping):
                             params={"symbol": symbol, "period": "1h"},
                             timeout=10)["data"]
             return fnum(data[-1]["longAccountRatio"])
-        if venue == "Bybit":
-            data = get_json("https://api.bybit.com/v5/market/account-ratio",
-                            params={"category": "linear", "symbol": symbol,
-                                    "period": "1h", "limit": 1},
-                            timeout=10)["result"]["list"]
-            return fnum(data[0]["buyRatio"])
+        if venue == "Gate":
+            return GATE_LONG_SHORT.get(symbol)
     except Exception:  # noqa: BLE001 - missing stays missing
         return None
     return None  # trade.xyz has no long/short
@@ -603,14 +657,14 @@ VENUE_PROFILE = {
     "OKX": ("永续合约 + X 前缀代币化股票", "第二大，代币化现货跟进快"),
     "Bitget": ("RWA 永续 + rToken 代币化股票", "rToken 标的最全"),
     "trade.xyz": ("HIP-3 永续（Hyperliquid 生态）", "链上永续，单独列"),
-    "Bybit": ("永续合约 + xStocks 代币化股票", "xStocks 代币化股票主力"),
+    "Gate": ("美股永续 + xStocks/Ondo 代币化股票", "美股永续标的齐，量还在长"),
 }
 VENUE_INTRO = {
     "Binance": "美股永续 + bStocks 代币化现货，量最大的一家。",
     "OKX": "美股永续 + X 前缀代币化现货。",
     "Bitget": "RWA 永续 + rToken 现货，rToken 只算平台成交。",
     "trade.xyz": "Hyperliquid 上的 HIP-3 市场，单独列。",
-    "Bybit": "美股永续 + xStocks 代币化现货。",
+    "Gate": "美股永续 + xStocks/Ondo 代币化现货。Bybit 把美国 IP 全拦了，连公开行情都不给看——行吧，我们换 Gate 了。",
 }
 
 
@@ -629,7 +683,7 @@ def main():
     fetchers = [("binance_perp", fetch_binance_perp),
                 ("binance_bstocks", fetch_binance_bstocks),
                 ("okx", fetch_okx), ("bitget", fetch_bitget),
-                ("bybit", fetch_bybit), ("tradexyz", fetch_tradexyz)]
+                ("gate", fetch_gate), ("tradexyz", fetch_tradexyz)]
     for name, fn in fetchers:
         try:
             recs, extra = fn(mapping)
@@ -800,7 +854,7 @@ def main():
     write_json(latest / "overview.json", {**base,
         "headline_answer": answer, "total_yi": yi(total_usd, 2),
         "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，"
-                      "USD1 不计；含 rToken/bStocks/xStocks/X 前缀代币化现货",
+                      "USD1 不计；含 rToken/bStocks/Gate xStocks 与 Ondo/X 前缀代币化现货",
         "top10_share_pct": facts["top10_share_pct"],
         "ticker_count": len(ranked), "compare_mode": "stocks_side_by_side",
         "ticker_strip": strip})
@@ -850,7 +904,9 @@ def main():
         products, tagline = VENUE_PROFILE[v]
         lev = (extras.get("bitget", {}).get("max_leverage") if v == "Bitget"
                else extras.get("tradexyz", {}).get("max_leverage")
-               if v == "trade.xyz" else None)
+               if v == "trade.xyz"
+               else extras.get("gate", {}).get("max_leverage")
+               if v == "Gate" else None)
         venues_out.append({
             "name": v,
             "share_pct": round(venue_top10[v] / top10_total * 100, 1)
@@ -862,7 +918,8 @@ def main():
                             for t, u in sorted(per_ticker.items(),
                                                key=lambda kv: -kv[1])[:3]],
             "profile": {"products": products,
-                        "listings": mapping.listings_count(v),
+                        "listings": (extras.get("gate", {}).get("listings")
+                         if v == "Gate" else mapping.listings_count(v)),
                         "max_leverage": f"{int(lev)}×" if lev else None,
                         "tagline": tagline, "sample": False}})
     hist30 = []

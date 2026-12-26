@@ -2,18 +2,18 @@
  "rank": 6,
  "ticker": "COIN",
  "name": "Coinbase Global, Inc. Class A",
- "total_yi": 0.8383,
- "contract_yi": 0.8006,
- "tokenized_yi": 0.0377,
+ "total_yi": 0.8178,
+ "contract_yi": 0.7816,
+ "tokenized_yi": 0.0362,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5982,
-  "short_share": 0.4018
+  "long_share": 0.5943,
+  "short_share": 0.4057
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.91,
+ "share_pct": 4.8,
  "market_cap_yi": 269.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 5.96,
@@ -48,22 +48,22 @@
   null,
   null,
   null,
-  0.84
+  0.82
  ],
  "by_venue_yi": {
-  "Binance": 0.41,
+  "Binance": 0.36,
   "OKX": 0.03,
-  "Bitget": 0.09,
-  "trade.xyz": 0.31,
-  "Bybit": 0.0
+  "Bitget": 0.08,
+  "trade.xyz": 0.3,
+  "Gate": 0.04
  },
- "generated_at": "2026-12-26 20:40 +08:00",
+ "generated_at": "2026-12-26 21:45 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
   "okx": "ok",
   "bitget": "ok",
-  "bybit": "missing: HTTPError: 403 Client Error: Forbidden for url: https://api.bybit.com/v5/market/instruments-info?category=linear&limit=1000",
+  "gate": "ok",
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
@@ -79,9 +79,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 0.0001006891,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 0.0008055128
   },
   {
    "venue": "Bitget",
@@ -90,10 +90,16 @@
    "rate_8h": 0.0
   },
   {
+   "venue": "Gate",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0
+  },
+  {
    "venue": "OKX",
-   "rate_raw": 6.78982644147e-05,
+   "rate_raw": 0.0002422669652753,
    "interval_hours": 8,
-   "rate_8h": 6.78982644147e-05
+   "rate_8h": 0.0002422669652753
   }
  ],
  "turnover_history_yi": [
@@ -461,6 +467,6 @@
   null,
   null,
   null,
-  0.84
+  0.82
  ]
 }

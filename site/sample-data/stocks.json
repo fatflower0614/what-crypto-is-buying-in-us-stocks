@@ -449,7 +449,7 @@
    "tokenized_yi": 0.04,
    "rank_change_24h": -3,
    "long_short_accounts": {
-    "venue": "Bybit",
+    "venue": "Gate",
     "long_share": 0.543,
     "short_share": 0.457
    },
@@ -529,7 +529,7 @@
    "tokenized_yi": 0.05,
    "rank_change_24h": 2,
    "long_short_accounts": {
-    "venue": "Bybit",
+    "venue": "Gate",
     "long_share": 0.623,
     "short_share": 0.377
    },
@@ -589,7 +589,7 @@
    "tokenized_yi": 0.01,
    "rank_change_24h": 0,
    "long_short_accounts": {
-    "venue": "Bybit",
+    "venue": "Gate",
     "long_share": 0.574,
     "short_share": 0.426
    },
@@ -669,7 +669,7 @@
    "tokenized_yi": 0.04,
    "rank_change_24h": -6,
    "long_short_accounts": {
-    "venue": "Bybit",
+    "venue": "Gate",
     "long_share": 0.396,
     "short_share": 0.604
    },
@@ -789,7 +789,7 @@
    "tokenized_yi": 0.02,
    "rank_change_24h": -2,
    "long_short_accounts": {
-    "venue": "Bybit",
+    "venue": "Gate",
     "long_share": 0.649,
     "short_share": 0.351
    },
@@ -849,7 +849,7 @@
    "tokenized_yi": 0.01,
    "rank_change_24h": -2,
    "long_short_accounts": {
-    "venue": "Bybit",
+    "venue": "Gate",
     "long_share": 0.45,
     "short_share": 0.55
    },
@@ -909,7 +909,7 @@
    "tokenized_yi": 0.01,
    "rank_change_24h": 6,
    "long_short_accounts": {
-    "venue": "Bybit",
+    "venue": "Gate",
     "long_share": 0.625,
     "short_share": 0.375
    },
@@ -929,7 +929,7 @@
    "tokenized_yi": 0.01,
    "rank_change_24h": -1,
    "long_short_accounts": {
-    "venue": "Bybit",
+    "venue": "Gate",
     "long_share": 0.658,
     "short_share": 0.342
    },
@@ -1049,7 +1049,7 @@
    "tokenized_yi": 0.01,
    "rank_change_24h": 2,
    "long_short_accounts": {
-    "venue": "Bybit",
+    "venue": "Gate",
     "long_share": 0.381,
     "short_share": 0.619
    },
@@ -1189,7 +1189,7 @@
    "tokenized_yi": 0.01,
    "rank_change_24h": 5,
    "long_short_accounts": {
-    "venue": "Bybit",
+    "venue": "Gate",
     "long_share": 0.565,
     "short_share": 0.435
    },
@@ -1209,7 +1209,7 @@
    "tokenized_yi": 0.01,
    "rank_change_24h": -1,
    "long_short_accounts": {
-    "venue": "Bybit",
+    "venue": "Gate",
     "long_share": 0.431,
     "short_share": 0.569
    },
