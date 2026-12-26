@@ -18,6 +18,29 @@ BJ = timezone(timedelta(hours=8))
 YI = 1e8
 VENUES = ["Binance", "OKX", "Bitget", "trade.xyz", "Bybit"]
 DEAD_STATUS = {"delisted", "SETTLING", "PENDING_TRADING", "preopen"}
+
+# Unlisted companies traded as perps. The mapping table only marks the
+# Binance rows 未上市/盘前或未上市; OKX/Bitget/trade.xyz rows for the same
+# company say US/股票或ETF, so classify() must override by ticker or these
+# leak into the listed ranking (OPENAI did: rank 35, 0.0444亿 on 2026-12-26).
+# Evidence (raw fields, checked live 2026-12-26):
+#   OPENAI/MOONSHOT/OURA  Binance exchangeInfo underlyingType=PREMARKET
+#   OPENAI/STRIPE         trade.xyz xyz:OPENAI / xyz:STRIPE live universe
+#   POLYMARKET            Bitget isRwa=YES perp, no listing anywhere
+#   XAI                   not listed on any venue yet; preventive entry
+# ANT is NOT here: Anthropic is listed (Binance ANTUSDT underlyingType=EQUITY).
+UNLISTED_OVERRIDE = {
+    "OPENAI": "OpenAI", "OURA": "Oura", "MOONSHOT": "Moonshot AI",
+    "STRIPE": "Stripe", "POLYMARKET": "Polymarket", "XAI": "xAI",
+}
+# Tickers whose mapping rows contradict each other on market (US on some
+# venues, HK/CN/KR/TW on others) but which do have a US ADR listing, so the
+# non-US-contradiction exclusion in Mapping must not drop them.
+US_ADR_EXCEPTION = {"JD", "BILI"}
+# Listed abroad with no US listing, but every mapping row says US (so the
+# contradiction rule cannot catch them). KIOXIA: Tokyo-listed, no US ADR,
+# absent from TradingView US scan. Excluded from main ranking, not pre-IPO.
+NON_US_OVERRIDE = {"KIOXIA"}
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": "Mozilla/5.0 (what-crypto-is-buying backend)"})
 TIMEOUT = 25
@@ -66,21 +89,44 @@ class Mapping:
             for row in csv.DictReader(fh):
                 self.rows.append(row)
                 self.by_symbol[(row["venue"], row["venue_symbol"])] = row
+        # Cross-venue market contradictions: same ticker marked US on some
+        # venues and HK/CN/KR/TW on others (e.g. MINIMAX: Binance HK_EQUITY
+        # raw field + HK mapping row, but US on OKX/Bitget/trade.xyz).
+        # The non-US marking wins unless a US row is 已核对 (SKHY ADR) or the
+        # ticker is a known US ADR (JD/BILI). Excluded from the US ranking;
+        # these are listed abroad, so they are not pre-IPO either.
+        markets, verified_us = defaultdict(set), set()
+        for r in self.rows:
+            if r["kind"] == "股票或ETF" and r["tradfi_ticker"]:
+                markets[r["tradfi_ticker"]].add(r["market"])
+                if r["market"] == "US" and r["confidence"] == "已核对":
+                    verified_us.add(r["tradfi_ticker"])
+        self.non_us_tickers = {
+            t for t, ms in markets.items()
+            if "US" in ms and ms - {"US", ""} and t not in verified_us
+            and t not in US_ADR_EXCEPTION}
 
     def lookup(self, venue, symbol):
         return self.by_symbol.get((venue, symbol))
 
-    @staticmethod
-    def classify(row):
-        """-> 'stock' | 'preipo' | None(excluded). PRD §6 caliber."""
+    def classify(self, row):
+        """-> 'stock' | 'preipo' | None(excluded). PRD §6 caliber, plus the
+        raw-field overrides documented at UNLISTED_OVERRIDE: mapping
+        kind/market alone misclassifies unlisted perps on OKX/Bitget/
+        trade.xyz as US stocks."""
         if row is None or row["confidence"] == "排除":
             return None
         if row["status"] in DEAD_STATUS:
             return None
+        ticker = row["tradfi_ticker"]
+        if ticker in UNLISTED_OVERRIDE:
+            return "preipo"
         if row["kind"] == "盘前或未上市" or row["market"] == "未上市":
             # ANT is listed now; ANTHROPICUSDT settling already excluded above.
-            return "preipo" if row["tradfi_ticker"] != "ANT" else None
-        if row["market"] == "US" and row["kind"] == "股票或ETF" and row["tradfi_ticker"]:
+            return "preipo" if ticker != "ANT" else None
+        if ticker in self.non_us_tickers or ticker in NON_US_OVERRIDE:
+            return None
+        if row["market"] == "US" and row["kind"] == "股票或ETF" and ticker:
             return "stock"
         return None  # HK/KR/TW/CN/指数/非股票 do not enter the US-stock ranking
 
@@ -122,13 +168,26 @@ def fetch_binance_perp(mapping):
         if base in ("CL", "WTI", "BRENTOIL") and s["quoteAsset"] == "USDT":
             strip["WTI"] = strip.get("WTI", 0) + usd
         row = mapping.lookup("Binance", sym)
-        cls = Mapping.classify(row)
-        if cls is None and s.get("underlyingType") == "EQUITY":
-            cls, ticker = "stock", base  # new listing not yet in map
-        elif cls:
-            ticker = row["tradfi_ticker"]
+        # Raw underlyingType wins over the mapping table. Values seen live
+        # 2026-12-26: EQUITY (US listed), PREMARKET (unlisted: OPENAI,
+        # MOONSHOT, OURA, ANTHROPIC-settling), HK/KR/CN/TW_EQUITY (listed
+        # abroad), COMMODITY/FX/INDEX/COIN. Filtering EQUITY only (PRD §6)
+        # silently drops every PREMARKET contract from pre-IPO.
+        utype = s.get("underlyingType")
+        if utype == "PREMARKET":
+            if base in ("ANT", "ANTHROPIC"):
+                continue  # Anthropic listed as ANT; only ANTUSDT counts
+            cls, ticker = "preipo", (row or {}).get("tradfi_ticker") or base
+        elif utype == "EQUITY":
+            cls = mapping.classify(row)
+            if cls is None and row is None:
+                cls, ticker = "stock", base  # new listing not yet in map
+            elif cls:
+                ticker = row["tradfi_ticker"]
+            else:
+                continue
         else:
-            continue
+            continue  # non-US equity / commodity / FX / index / coin
         if sym == "ANTHROPICUSDT":
             continue  # only ANTUSDT counts for ANT
         funding = fnum(premium.get(sym, {}).get("lastFundingRate"))
@@ -137,11 +196,13 @@ def fetch_binance_perp(mapping):
 
 
 def fetch_binance_bstocks(mapping):
+    # Spot units verified 2026-12-26: quoteVolume is USDT (NVDABUSDT
+    # volume 19,821币 x $140.74 ≈ quoteVolume $2.78M), not a coin count.
     tickers = get_json("https://data-api.binance.vision/api/v3/ticker/24hr")
     records = []
     for t in tickers:
         row = mapping.lookup("Binance", t["symbol"])
-        if Mapping.classify(row) != "stock":
+        if mapping.classify(row) != "stock":
             continue
         records.append(rec("Binance", row["tradfi_ticker"],
                            fnum(t.get("quoteVolume"), 0.0), "tokenized", t["symbol"]))
@@ -161,21 +222,32 @@ def fetch_okx(mapping):
                      params={"instType": "SWAP"})["data"]
     for t in swaps:
         row = mapping.lookup("OKX", t["instId"])
-        cls = Mapping.classify(row)
+        cls = mapping.classify(row)
         if not cls:
             continue
         inst = instruments.get(t["instId"], {})
         if inst.get("state") not in (None, "live"):
             continue
-        # PRD: vol24h * ctVal * last (USDT notional)
-        usd = (fnum(t.get("vol24h"), 0) * fnum(inst.get("ctVal"), 0)
-               * fnum(t.get("last"), 0))
+        # Units (verified live 2026-12-26): vol24h is CONTRACTS （张）,
+        # volCcy24h is coins, ctVal is coins per contract. Notional =
+        # vol24h * ctVal * last. All 261 mapped stock swaps currently have
+        # ctVal=1 (so vol24h == volCcy24h, e.g. NVDA 289,673张 = 289,673币
+        # x $140.82 = $40.79M); the ctVal factor is what keeps this correct
+        # if OKX ever lists a stock swap with ctVal != 1. Never use
+        # vol24h * last alone, and never volCcy24h as USDT for swaps.
+        ct_val = fnum(inst.get("ctVal"))
+        coins = (fnum(t.get("vol24h"), 0) * ct_val if ct_val
+                 else fnum(t.get("volCcy24h"), 0))
+        usd = coins * fnum(t.get("last"), 0)
         records.append(rec("OKX", row["tradfi_ticker"], usd, "contract", t["instId"], cls=cls))
     spots = get_json("https://www.okx.com/api/v5/market/tickers",
                      params={"instType": "SPOT"})["data"]
-    for t in spots:  # X-prefix tokenized; USDT+USDC both count 1:1
+    for t in spots:  # X-prefix tokenized; USDT+USDC both count 1:1.
+        # Spot units differ from swaps: vol24h is coins, volCcy24h is the
+        # quote-currency (USDT/USDC) amount — verified XNVDA-USDT
+        # volCcy24h 969,281 ≈ 6,921币 x $140.76.
         row = mapping.lookup("OKX", t["instId"])
-        if Mapping.classify(row) != "stock":
+        if mapping.classify(row) != "stock":
             continue
         records.append(rec("OKX", row["tradfi_ticker"],
                            fnum(t.get("volCcy24h"), 0.0), "tokenized", t["instId"]))
@@ -188,7 +260,7 @@ def fetch_bitget(mapping):
         params={"productType": "USDT-FUTURES"})["data"]}
     tickers = get_json("https://api.bitget.com/api/v2/mix/market/tickers",
                        params={"productType": "USDT-FUTURES"})["data"]
-    records, strip, max_lev = [], {}, None
+    records, strip, max_lev, unmapped = [], {}, None, []
     for t in tickers:
         sym = t["symbol"]
         usd = fnum(t.get("usdtVolume"), 0.0)
@@ -198,9 +270,14 @@ def fetch_bitget(mapping):
         if not c or c.get("isRwa") != "YES" or c.get("symbolStatus") != "normal":
             continue
         row = mapping.lookup("Bitget", sym)
-        cls = Mapping.classify(row)
+        cls = mapping.classify(row)
+        # Bitget contracts have no stock/premarket field (only isRwa YES/NO;
+        # OPENAI/MOONSHOT/OURA/POLYMARKET are all isRwa=YES), so an unmapped
+        # RWA perp cannot be assumed to be a listed US stock. Exclude it
+        # until the mapping table catches up, and count it for visibility.
         if cls is None and row is None:
-            cls, ticker = "stock", c["baseCoin"]
+            unmapped.append(sym)
+            continue
         elif cls:
             ticker = row["tradfi_ticker"]
         else:
@@ -209,17 +286,24 @@ def fetch_bitget(mapping):
         max_lev = max(max_lev or 0, lev or 0) or None
         records.append(rec("Bitget", ticker, usd, "contract", sym,
                            fnum(t.get("fundingRate")), fnum(c.get("fundInterval"), 8), cls))
-    # rToken spot: v3 platformTurnover24h ONLY (PRD: v2/turnover24h inflated ~100x)
+    # rToken spot: v3 platformTurnover24h ONLY (PRD: v2/turnover24h inflated ~100x).
+    # Units verified 2026-12-26: RNVDAUSDT volume24h 7,443币 x $140.67 ≈
+    # turnover24h $1.04M; platformTurnover24h $1.80M is the platform-wide
+    # USDT turnover the PRD caliber uses. Both are USDT, not coin counts.
     spots = get_json("https://api.bitget.com/api/v3/market/tickers",
                      params={"category": "SPOT"})["data"]
     for t in spots:
         row = mapping.lookup("Bitget", t["symbol"])
-        if Mapping.classify(row) != "stock":
+        if mapping.classify(row) != "stock":
             continue
         records.append(rec("Bitget", row["tradfi_ticker"],
                            fnum(t.get("platformTurnover24h"), 0.0),
                            "tokenized", t["symbol"]))
-    return records, {"strip": strip, "max_leverage": max_lev}
+    if unmapped:
+        print(f"bitget: {len(unmapped)} unmapped RWA perps excluded: "
+              f"{unmapped[:10]}")
+    return records, {"strip": strip, "max_leverage": max_lev,
+                     "unmapped_rwa": unmapped}
 
 
 def fetch_bybit(mapping):
@@ -249,17 +333,17 @@ def fetch_bybit(mapping):
             if category == "linear" and stype not in ("stock", "etf"):
                 # fall back to mapping for pre-IPO etc.
                 row = mapping.lookup("Bybit", sym)
-                if Mapping.classify(row) != "preipo":
+                if mapping.classify(row) != "preipo":
                     continue
             if category == "spot" and stype != "xstocks":
                 continue
             if meta.get("status") not in (None, "Trading"):
                 continue
             row = mapping.lookup("Bybit", sym)
-            cls = Mapping.classify(row)
-            if cls is None and row is None:
-                cls, ticker = "stock", meta.get("baseCoin", sym)
-            elif cls:
+            cls = mapping.classify(row)
+            # Unmapped Bybit stock/etf/xstocks symbols are not assumed US
+            # listed (same reasoning as Bitget); mapping must catch up.
+            if cls:
                 ticker = row["tradfi_ticker"]
             else:
                 continue
@@ -279,13 +363,22 @@ def fetch_tradexyz(mapping):
             strip["XAU"] = strip.get("XAU", 0) + usd
         if name in ("xyz:CL", "xyz:BRENTOIL"):
             strip["WTI"] = strip.get("WTI", 0) + usd
+        if asset.get("isDelisted"):
+            continue
         row = mapping.lookup("trade.xyz", name)
-        cls = Mapping.classify(row)
+        cls = mapping.classify(row)
+        ticker = row["tradfi_ticker"] if row else None
+        # trade.xyz has no listed/unlisted field, and its mapping rows are
+        # stale for private names (xyz:OPENAI marked delisted/US-stock while
+        # live; xyz:STRIPE absent from the map). The override list decides.
+        base = name.split(":", 1)[-1]
+        if base in UNLISTED_OVERRIDE:
+            cls, ticker = "preipo", base
         if not cls:
             continue
         max_lev = max(max_lev or 0, asset.get("maxLeverage") or 0) or None
         # HL funding is hourly
-        records.append(rec("trade.xyz", row["tradfi_ticker"], usd, "contract",
+        records.append(rec("trade.xyz", ticker, usd, "contract",
                            name, fnum(ctx.get("funding")), 1, cls))
     return records, {"strip": strip, "max_leverage": max_lev}
 
@@ -795,9 +888,10 @@ def main():
     for r in records:
         if r["cls"] != "preipo":
             continue
-        p = pre.setdefault(r["ticker"], {"company": r["ticker"].title(),
-                                         "code": r["ticker"], "usd": 0.0,
-                                         "venues": set()})
+        p = pre.setdefault(r["ticker"],
+                           {"company": UNLISTED_OVERRIDE.get(
+                               r["ticker"], r["ticker"].title()),
+                            "code": r["ticker"], "usd": 0.0, "venues": set()})
         p["usd"] += r["usd"]; p["venues"].add(r["venue"])
     write_json(latest / "preipo.json", {**base, "items": [
         {"company": p["company"], "code": p["code"],

@@ -1,15 +1,15 @@
 {
- "rank": 30,
+ "rank": 31,
  "ticker": "NBIS",
  "name": "Nebius Group N.V. Class A",
- "total_yi": 0.0689,
- "contract_yi": 0.0642,
+ "total_yi": 0.0668,
+ "contract_yi": 0.0621,
  "tokenized_yi": 0.0047,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6345,
-  "short_share": 0.3655
+  "long_share": 0.6348,
+  "short_share": 0.3652
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -51,13 +51,13 @@
   0.07
  ],
  "by_venue_yi": {
-  "Binance": 0.05,
+  "Binance": 0.04,
   "OKX": 0.0,
   "Bitget": 0.01,
   "trade.xyz": 0.01,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 18:49 +08:00",
+ "generated_at": "2026-12-26 19:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -85,9 +85,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 1.11973e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 8.95784e-05
   },
   {
    "venue": "OKX",

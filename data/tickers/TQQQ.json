@@ -2,14 +2,14 @@
  "rank": 19,
  "ticker": "TQQQ",
  "name": "ProShares UltraPro QQQ",
- "total_yi": 0.1502,
- "contract_yi": 0.145,
- "tokenized_yi": 0.0052,
+ "total_yi": 0.1453,
+ "contract_yi": 0.1404,
+ "tokenized_yi": 0.0049,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6429,
-  "short_share": 0.3571
+  "long_share": 0.6444,
+  "short_share": 0.3556
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 18:49 +08:00",
+ "generated_at": "2026-12-26 19:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -91,9 +91,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 1.50935e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 0.000120748
   }
  ],
  "turnover_history_yi": [

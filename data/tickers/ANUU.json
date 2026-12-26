@@ -2,18 +2,18 @@
  "rank": 49,
  "ticker": "ANUU",
  "name": "ANUU",
- "total_yi": 0.023,
- "contract_yi": 0.023,
+ "total_yi": 0.0214,
+ "contract_yi": 0.0214,
  "tokenized_yi": 0.0,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.207,
-  "short_share": 0.793
+  "long_share": 0.2043,
+  "short_share": 0.7957
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.13,
+ "share_pct": 0.12,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
@@ -51,13 +51,13 @@
   0.02
  ],
  "by_venue_yi": {
-  "Binance": 0.02,
+  "Binance": 0.01,
   "OKX": 0.0,
-  "Bitget": 0.01,
+  "Bitget": 0.0,
   "trade.xyz": 0.0,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 18:49 +08:00",
+ "generated_at": "2026-12-26 19:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

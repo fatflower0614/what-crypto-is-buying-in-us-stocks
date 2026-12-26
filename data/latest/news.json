@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 18:49 +08:00",
+ "generated_at": "2026-12-26 19:48 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -15,26 +15,26 @@
  },
  "lead": {
   "kicker": "头条 · 数据解读",
-  "headline": "SOXL 与 ANT，占币圈美股 27.4%",
-  "dek": "币圈美股 24 小时成交约 18.2 亿 USDT，前十只合计占 70.7%。排第一的是 SOXL（2.70 亿），第二是 ANT（2.28 亿）。",
+  "headline": "SOXL 与 ANT，占币圈美股 27.0%",
+  "dek": "币圈美股 24 小时成交约 17.5 亿 USDT，前十只合计占 70.8%。排第一的是 SOXL（2.61 亿），第二是 ANT（2.11 亿）。",
   "byline": "数据编辑部",
-  "time": "18:50",
+  "time": "19:49",
   "tickers": [
    {
     "ticker": "SOXL",
-    "turnover_yi": 2.7
+    "turnover_yi": 2.61
    },
    {
     "ticker": "ANT",
-    "turnover_yi": 2.28
+    "turnover_yi": 2.11
    },
    {
-    "ticker": "NVDA",
-    "turnover_yi": 1.75
+    "ticker": "MSTR",
+    "turnover_yi": 1.72
    }
   ],
   "stat": {
-   "value": "27.4%",
+   "value": "27.0%",
    "label": "SOXL + ANT 占全市场成交"
   },
   "url": null

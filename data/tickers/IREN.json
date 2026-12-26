@@ -1,15 +1,15 @@
 {
- "rank": 37,
+ "rank": 36,
  "ticker": "IREN",
  "name": "IREN Limited",
- "total_yi": 0.0412,
- "contract_yi": 0.04,
- "tokenized_yi": 0.0012,
+ "total_yi": 0.0397,
+ "contract_yi": 0.0385,
+ "tokenized_yi": 0.0011,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6485,
-  "short_share": 0.3515
+  "long_share": 0.6459,
+  "short_share": 0.3541
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.01,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 18:49 +08:00",
+ "generated_at": "2026-12-26 19:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -79,9 +79,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 2.86311e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 0.0002290488
   },
   {
    "venue": "Bitget",

@@ -1,19 +1,19 @@
 {
- "rank": 38,
+ "rank": 37,
  "ticker": "AVGO",
  "name": "Broadcom Inc.",
- "total_yi": 0.0382,
- "contract_yi": 0.0373,
- "tokenized_yi": 0.0009,
+ "total_yi": 0.039,
+ "contract_yi": 0.0381,
+ "tokenized_yi": 0.001,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5069,
-  "short_share": 0.4931
+  "long_share": 0.5038,
+  "short_share": 0.4962
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.21,
+ "share_pct": 0.22,
  "market_cap_yi": 19058.4,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 38.86,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 18:49 +08:00",
+ "generated_at": "2026-12-26 19:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -91,9 +91,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 8.515e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 6.812e-05
   }
  ],
  "turnover_history_yi": [

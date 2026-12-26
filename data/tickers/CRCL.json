@@ -2,18 +2,18 @@
  "rank": 11,
  "ticker": "CRCL",
  "name": "Circle Internet Group, Inc. Class A",
- "total_yi": 0.5099,
- "contract_yi": 0.4445,
- "tokenized_yi": 0.0654,
+ "total_yi": 0.5111,
+ "contract_yi": 0.447,
+ "tokenized_yi": 0.0641,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7735,
-  "short_share": 0.2265
+  "long_share": 0.7712,
+  "short_share": 0.2288
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.81,
+ "share_pct": 2.92,
  "market_cap_yi": 122.9,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 3.08,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.05,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 18:49 +08:00",
+ "generated_at": "2026-12-26 19:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -79,9 +79,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -3.04424e-05,
+   "rate_raw": 8.76219e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0002435392
+   "rate_8h": 0.0007009752
   },
   {
    "venue": "Bitget",

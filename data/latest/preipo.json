@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 18:49 +08:00",
+ "generated_at": "2026-12-26 19:48 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -15,11 +15,34 @@
  },
  "items": [
   {
-   "company": "Openai",
+   "company": "OpenAI",
    "code": "OPENAI",
-   "turnover_yi": 0.02,
+   "turnover_yi": 0.07,
    "venues": [
-    "Binance"
+    "Binance",
+    "Bitget",
+    "OKX",
+    "trade.xyz"
+   ],
+   "note": "未上市公司合约，单独统计，不进主排名"
+  },
+  {
+   "company": "Stripe",
+   "code": "STRIPE",
+   "turnover_yi": 0.01,
+   "venues": [
+    "trade.xyz"
+   ],
+   "note": "未上市公司合约，单独统计，不进主排名"
+  },
+  {
+   "company": "Moonshot AI",
+   "code": "MOONSHOT",
+   "turnover_yi": 0.0,
+   "venues": [
+    "Binance",
+    "Bitget",
+    "OKX"
    ],
    "note": "未上市公司合约，单独统计，不进主排名"
   },
@@ -28,16 +51,18 @@
    "code": "OURA",
    "turnover_yi": 0.0,
    "venues": [
-    "Binance"
+    "Binance",
+    "Bitget",
+    "OKX"
    ],
    "note": "未上市公司合约，单独统计，不进主排名"
   },
   {
-   "company": "Moonshot",
-   "code": "MOONSHOT",
+   "company": "Polymarket",
+   "code": "POLYMARKET",
    "turnover_yi": 0.0,
    "venues": [
-    "Binance"
+    "Bitget"
    ],
    "note": "未上市公司合约，单独统计，不进主排名"
   }

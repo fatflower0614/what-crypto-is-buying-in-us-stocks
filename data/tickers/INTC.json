@@ -2,18 +2,18 @@
  "rank": 28,
  "ticker": "INTC",
  "name": "Intel Corporation",
- "total_yi": 0.0952,
- "contract_yi": 0.0914,
- "tokenized_yi": 0.0038,
+ "total_yi": 0.0937,
+ "contract_yi": 0.0898,
+ "tokenized_yi": 0.0039,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7804,
-  "short_share": 0.2196
+  "long_share": 0.7806,
+  "short_share": 0.2194
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.52,
+ "share_pct": 0.54,
  "market_cap_yi": 3033.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 22.59,
@@ -48,16 +48,16 @@
   null,
   null,
   null,
-  0.1
+  0.09
  ],
  "by_venue_yi": {
-  "Binance": 0.07,
+  "Binance": 0.06,
   "OKX": 0.01,
   "Bitget": 0.01,
   "trade.xyz": 0.01,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 18:49 +08:00",
+ "generated_at": "2026-12-26 19:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -78,16 +78,16 @@
    "rate_8h": 0.0
   },
   {
-   "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
-   "interval_hours": 1,
-   "rate_8h": 5e-05
-  },
-  {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
    "rate_8h": 0.0
+  },
+  {
+   "venue": "trade.xyz",
+   "rate_raw": 1.47345e-05,
+   "interval_hours": 1,
+   "rate_8h": 0.000117876
   },
   {
    "venue": "Bitget",
@@ -461,6 +461,6 @@
   null,
   null,
   null,
-  0.1
+  0.09
  ]
 }

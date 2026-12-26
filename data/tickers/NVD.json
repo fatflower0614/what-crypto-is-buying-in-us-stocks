@@ -1,15 +1,15 @@
 {
- "rank": 36,
+ "rank": 35,
  "ticker": "NVD",
  "name": "NVD",
- "total_yi": 0.0414,
- "contract_yi": 0.0414,
+ "total_yi": 0.0398,
+ "contract_yi": 0.0398,
  "tokenized_yi": 0.0,
  "rank_change_24h": null,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6365,
-  "short_share": 0.3635
+  "long_share": 0.6289,
+  "short_share": 0.3711
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Bybit": 0.0
  },
- "generated_at": "2026-12-26 18:49 +08:00",
+ "generated_at": "2026-12-26 19:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -85,9 +85,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0013872822907043,
+   "rate_raw": -0.0009721930478058,
    "interval_hours": 8,
-   "rate_8h": -0.0013872822907043
+   "rate_8h": -0.0009721930478058
   }
  ],
  "turnover_history_yi": [

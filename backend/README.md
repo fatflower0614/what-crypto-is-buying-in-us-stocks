@@ -18,18 +18,31 @@ python3 backend/update_data.py --skip-long-short   # 冒烟测试，跳过逐只
 
 ## 口径（PRD §6，写死在代码里）
 
-- Binance 永续：`underlyingType==EQUITY` + 映射表；USDT+USDC（1:1），USD1 不计；
-  双 host 兜底（`fapi.binance.com` 451 时切 `www.binance.com/fapi`）。
-  ANT 只算 `ANTUSDT`，`ANTHROPICUSDT` 已结算不计。
+- Binance 永续：原始字段 `underlyingType` 优先于映射表。`EQUITY`=美股上市
+  进主排名；`PREMARKET`=未上市（OPENAI/MOONSHOT/OURA）进 pre-IPO，只按
+  PRD §6 筛 EQUITY 会把它们全丢掉；`HK/KR/CN/TW_EQUITY`、商品/外汇/指数
+  排除。USDT+USDC（1:1），USD1 不计；双 host 兜底（`fapi.binance.com`
+  451 时切 `www.binance.com/fapi`）。ANT 只算 `ANTUSDT`，
+  `ANTHROPICUSDT` 已结算不计。
 - Binance bStocks / OKX X 前缀 / Bybit xStocks / Bitget rToken：代币化现货
   计入主排名并单独拆分。rToken 只用 v3 `platformTurnover24h`。
-- OKX 永续成交额 = `vol24h * ctVal * last`；现货用 `volCcy24h`。
+- OKX 永续成交额 = `vol24h * ctVal * last`：`vol24h` 是张数、`volCcy24h`
+  是币数、`ctVal` 是每张币数（2026-12-26 实测 261 只映射股票永续
+  ctVal 全为 1，如 NVDA 289,673 张 = 289,673 币 × $140.82 ≈ 4,079 万美元）。
+  现货相反：`volCcy24h` 是计价币（USDT）金额，直接用。
 - Bitget 永续筛选 `isRwa==YES`；Bybit 筛选 `symbolType` stock/ETF/xstocks；
   trade.xyz 用 Hyperliquid `metaAndAssetCtxs`（dex=xyz）的 `dayNtlVlm`。
-- 映射以 `docs/tradfi_ticker_map.csv` 为准：只有 market=US、kind=股票或ETF
-  进主排名；未上市进 pre-IPO 单独汇总；港/韩/台/指数/商品/外汇排除；
-  已下架/结算中排除。映射表没有的新上市合约（Binance EQUITY、Bitget RWA、
-  Bybit stock）按基础代码临时纳入，等映射表补行。
+- 映射以 `docs/tradfi_ticker_map.csv` 为准，但映射表本身有矛盾，不能只读
+  它：未上市公司的行只有 Binance 标了未上市，OKX/Bitget/trade.xyz 都标
+  US 股票（OPENAI 因此漏进主排名第 35 名）。代码里有显式覆盖名单
+  `UNLISTED_OVERRIDE`（OPENAI/OURA/MOONSHOT/STRIPE/POLYMARKET/XAI，依据
+  Binance PREMARKET、trade.xyz 实时 universe 等原始字段），名单内一律进
+  pre-IPO。同一代码在各所 market 标记矛盾（US 与 HK/CN/KR/TW 并存）时
+  非美标记优先，除非有已核对的美股行（SKHY ADR）或已知 ADR（JD/BILI）；
+  KIOXIA 这类全表标 US 的境外上市股在 `NON_US_OVERRIDE` 里排除。
+  Bitget/Bybit 没有股票/盘前区分字段，未映射的 RWA/stock 合约不再默认
+  当美股纳入（会打印排除名单，等映射表补行）；Binance EQUITY 未映射的
+  仍按基础代码纳入，因为原始字段已证明是美股上市。
 - 多空是账户数比例，取该股成交额最大一家的；trade.xyz 无多空，取不到为
   null（前端显示「暂无」）。资金费统一折算 8 小时，原始费率与周期保留在
   `data/tickers/<代码>.json` 的 `funding[]`。
