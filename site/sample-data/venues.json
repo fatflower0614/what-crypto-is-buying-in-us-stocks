@@ -1,0 +1,434 @@
+{
+  "generated_at": "2026-12-24 15:05 +08:00",
+  "sample": true,
+  "sample_note": "示例数据 2026-12-24：贡献占比为 PRD 3.7 的 12-24 15:10 前10口径；近30天、每家最热三只（top_tickers）与各所基本情况（profile 的标的数/最高杠杆）为示例值",
+  "source_status": {
+    "sample": "ok"
+  },
+  "basis": "前10合计口径",
+  "top10_total_yi": 147.96,
+  "venues": [
+    {
+      "name": "Binance",
+      "share_pct": 60.4,
+      "turnover_yi": 89.37,
+      "intro": "美股永续 + bStocks 代币化现货，量最大的一家。",
+      "top_tickers": [
+        {
+          "ticker": "SOXL",
+          "turnover_yi": 28.6,
+          "sample": true
+        },
+        {
+          "ticker": "ANT",
+          "turnover_yi": 22.4,
+          "sample": true
+        },
+        {
+          "ticker": "NVDA",
+          "turnover_yi": 8.9,
+          "sample": true
+        }
+      ],
+      "profile": {
+        "products": "永续合约 + bStocks 代币化股票",
+        "listings": 320,
+        "max_leverage": "50×",
+        "tagline": "全球最大，美股量占六成",
+        "sample": true
+      }
+    },
+    {
+      "name": "OKX",
+      "share_pct": 17.1,
+      "turnover_yi": 25.3,
+      "intro": "美股永续 + X 前缀代币化现货。",
+      "top_tickers": [
+        {
+          "ticker": "ANT",
+          "turnover_yi": 9.8,
+          "sample": true
+        },
+        {
+          "ticker": "SOXL",
+          "turnover_yi": 7.6,
+          "sample": true
+        },
+        {
+          "ticker": "SNDK",
+          "turnover_yi": 3.1,
+          "sample": true
+        }
+      ],
+      "profile": {
+        "products": "永续合约 + X 前缀代币化股票",
+        "listings": 180,
+        "max_leverage": "50×",
+        "tagline": "第二大，代币化现货跟进快",
+        "sample": true
+      }
+    },
+    {
+      "name": "Bitget",
+      "share_pct": 9.2,
+      "turnover_yi": 13.61,
+      "intro": "RWA 永续 + rToken 现货，rToken 只算平台成交。",
+      "top_tickers": [
+        {
+          "ticker": "SOXL",
+          "turnover_yi": 4.2,
+          "sample": true
+        },
+        {
+          "ticker": "MU",
+          "turnover_yi": 2.0,
+          "sample": true
+        },
+        {
+          "ticker": "SPCX",
+          "turnover_yi": 1.8,
+          "sample": true
+        }
+      ],
+      "profile": {
+        "products": "RWA 永续 + rToken 代币化股票",
+        "listings": 3100,
+        "max_leverage": "50×",
+        "tagline": "rToken 标的最全",
+        "sample": true
+      }
+    },
+    {
+      "name": "trade.xyz",
+      "share_pct": 6.8,
+      "turnover_yi": 10.06,
+      "intro": "Hyperliquid 上的 HIP-3 市场，单独列。",
+      "top_tickers": [
+        {
+          "ticker": "ANT",
+          "turnover_yi": 3.4,
+          "sample": true
+        },
+        {
+          "ticker": "SPCX",
+          "turnover_yi": 2.2,
+          "sample": true
+        },
+        {
+          "ticker": "NVDA",
+          "turnover_yi": 1.6,
+          "sample": true
+        }
+      ],
+      "profile": {
+        "products": "HIP-3 永续合约",
+        "listings": 120,
+        "max_leverage": "20×",
+        "tagline": "Hyperliquid 生态，链上永续",
+        "sample": true
+      }
+    },
+    {
+      "name": "Bybit",
+      "share_pct": 6.5,
+      "turnover_yi": 9.62,
+      "intro": "美股永续 + xStocks 代币化现货。",
+      "top_tickers": [
+        {
+          "ticker": "SOXS",
+          "turnover_yi": 2.4,
+          "sample": true
+        },
+        {
+          "ticker": "KORU",
+          "turnover_yi": 1.9,
+          "sample": true
+        },
+        {
+          "ticker": "QQQ",
+          "turnover_yi": 1.5,
+          "sample": true
+        }
+      ],
+      "profile": {
+        "products": "永续合约 + xStocks 代币化股票",
+        "listings": 150,
+        "max_leverage": "50×",
+        "tagline": "xStocks 代币化股票主力",
+        "sample": true
+      }
+    }
+  ],
+  "history_30d": [
+    {
+      "date": "2026-11-25",
+      "Binance": 51.26,
+      "OKX": 11.26,
+      "Bitget": 6.77,
+      "trade.xyz": 4.9,
+      "Bybit": 5.71,
+      "total_yi": 79.9
+    },
+    {
+      "date": "2026-11-26",
+      "Binance": 52.5,
+      "OKX": 16.01,
+      "Bitget": 6.3,
+      "trade.xyz": 5.37,
+      "Bybit": 4.34,
+      "total_yi": 84.52
+    },
+    {
+      "date": "2026-11-27",
+      "Binance": 44.5,
+      "OKX": 14.15,
+      "Bitget": 6.22,
+      "trade.xyz": 4.97,
+      "Bybit": 5.68,
+      "total_yi": 75.52
+    },
+    {
+      "date": "2026-11-28",
+      "Binance": 51.62,
+      "OKX": 12.83,
+      "Bitget": 7.99,
+      "trade.xyz": 6.39,
+      "Bybit": 4.43,
+      "total_yi": 83.26
+    },
+    {
+      "date": "2026-11-29",
+      "Binance": 57.76,
+      "OKX": 15.75,
+      "Bitget": 7.39,
+      "trade.xyz": 5.05,
+      "Bybit": 6.54,
+      "total_yi": 92.49
+    },
+    {
+      "date": "2026-11-30",
+      "Binance": 49.41,
+      "OKX": 12.59,
+      "Bitget": 6.79,
+      "trade.xyz": 6.73,
+      "Bybit": 5.9,
+      "total_yi": 81.42
+    },
+    {
+      "date": "2026-12-01",
+      "Binance": 60.14,
+      "OKX": 16.57,
+      "Bitget": 8.31,
+      "trade.xyz": 7.16,
+      "Bybit": 5.52,
+      "total_yi": 97.7
+    },
+    {
+      "date": "2026-12-02",
+      "Binance": 56.03,
+      "OKX": 17.52,
+      "Bitget": 8.75,
+      "trade.xyz": 7.04,
+      "Bybit": 6.09,
+      "total_yi": 95.43
+    },
+    {
+      "date": "2026-12-03",
+      "Binance": 60.53,
+      "OKX": 13.12,
+      "Bitget": 7.66,
+      "trade.xyz": 5.81,
+      "Bybit": 5.07,
+      "total_yi": 92.19
+    },
+    {
+      "date": "2026-12-04",
+      "Binance": 51.48,
+      "OKX": 13.75,
+      "Bitget": 7.99,
+      "trade.xyz": 6.79,
+      "Bybit": 5.85,
+      "total_yi": 85.86
+    },
+    {
+      "date": "2026-12-05",
+      "Binance": 55.71,
+      "OKX": 14.75,
+      "Bitget": 8.13,
+      "trade.xyz": 7.71,
+      "Bybit": 6.67,
+      "total_yi": 92.97
+    },
+    {
+      "date": "2026-12-06",
+      "Binance": 62.46,
+      "OKX": 14.83,
+      "Bitget": 9.93,
+      "trade.xyz": 5.88,
+      "Bybit": 6.15,
+      "total_yi": 99.25
+    },
+    {
+      "date": "2026-12-07",
+      "Binance": 72.82,
+      "OKX": 18.29,
+      "Bitget": 9.54,
+      "trade.xyz": 7.39,
+      "Bybit": 7.47,
+      "total_yi": 115.51
+    },
+    {
+      "date": "2026-12-08",
+      "Binance": 69.33,
+      "OKX": 15.9,
+      "Bitget": 7.83,
+      "trade.xyz": 6.56,
+      "Bybit": 6.15,
+      "total_yi": 105.77
+    },
+    {
+      "date": "2026-12-09",
+      "Binance": 57.0,
+      "OKX": 21.24,
+      "Bitget": 11.18,
+      "trade.xyz": 6.7,
+      "Bybit": 7.31,
+      "total_yi": 103.43
+    },
+    {
+      "date": "2026-12-10",
+      "Binance": 62.93,
+      "OKX": 21.51,
+      "Bitget": 9.83,
+      "trade.xyz": 6.71,
+      "Bybit": 6.37,
+      "total_yi": 107.35
+    },
+    {
+      "date": "2026-12-11",
+      "Binance": 68.62,
+      "OKX": 17.25,
+      "Bitget": 10.54,
+      "trade.xyz": 8.7,
+      "Bybit": 6.94,
+      "total_yi": 112.05
+    },
+    {
+      "date": "2026-12-12",
+      "Binance": 61.16,
+      "OKX": 23.11,
+      "Bitget": 10.48,
+      "trade.xyz": 6.51,
+      "Bybit": 6.09,
+      "total_yi": 107.35
+    },
+    {
+      "date": "2026-12-13",
+      "Binance": 59.58,
+      "OKX": 20.81,
+      "Bitget": 11.87,
+      "trade.xyz": 7.65,
+      "Bybit": 6.28,
+      "total_yi": 106.19
+    },
+    {
+      "date": "2026-12-14",
+      "Binance": 68.38,
+      "OKX": 24.14,
+      "Bitget": 11.03,
+      "trade.xyz": 9.52,
+      "Bybit": 8.78,
+      "total_yi": 121.85
+    },
+    {
+      "date": "2026-12-15",
+      "Binance": 59.49,
+      "OKX": 22.49,
+      "Bitget": 11.93,
+      "trade.xyz": 8.36,
+      "Bybit": 7.17,
+      "total_yi": 109.44
+    },
+    {
+      "date": "2026-12-16",
+      "Binance": 78.88,
+      "OKX": 18.03,
+      "Bitget": 11.11,
+      "trade.xyz": 8.27,
+      "Bybit": 9.46,
+      "total_yi": 125.75
+    },
+    {
+      "date": "2026-12-17",
+      "Binance": 87.49,
+      "OKX": 19.68,
+      "Bitget": 11.65,
+      "trade.xyz": 7.55,
+      "Bybit": 9.53,
+      "total_yi": 135.9
+    },
+    {
+      "date": "2026-12-18",
+      "Binance": 89.23,
+      "OKX": 20.4,
+      "Bitget": 12.53,
+      "trade.xyz": 9.16,
+      "Bybit": 7.29,
+      "total_yi": 138.61
+    },
+    {
+      "date": "2026-12-19",
+      "Binance": 87.83,
+      "OKX": 22.93,
+      "Bitget": 13.45,
+      "trade.xyz": 9.09,
+      "Bybit": 6.94,
+      "total_yi": 140.24
+    },
+    {
+      "date": "2026-12-20",
+      "Binance": 75.99,
+      "OKX": 18.82,
+      "Bitget": 14.46,
+      "trade.xyz": 10.51,
+      "Bybit": 9.89,
+      "total_yi": 129.67
+    },
+    {
+      "date": "2026-12-21",
+      "Binance": 77.06,
+      "OKX": 19.56,
+      "Bitget": 14.51,
+      "trade.xyz": 10.97,
+      "Bybit": 7.53,
+      "total_yi": 129.63
+    },
+    {
+      "date": "2026-12-22",
+      "Binance": 84.49,
+      "OKX": 20.07,
+      "Bitget": 14.23,
+      "trade.xyz": 10.54,
+      "Bybit": 7.84,
+      "total_yi": 137.17
+    },
+    {
+      "date": "2026-12-23",
+      "Binance": 85.88,
+      "OKX": 25.01,
+      "Bitget": 12.01,
+      "trade.xyz": 11.16,
+      "Bybit": 9.05,
+      "total_yi": 143.11
+    },
+    {
+      "date": "2026-12-24",
+      "Binance": 78.69,
+      "OKX": 25.43,
+      "Bitget": 14.67,
+      "trade.xyz": 8.82,
+      "Bybit": 8.83,
+      "total_yi": 136.44
+    }
+  ]
+}

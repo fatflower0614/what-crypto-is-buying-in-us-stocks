@@ -1,0 +1,1224 @@
+{
+ "generated_at": "2026-12-24 15:05 +08:00",
+ "sample": true,
+ "sample_note": "示例数据：前10总额为2026-12-24快照，11名以后为版式示例；集中度按188.0亿总量计算；market_cap_yi 为市值示例（亿美元，ETF 为基金规模），量级示意，真实版由后端按 companiesmarketcap/StockAnalysis 等来源填；tradfi_turnover_yi_usd 为该股美股单日成交额示例（亿美元，TradingView 口径，tradfi_sample=true），SOXL/ANT/NVDA 与 heat.json volume_compare 一致，真实版由后端按代码从 TradingView scanner 取成交额填",
+ "source_status": {
+  "sample": "ok"
+ },
+ "total_yi": 188.0,
+ "ticker_count": 527,
+ "concentration": {
+  "top10_pct": 78.7,
+  "top20_pct": 87.9,
+  "top30_pct": 92.6,
+  "top50_pct": 96.1
+ },
+ "cap_concentration": {
+  "top10_pct": 74.5,
+  "top20_pct": 91.1,
+  "top30_pct": 96.7,
+  "top50_pct": 99.8
+ },
+ "items": [
+  {
+   "rank": 1,
+   "ticker": "SOXL",
+   "name": "三倍做多半导体 ETF",
+   "total_yi": 47.31,
+   "contract_yi": 45.89,
+   "tokenized_yi": 1.42,
+   "rank_change_24h": 0,
+   "long_short_accounts": {
+    "venue": "Binance",
+    "long_share": 0.559,
+    "short_share": 0.441
+   },
+   "funding_8h_pct": 0.0049,
+   "share_pct": 25.16,
+   "market_cap_yi": 150,
+   "cap_kind": "基金规模",
+   "tradfi_turnover_yi_usd": 96.5,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 2,
+   "ticker": "ANT",
+   "name": "Anthropic",
+   "total_yi": 38.43,
+   "contract_yi": 37.66,
+   "tokenized_yi": 0.77,
+   "rank_change_24h": 1,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.467,
+    "short_share": 0.533
+   },
+   "funding_8h_pct": 0.048,
+   "share_pct": 20.44,
+   "market_cap_yi": 9500,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 21.6,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 3,
+   "ticker": "NVDA",
+   "name": "英伟达",
+   "total_yi": 14.41,
+   "contract_yi": 12.39,
+   "tokenized_yi": 2.02,
+   "rank_change_24h": -1,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.476,
+    "short_share": 0.524
+   },
+   "funding_8h_pct": 0.0548,
+   "share_pct": 7.66,
+   "market_cap_yi": 45000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 182.4,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 4,
+   "ticker": "SNDK",
+   "name": "闪迪",
+   "total_yi": 11.2,
+   "contract_yi": 10.53,
+   "tokenized_yi": 0.67,
+   "rank_change_24h": 2,
+   "long_short_accounts": {
+    "venue": "Binance",
+    "long_share": 0.441,
+    "short_share": 0.559
+   },
+   "funding_8h_pct": 0.0785,
+   "share_pct": 5.96,
+   "market_cap_yi": 450,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 21.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 5,
+   "ticker": "SOXS",
+   "name": "三倍做空半导体 ETF",
+   "total_yi": 8.78,
+   "contract_yi": 8.6,
+   "tokenized_yi": 0.18,
+   "rank_change_24h": 0,
+   "long_short_accounts": {
+    "venue": "Binance",
+    "long_share": 0.664,
+    "short_share": 0.336
+   },
+   "funding_8h_pct": -0.0355,
+   "share_pct": 4.67,
+   "market_cap_yi": 25,
+   "cap_kind": "基金规模",
+   "tradfi_turnover_yi_usd": 14.5,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 6,
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "total_yi": 6.96,
+   "contract_yi": 6.89,
+   "tokenized_yi": 0.07,
+   "rank_change_24h": 3,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.4,
+    "short_share": 0.6
+   },
+   "funding_8h_pct": 0.0222,
+   "share_pct": 3.7,
+   "market_cap_yi": 16000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 9.8,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 7,
+   "ticker": "MU",
+   "name": "美光科技",
+   "total_yi": 6.82,
+   "contract_yi": 6.21,
+   "tokenized_yi": 0.61,
+   "rank_change_24h": -2,
+   "long_short_accounts": {
+    "venue": "Binance",
+    "long_share": 0.6,
+    "short_share": 0.4
+   },
+   "funding_8h_pct": 0.0388,
+   "share_pct": 3.63,
+   "market_cap_yi": 1800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 86.5,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 8,
+   "ticker": "KORU",
+   "name": "三倍做多韩国 ETF",
+   "total_yi": 6.71,
+   "contract_yi": 6.58,
+   "tokenized_yi": 0.13,
+   "rank_change_24h": 1,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.657,
+    "short_share": 0.343
+   },
+   "funding_8h_pct": 0.0243,
+   "share_pct": 3.57,
+   "market_cap_yi": 8,
+   "cap_kind": "基金规模",
+   "tradfi_turnover_yi_usd": 6.8,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 9,
+   "ticker": "QQQ",
+   "name": "纳指100 ETF",
+   "total_yi": 4.3,
+   "contract_yi": 3.83,
+   "tokenized_yi": 0.47,
+   "rank_change_24h": 0,
+   "long_short_accounts": {
+    "venue": "Binance",
+    "long_share": 0.471,
+    "short_share": 0.529
+   },
+   "funding_8h_pct": -0.0035,
+   "share_pct": 2.29,
+   "market_cap_yi": 3800,
+   "cap_kind": "基金规模",
+   "tradfi_turnover_yi_usd": 128.9,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 10,
+   "ticker": "MSTR",
+   "name": "Strategy",
+   "total_yi": 3.04,
+   "contract_yi": 2.8,
+   "tokenized_yi": 0.24,
+   "rank_change_24h": -1,
+   "long_short_accounts": {
+    "venue": "Binance",
+    "long_share": 0.408,
+    "short_share": 0.592
+   },
+   "funding_8h_pct": -0.033,
+   "share_pct": 1.62,
+   "market_cap_yi": 1100,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 63.8,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 11,
+   "ticker": "TSLA",
+   "name": "特斯拉",
+   "total_yi": 2.23,
+   "contract_yi": 2.06,
+   "tokenized_yi": 0.17,
+   "rank_change_24h": -4,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.435,
+    "short_share": 0.565
+   },
+   "funding_8h_pct": -0.0065,
+   "share_pct": 1.19,
+   "market_cap_yi": 14000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 141.7,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 12,
+   "ticker": "AMD",
+   "name": "超微半导体",
+   "total_yi": 2.11,
+   "contract_yi": 1.97,
+   "tokenized_yi": 0.14,
+   "rank_change_24h": 6,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.68,
+    "short_share": 0.32
+   },
+   "funding_8h_pct": 0.038,
+   "share_pct": 1.12,
+   "market_cap_yi": 3800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 74.1,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 13,
+   "ticker": "PLTR",
+   "name": "Palantir",
+   "total_yi": 2.0,
+   "contract_yi": 1.91,
+   "tokenized_yi": 0.09,
+   "rank_change_24h": 4,
+   "long_short_accounts": {
+    "venue": "Binance",
+    "long_share": 0.64,
+    "short_share": 0.36
+   },
+   "funding_8h_pct": -0.0177,
+   "share_pct": 1.06,
+   "market_cap_yi": 4200,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 58.4,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 14,
+   "ticker": "SPY",
+   "name": "标普500 ETF",
+   "total_yi": 1.9,
+   "contract_yi": 1.81,
+   "tokenized_yi": 0.09,
+   "rank_change_24h": 4,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.634,
+    "short_share": 0.366
+   },
+   "funding_8h_pct": 0.02,
+   "share_pct": 1.01,
+   "market_cap_yi": 6500,
+   "cap_kind": "基金规模",
+   "tradfi_turnover_yi_usd": 119.2,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 15,
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "total_yi": 1.72,
+   "contract_yi": 1.61,
+   "tokenized_yi": 0.11,
+   "rank_change_24h": 3,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.456,
+    "short_share": 0.544
+   },
+   "funding_8h_pct": 0.0345,
+   "share_pct": 0.91,
+   "market_cap_yi": 900,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 38.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 16,
+   "ticker": "HOOD",
+   "name": "Robinhood",
+   "total_yi": 1.66,
+   "contract_yi": 1.64,
+   "tokenized_yi": 0.02,
+   "rank_change_24h": 4,
+   "long_short_accounts": {
+    "venue": "Binance",
+    "long_share": 0.575,
+    "short_share": 0.425
+   },
+   "funding_8h_pct": 0.054,
+   "share_pct": 0.88,
+   "market_cap_yi": 1100,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 24.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 17,
+   "ticker": "AVGO",
+   "name": "博通",
+   "total_yi": 1.6,
+   "contract_yi": 1.47,
+   "tokenized_yi": 0.13,
+   "rank_change_24h": -5,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.401,
+    "short_share": 0.599
+   },
+   "funding_8h_pct": 0.0332,
+   "share_pct": 0.85,
+   "market_cap_yi": 17000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 42.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 18,
+   "ticker": "META",
+   "name": "Meta",
+   "total_yi": 1.47,
+   "contract_yi": 1.36,
+   "tokenized_yi": 0.11,
+   "rank_change_24h": -2,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.678,
+    "short_share": 0.322
+   },
+   "funding_8h_pct": 0.025,
+   "share_pct": 0.78,
+   "market_cap_yi": 16000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 55.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 19,
+   "ticker": "AAPL",
+   "name": "苹果",
+   "total_yi": 1.4,
+   "contract_yi": 1.36,
+   "tokenized_yi": 0.04,
+   "rank_change_24h": 6,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.553,
+    "short_share": 0.447
+   },
+   "funding_8h_pct": 0.0322,
+   "share_pct": 0.74,
+   "market_cap_yi": 39000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 95.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 20,
+   "ticker": "MSFT",
+   "name": "微软",
+   "total_yi": 1.29,
+   "contract_yi": 1.26,
+   "tokenized_yi": 0.03,
+   "rank_change_24h": 6,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.561,
+    "short_share": 0.439
+   },
+   "funding_8h_pct": 0.0181,
+   "share_pct": 0.69,
+   "market_cap_yi": 36000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 78.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 21,
+   "ticker": "AMZN",
+   "name": "亚马逊",
+   "total_yi": 1.19,
+   "contract_yi": 1.13,
+   "tokenized_yi": 0.06,
+   "rank_change_24h": 6,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.448,
+    "short_share": 0.552
+   },
+   "funding_8h_pct": -0.0132,
+   "share_pct": 0.63,
+   "market_cap_yi": 24000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 62.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 22,
+   "ticker": "GOOGL",
+   "name": "谷歌",
+   "total_yi": 1.08,
+   "contract_yi": 1.04,
+   "tokenized_yi": 0.04,
+   "rank_change_24h": -3,
+   "long_short_accounts": {
+    "venue": "Bybit",
+    "long_share": 0.543,
+    "short_share": 0.457
+   },
+   "funding_8h_pct": -0.0035,
+   "share_pct": 0.57,
+   "market_cap_yi": 32000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 48.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 23,
+   "ticker": "NFLX",
+   "name": "奈飞",
+   "total_yi": 0.99,
+   "contract_yi": 0.97,
+   "tokenized_yi": 0.02,
+   "rank_change_24h": -1,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.489,
+    "short_share": 0.511
+   },
+   "funding_8h_pct": 0.042,
+   "share_pct": 0.53,
+   "market_cap_yi": 4200,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 28.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 24,
+   "ticker": "INTC",
+   "name": "英特尔",
+   "total_yi": 0.91,
+   "contract_yi": 0.84,
+   "tokenized_yi": 0.07,
+   "rank_change_24h": -3,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.482,
+    "short_share": 0.518
+   },
+   "funding_8h_pct": -0.0173,
+   "share_pct": 0.48,
+   "market_cap_yi": 1600,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 32.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 25,
+   "ticker": "SMCI",
+   "name": "超微电脑",
+   "total_yi": 0.87,
+   "contract_yi": 0.82,
+   "tokenized_yi": 0.05,
+   "rank_change_24h": 6,
+   "long_short_accounts": {
+    "venue": "Binance",
+    "long_share": 0.512,
+    "short_share": 0.488
+   },
+   "funding_8h_pct": -0.017,
+   "share_pct": 0.46,
+   "market_cap_yi": 220,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 18.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 26,
+   "ticker": "ARM",
+   "name": "Arm",
+   "total_yi": 0.83,
+   "contract_yi": 0.78,
+   "tokenized_yi": 0.05,
+   "rank_change_24h": 2,
+   "long_short_accounts": {
+    "venue": "Bybit",
+    "long_share": 0.623,
+    "short_share": 0.377
+   },
+   "funding_8h_pct": 0.0261,
+   "share_pct": 0.44,
+   "market_cap_yi": 1600,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 22.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 27,
+   "ticker": "MRVL",
+   "name": "迈威尔",
+   "total_yi": 0.8,
+   "contract_yi": 0.77,
+   "tokenized_yi": 0.03,
+   "rank_change_24h": -2,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.446,
+    "short_share": 0.554
+   },
+   "funding_8h_pct": 0.0035,
+   "share_pct": 0.43,
+   "market_cap_yi": 900,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 16.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 28,
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "total_yi": 0.73,
+   "contract_yi": 0.67,
+   "tokenized_yi": 0.06,
+   "rank_change_24h": 4,
+   "long_short_accounts": {
+    "venue": "Binance",
+    "long_share": 0.62,
+    "short_share": 0.38
+   },
+   "funding_8h_pct": 0.0529,
+   "share_pct": 0.39,
+   "market_cap_yi": 1200,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 14.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 29,
+   "ticker": "APP",
+   "name": "AppLovin",
+   "total_yi": 0.68,
+   "contract_yi": 0.67,
+   "tokenized_yi": 0.01,
+   "rank_change_24h": 0,
+   "long_short_accounts": {
+    "venue": "Bybit",
+    "long_share": 0.574,
+    "short_share": 0.426
+   },
+   "funding_8h_pct": 0.0524,
+   "share_pct": 0.36,
+   "market_cap_yi": 1800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 12.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 30,
+   "ticker": "RBLX",
+   "name": "Roblox",
+   "total_yi": 0.66,
+   "contract_yi": 0.64,
+   "tokenized_yi": 0.02,
+   "rank_change_24h": -1,
+   "long_short_accounts": {
+    "venue": "Binance",
+    "long_share": 0.608,
+    "short_share": 0.392
+   },
+   "funding_8h_pct": 0.0118,
+   "share_pct": 0.35,
+   "market_cap_yi": 700,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 8.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 31,
+   "ticker": "UBER",
+   "name": "优步",
+   "total_yi": 0.6,
+   "contract_yi": 0.57,
+   "tokenized_yi": 0.03,
+   "rank_change_24h": 6,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.4,
+    "short_share": 0.6
+   },
+   "funding_8h_pct": 0.0476,
+   "share_pct": 0.32,
+   "market_cap_yi": 1800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 20.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 32,
+   "ticker": "SHOP",
+   "name": "Shopify",
+   "total_yi": 0.54,
+   "contract_yi": 0.49,
+   "tokenized_yi": 0.05,
+   "rank_change_24h": 1,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.444,
+    "short_share": 0.556
+   },
+   "funding_8h_pct": -0.0059,
+   "share_pct": 0.29,
+   "market_cap_yi": 2000,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 11.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 33,
+   "ticker": "XYZ",
+   "name": "Block",
+   "total_yi": 0.51,
+   "contract_yi": 0.47,
+   "tokenized_yi": 0.04,
+   "rank_change_24h": -6,
+   "long_short_accounts": {
+    "venue": "Bybit",
+    "long_share": 0.396,
+    "short_share": 0.604
+   },
+   "funding_8h_pct": -0.016,
+   "share_pct": 0.27,
+   "market_cap_yi": 480,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 9.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 34,
+   "ticker": "PYPL",
+   "name": "PayPal",
+   "total_yi": 0.45,
+   "contract_yi": 0.42,
+   "tokenized_yi": 0.03,
+   "rank_change_24h": -4,
+   "long_short_accounts": {
+    "venue": "Binance",
+    "long_share": 0.411,
+    "short_share": 0.589
+   },
+   "funding_8h_pct": -0.0087,
+   "share_pct": 0.24,
+   "market_cap_yi": 650,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 12.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 35,
+   "ticker": "DIS",
+   "name": "迪士尼",
+   "total_yi": 0.44,
+   "contract_yi": 0.43,
+   "tokenized_yi": 0.01,
+   "rank_change_24h": 1,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.62,
+    "short_share": 0.38
+   },
+   "funding_8h_pct": 0.0004,
+   "share_pct": 0.23,
+   "market_cap_yi": 2100,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 13.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 36,
+   "ticker": "BA",
+   "name": "波音",
+   "total_yi": 0.41,
+   "contract_yi": 0.39,
+   "tokenized_yi": 0.02,
+   "rank_change_24h": 0,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.575,
+    "short_share": 0.425
+   },
+   "funding_8h_pct": 0.0073,
+   "share_pct": 0.22,
+   "market_cap_yi": 1400,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 14.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 37,
+   "ticker": "GE",
+   "name": "通用电气",
+   "total_yi": 0.38,
+   "contract_yi": 0.37,
+   "tokenized_yi": 0.01,
+   "rank_change_24h": -1,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.419,
+    "short_share": 0.581
+   },
+   "funding_8h_pct": 0.0566,
+   "share_pct": 0.2,
+   "market_cap_yi": 3200,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 16.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 38,
+   "ticker": "JPM",
+   "name": "摩根大通",
+   "total_yi": 0.35,
+   "contract_yi": 0.33,
+   "tokenized_yi": 0.02,
+   "rank_change_24h": -5,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.421,
+    "short_share": 0.579
+   },
+   "funding_8h_pct": 0.0587,
+   "share_pct": 0.19,
+   "market_cap_yi": 8800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 26.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 39,
+   "ticker": "V",
+   "name": "Visa",
+   "total_yi": 0.34,
+   "contract_yi": 0.32,
+   "tokenized_yi": 0.02,
+   "rank_change_24h": -2,
+   "long_short_accounts": {
+    "venue": "Bybit",
+    "long_share": 0.649,
+    "short_share": 0.351
+   },
+   "funding_8h_pct": -0.015,
+   "share_pct": 0.18,
+   "market_cap_yi": 6800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 18.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 40,
+   "ticker": "MA",
+   "name": "万事达",
+   "total_yi": 0.31,
+   "contract_yi": 0.28,
+   "tokenized_yi": 0.03,
+   "rank_change_24h": 1,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.549,
+    "short_share": 0.451
+   },
+   "funding_8h_pct": 0.0594,
+   "share_pct": 0.16,
+   "market_cap_yi": 4800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 15.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 41,
+   "ticker": "UNH",
+   "name": "联合健康",
+   "total_yi": 0.29,
+   "contract_yi": 0.27,
+   "tokenized_yi": 0.02,
+   "rank_change_24h": -4,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.639,
+    "short_share": 0.361
+   },
+   "funding_8h_pct": 0.0454,
+   "share_pct": 0.15,
+   "market_cap_yi": 3200,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 22.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 42,
+   "ticker": "LLY",
+   "name": "礼来",
+   "total_yi": 0.27,
+   "contract_yi": 0.26,
+   "tokenized_yi": 0.01,
+   "rank_change_24h": -2,
+   "long_short_accounts": {
+    "venue": "Bybit",
+    "long_share": 0.45,
+    "short_share": 0.55
+   },
+   "funding_8h_pct": 0.0343,
+   "share_pct": 0.14,
+   "market_cap_yi": 9800,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 24.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 43,
+   "ticker": "AVAV",
+   "name": "AeroVironment",
+   "total_yi": 0.26,
+   "contract_yi": 0.25,
+   "tokenized_yi": 0.01,
+   "rank_change_24h": -3,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.479,
+    "short_share": 0.521
+   },
+   "funding_8h_pct": 0.0557,
+   "share_pct": 0.14,
+   "market_cap_yi": 160,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 3.6,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 44,
+   "ticker": "RGTI",
+   "name": "Rigetti",
+   "total_yi": 0.24,
+   "contract_yi": 0.22,
+   "tokenized_yi": 0.02,
+   "rank_change_24h": 4,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.453,
+    "short_share": 0.547
+   },
+   "funding_8h_pct": 0.0546,
+   "share_pct": 0.13,
+   "market_cap_yi": 120,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 0.8,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 45,
+   "ticker": "IONQ",
+   "name": "IonQ",
+   "total_yi": 0.23,
+   "contract_yi": 0.22,
+   "tokenized_yi": 0.01,
+   "rank_change_24h": 6,
+   "long_short_accounts": {
+    "venue": "Bybit",
+    "long_share": 0.625,
+    "short_share": 0.375
+   },
+   "funding_8h_pct": 0.0066,
+   "share_pct": 0.12,
+   "market_cap_yi": 180,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 0.7,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 46,
+   "ticker": "QBTS",
+   "name": "D-Wave",
+   "total_yi": 0.21,
+   "contract_yi": 0.2,
+   "tokenized_yi": 0.01,
+   "rank_change_24h": -1,
+   "long_short_accounts": {
+    "venue": "Bybit",
+    "long_share": 0.658,
+    "short_share": 0.342
+   },
+   "funding_8h_pct": 0.0177,
+   "share_pct": 0.11,
+   "market_cap_yi": 90,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 5.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 47,
+   "ticker": "OKLO",
+   "name": "Oklo",
+   "total_yi": 0.19,
+   "contract_yi": 0.19,
+   "tokenized_yi": 0.0,
+   "rank_change_24h": -6,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.429,
+    "short_share": 0.571
+   },
+   "funding_8h_pct": 0.0307,
+   "share_pct": 0.1,
+   "market_cap_yi": 160,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 1.3,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 48,
+   "ticker": "SMR",
+   "name": "NuScale",
+   "total_yi": 0.17,
+   "contract_yi": 0.17,
+   "tokenized_yi": 0.0,
+   "rank_change_24h": -3,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.578,
+    "short_share": 0.422
+   },
+   "funding_8h_pct": 0.0086,
+   "share_pct": 0.09,
+   "market_cap_yi": 45,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 2.3,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 49,
+   "ticker": "DJT",
+   "name": "特朗普媒体",
+   "total_yi": 0.16,
+   "contract_yi": 0.15,
+   "tokenized_yi": 0.01,
+   "rank_change_24h": -3,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.536,
+    "short_share": 0.464
+   },
+   "funding_8h_pct": 0.0289,
+   "share_pct": 0.09,
+   "market_cap_yi": 60,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 3.4,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 50,
+   "ticker": "GME",
+   "name": "游戏驿站",
+   "total_yi": 0.16,
+   "contract_yi": 0.16,
+   "tokenized_yi": 0.0,
+   "rank_change_24h": 1,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.536,
+    "short_share": 0.464
+   },
+   "funding_8h_pct": 0.0496,
+   "share_pct": 0.09,
+   "market_cap_yi": 110,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 9.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 51,
+   "ticker": "AMC",
+   "name": "AMC院线",
+   "total_yi": 0.15,
+   "contract_yi": 0.14,
+   "tokenized_yi": 0.01,
+   "rank_change_24h": 3,
+   "long_short_accounts": {
+    "venue": "Binance",
+    "long_share": 0.423,
+    "short_share": 0.577
+   },
+   "funding_8h_pct": 0.0513,
+   "share_pct": 0.08,
+   "market_cap_yi": 18,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 4.5,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 52,
+   "ticker": "CVNA",
+   "name": "Carvana",
+   "total_yi": 0.13,
+   "contract_yi": 0.12,
+   "tokenized_yi": 0.01,
+   "rank_change_24h": 2,
+   "long_short_accounts": {
+    "venue": "Bybit",
+    "long_share": 0.381,
+    "short_share": 0.619
+   },
+   "funding_8h_pct": 0.0563,
+   "share_pct": 0.07,
+   "market_cap_yi": 900,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 7.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 53,
+   "ticker": "AFRM",
+   "name": "Affirm",
+   "total_yi": 0.12,
+   "contract_yi": 0.12,
+   "tokenized_yi": 0.0,
+   "rank_change_24h": -3,
+   "long_short_accounts": {
+    "venue": "Bitget",
+    "long_share": 0.541,
+    "short_share": 0.459
+   },
+   "funding_8h_pct": 0.0558,
+   "share_pct": 0.06,
+   "market_cap_yi": 280,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 6.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 54,
+   "ticker": "SOFI",
+   "name": "SoFi",
+   "total_yi": 0.12,
+   "contract_yi": 0.11,
+   "tokenized_yi": 0.01,
+   "rank_change_24h": 5,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.483,
+    "short_share": 0.517
+   },
+   "funding_8h_pct": 0.0329,
+   "share_pct": 0.06,
+   "market_cap_yi": 320,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 10.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 55,
+   "ticker": "HIMS",
+   "name": "Hims & Hers",
+   "total_yi": 0.11,
+   "contract_yi": 0.11,
+   "tokenized_yi": 0.0,
+   "rank_change_24h": -1,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.553,
+    "short_share": 0.447
+   },
+   "funding_8h_pct": 0.028,
+   "share_pct": 0.06,
+   "market_cap_yi": 110,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 5.0,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 56,
+   "ticker": "TEM",
+   "name": "Tempus AI",
+   "total_yi": 0.1,
+   "contract_yi": 0.09,
+   "tokenized_yi": 0.01,
+   "rank_change_24h": 0,
+   "long_short_accounts": {
+    "venue": "Binance",
+    "long_share": 0.669,
+    "short_share": 0.331
+   },
+   "funding_8h_pct": 0.0174,
+   "share_pct": 0.05,
+   "market_cap_yi": 130,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 0.5,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 57,
+   "ticker": "NBIS",
+   "name": "Nebius",
+   "total_yi": 0.09,
+   "contract_yi": 0.09,
+   "tokenized_yi": 0.0,
+   "rank_change_24h": 6,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.632,
+    "short_share": 0.368
+   },
+   "funding_8h_pct": 0.0589,
+   "share_pct": 0.05,
+   "market_cap_yi": 260,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 0.9,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 58,
+   "ticker": "CRWV",
+   "name": "CoreWeave",
+   "total_yi": 0.09,
+   "contract_yi": 0.08,
+   "tokenized_yi": 0.01,
+   "rank_change_24h": -2,
+   "long_short_accounts": {
+    "venue": "OKX",
+    "long_share": 0.635,
+    "short_share": 0.365
+   },
+   "funding_8h_pct": 0.0246,
+   "share_pct": 0.05,
+   "market_cap_yi": 550,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 0.4,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 59,
+   "ticker": "ALAB",
+   "name": "Astera Labs",
+   "total_yi": 0.08,
+   "contract_yi": 0.07,
+   "tokenized_yi": 0.01,
+   "rank_change_24h": 5,
+   "long_short_accounts": {
+    "venue": "Bybit",
+    "long_share": 0.565,
+    "short_share": 0.435
+   },
+   "funding_8h_pct": 0.0423,
+   "share_pct": 0.04,
+   "market_cap_yi": 320,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 0.3,
+   "tradfi_sample": true
+  },
+  {
+   "rank": 60,
+   "ticker": "VRT",
+   "name": "Vertiv",
+   "total_yi": 0.08,
+   "contract_yi": 0.07,
+   "tokenized_yi": 0.01,
+   "rank_change_24h": -1,
+   "long_short_accounts": {
+    "venue": "Bybit",
+    "long_share": 0.431,
+    "short_share": 0.569
+   },
+   "funding_8h_pct": 0.0296,
+   "share_pct": 0.04,
+   "market_cap_yi": 650,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 0.8,
+   "tradfi_sample": true
+  }
+ ]
+}

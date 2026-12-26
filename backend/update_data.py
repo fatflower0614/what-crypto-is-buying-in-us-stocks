@@ -1,0 +1,955 @@
+#!/usr/bin/env python3
+"""币圈美股在买啥 — backend data pipeline.
+
+Reads docs/tradfi_ticker_map.csv, fetches public APIs per PRD §6 caliber,
+writes data/latest/*.json (+ tickers/history/reports) matching site schemas.
+Every source is isolated: failure -> source_status entry, never a crash,
+never stale numbers passed off as current.
+"""
+import argparse, csv, json, os, re, sys, time
+from collections import defaultdict
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+BJ = timezone(timedelta(hours=8))
+YI = 1e8
+VENUES = ["Binance", "OKX", "Bitget", "trade.xyz", "Bybit"]
+DEAD_STATUS = {"delisted", "SETTLING", "PENDING_TRADING", "preopen"}
+
+# Unlisted companies traded as perps. The mapping table only marks the
+# Binance rows 未上市/盘前或未上市; OKX/Bitget/trade.xyz rows for the same
+# company say US/股票或ETF, so classify() must override by ticker or these
+# leak into the listed ranking (OPENAI did: rank 35, 0.0444亿 on 2026-12-26).
+# Evidence (raw fields, checked live 2026-12-26):
+#   OPENAI/MOONSHOT/OURA  Binance exchangeInfo underlyingType=PREMARKET
+#   OPENAI/STRIPE         trade.xyz xyz:OPENAI / xyz:STRIPE live universe
+#   POLYMARKET            Bitget isRwa=YES perp, no listing anywhere
+#   XAI                   not listed on any venue yet; preventive entry
+# ANT is NOT here: Anthropic is listed (Binance ANTUSDT underlyingType=EQUITY).
+UNLISTED_OVERRIDE = {
+    "OPENAI": "OpenAI", "OURA": "Oura", "MOONSHOT": "Moonshot AI",
+    "STRIPE": "Stripe", "POLYMARKET": "Polymarket", "XAI": "xAI",
+}
+# Tickers whose mapping rows contradict each other on market (US on some
+# venues, HK/CN/KR/TW on others) but which do have a US ADR listing, so the
+# non-US-contradiction exclusion in Mapping must not drop them.
+US_ADR_EXCEPTION = {"JD", "BILI"}
+# Listed abroad with no US listing, but every mapping row says US (so the
+# contradiction rule cannot catch them). KIOXIA: Tokyo-listed, no US ADR,
+# absent from TradingView US scan. Excluded from main ranking, not pre-IPO.
+NON_US_OVERRIDE = {"KIOXIA"}
+SESSION = requests.Session()
+SESSION.headers.update({"User-Agent": "Mozilla/5.0 (what-crypto-is-buying backend)"})
+TIMEOUT = 25
+
+
+def now_bj():
+    return datetime.now(BJ)
+
+
+def stamp(dt=None):
+    return (dt or now_bj()).strftime("%Y-%m-%d %H:%M +08:00")
+
+
+def fnum(v, default=None):
+    try:
+        x = float(v)
+        return x if x == x else default
+    except (TypeError, ValueError):
+        return default
+
+
+def yi(v, digits=4):
+    return None if v is None else round(v / YI, digits)
+
+
+def get_json(url, **kw):
+    r = SESSION.get(url, timeout=kw.pop("timeout", TIMEOUT), **kw)
+    r.raise_for_status()
+    return r.json()
+
+
+def post_json(url, payload, **kw):
+    r = SESSION.post(url, json=payload, timeout=kw.pop("timeout", TIMEOUT), **kw)
+    r.raise_for_status()
+    return r.json()
+
+
+# ---------------------------------------------------------------- mapping
+class Mapping:
+    """docs/tradfi_ticker_map.csv: (venue, venue_symbol) -> row."""
+
+    def __init__(self, path):
+        self.by_symbol = {}
+        self.rows = []
+        with open(path, encoding="utf-8-sig", newline="") as fh:
+            for row in csv.DictReader(fh):
+                self.rows.append(row)
+                self.by_symbol[(row["venue"], row["venue_symbol"])] = row
+        # Cross-venue market contradictions: same ticker marked US on some
+        # venues and HK/CN/KR/TW on others (e.g. MINIMAX: Binance HK_EQUITY
+        # raw field + HK mapping row, but US on OKX/Bitget/trade.xyz).
+        # The non-US marking wins unless a US row is 已核对 (SKHY ADR) or the
+        # ticker is a known US ADR (JD/BILI). Excluded from the US ranking;
+        # these are listed abroad, so they are not pre-IPO either.
+        markets, verified_us = defaultdict(set), set()
+        for r in self.rows:
+            if r["kind"] == "股票或ETF" and r["tradfi_ticker"]:
+                markets[r["tradfi_ticker"]].add(r["market"])
+                if r["market"] == "US" and r["confidence"] == "已核对":
+                    verified_us.add(r["tradfi_ticker"])
+        self.non_us_tickers = {
+            t for t, ms in markets.items()
+            if "US" in ms and ms - {"US", ""} and t not in verified_us
+            and t not in US_ADR_EXCEPTION}
+
+    def lookup(self, venue, symbol):
+        return self.by_symbol.get((venue, symbol))
+
+    def classify(self, row):
+        """-> 'stock' | 'preipo' | None(excluded). PRD §6 caliber, plus the
+        raw-field overrides documented at UNLISTED_OVERRIDE: mapping
+        kind/market alone misclassifies unlisted perps on OKX/Bitget/
+        trade.xyz as US stocks."""
+        if row is None or row["confidence"] == "排除":
+            return None
+        if row["status"] in DEAD_STATUS:
+            return None
+        ticker = row["tradfi_ticker"]
+        if ticker in UNLISTED_OVERRIDE:
+            return "preipo"
+        if row["kind"] == "盘前或未上市" or row["market"] == "未上市":
+            # ANT is listed now; ANTHROPICUSDT settling already excluded above.
+            return "preipo" if ticker != "ANT" else None
+        if ticker in self.non_us_tickers or ticker in NON_US_OVERRIDE:
+            return None
+        if row["market"] == "US" and row["kind"] == "股票或ETF" and ticker:
+            return "stock"
+        return None  # HK/KR/TW/CN/指数/非股票 do not enter the US-stock ranking
+
+    def listings_count(self, venue):
+        return len({r["tradfi_ticker"] for r in self.rows
+                    if r["venue"] == venue and self.classify(r) == "stock"})
+
+
+def rec(venue, ticker, usd, kind, symbol, funding=None, interval_h=None, cls="stock"):
+    return {"venue": venue, "ticker": ticker, "usd": usd or 0.0, "kind": kind,
+            "symbol": symbol, "funding": funding, "interval_h": interval_h, "cls": cls}
+
+
+# ---------------------------------------------------------------- fetchers
+# Each returns (records, extras dict). Raise on failure; caller isolates.
+def fetch_binance_perp(mapping):
+    hosts = ["https://fapi.binance.com", "https://www.binance.com"]
+    last_err = None
+    for host in hosts:  # PRD: dual-host fallback (451 is intermittent/regional)
+        try:
+            info = get_json(host + "/fapi/v1/exchangeInfo")
+            tickers = {t["symbol"]: t for t in get_json(host + "/fapi/v1/ticker/24hr")}
+            premium = {t["symbol"]: t for t in get_json(host + "/fapi/v1/premiumIndex")}
+            break
+        except Exception as e:  # noqa: BLE001
+            last_err = e
+    else:
+        raise last_err
+    records, strip = [], {}
+    for s in info["symbols"]:
+        if s["status"] != "TRADING" or s["quoteAsset"] not in ("USDT", "USDC"):
+            continue  # USD1 (and anything else) excluded; USDC counted 1:1
+        sym, base = s["symbol"], s["baseAsset"]
+        usd = fnum(tickers.get(sym, {}).get("quoteVolume"), 0.0)
+        if base in ("BTC", "ETH", "HYPE") and s["quoteAsset"] == "USDT":
+            strip[base] = strip.get(base, 0) + usd
+        if base in ("XAU",) and s["quoteAsset"] == "USDT":
+            strip["XAU"] = strip.get("XAU", 0) + usd
+        if base in ("CL", "WTI", "BRENTOIL") and s["quoteAsset"] == "USDT":
+            strip["WTI"] = strip.get("WTI", 0) + usd
+        row = mapping.lookup("Binance", sym)
+        # Raw underlyingType wins over the mapping table. Values seen live
+        # 2026-12-26: EQUITY (US listed), PREMARKET (unlisted: OPENAI,
+        # MOONSHOT, OURA, ANTHROPIC-settling), HK/KR/CN/TW_EQUITY (listed
+        # abroad), COMMODITY/FX/INDEX/COIN. Filtering EQUITY only (PRD §6)
+        # silently drops every PREMARKET contract from pre-IPO.
+        utype = s.get("underlyingType")
+        if utype == "PREMARKET":
+            if base in ("ANT", "ANTHROPIC"):
+                continue  # Anthropic listed as ANT; only ANTUSDT counts
+            cls, ticker = "preipo", (row or {}).get("tradfi_ticker") or base
+        elif utype == "EQUITY":
+            cls = mapping.classify(row)
+            if cls is None and row is None:
+                cls, ticker = "stock", base  # new listing not yet in map
+            elif cls:
+                ticker = row["tradfi_ticker"]
+            else:
+                continue
+        else:
+            continue  # non-US equity / commodity / FX / index / coin
+        if sym == "ANTHROPICUSDT":
+            continue  # only ANTUSDT counts for ANT
+        funding = fnum(premium.get(sym, {}).get("lastFundingRate"))
+        records.append(rec("Binance", ticker, usd, "contract", sym, funding, 8, cls))
+    return records, {"strip": strip}
+
+
+def fetch_binance_bstocks(mapping):
+    # Spot units verified 2026-12-26: quoteVolume is USDT (NVDABUSDT
+    # volume 19,821币 x $140.74 ≈ quoteVolume $2.78M), not a coin count.
+    tickers = get_json("https://data-api.binance.vision/api/v3/ticker/24hr")
+    records = []
+    for t in tickers:
+        row = mapping.lookup("Binance", t["symbol"])
+        if mapping.classify(row) != "stock":
+            continue
+        records.append(rec("Binance", row["tradfi_ticker"],
+                           fnum(t.get("quoteVolume"), 0.0), "tokenized", t["symbol"]))
+    if not records:
+        raise RuntimeError("no bStocks rows matched mapping")
+    return records, {}
+
+
+def fetch_okx(mapping):
+    instruments = {}
+    for inst_type in ("SWAP", "SPOT"):
+        data = get_json("https://www.okx.com/api/v5/public/instruments",
+                        params={"instType": inst_type})["data"]
+        instruments.update({d["instId"]: d for d in data})
+    records = []
+    swaps = get_json("https://www.okx.com/api/v5/market/tickers",
+                     params={"instType": "SWAP"})["data"]
+    for t in swaps:
+        row = mapping.lookup("OKX", t["instId"])
+        cls = mapping.classify(row)
+        if not cls:
+            continue
+        inst = instruments.get(t["instId"], {})
+        if inst.get("state") not in (None, "live"):
+            continue
+        # Units (verified live 2026-12-26): vol24h is CONTRACTS （张）,
+        # volCcy24h is coins, ctVal is coins per contract. Notional =
+        # vol24h * ctVal * last. All 261 mapped stock swaps currently have
+        # ctVal=1 (so vol24h == volCcy24h, e.g. NVDA 289,673张 = 289,673币
+        # x $140.82 = $40.79M); the ctVal factor is what keeps this correct
+        # if OKX ever lists a stock swap with ctVal != 1. Never use
+        # vol24h * last alone, and never volCcy24h as USDT for swaps.
+        ct_val = fnum(inst.get("ctVal"))
+        coins = (fnum(t.get("vol24h"), 0) * ct_val if ct_val
+                 else fnum(t.get("volCcy24h"), 0))
+        usd = coins * fnum(t.get("last"), 0)
+        records.append(rec("OKX", row["tradfi_ticker"], usd, "contract", t["instId"], cls=cls))
+    spots = get_json("https://www.okx.com/api/v5/market/tickers",
+                     params={"instType": "SPOT"})["data"]
+    for t in spots:  # X-prefix tokenized; USDT+USDC both count 1:1.
+        # Spot units differ from swaps: vol24h is coins, volCcy24h is the
+        # quote-currency (USDT/USDC) amount — verified XNVDA-USDT
+        # volCcy24h 969,281 ≈ 6,921币 x $140.76.
+        row = mapping.lookup("OKX", t["instId"])
+        if mapping.classify(row) != "stock":
+            continue
+        records.append(rec("OKX", row["tradfi_ticker"],
+                           fnum(t.get("volCcy24h"), 0.0), "tokenized", t["instId"]))
+    return records, {}
+
+
+def fetch_bitget(mapping):
+    contracts = {c["symbol"]: c for c in get_json(
+        "https://api.bitget.com/api/v2/mix/market/contracts",
+        params={"productType": "USDT-FUTURES"})["data"]}
+    tickers = get_json("https://api.bitget.com/api/v2/mix/market/tickers",
+                       params={"productType": "USDT-FUTURES"})["data"]
+    records, strip, max_lev, unmapped = [], {}, None, []
+    for t in tickers:
+        sym = t["symbol"]
+        usd = fnum(t.get("usdtVolume"), 0.0)
+        if sym in ("BTCUSDT", "ETHUSDT", "HYPEUSDT"):
+            strip[sym[:-4]] = strip.get(sym[:-4], 0) + usd
+        c = contracts.get(sym)
+        if not c or c.get("isRwa") != "YES" or c.get("symbolStatus") != "normal":
+            continue
+        row = mapping.lookup("Bitget", sym)
+        cls = mapping.classify(row)
+        # Bitget contracts have no stock/premarket field (only isRwa YES/NO;
+        # OPENAI/MOONSHOT/OURA/POLYMARKET are all isRwa=YES), so an unmapped
+        # RWA perp cannot be assumed to be a listed US stock. Exclude it
+        # until the mapping table catches up, and count it for visibility.
+        if cls is None and row is None:
+            unmapped.append(sym)
+            continue
+        elif cls:
+            ticker = row["tradfi_ticker"]
+        else:
+            continue
+        lev = fnum(c.get("maxLever"))
+        max_lev = max(max_lev or 0, lev or 0) or None
+        records.append(rec("Bitget", ticker, usd, "contract", sym,
+                           fnum(t.get("fundingRate")), fnum(c.get("fundInterval"), 8), cls))
+    # rToken spot: v3 platformTurnover24h ONLY (PRD: v2/turnover24h inflated ~100x).
+    # Units verified 2026-12-26: RNVDAUSDT volume24h 7,443币 x $140.67 ≈
+    # turnover24h $1.04M; platformTurnover24h $1.80M is the platform-wide
+    # USDT turnover the PRD caliber uses. Both are USDT, not coin counts.
+    spots = get_json("https://api.bitget.com/api/v3/market/tickers",
+                     params={"category": "SPOT"})["data"]
+    for t in spots:
+        row = mapping.lookup("Bitget", t["symbol"])
+        if mapping.classify(row) != "stock":
+            continue
+        records.append(rec("Bitget", row["tradfi_ticker"],
+                           fnum(t.get("platformTurnover24h"), 0.0),
+                           "tokenized", t["symbol"]))
+    if unmapped:
+        print(f"bitget: {len(unmapped)} unmapped RWA perps excluded: "
+              f"{unmapped[:10]}")
+    return records, {"strip": strip, "max_leverage": max_lev,
+                     "unmapped_rwa": unmapped}
+
+
+def fetch_bybit(mapping):
+    records, strip = [], {}
+    for category, kind in (("linear", "contract"), ("spot", "tokenized")):
+        inst = {}
+        cursor = ""
+        for _ in range(10):  # instruments-info paginates
+            params = {"category": category, "limit": 1000}
+            if cursor:
+                params["cursor"] = cursor
+            data = get_json("https://api.bybit.com/v5/market/instruments-info",
+                            params=params)["result"]
+            inst.update({d["symbol"]: d for d in data["list"]})
+            cursor = data.get("nextPageCursor") or ""
+            if not cursor:
+                break
+        tickers = get_json("https://api.bybit.com/v5/market/tickers",
+                           params={"category": category})["result"]["list"]
+        for t in tickers:
+            sym = t["symbol"]
+            usd = fnum(t.get("turnover24h"), 0.0)
+            if category == "linear" and sym in ("BTCUSDT", "ETHUSDT", "HYPEUSDT"):
+                strip[sym[:-4]] = strip.get(sym[:-4], 0) + usd
+            meta = inst.get(sym, {})
+            stype = (meta.get("symbolType") or "").lower()
+            if category == "linear" and stype not in ("stock", "etf"):
+                # fall back to mapping for pre-IPO etc.
+                row = mapping.lookup("Bybit", sym)
+                if mapping.classify(row) != "preipo":
+                    continue
+            if category == "spot" and stype != "xstocks":
+                continue
+            if meta.get("status") not in (None, "Trading"):
+                continue
+            row = mapping.lookup("Bybit", sym)
+            cls = mapping.classify(row)
+            # Unmapped Bybit stock/etf/xstocks symbols are not assumed US
+            # listed (same reasoning as Bitget); mapping must catch up.
+            if cls:
+                ticker = row["tradfi_ticker"]
+            else:
+                continue
+            records.append(rec("Bybit", ticker, usd, kind, sym,
+                               fnum(t.get("fundingRate")), 8, cls))
+    return records, {"strip": strip}
+
+
+def fetch_tradexyz(mapping):
+    meta, ctxs = post_json("https://api.hyperliquid.xyz/info",
+                           {"type": "metaAndAssetCtxs", "dex": "xyz"})
+    records, strip, max_lev = [], {}, None
+    for asset, ctx in zip(meta["universe"], ctxs):
+        name = asset["name"]  # xyz:TICKER
+        usd = fnum(ctx.get("dayNtlVlm"), 0.0)
+        if name == "xyz:GOLD":
+            strip["XAU"] = strip.get("XAU", 0) + usd
+        if name in ("xyz:CL", "xyz:BRENTOIL"):
+            strip["WTI"] = strip.get("WTI", 0) + usd
+        if asset.get("isDelisted"):
+            continue
+        row = mapping.lookup("trade.xyz", name)
+        cls = mapping.classify(row)
+        ticker = row["tradfi_ticker"] if row else None
+        # trade.xyz has no listed/unlisted field, and its mapping rows are
+        # stale for private names (xyz:OPENAI marked delisted/US-stock while
+        # live; xyz:STRIPE absent from the map). The override list decides.
+        base = name.split(":", 1)[-1]
+        if base in UNLISTED_OVERRIDE:
+            cls, ticker = "preipo", base
+        if not cls:
+            continue
+        max_lev = max(max_lev or 0, asset.get("maxLeverage") or 0) or None
+        # HL funding is hourly
+        records.append(rec("trade.xyz", ticker, usd, "contract",
+                           name, fnum(ctx.get("funding")), 1, cls))
+    return records, {"strip": strip, "max_leverage": max_lev}
+
+
+def fetch_crypto_strip_extra():
+    """OKX BTC/ETH/HYPE perp notional for ticker strip (4-venue sum)."""
+    inst = {d["instId"]: d for d in get_json(
+        "https://www.okx.com/api/v5/public/instruments",
+        params={"instType": "SWAP"})["data"]}
+    out = {}
+    for t in get_json("https://www.okx.com/api/v5/market/tickers",
+                      params={"instType": "SWAP"})["data"]:
+        base = t["instId"].split("-")[0]
+        if base in ("BTC", "ETH", "HYPE") and t["instId"].endswith("-USDT-SWAP"):
+            out[base] = (fnum(t.get("vol24h"), 0)
+                         * fnum(inst.get(t["instId"], {}).get("ctVal"), 0)
+                         * fnum(t.get("last"), 0))
+    return out
+
+
+# ---------------------------------------------------------------- tradfi
+def fetch_tradingview():
+    """Dollar-volume ranking + market total + per-ticker cap/turnover/name.
+    Filter: NASDAQ/NYSE/AMEX only (no OTC), close >= $5 (no penny stocks),
+    type stock/fund. Turnover = close * volume (shares), never share count."""
+    cols = ["name", "close", "volume", "market_cap_basic", "aum",
+            "exchange", "type", "subtype", "description"]
+    rows, start = [], 0
+    while start < 20000:
+        payload = {"columns": cols,
+                   "filter": [{"left": "close", "operation": "greater", "right": 5},
+                              {"left": "type", "operation": "in_range",
+                               "right": ["stock", "fund"]},
+                              {"left": "exchange", "operation": "in_range",
+                               "right": ["NASDAQ", "NYSE", "AMEX"]}],
+                   "range": [start, start + 5000],
+                   "sort": {"sortBy": "volume", "sortOrder": "desc"}}
+        data = post_json("https://scanner.tradingview.com/america/scan", payload)
+        batch = data.get("data") or []
+        rows.extend(batch)
+        if len(batch) < 5000:
+            break
+        start += 5000
+    if not rows:
+        raise RuntimeError("TradingView returned no rows")
+    per_ticker, total = {}, 0.0
+    for r in rows:
+        d = dict(zip(cols, r["d"]))
+        close, vol = fnum(d["close"]), fnum(d["volume"])
+        if not close or vol is None:
+            continue
+        turnover = close * vol
+        total += turnover
+        ticker = d["name"]
+        cap, cap_kind = fnum(d["market_cap_basic"]), "市值"
+        if cap is None and fnum(d["aum"]) is not None:
+            cap, cap_kind = fnum(d["aum"]), "基金规模"
+        prev = per_ticker.get(ticker)
+        if prev is None or turnover > prev["turnover_usd"]:
+            per_ticker[ticker] = {"turnover_usd": turnover, "cap_usd": cap,
+                                  "cap_kind": cap_kind if cap else None,
+                                  "name": d.get("description") or ticker}
+    ranking = sorted(per_ticker.items(), key=lambda kv: -kv[1]["turnover_usd"])
+    return {"total_usd": total, "per_ticker": per_ticker,
+            "ranking": [{"rank": i + 1, "ticker": t,
+                         "turnover_yi_usd": yi(v["turnover_usd"], 2),
+                         "rank_change_24h": None}
+                        for i, (t, v) in enumerate(ranking[:10])]}
+
+
+def fetch_apewisdom():
+    data = get_json("https://apewisdom.io/api/v1.0/filter/wallstreetbets/page/1")
+    out = []
+    for r in (data.get("results") or [])[:10]:
+        ago = r.get("rank_24h_ago")
+        out.append({"rank": r["rank"], "ticker": r["ticker"],
+                    "mentions": r["mentions"],
+                    "rank_change_24h": (ago - r["rank"]) if ago else None})
+    if not out:
+        raise RuntimeError("ApeWisdom returned no results")
+    return out
+
+
+# ---------------------------------------------------------------- long/short + funding (top names only)
+def long_short(venue, ticker, symbol, mapping):
+    """Account-count long share from the stock's largest venue. None if missing."""
+    try:
+        if venue == "Binance":
+            data = get_json("https://www.binance.com/futures/data/"
+                            "globalLongShortAccountRatio",
+                            params={"symbol": symbol, "period": "1h", "limit": 1},
+                            timeout=10)
+            return fnum(data[-1]["longAccount"])
+        if venue == "OKX":
+            row = mapping.lookup("OKX", symbol)
+            ccy = row["normalized_code"] if row else ticker  # ANT -> ANTHROPIC
+            data = get_json("https://www.okx.com/api/v5/rubik/stat/contracts/"
+                            "long-short-account-ratio",
+                            params={"ccy": ccy, "period": "1H"}, timeout=10)["data"]
+            ratio = fnum(data[0][1])
+            return ratio / (1 + ratio) if ratio else None
+        if venue == "Bitget":
+            data = get_json("https://api.bitget.com/api/v3/market/"
+                            "futures-account-long-short",
+                            params={"symbol": symbol, "period": "1h"},
+                            timeout=10)["data"]
+            return fnum(data[-1]["longAccountRatio"])
+        if venue == "Bybit":
+            data = get_json("https://api.bybit.com/v5/market/account-ratio",
+                            params={"category": "linear", "symbol": symbol,
+                                    "period": "1h", "limit": 1},
+                            timeout=10)["result"]["list"]
+            return fnum(data[0]["buyRatio"])
+    except Exception:  # noqa: BLE001 - missing stays missing
+        return None
+    return None  # trade.xyz has no long/short
+
+
+def okx_funding(symbol):
+    try:
+        data = get_json("https://www.okx.com/api/v5/public/funding-rate",
+                        params={"instId": symbol}, timeout=10)["data"]
+        return fnum(data[0]["fundingRate"]), 8
+    except Exception:  # noqa: BLE001
+        return None, 8
+
+
+# ---------------------------------------------------------------- headline
+def template_headline(facts):
+    top = facts["top"]
+    names = "、".join(t["ticker"] for t in top[:3])
+    answer = (f"今天币圈美股成交最多的是 {names}，"
+              f"前十只合计占了全市场约 {facts['top10_share_pct']:.0f}%。")
+    lead = {"kicker": "头条 · 数据解读",
+            "headline": f"{top[0]['ticker']} 与 {top[1]['ticker']}，占币圈美股 "
+                        f"{facts['top2_share_pct']:.1f}%",
+            "dek": (f"币圈美股 24 小时成交约 {facts['total_yi']:.1f} 亿 USDT，"
+                    f"前十只合计占 {facts['top10_share_pct']:.1f}%。排第一的是 "
+                    f"{top[0]['ticker']}（{top[0]['total_yi']:.2f} 亿），第二是 "
+                    f"{top[1]['ticker']}（{top[1]['total_yi']:.2f} 亿）。"),
+            "byline": "数据编辑部", "time": facts["time"],
+            "tickers": [{"ticker": t["ticker"], "turnover_yi": t["total_yi"]}
+                        for t in top[:3]],
+            "stat": {"value": f"{facts['top2_share_pct']:.1f}%",
+                     "label": f"{top[0]['ticker']} + {top[1]['ticker']} 占全市场成交"},
+            "url": None}
+    return answer, lead
+
+
+def llm_headline(facts):
+    """Optional OpenAI-compatible LLM hook. Off unless LLM_API_KEY+LLM_MODEL set.
+    Output is validated: tickers must come from facts, numbers must appear in
+    facts (within rounding); any failure -> template fallback."""
+    key, model = os.environ.get("LLM_API_KEY"), os.environ.get("LLM_MODEL")
+    if not key or not model:
+        return None
+    base = os.environ.get("LLM_BASE_URL", "https://api.deepseek.com/v1").rstrip("/")
+    prompt = ("你是财经数据站编辑。只用下面 JSON 里的数字和代码，写一句今日答案和一个头条。"
+              "不许编造数字。只输出 JSON: {\"answer\":...,\"headline\":...,\"dek\":...}\n"
+              + json.dumps(facts, ensure_ascii=False))
+    r = SESSION.post(base + "/chat/completions", timeout=30,
+                     headers={"Authorization": f"Bearer {key}"},
+                     json={"model": model, "temperature": 0.4,
+                           "messages": [{"role": "user", "content": prompt}]})
+    r.raise_for_status()
+    text = r.json()["choices"][0]["message"]["content"]
+    out = json.loads(re.search(r"\{.*\}", text, re.S).group(0))
+    allowed_tickers = {t["ticker"] for t in facts["top"]}
+    mentioned = set(re.findall(r"\b[A-Z]{2,6}\b",
+                               out["answer"] + out["headline"] + out["dek"]))
+    if not mentioned <= allowed_tickers | {"USDT", "USD"}:
+        raise ValueError(f"LLM mentioned unknown tickers {mentioned - allowed_tickers}")
+    fact_numbers = {round(facts[k], 1) for k in
+                    ("total_yi", "top10_share_pct", "top2_share_pct")}
+    fact_numbers |= {round(t["total_yi"], 1) for t in facts["top"]}
+    for n in re.findall(r"\d+(?:\.\d+)?", out["answer"] + out["headline"] + out["dek"]):
+        if not any(abs(float(n) - fn) <= 0.6 for fn in fact_numbers):
+            raise ValueError(f"LLM number {n} not in facts")
+    if len(out["headline"]) > 60 or len(out["answer"]) > 120:
+        raise ValueError("LLM output too long")
+    return out
+
+
+# ---------------------------------------------------------------- helpers
+def load_json(path, default=None):
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return default
+
+
+def write_json(path, obj):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(obj, ensure_ascii=False, indent=1) + "\n",
+                    encoding="utf-8")
+
+
+def history_series(data_dir, key_path, today_value, days=30):
+    """Last `days` values from data/history/*.json snapshots + today.
+    Missing days stay None (frontend breaks the line, never fills 0)."""
+    by_date = {}
+    hist_dir = Path(data_dir) / "history"
+    if hist_dir.exists():
+        for p in sorted(hist_dir.glob("*.json")):
+            snap = load_json(p, {})
+            cur = snap
+            for k in key_path:
+                cur = (cur or {}).get(k) if isinstance(cur, dict) else None
+            if cur is not None:
+                by_date[p.stem] = cur
+    today = now_bj().date()
+    out = []
+    for i in range(days - 1, -1, -1):
+        d = (today - timedelta(days=i)).isoformat()
+        out.append(today_value if i == 0 else by_date.get(d))
+    return out
+
+
+VENUE_PROFILE = {
+    "Binance": ("永续合约 + bStocks 代币化股票", "全球最大的一家"),
+    "OKX": ("永续合约 + X 前缀代币化股票", "第二大，代币化现货跟进快"),
+    "Bitget": ("RWA 永续 + rToken 代币化股票", "rToken 标的最全"),
+    "trade.xyz": ("HIP-3 永续（Hyperliquid 生态）", "链上永续，单独列"),
+    "Bybit": ("永续合约 + xStocks 代币化股票", "xStocks 代币化股票主力"),
+}
+VENUE_INTRO = {
+    "Binance": "美股永续 + bStocks 代币化现货，量最大的一家。",
+    "OKX": "美股永续 + X 前缀代币化现货。",
+    "Bitget": "RWA 永续 + rToken 现货，rToken 只算平台成交。",
+    "trade.xyz": "Hyperliquid 上的 HIP-3 市场，单独列。",
+    "Bybit": "美股永续 + xStocks 代币化现货。",
+}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--data-dir", default=str(ROOT / "data"))
+    ap.add_argument("--map", default=str(ROOT / "docs" / "tradfi_ticker_map.csv"))
+    ap.add_argument("--skip-long-short", action="store_true",
+                    help="skip per-name long/short calls (faster smoke test)")
+    args = ap.parse_args()
+    data_dir, latest = Path(args.data_dir), Path(args.data_dir) / "latest"
+    mapping = Mapping(args.map)
+    generated = stamp()
+    status, records, extras = {}, [], {}
+
+    fetchers = [("binance_perp", fetch_binance_perp),
+                ("binance_bstocks", fetch_binance_bstocks),
+                ("okx", fetch_okx), ("bitget", fetch_bitget),
+                ("bybit", fetch_bybit), ("tradexyz", fetch_tradexyz)]
+    for name, fn in fetchers:
+        try:
+            recs, extra = fn(mapping)
+            records += recs
+            extras[name] = extra
+            status[name] = "ok"
+            print(f"{name}: ok, {len(recs)} records")
+        except Exception as e:  # noqa: BLE001
+            status[name] = f"missing: {type(e).__name__}: {e}"[:200]
+            print(f"{name}: MISSING {e}")
+
+    tv = ape = None
+    try:
+        tv = fetch_tradingview(); status["tradingview"] = "ok"
+        print(f"tradingview: ok, total {tv['total_usd']/YI:.0f}亿 USD")
+    except Exception as e:  # noqa: BLE001
+        status["tradingview"] = f"missing: {type(e).__name__}: {e}"[:200]
+        print(f"tradingview: MISSING {e}")
+    try:
+        ape = fetch_apewisdom(); status["apewisdom"] = "ok"
+    except Exception as e:  # noqa: BLE001
+        status["apewisdom"] = f"missing: {type(e).__name__}: {e}"[:200]
+        print(f"apewisdom: MISSING {e}")
+
+    stocks = [r for r in records if r["cls"] == "stock"]
+    if not stocks:
+        print("FATAL: no stock records from any venue; writing nothing",
+              file=sys.stderr)
+        return 1
+
+    # ---- aggregate per ticker
+    agg = {}
+    for r in stocks:
+        a = agg.setdefault(r["ticker"], {"ticker": r["ticker"], "total": 0.0,
+                                         "contract": 0.0, "tokenized": 0.0,
+                                         "by_venue": defaultdict(float),
+                                         "venue_contract": defaultdict(float),
+                                         "funding_by_venue": {}})
+        a["total"] += r["usd"]; a[r["kind"]] += r["usd"]
+        a["by_venue"][r["venue"]] += r["usd"]
+        if r["kind"] == "contract":
+            a["venue_contract"][r["venue"]] += r["usd"]
+            if r["funding"] is not None:
+                a["funding_by_venue"][r["venue"]] = (r["funding"], r["interval_h"] or 8,
+                                                     r["symbol"])
+    ranked = sorted(agg.values(), key=lambda a: -a["total"])
+    total_usd = sum(a["total"] for a in ranked)
+    for i, a in enumerate(ranked):
+        a["rank"] = i + 1
+        a["share_pct"] = a["total"] / total_usd * 100 if total_usd else 0
+
+    # rank change vs previous day's snapshot (None until history exists)
+    prev_ranks = {}
+    hist_dir = data_dir / "history"
+    if hist_dir.exists():
+        past = [p for p in sorted(hist_dir.glob("*.json"))
+                if p.stem < now_bj().date().isoformat()]
+        if past:
+            prev_ranks = load_json(past[-1], {}).get("ranks", {})
+
+    # ---- enrich top 50: long/short (largest venue), funding (8h-normalized)
+    for a in ranked[:50]:
+        venue = max(a["by_venue"], key=a["by_venue"].get)
+        a["largest_venue"] = venue
+        a["long_short"] = None
+        if not args.skip_long_short and venue != "trade.xyz":
+            sym = next((r["symbol"] for r in stocks
+                        if r["ticker"] == a["ticker"] and r["venue"] == venue
+                        and r["kind"] == "contract"), None)
+            share = long_short(venue, a["ticker"], sym, mapping) if sym else None
+            if share is not None:
+                a["long_short"] = {"venue": venue, "long_share": round(share, 4),
+                                   "short_share": round(1 - share, 4)}
+        # funding: largest contract venue with a rate; OKX needs a per-name call
+        a["funding_8h_pct"], a["funding_detail"] = None, []
+        for v in sorted(a["venue_contract"], key=lambda v: -a["venue_contract"][v]):
+            rate, interval, sym = a["funding_by_venue"].get(v, (None, 8, None))
+            if rate is None and v == "OKX":
+                sym = next((r["symbol"] for r in stocks
+                            if r["ticker"] == a["ticker"] and r["venue"] == "OKX"
+                            and r["kind"] == "contract"), None)
+                if sym:
+                    rate, interval = okx_funding(sym)
+            if rate is not None:
+                a["funding_detail"].append(
+                    {"venue": v, "rate_raw": rate, "interval_hours": interval,
+                     "rate_8h": rate * 8 / interval})
+        if a["funding_detail"]:
+            a["funding_8h_pct"] = round(a["funding_detail"][0]["rate_8h"] * 100, 4)
+            a["funding_venue"] = a["funding_detail"][0]["venue"]
+
+    def name_of(ticker):
+        if tv and ticker in tv["per_ticker"]:
+            return tv["per_ticker"][ticker]["name"]
+        return ticker
+
+    def stock_item(a, with_trend=False):
+        t = tv["per_ticker"].get(a["ticker"]) if tv else None
+        item = {"rank": a["rank"], "ticker": a["ticker"], "name": name_of(a["ticker"]),
+                "total_yi": yi(a["total"]), "contract_yi": yi(a["contract"]),
+                "tokenized_yi": yi(a["tokenized"]),
+                "rank_change_24h": (prev_ranks[a["ticker"]] - a["rank"]
+                                    if a["ticker"] in prev_ranks else None),
+                "long_short_accounts": a.get("long_short"),
+                "funding_8h_pct": a.get("funding_8h_pct"),
+                "funding_venue": a.get("funding_venue"),
+                "share_pct": round(a["share_pct"], 2),
+                "market_cap_yi": yi(t["cap_usd"], 1) if t and t["cap_usd"] else None,
+                "cap_kind": t["cap_kind"] if t else None,
+                "tradfi_turnover_yi_usd": yi(t["turnover_usd"], 2) if t else None,
+                "tradfi_sample": False}
+        if with_trend:
+            series = history_series(data_dir, ["ticker_total_yi", a["ticker"]],
+                                    yi(a["total"], 2))
+            item["turnover_30d_yi"] = series
+            item["by_venue_yi"] = {v: yi(a["by_venue"].get(v, 0), 2) for v in VENUES}
+        return item
+
+    def concentration(key_fn):
+        vals = sorted((key_fn(a) for a in ranked), reverse=True)
+        tot = sum(vals)
+        return {f"top{n}_pct": round(sum(vals[:n]) / tot * 100, 1) if tot else None
+                for n in (10, 20, 30, 50)}
+
+    top10 = ranked[:10]
+    facts = {"total_yi": yi(total_usd, 2),
+             "top10_share_pct": round(sum(a["share_pct"] for a in top10), 1),
+             "top2_share_pct": round(sum(a["share_pct"] for a in ranked[:2]), 1),
+             "time": now_bj().strftime("%H:%M"),
+             "top": [{"ticker": a["ticker"], "total_yi": yi(a["total"], 2)}
+                     for a in top10]}
+    answer, lead = template_headline(facts)
+    headline_source = "template"
+    try:
+        llm = llm_headline(facts)
+        if llm:
+            answer = llm["answer"]
+            lead.update(headline=llm["headline"], dek=llm["dek"])
+            headline_source = f"llm:{os.environ.get('LLM_MODEL')}"
+    except Exception as e:  # noqa: BLE001
+        print(f"llm headline failed, template used: {e}")
+    status["headline"] = headline_source
+
+    base = {"generated_at": generated, "sample": False, "source_status": status}
+
+    # ---- overview + ticker strip
+    strip_usd = defaultdict(float)
+    for extra in extras.values():
+        for k, v in (extra.get("strip") or {}).items():
+            strip_usd[k] += v
+    try:
+        for k, v in fetch_crypto_strip_extra().items():
+            strip_usd[k] += v
+        status["okx_strip"] = "ok"
+    except Exception as e:  # noqa: BLE001
+        status["okx_strip"] = f"missing: {e}"[:120]
+    strip = []
+    for sym, label in (("BTC", "BTC 永续"), ("ETH", "ETH 永续"), ("HYPE", "HYPE 永续")):
+        if strip_usd.get(sym):
+            strip.append({"symbol": sym, "label": label,
+                          "turnover_yi": yi(strip_usd[sym], 1), "kind": "crypto"})
+    strip += [{"symbol": a["ticker"], "label": a["ticker"],
+               "turnover_yi": yi(a["total"], 2), "kind": "stock"} for a in ranked[:6]]
+    for sym, label in (("XAU", "黄金"), ("WTI", "石油")):
+        if strip_usd.get(sym):
+            strip.append({"symbol": sym, "label": label,
+                          "turnover_yi": yi(strip_usd[sym], 1), "kind": "commodity"})
+    write_json(latest / "overview.json", {**base,
+        "headline_answer": answer, "total_yi": yi(total_usd, 2),
+        "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，"
+                      "USD1 不计；含 rToken/bStocks/xStocks/X 前缀代币化现货",
+        "top10_share_pct": facts["top10_share_pct"],
+        "ticker_count": len(ranked), "compare_mode": "stocks_side_by_side",
+        "ticker_strip": strip})
+
+    write_json(latest / "top10.json",
+               {**base, "items": [stock_item(a, with_trend=True) for a in top10]})
+    write_json(latest / "stocks.json", {**base, "total_yi": yi(total_usd, 2),
+        "ticker_count": len(ranked),
+        "concentration": concentration(lambda a: a["total"]),
+        "cap_concentration": concentration(
+            lambda a: (tv["per_ticker"].get(a["ticker"], {}).get("cap_usd") or 0)
+            if tv else 0),
+        "items": [stock_item(a) for a in ranked]})
+
+    # ---- heat
+    heat = {**base, "wsb_mentions": ape or [],
+            "tradfi_turnover": tv["ranking"] if tv else [],
+            "tradfi_total_volume": None, "volume_compare": []}
+    if tv:
+        heat["tradfi_total_volume"] = {
+            "turnover_yi_usd": yi(tv["total_usd"], 1), "sample": False,
+            "source": "TradingView scanner",
+            "note": "美股全市场单日成交额：NASDAQ/NYSE/AMEX、股价≥5 美元、"
+                    "股票+基金，按成交额（股数×股价）汇总；与币圈 24h 滚动"
+                    "成交额时段口径不同，USDT 与 USD 按 1:1 对照。"}
+        for a in ranked[:3]:
+            t = tv["per_ticker"].get(a["ticker"])
+            if t:
+                heat["volume_compare"].append(
+                    {"ticker": a["ticker"], "crypto_yi": yi(a["total"], 2),
+                     "tradfi_yi_usd": yi(t["turnover_usd"], 2), "sample": False})
+    write_json(latest / "heat.json", heat)
+
+    # ---- venues (share basis = top-10 contribution, matching site sample)
+    top10_tickers = {a["ticker"] for a in top10}
+    venue_top10 = {v: sum(r["usd"] for r in stocks
+                          if r["venue"] == v and r["ticker"] in top10_tickers)
+                   for v in VENUES}
+    venue_all = {v: sum(r["usd"] for r in stocks if r["venue"] == v) for v in VENUES}
+    top10_total = sum(venue_top10.values())
+    venues_out = []
+    for v in VENUES:
+        per_ticker = defaultdict(float)
+        for r in stocks:
+            if r["venue"] == v:
+                per_ticker[r["ticker"]] += r["usd"]
+        products, tagline = VENUE_PROFILE[v]
+        lev = (extras.get("bitget", {}).get("max_leverage") if v == "Bitget"
+               else extras.get("tradexyz", {}).get("max_leverage")
+               if v == "trade.xyz" else None)
+        venues_out.append({
+            "name": v,
+            "share_pct": round(venue_top10[v] / top10_total * 100, 1)
+            if top10_total else 0,
+            "turnover_yi": yi(venue_top10[v], 2),
+            "total_turnover_yi": yi(venue_all[v], 2),
+            "intro": VENUE_INTRO[v],
+            "top_tickers": [{"ticker": t, "turnover_yi": yi(u, 2)}
+                            for t, u in sorted(per_ticker.items(),
+                                               key=lambda kv: -kv[1])[:3]],
+            "profile": {"products": products,
+                        "listings": mapping.listings_count(v),
+                        "max_leverage": f"{int(lev)}×" if lev else None,
+                        "tagline": tagline, "sample": False}})
+    hist30 = []
+    for i in range(29, -1, -1):
+        d = (now_bj().date() - timedelta(days=i)).isoformat()
+        if i == 0:
+            row = {v: yi(venue_all[v], 2) for v in VENUES}
+        else:
+            snap = load_json(hist_dir / f"{d}.json", {})
+            if not snap.get("venue_total_yi"):
+                continue  # missing day: no bar, never a fabricated 0 day
+            row = {v: snap["venue_total_yi"].get(v) for v in VENUES}
+        row["date"] = d
+        row["total_yi"] = round(sum(x for x in row.values()
+                                    if isinstance(x, (int, float))), 2)
+        hist30.append(row)
+    write_json(latest / "venues.json", {**base, "basis": "前10合计口径",
+        "top10_total_yi": yi(top10_total, 2), "venues": venues_out,
+        "history_30d": hist30})
+
+    # ---- pre-IPO (separate, never in main ranking)
+    pre = {}
+    for r in records:
+        if r["cls"] != "preipo":
+            continue
+        p = pre.setdefault(r["ticker"],
+                           {"company": UNLISTED_OVERRIDE.get(
+                               r["ticker"], r["ticker"].title()),
+                            "code": r["ticker"], "usd": 0.0, "venues": set()})
+        p["usd"] += r["usd"]; p["venues"].add(r["venue"])
+    write_json(latest / "preipo.json", {**base, "items": [
+        {"company": p["company"], "code": p["code"],
+         "turnover_yi": yi(p["usd"], 2), "venues": sorted(p["venues"]),
+         "note": "未上市公司合约，单独统计，不进主排名"}
+        for p in sorted(pre.values(), key=lambda p: -p["usd"])]})
+
+    # ---- news: generated lead; items/events/voices preserved from previous
+    # file (editorial/X content is not fabricated by this pipeline)
+    prev_news = load_json(latest / "news.json", {}) or {}
+    if prev_news.get("lead", {}).get("image"):
+        lead["image"] = prev_news["lead"]["image"]
+    write_json(latest / "news.json", {**base, "lead": lead,
+        "items": prev_news.get("items", []),
+        "events": prev_news.get("events", []),
+        "voices": prev_news.get("voices", [])})
+
+    # ---- per-ticker detail files (top 50)
+    for a in ranked[:50]:
+        item = stock_item(a, with_trend=True)
+        item.update({"generated_at": generated, "source_status": status,
+                     "funding": a.get("funding_detail", []),
+                     "turnover_history_yi": history_series(
+                         data_dir, ["ticker_total_yi", a["ticker"]],
+                         yi(a["total"], 2), days=365)})
+        write_json(data_dir / "tickers" / f"{a['ticker']}.json", item)
+
+    # ---- daily history snapshot + report stub
+    snapshot = {"generated_at": generated, "total_yi": yi(total_usd, 2),
+                "ranks": {a["ticker"]: a["rank"] for a in ranked},
+                "ticker_total_yi": {a["ticker"]: yi(a["total"], 2) for a in ranked},
+                "venue_total_yi": {v: yi(venue_all[v], 2) for v in VENUES},
+                "source_status": status}
+    write_json(hist_dir / f"{now_bj().date().isoformat()}.json", snapshot)
+
+    report_md = (f"# 日报 {now_bj().date().isoformat()}\n\n{answer}\n\n"
+                 f"- 币圈美股 24h 成交约 {facts['total_yi']:.1f} 亿 USDT，"
+                 f"共 {len(ranked)} 只标的，前十占 {facts['top10_share_pct']:.1f}%。\n"
+                 + "".join(f"- {a['rank']}. {a['ticker']} {yi(a['total'],2)} 亿\n"
+                           for a in top10)
+                 + f"\n数据时间 {generated}；缺失源见 source_status。\n")
+    report_path = data_dir / "reports" / f"{now_bj().date().isoformat()}.md"
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report_path.write_text(report_md, encoding="utf-8")
+    prev_reports = (load_json(latest / "reports.json", {}) or {}).get("items", [])
+    today_item = {"type": "日报", "date": now_bj().date().isoformat(),
+                  "headline": lead["headline"], "dek": lead["dek"],
+                  "tickers": [a["ticker"] for a in ranked[:3]]}
+    items = [today_item] + [r for r in prev_reports
+                            if not (r.get("type") == "日报"
+                                    and r.get("date") == today_item["date"])]
+    write_json(latest / "reports.json", {**base, "items": items[:60]})
+
+    print(f"done: total {yi(total_usd,2)}亿, {len(ranked)} tickers, "
+          f"top3 {[a['ticker'] for a in ranked[:3]]}")
+    print("source_status:", json.dumps(status, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

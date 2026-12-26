@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数据与口径 · 币圈美股在买啥？</title>
+<meta name="description" content="各家接口、字段口径、映射表下载与缺失数据策略。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(function(){var q=new URLSearchParams(location.search).get("palette");
+document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})();</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"></span>币圈美股在买啥</div>
+    <nav class="nav" aria-label="主导航"><a href="index.html">首页</a><a href="stocks.html">全部股票</a><a href="preipo.html">pre-IPO</a><a href="data.html" aria-current="page" class="nav-on">数据与口径</a><a href="reports.html">报告</a></nav>
+    <div class="sample-flag">数据时间 · 读取中</div>
+  </div>
+</header>
+<div class="ticker" aria-label="滚动行情条（示例数据）">
+  <div class="ticker-track" id="ticker-track"><span class="ticker-loading">行情条读取中…</span></div>
+</div>
+<main class="wrap">
+
+  <section class="page-hero">
+    <p class="news-kicker">数据与口径 · 接口页</p>
+    <h1>数从哪来，怎么算的</h1>
+    <p class="lead-dek hero-dek">公开查询结果、数据口径和映射表。排名、新闻和报告每 2 到 4 小时（按每 3 小时排）写成数据文件，页面读文件，不在打开时现算；详情页 K 线除外，由浏览器直接拉 Hyperliquid 小时线。</p>
+    <p style="margin-top:18px"><a class="download-btn" href="../docs/tradfi_ticker_map.csv" download>↓ 下载 ticker 映射表（CSV，4933 行）</a>
+    <a class="download-btn" href="../docs/tradfi_ticker_coverage.csv" download style="margin-left:10px">↓ 按 ticker 横比表</a></p>
+    <p class="chart-note">映射表字段：venue、product、venue_symbol、normalized_code、tradfi_ticker、market、kind、confidence、list_time、status、note。Bitget rToken 与 Binance bStocks 已补入；<code>rSLOIF</code> 未对上美股名单，市场留空。</p>
+  </section>
+  <section class="card doc" style="border-top:3px solid var(--c-blue)">
+    <h3>统计范围</h3>
+    <ul>
+      <li>交易所：Binance、OKX、Bitget、Bybit 的美股永续 + 各自代币化股票现货；trade.xyz（Hyperliquid HIP-3）计入统计、展示时单独列。不纳入 Coinbase、Robinhood、Kraken、Upbit。</li>
+      <li>代币化股票（Bybit xStocks、OKX X 前缀、Bitget rToken、Binance bStocks）计入股票交易量，但单独标类型；主排名包含 rToken 与 bStocks。</li>
+      <li>BTC、ETH、HYPE 只做滚动行情条参照，不进美股排名和总量；黄金、石油单独标商品，不并进排名和总量；外汇不放。</li>
+      <li>USDC 计价合约按 1:1 折 USDT 计入；<b>USD1 不统计</b>。ANT 只统计交易中的 <code>ANTUSDT</code>，已停交易的 <code>ANTHROPICUSDT</code> 不算。NVD 不并进 NVDA。</li>
+    </ul>
+    <h3>各家成交额字段（24h）</h3>
+    <div class="table-scroll"><table>
+      <thead><tr><th>交易所 / 产品</th><th>接口与筛选</th><th>成交额字段</th></tr></thead>
+      <tbody>
+        <tr><td>Binance 美股永续</td><td><code>/fapi/v1/ticker/24hr</code> + exchangeInfo，<code>underlyingType=="EQUITY"</code>，含 USDC 计价</td><td><code>quoteVolume</code>（USDT）</td></tr>
+        <tr><td>Binance bStocks</td><td>现货 ticker，<code>baseAsset = 代码 + "B"</code> 且在映射表中</td><td><code>quoteVolume</code>（USDT）</td></tr>
+        <tr><td>OKX 美股永续</td><td>SWAP tickers + instruments，映射表「股票永续」</td><td><code>vol24h × ctVal × last</code>（名义）</td></tr>
+        <tr><td>OKX 代币化股票</td><td>现货 X 前缀，如 <code>XNVDA-USDT</code></td><td><code>volCcy24h</code></td></tr>
+        <tr><td>Bitget RWA 永续</td><td>mix tickers + contracts，<code>isRwa=="YES"</code></td><td><code>usdtVolume</code>（USDT）</td></tr>
+        <tr><td>Bitget rToken</td><td>v3 现货 tickers，<code>baseCoin</code> 以 r 开头</td><td><code>platformTurnover24h</code>（平台成交；不能用 v2 字段或 v3 <code>turnover24h</code>，虚高两个数量级）</td></tr>
+        <tr><td>Bybit 美股永续</td><td>linear tickers，<code>symbolType</code> 为 stock / ETF</td><td><code>turnover24h</code>（USDT）</td></tr>
+        <tr><td>Bybit xStocks</td><td>现货 tickers，<code>symbolType=="xstocks"</code></td><td><code>turnover24h</code>（USDT）</td></tr>
+        <tr><td>trade.xyz</td><td>Hyperliquid <code>metaAndAssetCtxs</code>，<code>dex=xyz</code></td><td><code>dayNtlVlm</code>（USD 名义）</td></tr>
+      </tbody>
+    </table></div>
+    <h3>多空与资金费</h3>
+    <ul>
+      <li>多空是<b>账户数</b>比例，不是资金金额，页面标明「账户数」。首页每只显示它成交额最大那一家的多空并标来源；取不到显示「暂无」。trade.xyz 与代币化现货没有多空。</li>
+      <li>资金费周期：Binance、OKX、Bybit 8 小时；Bitget 多数 8 小时、少数 4 小时；trade.xyz 按小时。比较前统一折算成 8 小时费率，数据文件同时保留原始费率与结算周期。</li>
+      <li>计算器：结算次数 = 持有小时 ÷ 结算周期，向下取整；单次资金费 = 仓位名义价值 × 费率；费率为正时多头付给空头。按当前费率估算。</li>
+    </ul>
+    <h3>传统金融热度与新闻</h3>
+    <ul>
+      <li>WSB 提及榜：ApeWisdom（免费无 key，带 24 小时前名次）。美股成交额榜：TradingView scanner，按成交额（股数 × 股价）排并过滤 OTC/仙股。两边口径不同，不画在同一张图里。StockTwits 不加。</li>
+      <li>个股新闻：Yahoo 按代码 RSS、Google News RSS（只放标题和外链）；X 内容只放链接、作者、时间、互动数和一句短摘录；今日大事来自 CEV-OS 事件日历。热度归因只给带来源的「可能原因」，注明不是因果。</li>
+      <li>新闻配图只用新闻源自带缩略图、免费图库主题图或公司官方图，不转载新闻原图，图注标出处。</li>
+    </ul>
+    <h3>更新与缺失策略</h3>
+    <ul>
+      <li>每 2 到 4 小时更新一次（按每 3 小时排）。每个数据文件带 <code>generated_at</code>（北京时间）和 <code>source_status</code>（各源是否成功、实际用了哪个源）。</li>
+      <li>某源失败时在 <code>source_status</code> 注明，页面对应区块显示「数据缺失」或「今日数据缺失」，<b>不用旧数据冒充</b>。</li>
+      <li>详情页 K 线是 Hyperliquid 上的合约价，不是美股交易所成交价，页面会标明。</li>
+    </ul>
+  </section>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-brand">币圈美股在买啥</p>
+    <p>公开查询结果、数据口径和映射表。排名读数据文件，不在打开页面时现算；某源缺失时页面显示「数据缺失」，不用旧数冒充。</p>
+    <p class="footer-note">不构成投资建议。</p>
+  </div>
+</footer>
+<script src="common.js"></script>
+
+<script>renderTickerStrip();</script>
+</body>
+</html>

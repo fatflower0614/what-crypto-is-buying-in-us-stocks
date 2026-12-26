@@ -1,0 +1,211 @@
+{
+  "generated_at": "2026-12-24 15:05 +08:00",
+  "sample": true,
+  "sample_note": "示例内容：标题、摘要、X 帖和日历均为版式示例，接入 Yahoo / Google News / X 与事件日历后替换；数字与 2026-12-24 示例快照一致",
+  "source_status": {
+    "sample": "ok"
+  },
+  "lead": {
+    "kicker": "头条 · 数据解读",
+    "headline": "半导体三倍杠杆与 Anthropic，占币圈美股近半壁江山",
+    "dek": "12 月 24 日币圈美股 24 小时成交约 188 亿 USDT，前十只合计占约八成。排第一的不是英伟达，而是三倍做多半导体 ETF SOXL；第二名 Anthropic（ANT）单只成交 38.43 亿，是英伟达的 2.7 倍。",
+    "byline": "数据编辑部",
+    "time": "15:05",
+    "tickers": [
+      {
+        "ticker": "SOXL",
+        "turnover_yi": 47.31
+      },
+      {
+        "ticker": "ANT",
+        "turnover_yi": 38.43
+      },
+      {
+        "ticker": "NVDA",
+        "turnover_yi": 14.41
+      }
+    ],
+    "stat": {
+      "value": "45.6%",
+      "label": "SOXL + ANT 占全市场成交"
+    },
+    "url": null,
+    "image": {
+      "src": "assets/news/lead.svg",
+      "caption": "半导体电路板特写。币圈美股的成交重心，正在从英伟达本身转向它的三倍杠杆影子。",
+      "credit": "示例配图 · Unsplash"
+    }
+  },
+  "items": [
+    {
+      "kicker": "个股",
+      "headline": "SpaceX 合约升至第六，空头账户占六成",
+      "dek": "SPCX 24 小时成交 6.96 亿、名次升 3 位；多空账户四六开，资金费仍为正——人少的多头还在给空头付钱。",
+      "source": "示例来源",
+      "time": "14:32",
+      "tickers": [
+        "SPCX"
+      ],
+      "url": null,
+      "image": {
+        "src": "assets/news/item-spacex.svg",
+        "caption": "火箭发射升空。",
+        "credit": "示例配图 · Unsplash"
+      }
+    },
+    {
+      "kicker": "资金面",
+      "headline": "做多和做空半导体，同时挤进前五",
+      "dek": "三倍做多 SOXL 排第一，三倍做空 SOXS 也有 8.78 亿排第五——币圈对半导体的方向分歧，比对个股本身还热闹。",
+      "source": "示例来源",
+      "time": "13:58",
+      "tickers": [
+        "SOXL",
+        "SOXS"
+      ],
+      "url": null,
+      "image": {
+        "src": "assets/news/item-semis.svg",
+        "caption": "半导体板块走势图。",
+        "credit": "示例配图 · Unsplash"
+      }
+    },
+    {
+      "kicker": "交易所",
+      "headline": "五家交易所里 Binance 占六成，Bybit 只剩零头",
+      "dek": "按前 10 合计口径，Binance 贡献 60.4%，OKX 17.1%，Bitget、trade.xyz、Bybit 三家合计约两成。",
+      "source": "示例来源",
+      "time": "12:41",
+      "tickers": [],
+      "url": null,
+      "image": {
+        "src": "assets/news/item-venues.svg",
+        "caption": "夜间地球与城市灯光。",
+        "credit": "示例配图 · Unsplash"
+      }
+    },
+    {
+      "kicker": "个股",
+      "headline": "MSTR 掉到第十，资金费转负",
+      "dek": "Strategy 成交 3.04 亿守住前十末位，多头账户只剩四成；传统金融榜上它却排在提及量第二。",
+      "source": "示例来源",
+      "time": "11:20",
+      "tickers": [
+        "MSTR"
+      ],
+      "url": null,
+      "image": {
+        "src": "assets/news/item-mstr.svg",
+        "caption": "交易员的桌面与行情屏。",
+        "credit": "示例配图 · Unsplash"
+      }
+    }
+  ],
+  "events": [
+    {
+      "date": "12-24",
+      "weekday": "周四",
+      "time": "今晚",
+      "title": "美股提前收市（圣诞前夜）",
+      "detail": "美股 13:00（美东）提前收市，币圈合约照常交易，夜间流动性通常变薄。",
+      "tickers": [
+        "SPY",
+        "QQQ"
+      ],
+      "today": true
+    },
+    {
+      "date": "12-25",
+      "weekday": "周五",
+      "time": "全天",
+      "title": "圣诞节，美股休市",
+      "detail": "代币化现货暂停申赎的可能性高，合约价格更多跟随币圈自身情绪。",
+      "tickers": [],
+      "today": false
+    },
+    {
+      "date": "12-26",
+      "weekday": "周六",
+      "time": "全天",
+      "title": "周末，美股休市",
+      "detail": "看周末币圈榜单是否还由 SOXL、ANT 主导，还是资金切回 BTC、ETH。",
+      "tickers": [
+        "BTC",
+        "ETH"
+      ],
+      "today": false
+    },
+    {
+      "date": "12-28",
+      "weekday": "周一",
+      "time": "22:30",
+      "title": "美股恢复正常交易",
+      "detail": "圣诞假期后首个完整交易日，留意开盘一小时币圈榜与美股成交额榜是否重新对齐。",
+      "tickers": [
+        "NVDA",
+        "QQQ"
+      ],
+      "today": false
+    }
+  ],
+  "voices": [
+    {
+      "side": "crypto",
+      "author": "示例账号 · 合约交易员",
+      "handle": "@sample_trader",
+      "time": "13:47",
+      "excerpt": "币圈美股榜第一是 SOXL 不是 NVDA，第二是 ANT。华尔街在看英伟达，币圈在交易英伟达的影子，和 Anthropic。",
+      "replies": 96,
+      "reposts": 213,
+      "likes": 1284,
+      "tickers": [
+        "SOXL",
+        "ANT"
+      ],
+      "url": null
+    },
+    {
+      "side": "crypto",
+      "author": "示例账号 · 链上研究员",
+      "handle": "@sample_research",
+      "time": "12:18",
+      "excerpt": "ANT 多头账户不到一半，资金费却还是正的，多头在给空头付钱。空的人多还收钱，这个组合通常意味着有人在对面接。",
+      "replies": 41,
+      "reposts": 87,
+      "likes": 562,
+      "tickers": [
+        "ANT"
+      ],
+      "url": null
+    },
+    {
+      "side": "tradfi",
+      "author": "示例账号 · 美股分析师",
+      "handle": "@sample_analyst",
+      "time": "14:05",
+      "excerpt": "英伟达仍是美股成交额的绝对核心，圣诞前夜提前收市前，资金还是围着 AI 链打转，杠杆 ETF 只是放大器。",
+      "replies": 58,
+      "reposts": 121,
+      "likes": 843,
+      "tickers": [
+        "NVDA",
+        "QQQ"
+      ],
+      "url": null
+    },
+    {
+      "side": "tradfi",
+      "author": "示例账号 · 宏观策略师",
+      "handle": "@sample_macro",
+      "time": "11:36",
+      "excerpt": "提前收市加圣诞假期，美股要连休三天半。假期里定价权暂时交给币圈，周一开盘大概率先补一波跳空。",
+      "replies": 33,
+      "reposts": 74,
+      "likes": 419,
+      "tickers": [
+        "SPY"
+      ],
+      "url": null
+    }
+  ]
+}
