@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-24 15:05 +08:00",
+  "sample": true,
+  "sample_note": "示例数据 2026-12-24：传统金融一侧为示例值，接入 ApeWisdom / TradingView 后替换",
+  "source_status": {
+    "apewisdom": "sample",
+    "tradingview": "sample"
+  },
+  "wsb_mentions": [
+    {
+      "rank": 1,
+      "ticker": "NVDA",
+      "mentions": 1842,
+      "rank_change_24h": 0
+    },
+    {
+      "rank": 2,
+      "ticker": "MSTR",
+      "mentions": 1206,
+      "rank_change_24h": 2
+    },
+    {
+      "rank": 3,
+      "ticker": "MU",
+      "mentions": 987,
+      "rank_change_24h": 1
+    },
+    {
+      "rank": 4,
+      "ticker": "TSLA",
+      "mentions": 912,
+      "rank_change_24h": -2
+    },
+    {
+      "rank": 5,
+      "ticker": "PLTR",
+      "mentions": 764,
+      "rank_change_24h": 3
+    },
+    {
+      "rank": 6,
+      "ticker": "AMD",
+      "mentions": 701,
+      "rank_change_24h": -1
+    },
+    {
+      "rank": 7,
+      "ticker": "QQQ",
+      "mentions": 655,
+      "rank_change_24h": 0
+    },
+    {
+      "rank": 8,
+      "ticker": "SNDK",
+      "mentions": 588,
+      "rank_change_24h": 4
+    }
+  ],
+  "tradfi_turnover": [
+    {
+      "rank": 1,
+      "ticker": "NVDA",
+      "turnover_yi_usd": 182.4,
+      "rank_change_24h": 0
+    },
+    {
+      "rank": 2,
+      "ticker": "TSLA",
+      "turnover_yi_usd": 141.7,
+      "rank_change_24h": 1
+    },
+    {
+      "rank": 3,
+      "ticker": "QQQ",
+      "turnover_yi_usd": 128.9,
+      "rank_change_24h": -1
+    },
+    {
+      "rank": 4,
+      "ticker": "SPY",
+      "turnover_yi_usd": 119.2,
+      "rank_change_24h": 0
+    },
+    {
+      "rank": 5,
+      "ticker": "MU",
+      "turnover_yi_usd": 86.5,
+      "rank_change_24h": 2
+    },
+    {
+      "rank": 6,
+      "ticker": "AMD",
+      "turnover_yi_usd": 74.1,
+      "rank_change_24h": -2
+    },
+    {
+      "rank": 7,
+      "ticker": "MSTR",
+      "turnover_yi_usd": 63.8,
+      "rank_change_24h": 1
+    },
+    {
+      "rank": 8,
+      "ticker": "PLTR",
+      "turnover_yi_usd": 58.4,
+      "rank_change_24h": 0
+    }
+  ]
+}

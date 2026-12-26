@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>币圈美股在买啥？</title>
+<meta name="description" content="币圈的人今天在美股上交易什么：币圈美股热门榜 vs 传统金融热门榜。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script>/* 配色方案：?palette=p1|p2|p3 预览；定版后把默认值改成选中的那套即可 */
+(function(){var q=new URLSearchParams(location.search).get("palette");
+document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})();</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"></span>币圈美股在买啥</div>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html" aria-current="page" class="nav-on">首页</a>
+      <a href="stocks.html">全部股票</a>
+      <a href="preipo.html">pre-IPO</a>
+      <a href="data.html">数据与口径</a>
+      <a href="reports.html">报告</a>
+    </nav>
+    <div class="sample-flag">示例数据 · 2026-12-24</div>
+  </div>
+</header>
+
+<div class="ticker" aria-label="滚动行情条（示例数据）">
+  <div class="ticker-track" id="ticker-track"><span class="ticker-loading">行情条读取中…</span></div>
+</div>
+
+<main class="wrap">
+
+  <section class="hero" id="hero">
+    <div class="hero-toprow">
+      <p class="hero-kicker" id="hero-date">2026年12月24日 · 星期四</p>
+      <span class="news-sample-stamp">示例内容 · 接入真实新闻后替换</span>
+    </div>
+    <p class="news-kicker hero-lead-kicker" id="hero-lead-kicker">头条 · 数据解读</p>
+    <h1 id="hero-headline">币圈美股在买啥？</h1>
+    <div class="hero-grid">
+      <div class="hero-main">
+        <p class="lead-dek hero-dek" id="hero-dek">正在读取今日头条…</p>
+        <p class="hero-answer"><span class="hero-answer-label">今日答案</span><span id="hero-answer">正在读取当天答案…</span></p>
+        <p class="lead-byline" id="hero-byline"></p>
+      </div>
+      <div class="hero-side">
+        <figure class="hero-figure" id="hero-figure" hidden></figure>
+        <div class="hero-stat" id="hero-stat"></div>
+      </div>
+    </div>
+    <div class="lead-foot hero-foot">
+      <div class="lead-chips" id="hero-chips"></div>
+      <p class="hero-meta">
+        <span id="data-time">数据时间：—</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>排名每 2 到 4 小时更新一次</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>当前为示例数据，真实数据文件接入后替换</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="card" id="compare">
+    <div class="card-head">
+      <h2>币圈美股 vs 传统金融</h2>
+      <p class="card-sub">两边各自的热门股票。左边按 24 小时成交额，右边是提及数和美股成交额，口径不同，不放在同一张图里比。</p>
+    </div>
+    <div class="compare-grid">
+      <div class="compare-col">
+        <h3 class="col-title"><span class="col-tag tag-crypto">币圈美股</span>全网前 10 · 24h 成交额</h3>
+        <div id="compare-crypto" class="table-box">读取中…</div>
+        <p class="col-note">Binance / OKX / Bitget / Bybit / trade.xyz 合计，含合约与代币化现货。</p>
+      </div>
+      <div class="compare-col">
+        <h3 class="col-title"><span class="col-tag tag-tradfi">传统金融</span>热门榜（示例）</h3>
+        <div id="compare-tradfi" class="table-box">读取中…</div>
+        <p class="col-note">上：美股成交额榜（TradingView 口径）；下：WallStreetBets 提及榜（ApeWisdom 口径）。示例值，接入后替换。</p>
+      </div>
+    </div>
+    <p class="compare-legend" id="compare-legend"></p>
+  </section>
+
+  <section class="card" id="voices">
+    <div class="card-head news-head">
+      <div>
+        <h2>大佬都在说啥</h2>
+        <p class="card-sub">听听两边大佬在 X 上怎么说——只放链接、作者、时间、互动数和一句短摘录。</p>
+      </div>
+      <span class="news-sample-stamp">示例帖子 · 接入 X 后替换</span>
+    </div>
+    <div class="voices">
+      <div class="voice-col">
+        <p class="news-kicker kicker-sm">X / Twitter · 币圈声音</p>
+        <h3 class="voice-title">币圈大佬都在想啥？</h3>
+        <div id="voices-crypto">读取中…</div>
+      </div>
+      <div class="voice-col">
+        <p class="news-kicker kicker-sm">X / Twitter · 传统金融声音</p>
+        <h3 class="voice-title">传统金融大佬都在说啥？</h3>
+        <div id="voices-tradfi">读取中…</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="top10">
+    <div class="card-head top10-card-head">
+      <div class="top10-head-main">
+        <h2>大家都在交易什么</h2>
+        <p class="card-sub">全网前 10，按 24 小时成交额排名。条形分两段：深色是合约，浅色是代币化现货。多空为账户数，不是资金金额。资金费已统一为 8 小时口径。</p>
+        <div class="legend-row">
+          <span><i class="sw sw-contract"></i>合约</span>
+          <span><i class="sw sw-token"></i>代币化现货</span>
+          <span><i class="sw sw-long"></i>多头账户</span>
+          <span><i class="sw sw-short"></i>空头账户</span>
+        </div>
+      </div>
+      <div class="total-summary" id="total">
+        <p class="total-label">币圈美股 24h 成交总量</p>
+        <p class="total-num"><span id="total-num">—</span><span class="total-unit">亿 USDT</span></p>
+        <p class="total-note" id="total-note">读取中…</p>
+        <p class="total-links"><a href="data.html">口径说明</a><span class="dot">·</span><span id="total-time"></span></p>
+      </div>
+    </div>
+    <div id="top10-list">读取中…</div>
+    <p class="card-foot">前 10 总额为 2026-12-24 约 15:05（北京时间）快照，含 Bitget rToken、Binance bStocks 与 USDC 计价合约；合约/代币化拆分、多空、资金费与 30 天趋势为示例值。</p>
+  </section>
+
+  <section class="card" id="venues">
+    <div class="card-head news-head">
+      <div>
+        <h2>各家在买啥，今天有啥事</h2>
+        <p class="card-sub">左边看五家交易所各占多少、每家最热的三只（示例）；右边是今日大事和个股新闻。贡献占比为 2026-12-24 15:10 前 10 合计口径，trade.xyz 单独列。</p>
+      </div>
+      <span class="news-sample-stamp">示例内容 · 接入真实数据后替换</span>
+    </div>
+    <div class="venues-news-grid">
+      <div class="venues-main">
+        <div class="venues-grid">
+          <div class="donut-box">
+            <div id="donut"></div>
+            <div id="venue-legend"></div>
+          </div>
+          <div class="venues-chart-box">
+            <h3 class="col-title">近 30 天各家成交额（示例序列）</h3>
+            <div id="venues-chart"></div>
+            <p class="col-note">每天一根柱，按交易所堆叠；折线为五家合计。单位：亿 USDT。</p>
+          </div>
+        </div>
+        <h3 class="rail-title venue-top-title">各所基本情况与最热三只（标的数、杠杆为示例）</h3>
+        <div id="venue-intros" class="venue-intros"></div>
+      </div>
+      <aside class="news-rail venues-rail">
+        <div class="rail-block">
+          <h3 class="rail-title">今日大事</h3>
+          <div id="news-events">读取中…</div>
+        </div>
+        <div class="rail-block">
+          <h3 class="rail-title">个股与资金面</h3>
+          <div class="news-items rail-items" id="news-items">读取中…</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-brand">币圈美股在买啥</p>
+    <p>公开查询结果、数据口径和映射表。排名读数据文件，不在打开页面时现算；某源缺失时页面显示「数据缺失」，不用旧数冒充。</p>
+    <p class="footer-note">当前页面为示例数据版（2026-12-24 快照 + 示例值），不构成投资建议。</p>
+  </div>
+</footer>
+
+<script src="common.js"></script>
+<script src="app.js"></script>
+<script>renderTickerStrip();</script>
+</body>
+</html>

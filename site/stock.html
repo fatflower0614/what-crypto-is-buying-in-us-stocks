@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>股票详情 · 币圈美股在买啥？</title>
+<meta name="description" content="单只股票详情：K线、成交额趋势、各家分布、多空与资金费计算器。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(function(){var q=new URLSearchParams(location.search).get("palette");
+document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})();</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"></span>币圈美股在买啥</div>
+    <nav class="nav" aria-label="主导航"><a href="index.html">首页</a><a href="stocks.html" aria-current="page" class="nav-on">全部股票</a><a href="preipo.html">pre-IPO</a><a href="data.html">数据与口径</a><a href="reports.html">报告</a></nav>
+    <div class="sample-flag">示例数据 · 2026-12-24</div>
+  </div>
+</header>
+<div class="ticker" aria-label="滚动行情条（示例数据）">
+  <div class="ticker-track" id="ticker-track"><span class="ticker-loading">行情条读取中…</span></div>
+</div>
+<main class="wrap">
+
+  <section class="page-hero">
+    <p class="news-kicker">股票详情 · <a href="stocks.html">全部股票</a></p>
+    <div class="stock-head" style="margin-top:16px">
+      <span id="st-logo"></span>
+      <div>
+        <h1 class="stock-title" style="margin-top:0"><span id="st-ticker">—</span><span class="st-name" id="st-name"></span></h1>
+        <p class="stock-meta" id="st-meta">读取中…</p>
+      </div>
+      <span class="news-sample-stamp" style="margin-left:auto">示例数据 · 接入真实数据后替换</span>
+    </div>
+    <div class="stat-strip" id="st-stats"></div>
+  </section>
+  <section class="card" style="border-top:3px solid var(--c-blue)">
+    <div class="detail-grid">
+      <div class="detail-main">
+        <h3 class="rail-title">K 线 · 小时线</h3>
+        <div class="chart-box"><canvas id="kline" width="860" height="380" role="img" aria-label="小时K线图"></canvas></div>
+        <p class="chart-note" id="kline-note">正在尝试读取 Hyperliquid 小时线…</p>
+        <h3 class="rail-title" style="margin-top:30px">近 30 天成交额（示例）</h3>
+        <div class="chart-box"><canvas id="voltrend" width="860" height="220" role="img" aria-label="近30天成交额柱状图"></canvas></div>
+        <p class="chart-note">柱状图为每天 24h 成交额，单位亿 USDT。真实版提供 7 / 30 天与「自合约上线起」三档。</p>
+        <h3 class="rail-title" style="margin-top:30px">个股新闻（示例）</h3>
+        <div id="st-news"></div>
+      </div>
+      <aside class="detail-rail">
+        <div class="rail-block">
+          <h3 class="rail-title">各家分布（示例）</h3>
+          <div id="st-venues"></div>
+        </div>
+        <div class="rail-block">
+          <h3 class="rail-title">多空（账户数）</h3>
+          <div id="st-ls"></div>
+        </div>
+        <div class="rail-block">
+          <h3 class="rail-title">资金费计算器</h3>
+          <form class="calc-form" id="calc" onsubmit="return false">
+            <label>本金（USDT）<input id="c-principal" type="number" min="0" step="any" value="10000"></label>
+            <label>杠杆（倍）<input id="c-lev" type="number" min="1" step="any" value="5"></label>
+            <label>方向<select id="c-side"><option value="long">做多</option><option value="short">做空</option></select></label>
+            <label>资金费率（%/8h）<input id="c-rate" type="number" step="any" value="0.01"></label>
+            <label>持有时间（小时）<input id="c-hours" type="number" min="0" step="any" value="72"></label>
+            <label>结算周期（小时）<select id="c-interval"><option value="8">8 小时</option><option value="4">4 小时</option><option value="1">1 小时（trade.xyz）</option></select></label>
+          </form>
+          <div class="calc-out" id="calc-out"></div>
+          <p class="chart-note">资金费为正时多头付给空头，为负相反；按仓位名义价值（本金 × 杠杆）计算，结算次数向下取整。费率按当前费率估算，实际每期会变。</p>
+        </div>
+        <div class="rail-block">
+          <h3 class="rail-title">链接</h3>
+          <p class="doc" style="font-size:14px;line-height:2">
+            <a href="data.html">数据与口径 / 映射表下载</a><br>
+            <span style="color:var(--ink-3)">分析师观点与财报只放链接（接入后补：StockAnalysis / Finviz / SEC）</span>
+          </p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-brand">币圈美股在买啥</p>
+    <p>公开查询结果、数据口径和映射表。排名读数据文件，不在打开页面时现算；某源缺失时页面显示「数据缺失」，不用旧数冒充。</p>
+    <p class="footer-note">当前页面为示例数据版（2026-12-24 快照 + 示例值），不构成投资建议。</p>
+  </div>
+</footer>
+<script src="common.js"></script>
+<script src="stock.js"></script>
+<script>renderTickerStrip();</script>
+</body>
+</html>

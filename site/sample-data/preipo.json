@@ -1,0 +1,67 @@
+{
+ "generated_at": "2026-12-24 15:05 +08:00",
+ "sample": true,
+ "sample_note": "示例数据：未上市公司合约版式示例，接入后按公司汇总各家成交额并标来源",
+ "source_status": {
+  "sample": "ok"
+ },
+ "items": [
+  {
+   "company": "OpenAI",
+   "code": "OPENAI",
+   "turnover_yi": 4.82,
+   "venues": [
+    "trade.xyz",
+    "Bitget"
+   ],
+   "note": "私营公司合约，价格按估值计"
+  },
+  {
+   "company": "Stripe",
+   "code": "STRIPE",
+   "turnover_yi": 1.36,
+   "venues": [
+    "trade.xyz"
+   ],
+   "note": "私营公司合约"
+  },
+  {
+   "company": "Databricks",
+   "code": "DATABRICKS",
+   "turnover_yi": 0.94,
+   "venues": [
+    "trade.xyz",
+    "OKX"
+   ],
+   "note": "私营公司合约"
+  },
+  {
+   "company": "xAI",
+   "code": "XAI",
+   "turnover_yi": 2.47,
+   "venues": [
+    "trade.xyz",
+    "Bitget"
+   ],
+   "note": "私营公司合约"
+  },
+  {
+   "company": "Revolut",
+   "code": "REVOLUT",
+   "turnover_yi": 0.58,
+   "venues": [
+    "trade.xyz"
+   ],
+   "note": "私营公司合约"
+  },
+  {
+   "company": "Canva",
+   "code": "CANVA",
+   "turnover_yi": 0.31,
+   "venues": [
+    "trade.xyz"
+   ],
+   "note": "私营公司合约"
+  }
+ ]
+}

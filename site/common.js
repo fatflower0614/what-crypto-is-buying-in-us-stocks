@@ -1,0 +1,80 @@
+/* 币圈美股在买啥 — 全站共享
+   读 sample-data/ 下的示例 JSON；真实数据接入时把 DATA_BASE 换成 ../data/latest/ 即可，
+   字段结构按 PRD 第 7 节。某个文件读不到时，对应区块显示「数据缺失」，不拿旧数冒充。 */
+"use strict";
+const DATA_BASE = "sample-data/";
+const cssVar = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const VENUE_ORDER = ["Binance","OKX","Bitget","trade.xyz","Bybit"];
+const VENUE_COLORS = Object.fromEntries(VENUE_ORDER.map((v,i)=>[v, cssVar("--chart-"+(i+1)) || "#888"]));
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = (v, d=2) => Number(v).toLocaleString("zh-CN",{minimumFractionDigits:d,maximumFractionDigits:d});
+
+async function load(name){
+  const r = await fetch(DATA_BASE + name, {cache:"no-store"});
+  if(!r.ok) throw new Error(name + " " + r.status);
+  return r.json();
+}
+function missing(el, what){
+  if(el) el.innerHTML = `<div class="missing">数据缺失：${esc(what)}暂时读不到，这里不显示旧数据。</div>`;
+}
+/* 股票 logo：assets/logos/<代码>.svg → .png → 字母块。文件不存在也不报错，
+   真实数据里出现新代码时先显示字母块，补图方法见 assets/logos/README.md。 */
+const LOGO_BASE = "assets/logos/";
+const MONO_COLORS = [1,2,3,4,5].map(i=>cssVar("--chart-"+i)).concat([cssVar("--accent"),cssVar("--ink-2")]).filter(Boolean);
+window.logoErr = function(img){
+  if(img.dataset.step === "svg"){ img.dataset.step = "png"; img.src = LOGO_BASE + img.dataset.tk + ".png"; return; }
+  const tk = img.dataset.tk;
+  let h = 0; for(const ch of tk) h = (h*31 + ch.charCodeAt(0)) >>> 0;
+  const s = document.createElement("span");
+  s.className = "logo-mono"; s.textContent = tk.slice(0,1);
+  s.style.background = MONO_COLORS[h % MONO_COLORS.length];
+  img.replaceWith(s);
+};
+function logoHtml(ticker, cls=""){
+  const tk = String(ticker).toUpperCase().replace(/[^A-Z0-9.\-]/g,"");
+  return `<span class="logo-chip ${cls}"><img src="${LOGO_BASE}${tk}.svg" data-tk="${tk}" data-step="svg" alt="" loading="lazy" onerror="logoErr(this)"></span>`;
+}
+const detailUrl = (ticker) => "stock.html?t=" + encodeURIComponent(String(ticker).toUpperCase());
+/* 新闻配图：image {src,caption,credit}，src 相对 site/ 根目录。
+   没图或图加载失败就整块隐藏，不留破图图标。 */
+window.newsImgErr = function(img){ const f = img.closest("figure"); if(f) f.remove(); };
+function newsFigureHtml(image, cls){
+  if(!image || !image.src) return "";
+  const cap = [image.caption, image.credit].filter(Boolean).join(" ");
+  return `<figure class="${cls}"><img src="${esc(image.src)}" alt="${esc(image.caption||"")}" loading="lazy" onerror="newsImgErr(this)">${cap?`<figcaption>${esc(cap)}</figcaption>`:""}</figure>`;
+}
+function chgHtml(c){
+  if(c > 0) return `<span class="chg up">↑${c}</span>`;
+  if(c < 0) return `<span class="chg down">↓${-c}</span>`;
+  return `<span class="chg flat">—</span>`;
+}
+function tickerChip(t){
+  const tk = typeof t === "string" ? t : t.ticker;
+  const vol = (t && t.turnover_yi != null) ? `<span class="chip-vol">${fmt(t.turnover_yi)} 亿</span>` : "";
+  return `<a class="ticker-chip" href="${detailUrl(tk)}">${logoHtml(tk,"logo-sm")}<span class="chip-tk">${esc(tk)}</span>${vol}</a>`;
+}
+/* 滚动行情条（各页共用；股票项可点进详情页） */
+async function renderTickerStrip(){
+  const track = $("ticker-track");
+  if(!track) return;
+  try{
+    const overview = await load("overview.json");
+    const items = overview.ticker_strip || [];
+    if(!items.length) throw new Error("ticker empty");
+    const kindLabel = {crypto:"永续·四家合计", stock:"24h成交额", commodity:"商品"};
+    const html = items.map(it => {
+      const inner = `${logoHtml(it.symbol,"logo-sm")}
+        <span class="sym">${esc(it.symbol)}</span>
+        <span class="kind">${esc(it.label !== it.symbol ? it.label : (kindLabel[it.kind]||""))}</span>
+        <b>${fmt(it.turnover_yi,1)}</b><span class="unit">亿 USDT</span>`;
+      return it.kind === "stock"
+        ? `<a class="ticker-item" href="${detailUrl(it.symbol)}">${inner}</a>`
+        : `<span class="ticker-item">${inner}</span>`;
+    }).join("");
+    track.innerHTML = html + html; /* 复制一份做无缝滚动 */
+  }catch(e){
+    track.innerHTML = '<span class="ticker-loading">数据缺失</span>';
+    console.error(e);
+  }
+}
