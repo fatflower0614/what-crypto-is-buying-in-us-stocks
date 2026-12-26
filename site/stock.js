@@ -89,9 +89,10 @@ function drawVol(canvas, series, leftLabel){
 (async () => {
   $("st-logo").innerHTML = logoHtml(TICKER, "logo-xl");
   $("st-ticker").textContent = TICKER;
-  let row = null;
+  let row = null, stocksMeta = null;
   try{
     const stocks = await load("stocks.json");
+    stocksMeta = stocks;
     row = (stocks.items || []).find(it => it.ticker === TICKER) || null;
   }catch(e){ console.error(e); }
   const total = row ? row.total_yi : Math.round((0.1 + rnd() * 1.8) * 100) / 100;
@@ -132,7 +133,7 @@ function drawVol(canvas, series, leftLabel){
     (row ? " · 全网第 " + row.rank + " 名" : "") +
     ' · <a href="stocks.html">全部股票</a>';
   $("st-meta").textContent = row
-    ? `${row.name} · 全网第 ${row.rank} 名 · 名次变化 ${row.rank_change_24h > 0 ? "↑" + row.rank_change_24h : row.rank_change_24h < 0 ? "↓" + (-row.rank_change_24h) : "—"}（比 24 小时前）· 数据时间 2026-12-24 15:05（北京时间，示例）`
+    ? `${row.name} · 全网第 ${row.rank} 名 · 名次变化 ${row.rank_change_24h > 0 ? "↑" + row.rank_change_24h : row.rank_change_24h < 0 ? "↓" + (-row.rank_change_24h) : "—"}（比 24 小时前）· 数据时间 ${genParts(stocksMeta)?genParts(stocksMeta).time:"—"}（北京时间${stocksMeta&&stocksMeta.sample?"，示例":""}）`
     : "不在示例名单里，下面是版式示例值；真实版按代码读 data/tickers/" + TICKER + ".json。";
 
   const vcMax = Math.max(total, tradfiYi);
@@ -140,13 +141,13 @@ function drawVol(canvas, series, leftLabel){
   <div class="vol-compare st-vc">
     <div class="vc-head">
       <h3 class="col-title">成交量对照 · 币圈 vs 美股</h3>
-      <span class="news-sample-stamp">美股一侧为示例值 · 接入 TradingView 后替换</span>
+      ${row && row.tradfi_sample ? '<span class="news-sample-stamp">美股一侧为示例值 · 接入 TradingView 后替换</span>' : ""}
     </div>
     <div class="vc-stats">
       <div class="vc-stat">
         <span class="vc-stat-label"><span class="col-tag tag-crypto">币圈美股</span>24h 成交额</span>
         <span class="vc-stat-num">${fmt(total)}<span class="vc-stat-unit">亿 USDT</span></span>
-        <span class="vc-stat-note">五家合计 · 24 小时滚动</span>
+        <span class="vc-stat-note">${esc(coverageNote(stocksMeta))} · 24 小时滚动</span>
       </div>
       <div class="vc-share">
         <span class="vc-share-num">≈${vcShareTxt}%</span>
@@ -154,7 +155,7 @@ function drawVol(canvas, series, leftLabel){
       </div>
       <div class="vc-stat vc-stat-tradfi">
         <span class="vc-stat-label"><span class="col-tag tag-tradfi">传统金融</span>美股单日成交额</span>
-        <span class="vc-stat-num">${fmt(tradfiYi, 1)}<span class="vc-stat-unit">亿美元（示例）</span></span>
+        <span class="vc-stat-num">${fmt(tradfiYi, 1)}<span class="vc-stat-unit">亿美元${row&&row.tradfi_sample?"（示例）":""}</span></span>
         <span class="vc-stat-note">TradingView 口径</span>
       </div>
     </div>
@@ -166,13 +167,13 @@ function drawVol(canvas, series, leftLabel){
         <span class="vc-track"><span class="vc-fill vc-fill-tradfi" style="width:${(tradfiYi/vcMax*100).toFixed(1)}%"></span></span>
         <span class="vc-val">${fmt(tradfiYi, 1)} 亿美元</span></div>
     </div>
-    <p class="chart-note vc-note">口径：币圈为 24 小时滚动成交额（含夜盘/周末），美股为单日成交额（TradingView 口径，当前为示例值），两边时段不完全对齐；USDT 与 USD 按 1:1 对照，未做汇率折算。双条按真实比例等比画。</p>
+    <p class="chart-note vc-note">口径：币圈为 24 小时滚动成交额（含夜盘/周末），美股为单日成交额（TradingView 口径${row&&row.tradfi_sample?"，当前为示例值":""}），两边时段不完全对齐；USDT 与 USD 按 1:1 对照，未做汇率折算。双条按真实比例等比画。</p>
   </div>`;
   $("st-stats").innerHTML = [
     [fmt(total) + " 亿", "24h 成交额（USDT）"],
     [row ? row.share_pct.toFixed(2) + "%" : "—", "占币圈美股全市场"],
     [row && row.market_cap_yi != null ? fmtMarketCap(row.market_cap_yi) + " 美元" : "—",
-     (row && row.cap_kind === "基金规模" ? "基金规模（ETF 无市值）" : "市值") + "（示例）"],
+     (row && row.cap_kind === "基金规模" ? "基金规模（ETF 无市值）" : "市值") + (stocksMeta&&stocksMeta.sample?"（示例）":"")],
     [(funding >= 0 ? "+" : "") + funding.toFixed(4) + "%", "资金费（8 小时口径）"],
     [(ls.long_share * 100).toFixed(1) + "%", "多头账户占比（" + ls.venue + "）"],
   ].map(([v,l]) => `<div class="stat-cell"><span class="sv" style="font-size:24px">${esc(v)}</span><span class="sl">${esc(l)}</span></div>`).join("");

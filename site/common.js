@@ -58,6 +58,28 @@ function tickerChip(t){
   const vol = (t && t.turnover_yi != null) ? `<span class="chip-vol">${fmt(t.turnover_yi)} 亿</span>` : "";
   return `<a class="ticker-chip" href="${detailUrl(tk)}">${logoHtml(tk,"logo-sm")}<span class="chip-tk">${esc(tk)}</span>${vol}</a>`;
 }
+/* 日期行/覆盖说明同样由数据驱动，不写死日期与家数 */
+function genParts(o){
+  const m = String((o&&o.generated_at)||"").match(/(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})/);
+  return m ? {y:+m[1], mo:+m[2], d:+m[3], hh:m[4], mm:m[5],
+    date:`${m[1]}-${m[2]}-${m[3]}`, time:`${m[1]}-${m[2]}-${m[3]} ${m[4]}:${m[5]}`} : null;
+}
+function dateLine(o){
+  const g = genParts(o); if(!g) return "";
+  const wd = "日一二三四五六"[new Date(Date.UTC(g.y, g.mo-1, g.d)).getUTCDay()];
+  return `${g.y}年${g.mo}月${g.d}日 · 星期${wd}`;
+}
+const VENUE_SRC = [["Binance","binance_perp"],["OKX","okx"],["Bitget","bitget"],["trade.xyz","tradexyz"],["Bybit","bybit"]];
+function missingVenues(o){
+  const ss = (o && o.source_status) || {};
+  return VENUE_SRC.filter(([,k]) => ss[k] && ss[k] !== "ok").map(([n]) => n);
+}
+function coverageNote(o){
+  if(o && o.sample){ const g=genParts(o); return `${g?g.date.slice(5):""} 快照 · 五家合计`; }
+  const miss = missingVenues(o), n = 5 - miss.length;
+  const cn = ["零","一","二","三","四","五"][n];
+  return miss.length ? `${cn}家合计 · ${miss.join("、")} 数据缺失` : "五家合计";
+}
 /* 数据标签由 overview.json 的 sample/generated_at 驱动：示例才标示例，真数据标数据时间 */
 function applyDataMeta(o){
   const when = String(o.generated_at||"").replace(" +08:00","");
@@ -71,6 +93,7 @@ function applyDataMeta(o){
   });
   const hs = $("hero-sample-note");
   if(hs) hs.textContent = o.sample ? "当前为示例数据，真实数据文件接入后替换" : "真实数据 · 缺失的源见口径说明";
+  const hd = $("hero-date"); if(hd && dateLine(o)) hd.textContent = dateLine(o);
   const tk = document.querySelector(".ticker");
   if(tk) tk.setAttribute("aria-label", o.sample ? "滚动行情条（示例数据）" : "滚动行情条");
 }

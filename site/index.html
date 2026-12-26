@@ -25,7 +25,7 @@ document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})(
       <a href="data.html">数据与口径</a>
       <a href="reports.html">报告</a>
     </nav>
-    <div class="sample-flag">示例数据 · 2026-12-24</div>
+    <div class="sample-flag">数据时间 · 读取中</div>
   </div>
 </header>
 
@@ -37,7 +37,7 @@ document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})(
 
   <section class="hero" id="hero">
     <div class="hero-toprow">
-      <p class="hero-kicker" id="hero-date">2026年12月24日 · 星期四</p>
+      <p class="hero-kicker" id="hero-date">—</p>
       <span class="news-sample-stamp">示例内容 · 接入真实新闻后替换</span>
     </div>
     <p class="news-kicker hero-lead-kicker" id="hero-lead-kicker">头条 · 数据解读</p>
@@ -78,9 +78,9 @@ document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})(
         <p class="col-note">Binance / OKX / Bitget / Bybit / trade.xyz 合计，含合约与代币化现货。</p>
       </div>
       <div class="compare-col">
-        <h3 class="col-title"><span class="col-tag tag-tradfi">传统金融</span>热门榜（示例）</h3>
+        <h3 class="col-title" id="tradfi-title"><span class="col-tag tag-tradfi">传统金融</span>热门榜</h3>
         <div id="compare-tradfi" class="table-box">读取中…</div>
-        <p class="col-note">上：美股成交额榜（TradingView 口径）；下：WallStreetBets 提及榜（ApeWisdom 口径）。示例值，接入后替换。</p>
+        <p class="col-note" id="tradfi-note">上：美股成交额榜（TradingView 口径）；下：WallStreetBets 提及榜（ApeWisdom 口径）。</p>
       </div>
     </div>
     <p class="compare-legend" id="compare-legend"></p>
@@ -128,14 +128,14 @@ document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})(
       </div>
     </div>
     <div id="top10-list">读取中…</div>
-    <p class="card-foot">前 10 总额为 2026-12-24 约 15:05（北京时间）快照，含 Bitget rToken、Binance bStocks 与 USDC 计价合约；合约/代币化拆分、多空、资金费与 30 天趋势为示例值。</p>
+    <p class="card-foot" id="top10-foot">含 Bitget rToken、Binance bStocks 与 USDC 计价合约。</p>
   </section>
 
   <section class="card" id="venues">
     <div class="card-head news-head">
       <div>
         <h2>各家在买啥，今天有啥事</h2>
-        <p class="card-sub">左边看五家交易所各占多少、每家最热的三只（示例）；右边是今日大事和个股新闻。贡献占比为 2026-12-24 15:10 前 10 合计口径，trade.xyz 单独列。</p>
+        <p class="card-sub" id="venues-sub">左边看各家交易所各占多少、每家最热的三只；右边是今日大事和个股新闻。</p>
       </div>
       <span class="news-sample-stamp">示例内容 · 接入真实数据后替换</span>
     </div>
@@ -147,12 +147,12 @@ document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})(
             <div id="venue-legend"></div>
           </div>
           <div class="venues-chart-box">
-            <h3 class="col-title">近 30 天各家成交额（示例序列）</h3>
+            <h3 class="col-title" id="venues-chart-title">近 30 天各家成交额</h3>
             <div id="venues-chart"></div>
             <p class="col-note">每天一根柱，按交易所堆叠；折线为五家合计。单位：亿 USDT。</p>
           </div>
         </div>
-        <h3 class="rail-title venue-top-title">各所基本情况与最热三只（标的数、杠杆为示例）</h3>
+        <h3 class="rail-title venue-top-title">各所基本情况与最热三只</h3>
         <div id="venue-intros" class="venue-intros"></div>
       </div>
       <aside class="news-rail venues-rail">
@@ -174,7 +174,7 @@ document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})(
   <div class="wrap">
     <p class="footer-brand">币圈美股在买啥</p>
     <p>公开查询结果、数据口径和映射表。排名读数据文件，不在打开页面时现算；某源缺失时页面显示「数据缺失」，不用旧数冒充。</p>
-    <p class="footer-note">当前页面为示例数据版（2026-12-24 快照 + 示例值），不构成投资建议。</p>
+    <p class="footer-note">不构成投资建议。</p>
   </div>
 </footer>
 
