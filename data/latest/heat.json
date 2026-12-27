@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:05 +08:00",
+ "generated_at": "2026-12-27 20:29 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -25,7 +25,7 @@
   {
    "rank": 2,
    "ticker": "NVDA",
-   "mentions": 17,
+   "mentions": 18,
    "rank_change_24h": 1
   },
   {
@@ -44,13 +44,13 @@
    "rank": 5,
    "ticker": "TSLA",
    "mentions": 6,
-   "rank_change_24h": 25
+   "rank_change_24h": 11
   },
   {
    "rank": 6,
    "ticker": "QQQ",
    "mentions": 6,
-   "rank_change_24h": 3
+   "rank_change_24h": 2
   },
   {
    "rank": 7,
@@ -62,19 +62,19 @@
    "rank": 8,
    "ticker": "EU",
    "mentions": 6,
-   "rank_change_24h": 12
+   "rank_change_24h": 13
   },
   {
    "rank": 9,
    "ticker": "MU",
    "mentions": 5,
-   "rank_change_24h": 92
+   "rank_change_24h": 90
   },
   {
    "rank": 10,
    "ticker": "BJ",
    "mentions": 5,
-   "rank_change_24h": 220
+   "rank_change_24h": 219
   }
  ],
  "tradfi_turnover": [
@@ -148,7 +148,7 @@
  "volume_compare": [
   {
    "ticker": "ANT",
-   "crypto_yi": 1.41,
+   "crypto_yi": 1.46,
    "tradfi_yi_usd": 163.37,
    "sample": false
   },

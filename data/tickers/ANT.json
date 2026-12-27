@@ -2,9 +2,9 @@
  "rank": 1,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 1.4131,
- "contract_yi": 1.3969,
- "tokenized_yi": 0.0162,
+ "total_yi": 1.4618,
+ "contract_yi": 1.4447,
+ "tokenized_yi": 0.0171,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
@@ -13,7 +13,7 @@
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 12.23,
+ "share_pct": 12.54,
  "market_cap_yi": 20992.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 163.37,
@@ -48,16 +48,16 @@
   null,
   null,
   1.93,
-  1.41
+  1.46
  ],
  "by_venue_yi": {
-  "Binance": 0.67,
+  "Binance": 0.69,
   "OKX": 0.37,
-  "Bitget": 0.1,
-  "trade.xyz": 0.21,
-  "Gate": 0.06
+  "Bitget": 0.11,
+  "trade.xyz": 0.22,
+  "Gate": 0.07
  },
- "generated_at": "2026-12-27 20:05 +08:00",
+ "generated_at": "2026-12-27 20:29 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,9 +87,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 2.0078e-06,
+   "rate_raw": -5.04346e-05,
    "interval_hours": 1,
-   "rate_8h": 1.60624e-05
+   "rate_8h": -0.0004034768
   },
   {
    "venue": "Bitget",
@@ -504,6 +504,6 @@
   null,
   null,
   1.93,
-  1.41
+  1.46
  ]
 }

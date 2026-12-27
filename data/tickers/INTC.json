@@ -2,9 +2,9 @@
  "rank": 22,
  "ticker": "INTC",
  "name": "Intel Corporation",
- "total_yi": 0.088,
- "contract_yi": 0.0843,
- "tokenized_yi": 0.0037,
+ "total_yi": 0.0889,
+ "contract_yi": 0.0851,
+ "tokenized_yi": 0.0038,
  "rank_change_24h": 4,
  "long_short_accounts": {
   "venue": "Binance",
@@ -55,9 +55,9 @@
   "OKX": 0.01,
   "Bitget": 0.01,
   "trade.xyz": 0.02,
-  "Gate": 0.0
+  "Gate": 0.01
  },
- "generated_at": "2026-12-27 20:05 +08:00",
+ "generated_at": "2026-12-27 20:29 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

@@ -2,8 +2,8 @@
  "rank": 28,
  "ticker": "AMD",
  "name": "Advanced Micro Devices, Inc.",
- "total_yi": 0.0535,
- "contract_yi": 0.0522,
+ "total_yi": 0.0539,
+ "contract_yi": 0.0527,
  "tokenized_yi": 0.0012,
  "rank_change_24h": -7,
  "long_short_accounts": {
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 20:05 +08:00",
+ "generated_at": "2026-12-27 20:29 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

@@ -2,9 +2,9 @@
  "rank": 9,
  "ticker": "SPCX",
  "name": "Space Exploration Technologies Corp",
- "total_yi": 0.3486,
- "contract_yi": 0.3351,
- "tokenized_yi": 0.0135,
+ "total_yi": 0.3514,
+ "contract_yi": 0.3378,
+ "tokenized_yi": 0.0136,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
@@ -52,12 +52,12 @@
  ],
  "by_venue_yi": {
   "Binance": 0.2,
-  "OKX": 0.05,
+  "OKX": 0.06,
   "Bitget": 0.03,
   "trade.xyz": 0.05,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 20:05 +08:00",
+ "generated_at": "2026-12-27 20:29 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

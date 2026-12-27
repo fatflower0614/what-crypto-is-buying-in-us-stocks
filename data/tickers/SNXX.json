@@ -2,9 +2,9 @@
  "rank": 21,
  "ticker": "SNXX",
  "name": "SNXX",
- "total_yi": 0.1001,
- "contract_yi": 0.0979,
- "tokenized_yi": 0.0022,
+ "total_yi": 0.1013,
+ "contract_yi": 0.099,
+ "tokenized_yi": 0.0023,
  "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 20:05 +08:00",
+ "generated_at": "2026-12-27 20:29 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -99,9 +99,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -2.42192e-05,
+   "rate_raw": -2.2834e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0001937536
+   "rate_8h": -0.000182672
   }
  ],
  "news": [],

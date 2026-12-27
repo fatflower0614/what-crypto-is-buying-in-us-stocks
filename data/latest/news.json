@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:05 +08:00",
+ "generated_at": "2026-12-27 20:29 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -18,13 +18,13 @@
  "lead": {
   "kicker": "头条 · 数据解读",
   "headline": "美股在炒 SPY，币圈都在买 ANT、NVDA",
-  "dek": "SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 11.6 亿 USDT，排第一的是 ANT（1.41 亿），第二是 NVDA（1.36 亿），前十只合计占 70.0%。",
+  "dek": "SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 11.7 亿 USDT，排第一的是 ANT（1.46 亿），第二是 NVDA（1.36 亿），前十只合计占 70.1%。",
   "byline": "数据编辑部",
-  "time": "20:07",
+  "time": "20:29",
   "tickers": [
    {
     "ticker": "ANT",
-    "turnover_yi": 1.41
+    "turnover_yi": 1.46
    },
    {
     "ticker": "NVDA",
@@ -36,7 +36,7 @@
    }
   ],
   "stat": {
-   "value": "24.0%",
+   "value": "24.2%",
    "label": "ANT + NVDA 占全市场成交"
   },
   "url": null
@@ -65,6 +65,17 @@
    "url": "https://www.tikr.com/blog/a-us-chip-blockade-invites-chinas-chokehold-on-rare-earths-microns-3-billion-supply-chain-plan-looks-like-smart-insurance?ref=yahoofinance&tlnk=yf-261227-xx878p3x&.tsrc=rss"
   },
   {
+   "kicker": "个股 · NVDA",
+   "headline": "Jim Chanos Asks Why Any “AI Business Wholly-Dependent” on Nvidia Should Trade Above It. That’s Bad News for CoreWeave",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 19:07",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://www.tikr.com/blog/jim-chanos-asks-why-any-ai-business-wholly-dependent-on-nvidia-should-trade-above-it-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261227-hv48xj68&.tsrc=rss"
+  },
+  {
    "kicker": "个股 · ANT",
    "headline": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
    "dek": "",
@@ -87,17 +98,6 @@
    "url": "https://www.fool.com/investing/2026/12/27/spacex-stock-invested-today-worth-this-much-10-years-wall-street/?.tsrc=rss"
   },
   {
-   "kicker": "个股 · NVDA",
-   "headline": "If You Buy Nvidia Today, Here's What It Needs to Do to Double Your Money in 2027",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-27 17:30",
-   "tickers": [
-    "NVDA"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/27/if-you-buy-nvidia-today-here-s-what-it-needs-to-do-to-double-your-money-in-2027/?.tsrc=rss"
-  },
-  {
    "kicker": "个股 · SPCX",
    "headline": "SpaceX at $155 a Share: Here's the Valuation Math to Run Before You Buy",
    "dek": "",
@@ -107,6 +107,17 @@
     "SPCX"
    ],
    "url": "https://www.fool.com/investing/2026/12/27/spacex-at-usd155-a-share-here-s-the-valuation-math-to-run-before-you-buy/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · EWY",
+   "headline": "EWY Jun 2027 269.900 put (EWY270617P00269900) Stock Price, News, Quote & History",
+   "dek": "",
+   "source": "Yahoo! Finance Canada",
+   "time": "12-27 17:23",
+   "tickers": [
+    "EWY"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54X0Z4YXpYUHVuamwtUktaVzBUZ2pNWkxHdlU5QmRxNlpzeUdCcXg1dTVUTl9oOFJpX1BQcTlVMTNQOTQ4bG1HcnBjcDRKWW5rRTh3YVZyWEc2YkxXdU95eGh5YWY?oc=5"
   },
   {
    "kicker": "个股 · ANT",
@@ -206,17 +217,6 @@
     "KORU"
    ],
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ29EMXJZMS1YMm5neEhVZU5iZnYwSElsLUFNSTRXbEMzMlQ2MXh5UC1LMFo5VnpZOU1UXzUweGhac2d2RFVqTmJSNUkxTks5cEtackdRblB0UU5yTGtZMU1DLUtnTkhwQ3l2eE56bW9wTk1ZZkljcTV1MFJ0eUc3MjRoZ2gxSktieC1EcW9NR3pUSFB6ZjJiZkVRRDc0dlh5elE?oc=5"
-  },
-  {
-   "kicker": "个股 · SOXL",
-   "headline": "Kash Patel’s Disclosure Shows a Big SOXL Buy the Day Trump Said “Great Time to Buy”",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-10 20:07",
-   "tickers": [
-    "SOXL"
-   ],
-   "url": "https://247wallst.com/investing/2026/12/10/kash-patels-disclosure-shows-a-big-soxl-buy-the-day-trump-said-great-time-to-buy/?.tsrc=rss"
   }
  ],
  "events": [

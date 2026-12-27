@@ -2,8 +2,8 @@
  "rank": 43,
  "ticker": "BE",
  "name": "Bloom Energy Corporation Class A",
- "total_yi": 0.0194,
- "contract_yi": 0.0191,
+ "total_yi": 0.0196,
+ "contract_yi": 0.0192,
  "tokenized_yi": 0.0004,
  "rank_change_24h": 5,
  "long_short_accounts": {
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 20:05 +08:00",
+ "generated_at": "2026-12-27 20:29 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

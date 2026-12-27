@@ -2,9 +2,9 @@
  "rank": 2,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 1.3633,
- "contract_yi": 1.3231,
- "tokenized_yi": 0.0402,
+ "total_yi": 1.3635,
+ "contract_yi": 1.3222,
+ "tokenized_yi": 0.0412,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
@@ -13,7 +13,7 @@
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 11.8,
+ "share_pct": 11.7,
  "market_cap_yi": 34039.2,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 165.69,
@@ -51,13 +51,13 @@
   1.36
  ],
  "by_venue_yi": {
-  "Binance": 0.77,
+  "Binance": 0.76,
   "OKX": 0.3,
   "Bitget": 0.07,
   "trade.xyz": 0.19,
   "Gate": 0.04
  },
- "generated_at": "2026-12-27 20:05 +08:00",
+ "generated_at": "2026-12-27 20:29 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,9 +87,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 5.5109e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 4.40872e-05
+   "rate_8h": 5e-05
   },
   {
    "venue": "Bitget",
@@ -118,6 +118,17 @@
   },
   {
    "kicker": "个股 · NVDA",
+   "headline": "Jim Chanos Asks Why Any “AI Business Wholly-Dependent” on Nvidia Should Trade Above It. That’s Bad News for CoreWeave",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 19:07",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://www.tikr.com/blog/jim-chanos-asks-why-any-ai-business-wholly-dependent-on-nvidia-should-trade-above-it-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261227-hv48xj68&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
    "headline": "If You Buy Nvidia Today, Here's What It Needs to Do to Double Your Money in 2027",
    "dek": "",
    "source": "Yahoo Finance",
@@ -126,17 +137,6 @@
     "NVDA"
    ],
    "url": "https://www.fool.com/investing/2026/12/27/if-you-buy-nvidia-today-here-s-what-it-needs-to-do-to-double-your-money-in-2027/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · NVDA",
-   "headline": "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027.",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-27 17:26",
-   "tickers": [
-    "NVDA"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/27/nvidia-stock-has-a-history-of-big-january-price-swings-here-s-what-to-expect-for-2027/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:05 +08:00",
+ "generated_at": "2026-12-27 20:29 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -16,34 +16,34 @@
   "okx_strip": "ok"
  },
  "headline_answer": "美股那边成交最热的名单里有 SPY，币圈却没跟，币圈成交最多的是 ANT、NVDA、SOXL，前十只合计占了全市场约 70%。",
- "total_yi": 11.55,
+ "total_yi": 11.65,
  "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，USD1 不计；含 rToken/bStocks/Gate gStocks/xStocks 与 Ondo/X 前缀代币化现货",
- "top10_share_pct": 70.0,
+ "top10_share_pct": 70.1,
  "ticker_count": 3145,
  "compare_mode": "stocks_side_by_side",
  "ticker_strip": [
   {
    "symbol": "BTC",
    "label": "BTC 永续",
-   "turnover_yi": 128.4,
+   "turnover_yi": 132.0,
    "kind": "crypto"
   },
   {
    "symbol": "ETH",
    "label": "ETH 永续",
-   "turnover_yi": 83.3,
+   "turnover_yi": 85.3,
    "kind": "crypto"
   },
   {
    "symbol": "HYPE",
    "label": "HYPE 永续",
-   "turnover_yi": 3.3,
+   "turnover_yi": 3.4,
    "kind": "crypto"
   },
   {
    "symbol": "ANT",
    "label": "ANT",
-   "turnover_yi": 1.41,
+   "turnover_yi": 1.46,
    "kind": "stock"
   },
   {
@@ -59,21 +59,21 @@
    "kind": "stock"
   },
   {
-   "symbol": "KORU",
-   "label": "KORU",
-   "turnover_yi": 0.88,
+   "symbol": "MSTR",
+   "label": "MSTR",
+   "turnover_yi": 0.89,
    "kind": "stock"
   },
   {
-   "symbol": "MSTR",
-   "label": "MSTR",
-   "turnover_yi": 0.87,
+   "symbol": "KORU",
+   "label": "KORU",
+   "turnover_yi": 0.89,
    "kind": "stock"
   },
   {
    "symbol": "MU",
    "label": "MU",
-   "turnover_yi": 0.59,
+   "turnover_yi": 0.6,
    "kind": "stock"
   },
   {

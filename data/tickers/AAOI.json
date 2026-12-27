@@ -2,8 +2,8 @@
  "rank": 49,
  "ticker": "AAOI",
  "name": "Applied Optoelectronics, Inc.",
- "total_yi": 0.0139,
- "contract_yi": 0.013,
+ "total_yi": 0.0148,
+ "contract_yi": 0.0138,
  "tokenized_yi": 0.0009,
  "rank_change_24h": -3,
  "long_short_accounts": {
@@ -13,7 +13,7 @@
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.12,
+ "share_pct": 0.13,
  "market_cap_yi": 30.8,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 1.37,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 20:05 +08:00",
+ "generated_at": "2026-12-27 20:29 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,9 +87,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 7.3927e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 5.91416e-05
+   "rate_8h": 5e-05
   },
   {
    "venue": "Gate",

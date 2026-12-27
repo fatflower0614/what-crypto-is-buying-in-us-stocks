@@ -1,11 +1,11 @@
 {
- "rank": 12,
+ "rank": 11,
  "ticker": "QQQ",
  "name": "Invesco QQQ Trust Series I",
- "total_yi": 0.2746,
- "contract_yi": 0.2689,
+ "total_yi": 0.2784,
+ "contract_yi": 0.2728,
  "tokenized_yi": 0.0056,
- "rank_change_24h": 0,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
   "long_share": 0.5717,
@@ -13,7 +13,7 @@
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.38,
+ "share_pct": 2.39,
  "market_cap_yi": 4760.8,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 125.53,
@@ -48,7 +48,7 @@
   null,
   null,
   0.47,
-  0.27
+  0.28
  ],
  "by_venue_yi": {
   "Binance": 0.18,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.04
  },
- "generated_at": "2026-12-27 20:05 +08:00",
+ "generated_at": "2026-12-27 20:29 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -464,6 +464,6 @@
   null,
   null,
   0.47,
-  0.27
+  0.28
  ]
 }
