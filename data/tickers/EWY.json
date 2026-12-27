@@ -2,8 +2,8 @@
  "rank": 8,
  "ticker": "EWY",
  "name": "iShares MSCI South Korea ETF",
- "total_yi": 0.483,
- "contract_yi": 0.4813,
+ "total_yi": 0.4834,
+ "contract_yi": 0.4817,
  "tokenized_yi": 0.0018,
  "rank_change_24h": 10,
  "long_short_accounts": {
@@ -13,7 +13,7 @@
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.13,
+ "share_pct": 4.12,
  "market_cap_yi": 188.8,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 7.29,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.05,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 20:32 +08:00",
+ "generated_at": "2026-12-27 20:36 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,9 +81,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 3.3473e-06,
+   "rate_raw": 1.4566e-06,
    "interval_hours": 1,
-   "rate_8h": 2.67784e-05
+   "rate_8h": 1.16528e-05
   },
   {
    "venue": "OKX",
@@ -115,28 +115,6 @@
     "EWY"
    ],
    "url": "https://247wallst.com/investing/etf/2026/11/25/ewy-is-a-bet-on-south-korea-129525-of-every-300000-sits-in-two-chipmakers/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · EWY",
-   "headline": "EWY Jan 2027 140.000 call (EWY270122C00140000) Stock Price, News, Quote & History",
-   "dek": "",
-   "source": "Yahoo! Finance Canada",
-   "time": "12-27 14:46",
-   "tickers": [
-    "EWY"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Ic0ZZRGFVd29RcDVnRjc2Uk1meVZWc0lIRjBjX2lycUZTa1MwQk1yTUJXRmhuZVM1WXFkRVpaVHJOZmhndVQ0UjBiQmxLNnFyR2tqZzcyeTdzeWdMNnZjcGpQRzc?oc=5"
-  },
-  {
-   "kicker": "个股 · EWY",
-   "headline": "EWY: Here's A Way To Get Exposure To Korean AI (NYSEARCA:EWY)",
-   "dek": "",
-   "source": "Seeking Alpha",
-   "time": "12-24 00:06",
-   "tickers": [
-    "EWY"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ2p2bHYyT0VYM0xuM0pVZ3h1RGc1YUJaTHRDOHAzR0R3UFh1c2dPa1p1Uk9ZNlltNXdOcGc3blp4R1hMNnhta0pJZWZXVjc2MUF0emJDaGdyY3JqdFBFQzlCRUFVVzNzaEJ4NWRsaEoteDNtLVYzT3RnRHNEcV8zcFdGcnR3S2Q2empyWTRB?oc=5"
   }
  ],
  "turnover_history_yi": [

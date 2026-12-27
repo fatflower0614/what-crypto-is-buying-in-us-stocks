@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:32 +08:00",
+ "generated_at": "2026-12-27 20:36 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -17,10 +17,10 @@
  },
  "lead": {
   "kicker": "头条 · 数据解读",
-  "headline": "SPY、TSLA 美股热，币圈却只认 KORU、EWY、CRCL",
-  "dek": "ANT、NVDA、SOXL、MU、SNDK、SPCX 两边同时上榜；QQQ、AAPL 等美股热门未入币圈前 10",
+  "headline": "AI估值争议叠加NVDA回购计划，币股资金仍抱团ANT与NVDA",
+  "dek": "据TrendSpider帖文，ANT市值2.1万亿美元，超甲骨文等多家公司合计；币股成交前十占比70.2%，前二合计24.3%；反差在于：SPY、QQQ等传统美股虽热，却仍未进币圈前十。",
   "byline": "数据编辑部",
-  "time": "20:33",
+  "time": "20:37",
   "tickers": [
    {
     "ticker": "ANT",
@@ -32,11 +32,11 @@
    },
    {
     "ticker": "SOXL",
-    "turnover_yi": 1.31
+    "turnover_yi": 1.33
    }
   ],
   "stat": {
-   "value": "24.4%",
+   "value": "24.3%",
    "label": "ANT + NVDA 占全市场成交"
   },
   "url": null
@@ -107,17 +107,6 @@
     "SPCX"
    ],
    "url": "https://www.fool.com/investing/2026/12/27/spacex-at-usd155-a-share-here-s-the-valuation-math-to-run-before-you-buy/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · EWY",
-   "headline": "EWY Jan 2027 140.000 call (EWY270122C00140000) Stock Price, News, Quote & History",
-   "dek": "",
-   "source": "Yahoo! Finance Canada",
-   "time": "12-27 14:46",
-   "tickers": [
-    "EWY"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Ic0ZZRGFVd29RcDVnRjc2Uk1meVZWc0lIRjBjX2lycUZTa1MwQk1yTUJXRmhuZVM1WXFkRVpaVHJOZmhndVQ0UjBiQmxLNnFyR2tqZzcyeTdzeWdMNnZjcGpQRzc?oc=5"
   },
   {
    "kicker": "个股 · ANT",
@@ -217,6 +206,17 @@
     "KORU"
    ],
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ29EMXJZMS1YMm5neEhVZU5iZnYwSElsLUFNSTRXbEMzMlQ2MXh5UC1LMFo5VnpZOU1UXzUweGhac2d2RFVqTmJSNUkxTks5cEtackdRblB0UU5yTGtZMU1DLUtnTkhwQ3l2eE56bW9wTk1ZZkljcTV1MFJ0eUc3MjRoZ2gxSktieC1EcW9NR3pUSFB6ZjJiZkVRRDc0dlh5elE?oc=5"
+  },
+  {
+   "kicker": "个股 · SOXL",
+   "headline": "Kash Patel’s Disclosure Shows a Big SOXL Buy the Day Trump Said “Great Time to Buy”",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-10 20:07",
+   "tickers": [
+    "SOXL"
+   ],
+   "url": "https://247wallst.com/investing/2026/12/10/kash-patels-disclosure-shows-a-big-soxl-buy-the-day-trump-said-great-time-to-buy/?.tsrc=rss"
   }
  ],
  "events": [

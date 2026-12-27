@@ -2,8 +2,8 @@
  "rank": 16,
  "ticker": "NVD",
  "name": "NVD",
- "total_yi": 0.1347,
- "contract_yi": 0.1347,
+ "total_yi": 0.1349,
+ "contract_yi": 0.1349,
  "tokenized_yi": 0.0,
  "rank_change_24h": 13,
  "long_short_accounts": {
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 20:32 +08:00",
+ "generated_at": "2026-12-27 20:36 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,9 +87,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.000321398988771,
+   "rate_raw": -0.0002849128744634,
    "interval_hours": 8,
-   "rate_8h": -0.000321398988771
+   "rate_8h": -0.0002849128744634
   },
   {
    "venue": "Gate",

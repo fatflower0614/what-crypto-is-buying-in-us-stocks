@@ -2,8 +2,8 @@
  "rank": 14,
  "ticker": "SKHY",
  "name": "SKHY",
- "total_yi": 0.2113,
- "contract_yi": 0.2065,
+ "total_yi": 0.2117,
+ "contract_yi": 0.2069,
  "tokenized_yi": 0.0048,
  "rank_change_24h": 1,
  "long_short_accounts": {
@@ -57,7 +57,7 @@
   "trade.xyz": 0.01,
   "Gate": 0.04
  },
- "generated_at": "2026-12-27 20:32 +08:00",
+ "generated_at": "2026-12-27 20:36 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -93,9 +93,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 7.952817482e-05,
+   "rate_raw": 6.92446805073e-05,
    "interval_hours": 8,
-   "rate_8h": 7.952817482e-05
+   "rate_8h": 6.92446805073e-05
   },
   {
    "venue": "trade.xyz",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:32 +08:00",
+ "generated_at": "2026-12-27 20:36 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -160,7 +160,7 @@
   },
   {
    "ticker": "SOXL",
-   "crypto_yi": 1.31,
+   "crypto_yi": 1.33,
    "tradfi_yi_usd": 44.39,
    "sample": false
   }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:32 +08:00",
+ "generated_at": "2026-12-27 20:36 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -19,8 +19,8 @@
   {
    "type": "日报",
    "date": "2026-12-27",
-   "headline": "SPY、TSLA 美股热，币圈却只认 KORU、EWY、CRCL",
-   "dek": "ANT、NVDA、SOXL、MU、SNDK、SPCX 两边同时上榜；QQQ、AAPL 等美股热门未入币圈前 10",
+   "headline": "AI估值争议叠加NVDA回购计划，币股资金仍抱团ANT与NVDA",
+   "dek": "据TrendSpider帖文，ANT市值2.1万亿美元，超甲骨文等多家公司合计；币股成交前十占比70.2%，前二合计24.3%；反差在于：SPY、QQQ等传统美股虽热，却仍未进币圈前十。",
    "tickers": [
     "ANT",
     "NVDA",

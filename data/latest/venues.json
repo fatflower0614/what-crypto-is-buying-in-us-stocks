@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:32 +08:00",
+ "generated_at": "2026-12-27 20:36 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -16,13 +16,13 @@
   "okx_strip": "ok"
  },
  "basis": "前10合计口径",
- "top10_total_yi": 8.2,
+ "top10_total_yi": 8.22,
  "venues": [
   {
    "name": "Binance",
    "share_pct": 57.0,
-   "turnover_yi": 4.68,
-   "total_turnover_yi": 6.81,
+   "turnover_yi": 4.69,
+   "total_turnover_yi": 6.82,
    "intro": "美股永续 + bStocks 代币化现货，量最大的一家。",
    "top_tickers": [
     {
@@ -49,8 +49,8 @@
   {
    "name": "OKX",
    "share_pct": 19.9,
-   "turnover_yi": 1.63,
-   "total_turnover_yi": 1.99,
+   "turnover_yi": 1.64,
+   "total_turnover_yi": 2.0,
    "intro": "美股永续 + X 前缀代币化现货。",
    "top_tickers": [
     {
@@ -59,7 +59,7 @@
     },
     {
      "ticker": "SOXL",
-     "turnover_yi": 0.34
+     "turnover_yi": 0.35
     },
     {
      "ticker": "NVDA",
@@ -76,14 +76,14 @@
   },
   {
    "name": "Bitget",
-   "share_pct": 8.2,
-   "turnover_yi": 0.67,
+   "share_pct": 8.3,
+   "turnover_yi": 0.68,
    "total_turnover_yi": 1.12,
    "intro": "RWA 永续 + rToken 现货，rToken 只算平台成交。",
    "top_tickers": [
     {
      "ticker": "SOXL",
-     "turnover_yi": 0.2
+     "turnover_yi": 0.21
     },
     {
      "ticker": "ANT",
@@ -106,12 +106,12 @@
    "name": "trade.xyz",
    "share_pct": 8.9,
    "turnover_yi": 0.73,
-   "total_turnover_yi": 1.06,
+   "total_turnover_yi": 1.05,
    "intro": "Hyperliquid 上的 HIP-3 市场，单独列。",
    "top_tickers": [
     {
      "ticker": "ANT",
-     "turnover_yi": 0.22
+     "turnover_yi": 0.21
     },
     {
      "ticker": "NVDA",
@@ -170,13 +170,13 @@
    "total_yi": 17.03
   },
   {
-   "Binance": 6.81,
-   "OKX": 1.99,
+   "Binance": 6.82,
+   "OKX": 2.0,
    "Bitget": 1.12,
-   "trade.xyz": 1.06,
+   "trade.xyz": 1.05,
    "Gate": 0.73,
    "date": "2026-12-27",
-   "total_yi": 11.71
+   "total_yi": 11.72
   }
  ]
 }

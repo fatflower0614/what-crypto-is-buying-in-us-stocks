@@ -2,9 +2,9 @@
  "rank": 27,
  "ticker": "HOOD",
  "name": "Robinhood Markets, Inc. Class A",
- "total_yi": 0.055,
+ "total_yi": 0.0551,
  "contract_yi": 0.0535,
- "tokenized_yi": 0.0015,
+ "tokenized_yi": 0.0016,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 20:32 +08:00",
+ "generated_at": "2026-12-27 20:36 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,9 +87,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 8.102e-07,
+   "rate_raw": -1.5394e-06,
    "interval_hours": 1,
-   "rate_8h": 6.4816e-06
+   "rate_8h": -1.23152e-05
   },
   {
    "venue": "OKX",

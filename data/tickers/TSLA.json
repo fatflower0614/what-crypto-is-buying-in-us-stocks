@@ -2,8 +2,8 @@
  "rank": 20,
  "ticker": "TSLA",
  "name": "Tesla, Inc.",
- "total_yi": 0.103,
- "contract_yi": 0.0993,
+ "total_yi": 0.1031,
+ "contract_yi": 0.0994,
  "tokenized_yi": 0.0037,
  "rank_change_24h": -4,
  "long_short_accounts": {
@@ -57,7 +57,7 @@
   "trade.xyz": 0.01,
   "Gate": 0.01
  },
- "generated_at": "2026-12-27 20:32 +08:00",
+ "generated_at": "2026-12-27 20:36 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,9 +81,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.17321e-05,
+   "rate_raw": 8.9685e-06,
    "interval_hours": 1,
-   "rate_8h": 9.38568e-05
+   "rate_8h": 7.1748e-05
   },
   {
    "venue": "Bitget",

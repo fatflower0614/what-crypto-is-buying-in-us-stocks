@@ -2,7 +2,7 @@
  "rank": 41,
  "ticker": "LITE",
  "name": "Lumentum Holdings, Inc.",
- "total_yi": 0.0204,
+ "total_yi": 0.0205,
  "contract_yi": 0.0202,
  "tokenized_yi": 0.0002,
  "rank_change_24h": -2,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 20:32 +08:00",
+ "generated_at": "2026-12-27 20:36 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

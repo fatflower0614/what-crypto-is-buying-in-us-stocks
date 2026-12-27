@@ -2,9 +2,9 @@
  "rank": 50,
  "ticker": "INTW",
  "name": "INTW",
- "total_yi": 0.0129,
- "contract_yi": 0.0125,
- "tokenized_yi": 0.0004,
+ "total_yi": 0.013,
+ "contract_yi": 0.0126,
+ "tokenized_yi": 0.0003,
  "rank_change_24h": 3,
  "long_short_accounts": {
   "venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 20:32 +08:00",
+ "generated_at": "2026-12-27 20:36 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
