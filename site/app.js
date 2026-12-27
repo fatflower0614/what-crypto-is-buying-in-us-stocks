@@ -104,7 +104,7 @@ function renderVolumeCompare(overview, heat){
     </div>
     ${rows ? `<p class="sub-table-title vc-rows-title">个股对照：同一只股票，两边各成交多少${tv.sample?"（美股一侧示例）":""}</p>
     <div class="vc-rows">${rows}</div>` : ""}
-    <p class="col-note vc-note">口径：币圈为 24 小时滚动成交额（含夜盘与周末），美股为单日成交额，两边时段不完全对齐；USDT 与 USD 按 1:1 对照，未做汇率折算。美股全市场为 TradingView scanner 按成交额（股数×股价）汇总、过滤 OTC 与仙股后的口径${tv.sample?"，当前为示例值":""}。币圈炒的是杠杆和新标的，不是复制美股。</p>`;
+    <p class="col-note vc-note">口径：币圈为 24 小时滚动成交额（含夜盘与周末），美股为最近一个美股交易日的单日成交额（周末与休市日为上一交易日），两边时段不完全对齐；USDT 与 USD 按 1:1 对照，未做汇率折算。美股全市场为 TradingView scanner 按成交额（股数×股价）汇总、过滤 OTC 与仙股后的口径${tv.sample?"，当前为示例值":""}。币圈炒的是杠杆和新标的，不是复制美股。</p>`;
 }
 
 /* 对照：左币圈前10，右传统金融两榜 */

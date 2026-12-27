@@ -10,6 +10,7 @@ import argparse, csv, json, os, re, sys, time
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 
@@ -626,11 +627,11 @@ NYSE_EARLY = {"2026-11-27": "感恩节次日", "2026-12-24": "平安夜",
               "2027-11-26": "感恩节次日"}
 
 
-def _event_row(dt_bj, title, detail, tickers):
+def _event_row(dt_bj, title, detail, tickers, all_day=False):
     today = now_bj().date()
     return {"date": dt_bj.strftime("%m-%d"),
             "weekday": WEEKDAY_ZH[dt_bj.weekday()],
-            "time": dt_bj.strftime("%H:%M") + " 北京时间",
+            "time": "全天" if all_day else dt_bj.strftime("%H:%M") + " 北京时间",
             "title": title, "detail": detail, "tickers": tickers,
             "today": dt_bj.date() == today, "_sort": dt_bj.isoformat()}
 
@@ -677,6 +678,11 @@ def fetch_events(days=7):
             detail = (f"发行规模 {amt/1e8:.0f} 亿美元" if amt else "国债拍卖")
             tickers = []
         elif kind == "earnings":
+            # Estimated earnings landing on a market holiday/weekend are
+            # calendar noise (e.g. Jan 1); skip them.
+            et_date = dt.astimezone(ZoneInfo("America/New_York")).date()
+            if et_date.isoformat() in NYSE_CLOSED or et_date.weekday() >= 5:
+                continue
             tk = c.get("ticker") or ""
             est = "（预估日期）" if c.get("basis") == "estimated" else ""
             title, detail, tickers = f"{tk} 财报{est}", "公司财报发布", [tk] if tk else []
@@ -690,14 +696,14 @@ def fetch_events(days=7):
         iso = d.isoformat()
         if iso in NYSE_CLOSED:
             rows.append(_event_row(datetime(d.year, d.month, d.day, 21, 30, tzinfo=BJ),
-                        "美股休市", f"{NYSE_CLOSED[iso]}，纽交所休市", []))
+                        "美股休市", f"{NYSE_CLOSED[iso]}，纽交所休市", [], all_day=True))
         elif iso in NYSE_EARLY:
             rows.append(_event_row(datetime(d.year, d.month, d.day, 2, 0, tzinfo=BJ)
                         + timedelta(days=1),
                         "美股提前收市", f"{NYSE_EARLY[iso]}，美东 13:00 收市", []))
         elif d.weekday() >= 5:
             rows.append(_event_row(datetime(d.year, d.month, d.day, 21, 30, tzinfo=BJ),
-                        "美股休市", "周末休市", []))
+                        "美股休市", "周末休市", [], all_day=True))
     rows.sort(key=lambda r: r["_sort"])
     # Keep today + next days, cap for the rail; never return empty when
     # the calendar alone has entries.
