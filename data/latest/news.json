@@ -43,6 +43,78 @@
  "events": [],
  "voices": [
   {
+   "side": "tradfi",
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "time": "12-27 19:11",
+   "excerpt": "The S&P 500's best & worst stocks of 2026 with 4 trading days left: Best: Moderna +751%, Sandisk +195%, Dell +194%... Worst: Coinbase -55%.",
+   "replies": 11,
+   "reposts": 4,
+   "likes": 90,
+   "tickers": [
+    "SNDK",
+    "COIN"
+   ],
+   "url": "https://x.com/wallstengine/status/2137144399595450392"
+  },
+  {
+   "side": "tradfi",
+   "author": "TrendSpider",
+   "handle": "@TrendSpider",
+   "time": "12-27 10:45",
+   "excerpt": "One AI company is worth more than these 11 companies combined: Anthropic ($ANT) $2.1T vs. Oracle, Intel, Netflix, AmEx, Disney, McDonald's, Uber, CVS, Starbucks, Robinhood, Spotify (~$2T).",
+   "replies": 25,
+   "reposts": 14,
+   "likes": 100,
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://x.com/TrendSpider/status/2137016870029152516"
+  },
+  {
+   "side": "tradfi",
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "time": "12-27 07:01",
+   "excerpt": "Anthropic, $ANT, says about 43,000 AI agents ran at once internally in October, vs. about 5,300 employees, roughly 8 to 1. Agents now write over 90% of its merged code changes.",
+   "replies": 145,
+   "reposts": 51,
+   "likes": 810,
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://x.com/unusual_whales/status/2136960498675462594"
+  },
+  {
+   "side": "tradfi",
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "time": "12-27 06:54",
+   "excerpt": "US M2 money supply jumped +$91 billion in November to a record $23.62 trillion (+6.2% YoY), marking its 5th consecutive month of accelerating growth.",
+   "replies": 188,
+   "reposts": 310,
+   "likes": 2231,
+   "tickers": [
+    "SPY"
+   ],
+   "url": "https://x.com/KobeissiLetter/status/2136958941519052909"
+  },
+  {
+   "side": "tradfi",
+   "author": "Beth Kindig",
+   "handle": "@Beth_Kindig",
+   "time": "12-27 06:02",
+   "excerpt": "After adding $150B to its share repurchase plan, Nvidia $NVDA has $227B in repurchases authorized before end of FY28 — nearly double Apple's $AAPL record five-quarter pace.",
+   "replies": 45,
+   "reposts": 53,
+   "likes": 672,
+   "tickers": [
+    "NVDA",
+    "AAPL"
+   ],
+   "url": "https://x.com/Beth_Kindig/status/2136945722750840917"
+  },
+  {
    "side": "crypto",
    "author": "Coingecko",
    "handle": "@coingecko",
@@ -126,15 +198,15 @@
   },
   {
    "side": "crypto",
-   "author": "BeInCrypto",
-   "handle": "@beincrypto",
-   "time": "12-22 02:10",
-   "excerpt": "Wall Street is pushing back on stock perps. 33 US companies have objected to OKXICE listing tokenized versions of their shares.",
-   "replies": 2,
-   "reposts": 0,
-   "likes": 5,
+   "author": "PolarisAspire",
+   "handle": "@PolarisAspire",
+   "time": "12-18 18:52",
+   "excerpt": "用实际数据实测 Backpack 所内美股分红与链上美股代币分红派发，以及分红派息时美股合约的处理机制：两边都能拿到分红，目前实测都按 30% 扣税。",
+   "replies": 4,
+   "reposts": 2,
+   "likes": 15,
    "tickers": [],
-   "url": "https://x.com/beincrypto/status/2135075465534541900"
+   "url": "https://x.com/PolarisAspire/status/2133878108587454738"
   }
  ]
 }
