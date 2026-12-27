@@ -1,25 +1,25 @@
 {
- "rank": 24,
+ "rank": 29,
  "ticker": "NVD",
  "name": "NVD",
- "total_yi": 0.0765,
- "contract_yi": 0.0765,
+ "total_yi": 0.059,
+ "contract_yi": 0.059,
  "tokenized_yi": 0.0,
- "rank_change_24h": 5,
+ "rank_change_24h": -5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.59,
-  "short_share": 0.41
+  "long_share": 0.5792,
+  "short_share": 0.4208
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.62,
+ "share_pct": 0.44,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x空",
- "change_24h_pct": -0.04,
+ "change_24h_pct": -1.46,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -50,18 +50,18 @@
   null,
   null,
   null,
-  null,
   0.08,
-  0.08
+  0.08,
+  0.06
  ],
  "by_venue_yi": {
-  "Binance": 0.04,
+  "Binance": 0.03,
   "OKX": 0.02,
-  "Bitget": 0.02,
+  "Bitget": 0.01,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 22:13 +08:00",
+ "generated_at": "2026-12-28 02:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -101,9 +101,9 @@
   },
   {
    "venue": "Gate",
-   "rate_raw": -0.0002,
-   "interval_hours": 8.0,
-   "rate_8h": -0.0002,
+   "rate_raw": 0.0,
+   "interval_hours": 1.0,
+   "rate_8h": 0.0,
    "max_leverage": 20
   }
  ],
@@ -477,8 +477,8 @@
   null,
   null,
   null,
-  null,
   0.08,
-  0.08
+  0.08,
+  0.06
  ]
 }

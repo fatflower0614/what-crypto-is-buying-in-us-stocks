@@ -1,25 +1,25 @@
 {
- "rank": 34,
+ "rank": 36,
  "ticker": "NVDL",
  "name": "GraniteShares 2x Long NVDA Daily ETF",
- "total_yi": 0.0399,
- "contract_yi": 0.0392,
- "tokenized_yi": 0.0007,
- "rank_change_24h": 3,
+ "total_yi": 0.0293,
+ "contract_yi": 0.0286,
+ "tokenized_yi": 0.0008,
+ "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6773,
-  "short_share": 0.3227
+  "long_share": 0.6794,
+  "short_share": 0.3206
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.32,
+ "share_pct": 0.22,
  "market_cap_yi": 19.7,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 3.3,
  "tradfi_sample": false,
  "etf_leverage": "2x多",
- "change_24h_pct": 1.47,
+ "change_24h_pct": 1.68,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -50,18 +50,18 @@
   null,
   null,
   null,
-  null,
   0.04,
-  0.04
+  0.04,
+  0.03
  ],
  "by_venue_yi": {
-  "Binance": 0.03,
+  "Binance": 0.02,
   "OKX": 0.0,
   "Bitget": 0.01,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 22:13 +08:00",
+ "generated_at": "2026-12-28 02:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -102,7 +102,7 @@
   {
    "venue": "Gate",
    "rate_raw": 0.0,
-   "interval_hours": 8.0,
+   "interval_hours": 1.0,
    "rate_8h": 0.0,
    "max_leverage": 20
   }
@@ -477,8 +477,8 @@
   null,
   null,
   null,
-  null,
   0.04,
-  0.04
+  0.04,
+  0.03
  ]
 }

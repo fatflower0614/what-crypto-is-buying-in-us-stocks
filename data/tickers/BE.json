@@ -1,25 +1,25 @@
 {
- "rank": 42,
+ "rank": 39,
  "ticker": "BE",
  "name": "Bloom Energy Corporation Class A",
- "total_yi": 0.0215,
- "contract_yi": 0.021,
- "tokenized_yi": 0.0005,
- "rank_change_24h": 6,
+ "total_yi": 0.0273,
+ "contract_yi": 0.0266,
+ "tokenized_yi": 0.0007,
+ "rank_change_24h": 3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5534,
-  "short_share": 0.4466
+  "long_share": 0.5434,
+  "short_share": 0.4566
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.17,
+ "share_pct": 0.2,
  "market_cap_yi": 628.0,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 9.36,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.41,
+ "change_24h_pct": 0.53,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -50,18 +50,18 @@
   null,
   null,
   null,
-  null,
   0.02,
-  0.02
+  0.02,
+  0.03
  ],
  "by_venue_yi": {
-  "Binance": 0.01,
+  "Binance": 0.02,
   "OKX": 0.0,
-  "Bitget": 0.0,
+  "Bitget": 0.01,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 22:13 +08:00",
+ "generated_at": "2026-12-28 02:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -94,17 +94,10 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 3.70674e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.0002965392,
    "max_leverage": 10
-  },
-  {
-   "venue": "Gate",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 50
   },
   {
    "venue": "OKX",
@@ -112,6 +105,13 @@
    "interval_hours": 8,
    "rate_8h": 0.0,
    "max_leverage": 20
+  },
+  {
+   "venue": "Gate",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 50
   }
  ],
  "max_leverage_by_venue": {
@@ -485,8 +485,8 @@
   null,
   null,
   null,
-  null,
   0.02,
-  0.02
+  0.02,
+  0.03
  ]
 }

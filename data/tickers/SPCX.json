@@ -2,14 +2,14 @@
  "rank": 8,
  "ticker": "SPCX",
  "name": "Space Exploration Technologies Corp",
- "total_yi": 0.3621,
- "contract_yi": 0.3482,
- "tokenized_yi": 0.0139,
- "rank_change_24h": 1,
+ "total_yi": 0.3931,
+ "contract_yi": 0.3777,
+ "tokenized_yi": 0.0154,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5707,
-  "short_share": 0.4293
+  "long_share": 0.5727,
+  "short_share": 0.4273
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -50,18 +50,18 @@
   null,
   null,
   null,
-  null,
   0.59,
-  0.36
+  0.36,
+  0.39
  ],
  "by_venue_yi": {
-  "Binance": 0.2,
+  "Binance": 0.23,
   "OKX": 0.06,
   "Bitget": 0.03,
   "trade.xyz": 0.05,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 22:13 +08:00",
+ "generated_at": "2026-12-28 02:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -94,9 +94,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 9.5899e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 7.67192e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 20
   },
   {
@@ -124,36 +124,36 @@
  "news": [
   {
    "kicker": "个股 · SPCX",
-   "headline": "Musk: “Truth Is the First Casualty in War.” A Bill to Pause SpaceX’s Federal Funds Is the Bigger Risk",
+   "headline": "Musk Calls Exponential Growth “the Most Powerful Force in the Universe.” SpaceX’s Revenue Forecasts Count on It",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 21:07",
+   "time": "12-28 01:20",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://www.tikr.com/blog/musk-truth-is-the-first-casualty-in-war-a-bill-to-pause-spacexs-federal-funds-is-the-bigger-risk?ref=yahoofinance&tlnk=yf-261227-849729p7&.tsrc=rss"
+   "url": "https://www.tikr.com/blog/musk-calls-exponential-growth-the-most-powerful-force-in-the-universe-spacexs-revenue-forecasts-count-on-it?ref=yahoofinance&tlnk=yf-261227-8xq6f3wh&.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "SpaceX Stock: $10,000 Invested Today Could Be Worth This Much in 10 Years, According to a Wall Street Billionaire",
+   "headline": "SpaceX (SPCX) Used A Portable Texas Air Permit For A Major Gas Plant",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 18:13",
+   "time": "12-28 01:06",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://www.fool.com/investing/2026/12/27/spacex-stock-invested-today-worth-this-much-10-years-wall-street/?.tsrc=rss"
+   "url": "https://finance.yahoo.com/energy/articles/spacex-spcx-used-portable-texas-170647273.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "SpaceX at $155 a Share: Here's the Valuation Math to Run Before You Buy",
+   "headline": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 17:30",
+   "time": "12-27 23:51",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://www.fool.com/investing/2026/12/27/spacex-at-usd155-a-share-here-s-the-valuation-math-to-run-before-you-buy/?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/jensen-huang-nvidia-is-going-to-be-a-frontier-ai-model-company-its-reported-biggest-customer-spacex-becomes-a-rival?ref=yahoofinance&tlnk=yf-261227-gqf58j38&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -519,8 +519,8 @@
   null,
   null,
   null,
-  null,
   0.59,
-  0.36
+  0.36,
+  0.39
  ]
 }

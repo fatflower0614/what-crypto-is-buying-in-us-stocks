@@ -2,24 +2,24 @@
  "rank": 16,
  "ticker": "SPY",
  "name": "State Street SPDR S&P 500 ETF",
- "total_yi": 0.1493,
- "contract_yi": 0.1472,
- "tokenized_yi": 0.0021,
- "rank_change_24h": -3,
+ "total_yi": 0.1904,
+ "contract_yi": 0.1877,
+ "tokenized_yi": 0.0027,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4725,
-  "short_share": 0.5275
+  "long_share": 0.4715,
+  "short_share": 0.5285
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.21,
+ "share_pct": 1.42,
  "market_cap_yi": 7845.7,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 207.25,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.02,
+ "change_24h_pct": 0.05,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -50,18 +50,18 @@
   null,
   null,
   null,
-  null,
   0.36,
-  0.15
+  0.15,
+  0.19
  ],
  "by_venue_yi": {
-  "Binance": 0.1,
+  "Binance": 0.14,
   "OKX": 0.02,
   "Bitget": 0.01,
   "trade.xyz": 0.0,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 22:13 +08:00",
+ "generated_at": "2026-12-28 02:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -477,8 +477,8 @@
   null,
   null,
   null,
-  null,
   0.36,
-  0.15
+  0.15,
+  0.19
  ]
 }

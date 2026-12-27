@@ -1,25 +1,25 @@
 {
- "rank": 1,
+ "rank": 2,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 1.6261,
- "contract_yi": 1.6084,
- "tokenized_yi": 0.0177,
- "rank_change_24h": 1,
+ "total_yi": 1.5648,
+ "contract_yi": 1.5483,
+ "tokenized_yi": 0.0165,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.1463,
-  "short_share": 0.8537
+  "long_share": 0.1481,
+  "short_share": 0.8519
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 13.21,
+ "share_pct": 11.7,
  "market_cap_yi": 20992.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 163.37,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.26,
+ "change_24h_pct": 0.06,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -50,18 +50,18 @@
   null,
   null,
   null,
-  null,
   1.93,
-  1.63
+  1.63,
+  1.56
  ],
  "by_venue_yi": {
-  "Binance": 0.81,
-  "OKX": 0.4,
+  "Binance": 0.78,
+  "OKX": 0.38,
   "Bitget": 0.12,
-  "trade.xyz": 0.22,
-  "Gate": 0.08
+  "trade.xyz": 0.21,
+  "Gate": 0.07
  },
- "generated_at": "2026-12-27 22:13 +08:00",
+ "generated_at": "2026-12-28 02:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -94,9 +94,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 5.43791e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.0004350328,
    "max_leverage": 10
   },
   {
@@ -124,36 +124,36 @@
  "news": [
   {
    "kicker": "个股 · ANT",
-   "headline": "As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns",
+   "headline": "Will Anthropic Stock Be Worth More Than Amazon?",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 21:59",
+   "time": "12-28 00:50",
    "tickers": [
     "ANT"
    ],
-   "url": "https://www.ibtimes.com/anthropic-openai-data-center-community-engagement-jobs-3811311?.tsrc=rss"
+   "url": "https://www.trefis.com/stock/amzn/articles/638681/will-anthropic-stock-be-worth-more-than-amazon/2026-12-27?.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Barclays Sees Anthropic’s Growth Slowing. That’s Bad News for Broadcom, Which Backstops Its Racks",
+   "headline": "Should You Bet Against Anthropic Stock At $157?",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 20:20",
+   "time": "12-28 00:40",
    "tickers": [
     "ANT"
    ],
-   "url": "https://www.tikr.com/blog/barclays-sees-anthropics-growth-slowing-thats-bad-news-for-broadcom-which-backstops-its-racks?ref=yahoofinance&tlnk=yf-261227-jrwrpx4h&.tsrc=rss"
+   "url": "https://www.trefis.com/stock/ant/articles/638657/should-you-bet-against-anthropic-stock-at-157/2026-12-27?.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy?",
+   "headline": "Can Retirees Own Anthropic Without Risking Their Savings?",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 19:12",
+   "time": "12-27 23:51",
    "tickers": [
     "ANT"
    ],
-   "url": "https://www.tikr.com/blog/barclays-sees-anthropics-quarterly-growth-slowing-to-about-14-we-see-4q-as-the-trough-time-to-buy?ref=yahoofinance&tlnk=yf-261227-f3mp242x&.tsrc=rss"
+   "url": "https://www.trefis.com/stock/ant/articles/638659/can-retirees-own-anthropic-without-risking-their-savings/2026-12-27?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -519,8 +519,8 @@
   null,
   null,
   null,
-  null,
   1.93,
-  1.63
+  1.63,
+  1.56
  ]
 }

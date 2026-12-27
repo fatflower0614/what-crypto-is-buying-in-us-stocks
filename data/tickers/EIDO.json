@@ -1,25 +1,25 @@
 {
- "rank": 40,
+ "rank": 47,
  "ticker": "EIDO",
  "name": "iShares MSCI Indonesia ETF",
- "total_yi": 0.0231,
- "contract_yi": 0.0231,
+ "total_yi": 0.0202,
+ "contract_yi": 0.0202,
  "tokenized_yi": 0.0,
- "rank_change_24h": 25,
+ "rank_change_24h": -7,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4759,
-  "short_share": 0.5241
+  "long_share": 0.4635,
+  "short_share": 0.5365
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.19,
+ "share_pct": 0.15,
  "market_cap_yi": 4.7,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 0.05,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.5,
+ "change_24h_pct": -0.26,
  "change_venue": "Binance",
  "sector": "韩国与亚太",
  "turnover_30d_yi": [
@@ -50,8 +50,8 @@
   null,
   null,
   null,
-  null,
   0.01,
+  0.02,
   0.02
  ],
  "by_venue_yi": {
@@ -61,7 +61,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 22:13 +08:00",
+ "generated_at": "2026-12-28 02:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -477,8 +477,8 @@
   null,
   null,
   null,
-  null,
   0.01,
+  0.02,
   0.02
  ]
 }

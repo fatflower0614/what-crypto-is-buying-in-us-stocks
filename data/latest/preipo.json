@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 22:13 +08:00",
+ "generated_at": "2026-12-28 02:07 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -13,15 +13,15 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "items": [
   {
    "company": "OpenAI",
    "code": "OPENAI",
-   "turnover_usd": 2079014.69,
-   "turnover_yi": 0.02,
+   "turnover_usd": 2539797.67,
+   "turnover_yi": 0.03,
    "venues": [
     "Binance",
     "Bitget",
@@ -34,7 +34,7 @@
   {
    "company": "Anduril",
    "code": "ANDURIL",
-   "turnover_usd": 1156547.89,
+   "turnover_usd": 1093363.29,
    "turnover_yi": 0.01,
    "venues": [
     "Gate",
@@ -45,7 +45,7 @@
   {
    "company": "Kalshi",
    "code": "KALSHI",
-   "turnover_usd": 795760.11,
+   "turnover_usd": 643682.74,
    "turnover_yi": 0.01,
    "venues": [
     "Gate",
@@ -56,7 +56,7 @@
   {
    "company": "Stripe",
    "code": "STRIPE",
-   "turnover_usd": 381818.51,
+   "turnover_usd": 275698.51,
    "turnover_yi": 0.0,
    "venues": [
     "trade.xyz"
@@ -66,7 +66,7 @@
   {
    "company": "Moonshot AI",
    "code": "MOONSHOT",
-   "turnover_usd": 54763.25,
+   "turnover_usd": 48952.6,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -79,7 +79,7 @@
   {
    "company": "DeepSeek",
    "code": "DEEPSEEK",
-   "turnover_usd": 41141.0,
+   "turnover_usd": 40755.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -87,19 +87,9 @@
    "note": "深度求索，中国开源大模型研究公司"
   },
   {
-   "company": "Neuralink",
-   "code": "NEURALINK",
-   "turnover_usd": 34009.0,
-   "turnover_yi": 0.0,
-   "venues": [
-    "Gate"
-   ],
-   "note": "马斯克旗下植入式脑机接口公司"
-  },
-  {
    "company": "Oura",
    "code": "OURA",
-   "turnover_usd": 18920.21,
+   "turnover_usd": 19948.39,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -110,9 +100,19 @@
    "note": "芬兰智能健康监测戒指硬件厂商"
   },
   {
+   "company": "Neuralink",
+   "code": "NEURALINK",
+   "turnover_usd": 8208.0,
+   "turnover_yi": 0.0,
+   "venues": [
+    "Gate"
+   ],
+   "note": "马斯克旗下植入式脑机接口公司"
+  },
+  {
    "company": "Polymarket",
    "code": "POLYMARKET",
-   "turnover_usd": 4750.66,
+   "turnover_usd": 3929.54,
    "turnover_yi": 0.0,
    "venues": [
     "Bitget",
@@ -123,7 +123,7 @@
   {
    "company": "Dangote",
    "code": "DANGOTE",
-   "turnover_usd": 148.0,
+   "turnover_usd": 31.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"

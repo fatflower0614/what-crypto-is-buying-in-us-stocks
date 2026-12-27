@@ -2,24 +2,24 @@
  "rank": 10,
  "ticker": "SOXS",
  "name": "Direxion Daily Semiconductor Bear 3X ETF",
- "total_yi": 0.3019,
- "contract_yi": 0.2922,
- "tokenized_yi": 0.0097,
+ "total_yi": 0.356,
+ "contract_yi": 0.3454,
+ "tokenized_yi": 0.0106,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6013,
-  "short_share": 0.3987
+  "long_share": 0.601,
+  "short_share": 0.399
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.45,
+ "share_pct": 2.66,
  "market_cap_yi": 13.0,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 18.5,
  "tradfi_sample": false,
  "etf_leverage": "3x空",
- "change_24h_pct": -1.03,
+ "change_24h_pct": -0.95,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -50,18 +50,18 @@
   null,
   null,
   null,
-  null,
   0.55,
-  0.3
+  0.3,
+  0.36
  ],
  "by_venue_yi": {
-  "Binance": 0.18,
+  "Binance": 0.22,
   "OKX": 0.05,
-  "Bitget": 0.06,
+  "Bitget": 0.07,
   "trade.xyz": 0.01,
-  "Gate": 0.01
+  "Gate": 0.02
  },
- "generated_at": "2026-12-27 22:13 +08:00",
+ "generated_at": "2026-12-28 02:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -101,16 +101,16 @@
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_raw": -2.31e-05,
+   "interval_hours": 1.0,
+   "rate_8h": -0.0001848,
    "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -5.62596e-05,
+   "rate_raw": -4.13943e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0004500768,
+   "rate_8h": -0.0003311544,
    "max_leverage": 10
   }
  ],
@@ -519,8 +519,8 @@
   null,
   null,
   null,
-  null,
   0.55,
-  0.3
+  0.3,
+  0.36
  ]
 }

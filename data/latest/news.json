@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 22:13 +08:00",
+ "generated_at": "2026-12-28 02:07 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -13,22 +13,22 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "lead": {
   "kicker": "头条 · 数据解读",
-  "headline": "NVDA 回购加码、ANT 估值碾压，AI 链领跑币圈美股总成交",
-  "dek": "据 Beth Kindig 发文，NVDA 新增 150.0 十亿美元回购，授权总额达 227.0 十亿美元；TrendSpider 称 ANT 市值超多家巨头合计。币圈美股前十占全部币圈美股总成交的 70.3%，其中 ANT 与 SOXL 为币圈美股成交前二，两边都热，而传统美股成交第一的 SPY 未进币圈前十。",
+  "headline": "美股在炒 SPY，币圈都在买 SOXL、ANT",
+  "dek": "SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 13.4 亿 USDT，排第一的是 SOXL（1.92 亿），第二是 ANT（1.56 亿），前十只合计占 69.9%。",
   "byline": "数据编辑部",
-  "time": "22:14",
+  "time": "02:07",
   "tickers": [
    {
-    "ticker": "ANT",
-    "turnover_yi": 1.63
+    "ticker": "SOXL",
+    "turnover_yi": 1.92
    },
    {
-    "ticker": "SOXL",
+    "ticker": "ANT",
     "turnover_yi": 1.56
    },
    {
@@ -37,88 +37,110 @@
    }
   ],
   "stat": {
-   "value": "25.9%",
-   "label": "ANT + SOXL 占全市场成交"
+   "value": "26.0%",
+   "label": "SOXL + ANT 占全市场成交"
   },
   "url": null
  },
  "items": [
   {
-   "kicker": "个股 · ANT",
-   "headline": "As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns",
+   "kicker": "个股 · NVDA",
+   "headline": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip.",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 21:59",
+   "time": "12-28 01:50",
    "tickers": [
-    "ANT"
+    "NVDA"
    ],
-   "url": "https://www.ibtimes.com/anthropic-openai-data-center-community-engagement-jobs-3811311?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/27/not-nvidia-not-taiwan-semi-this-dutch-company-controls-the-machines-behind-every-ai-chip/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "Nvidia Stock Is Cheaper Than Walmart And 90 Giants",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 01:40",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://www.trefis.com/stock/nvda/articles/638693/nvidia-stock-is-cheaper-than-walmart-and-90-giants/2026-12-27?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "SanDisk Could Become One of the Biggest Winners of the Next Storage Boom",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 01:33",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://247wallst.com/investing/2026/12/27/sandisk-could-become-one-of-the-biggest-winners-of-the-next-storage-boom/?.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "Musk: “Truth Is the First Casualty in War.” A Bill to Pause SpaceX’s Federal Funds Is the Bigger Risk",
+   "headline": "Musk Calls Exponential Growth “the Most Powerful Force in the Universe.” SpaceX’s Revenue Forecasts Count on It",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 21:07",
+   "time": "12-28 01:20",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://www.tikr.com/blog/musk-truth-is-the-first-casualty-in-war-a-bill-to-pause-spacexs-federal-funds-is-the-bigger-risk?ref=yahoofinance&tlnk=yf-261227-849729p7&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · NVDA",
-   "headline": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-27 20:41",
-   "tickers": [
-    "NVDA"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/27/a-25-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · ANT",
-   "headline": "Barclays Sees Anthropic’s Growth Slowing. That’s Bad News for Broadcom, Which Backstops Its Racks",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-27 20:20",
-   "tickers": [
-    "ANT"
-   ],
-   "url": "https://www.tikr.com/blog/barclays-sees-anthropics-growth-slowing-thats-bad-news-for-broadcom-which-backstops-its-racks?ref=yahoofinance&tlnk=yf-261227-jrwrpx4h&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · NVDA",
-   "headline": "Should You Buy Nvidia Stock Right Now?",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-27 19:40",
-   "tickers": [
-    "NVDA"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/27/should-you-buy-nvidia-stock-right-now/?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/musk-calls-exponential-growth-the-most-powerful-force-in-the-universe-spacexs-revenue-forecasts-count-on-it?ref=yahoofinance&tlnk=yf-261227-8xq6f3wh&.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "A US Chip Blockade Invites China’s “Chokehold on Rare Earths.” Micron’s $3 Billion Supply-Chain Plan Looks Like Smart Insurance",
+   "headline": "Memory Prices Stick Because “Demand Running Ahead of Supply,” per Nick Timiraos. The Fed’s Hikes Aim at Micron’s Margins",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 19:25",
+   "time": "12-28 01:06",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.tikr.com/blog/a-us-chip-blockade-invites-chinas-chokehold-on-rare-earths-microns-3-billion-supply-chain-plan-looks-like-smart-insurance?ref=yahoofinance&tlnk=yf-261227-xx878p3x&.tsrc=rss"
+   "url": "https://www.tikr.com/blog/memory-prices-stick-because-demand-running-ahead-of-supply-per-nick-timiraos-the-feds-hikes-aim-at-microns-margins?ref=yahoofinance&tlnk=yf-261227-hq7mv925&.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "SpaceX Stock: $10,000 Invested Today Could Be Worth This Much in 10 Years, According to a Wall Street Billionaire",
+   "headline": "SpaceX (SPCX) Used A Portable Texas Air Permit For A Major Gas Plant",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 18:13",
+   "time": "12-28 01:06",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://www.fool.com/investing/2026/12/27/spacex-stock-invested-today-worth-this-much-10-years-wall-street/?.tsrc=rss"
+   "url": "https://finance.yahoo.com/energy/articles/spacex-spcx-used-portable-texas-170647273.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Will Anthropic Stock Be Worth More Than Amazon?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 00:50",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://www.trefis.com/stock/amzn/articles/638681/will-anthropic-stock-be-worth-more-than-amazon/2026-12-27?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Should You Bet Against Anthropic Stock At $157?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 00:40",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://www.trefis.com/stock/ant/articles/638657/should-you-bet-against-anthropic-stock-at-157/2026-12-27?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "Micron Is Down More Than 30% From Its Peak. Is It Time to Buy the Stock?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 00:25",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/27/micron-is-down-more-than-30-from-its-peak-is-it-time-to-buy-the-stock/?.tsrc=rss"
   },
   {
    "kicker": "个股 · CRCL",
@@ -130,17 +152,6 @@
     "CRCL"
    ],
    "url": "https://www.tikr.com/blog/coinbases-christmas-hack-could-be-costly-circle-has-31-of-usdc-riding-on-coinbase?ref=yahoofinance&tlnk=yf-261227-3pq8pvqg&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MU",
-   "headline": "Micron’s “Great Earnings” Went Unrewarded Under AI Spending “Scrutiny.” Oracle’s 24% Week Says Memory Is the Real Worry",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-27 09:52",
-   "tickers": [
-    "MU"
-   ],
-   "url": "https://www.tikr.com/blog/microns-great-earnings-went-unrewarded-under-ai-spending-scrutiny-oracles-24-week-says-memory-is-the-real-worry?ref=yahoofinance&tlnk=yf-261226-9fh9qr69&.tsrc=rss"
   },
   {
    "kicker": "个股 · SNDK",
@@ -163,17 +174,6 @@
     "MSTR"
    ],
    "url": "https://247wallst.com/investing/2026/12/25/strategy-is-bleeding-with-bitcoin-while-bears-scream-collapse-i-cant-stop-buying-the-torque/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SNDK",
-   "headline": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-25 23:09",
-   "tickers": [
-    "SNDK"
-   ],
-   "url": "https://247wallst.com/investing/2026/12/25/sandisk-is-down-9-in-a-week-even-after-a-195-run-this-year-as-wall-street-splits-on-memory-can-sndk-stock-hit-100-in-2027/?.tsrc=rss"
   },
   {
    "kicker": "个股 · MSTR",
@@ -221,15 +221,6 @@
   }
  ],
  "events": [
-  {
-   "date": "12-27",
-   "weekday": "周日",
-   "time": "21:30 北京时间",
-   "title": "美股休市",
-   "detail": "周末休市",
-   "tickers": [],
-   "today": true
-  },
   {
    "date": "12-29",
    "weekday": "周二",

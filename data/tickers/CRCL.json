@@ -2,24 +2,24 @@
  "rank": 9,
  "ticker": "CRCL",
  "name": "Circle Internet Group, Inc. Class A",
- "total_yi": 0.3583,
- "contract_yi": 0.321,
- "tokenized_yi": 0.0372,
- "rank_change_24h": 2,
+ "total_yi": 0.3621,
+ "contract_yi": 0.3198,
+ "tokenized_yi": 0.0423,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7744,
-  "short_share": 0.2256
+  "long_share": 0.7759,
+  "short_share": 0.2241
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.91,
+ "share_pct": 2.71,
  "market_cap_yi": 122.9,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 3.08,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.33,
+ "change_24h_pct": 0.7,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -50,18 +50,18 @@
   null,
   null,
   null,
-  null,
   0.47,
+  0.36,
   0.36
  ],
  "by_venue_yi": {
-  "Binance": 0.23,
+  "Binance": 0.22,
   "OKX": 0.04,
-  "Bitget": 0.05,
+  "Bitget": 0.06,
   "trade.xyz": 0.02,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 22:13 +08:00",
+ "generated_at": "2026-12-28 02:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -108,9 +108,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.12847e-05,
+   "rate_raw": 0.0001366804,
    "interval_hours": 1,
-   "rate_8h": 9.02776e-05,
+   "rate_8h": 0.0010934432,
    "max_leverage": 10
   }
  ],
@@ -519,8 +519,8 @@
   null,
   null,
   null,
-  null,
   0.47,
+  0.36,
   0.36
  ]
 }

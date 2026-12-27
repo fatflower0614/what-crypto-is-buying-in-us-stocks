@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 22:13 +08:00",
+ "generated_at": "2026-12-28 02:07 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -13,10 +13,21 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "items": [
+  {
+   "type": "日报",
+   "date": "2026-12-28",
+   "headline": "美股在炒 SPY，币圈都在买 SOXL、ANT",
+   "dek": "SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 13.4 亿 USDT，排第一的是 SOXL（1.92 亿），第二是 ANT（1.56 亿），前十只合计占 69.9%。",
+   "tickers": [
+    "SOXL",
+    "ANT",
+    "NVDA"
+   ]
+  },
   {
    "type": "日报",
    "date": "2026-12-27",

@@ -2,24 +2,24 @@
  "rank": 6,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 0.6563,
- "contract_yi": 0.6451,
- "tokenized_yi": 0.0113,
- "rank_change_24h": 1,
+ "total_yi": 0.7267,
+ "contract_yi": 0.7129,
+ "tokenized_yi": 0.0137,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6786,
-  "short_share": 0.3214
+  "long_share": 0.6801,
+  "short_share": 0.3199
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 5.33,
+ "share_pct": 5.44,
  "market_cap_yi": 8595.1,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 118.6,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.19,
+ "change_24h_pct": 0.24,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -50,18 +50,18 @@
   null,
   null,
   null,
-  null,
   0.75,
-  0.66
+  0.66,
+  0.73
  ],
  "by_venue_yi": {
-  "Binance": 0.34,
-  "OKX": 0.09,
-  "Bitget": 0.04,
-  "trade.xyz": 0.02,
-  "Gate": 0.16
+  "Binance": 0.38,
+  "OKX": 0.1,
+  "Bitget": 0.06,
+  "trade.xyz": 0.03,
+  "Gate": 0.17
  },
- "generated_at": "2026-12-27 22:13 +08:00",
+ "generated_at": "2026-12-28 02:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -124,36 +124,36 @@
  "news": [
   {
    "kicker": "个股 · MU",
-   "headline": "A US Chip Blockade Invites China’s “Chokehold on Rare Earths.” Micron’s $3 Billion Supply-Chain Plan Looks Like Smart Insurance",
+   "headline": "Memory Prices Stick Because “Demand Running Ahead of Supply,” per Nick Timiraos. The Fed’s Hikes Aim at Micron’s Margins",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 19:25",
+   "time": "12-28 01:06",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.tikr.com/blog/a-us-chip-blockade-invites-chinas-chokehold-on-rare-earths-microns-3-billion-supply-chain-plan-looks-like-smart-insurance?ref=yahoofinance&tlnk=yf-261227-xx878p3x&.tsrc=rss"
+   "url": "https://www.tikr.com/blog/memory-prices-stick-because-demand-running-ahead-of-supply-per-nick-timiraos-the-feds-hikes-aim-at-microns-margins?ref=yahoofinance&tlnk=yf-261227-hq7mv925&.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "Micron’s “Great Earnings” Went Unrewarded Under AI Spending “Scrutiny.” Oracle’s 24% Week Says Memory Is the Real Worry",
+   "headline": "Micron Is Down More Than 30% From Its Peak. Is It Time to Buy the Stock?",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 09:52",
+   "time": "12-28 00:25",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.tikr.com/blog/microns-great-earnings-went-unrewarded-under-ai-spending-scrutiny-oracles-24-week-says-memory-is-the-real-worry?ref=yahoofinance&tlnk=yf-261226-9fh9qr69&.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/27/micron-is-down-more-than-30-from-its-peak-is-it-time-to-buy-the-stock/?.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "“The Company Is Paying You to Wait”: Micron’s Buyback Lets Holders Sit Through the Cycle Debate",
+   "headline": "“90% of Chip Materials Come From China,” per Dan Ives. How Much of That Does Micron’s $3 Billion Plan Cover?",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 07:58",
+   "time": "12-28 00:20",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.tikr.com/blog/the-company-is-paying-you-to-wait-microns-buyback-lets-holders-sit-through-the-cycle-debate?ref=yahoofinance&tlnk=yf-261226-mp6x6jj7&.tsrc=rss"
+   "url": "https://www.tikr.com/blog/90-of-chip-materials-come-from-china-per-dan-ives-how-much-of-that-does-microns-3-billion-plan-cover?ref=yahoofinance&tlnk=yf-261227-3hjh4h6h&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -519,8 +519,8 @@
   null,
   null,
   null,
-  null,
   0.75,
-  0.66
+  0.66,
+  0.73
  ]
 }
