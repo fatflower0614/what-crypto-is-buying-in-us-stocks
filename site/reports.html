@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>报告 · 币圈美股在买啥？</title>
+<meta name="description" content="日报、周报、月报、季报、年报列表。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(function(){var q=new URLSearchParams(location.search).get("palette");
+document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})();</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"></span>币圈美股在买啥</div>
+    <nav class="nav" aria-label="主导航"><a href="index.html">首页</a><a href="stocks.html">全部股票</a><a href="preipo.html">pre-IPO</a><a href="data.html">数据与口径</a><a href="reports.html" aria-current="page" class="nav-on">报告</a></nav>
+    <div class="sample-flag">数据时间 · 读取中</div>
+  </div>
+</header>
+<div class="ticker" aria-label="滚动行情条（示例数据）">
+  <div class="ticker-track" id="ticker-track"><span class="ticker-loading">行情条读取中…</span></div>
+</div>
+<main class="wrap">
+
+  <section class="page-hero">
+    <p class="news-kicker">报告 · 日报 / 周报 / 月报</p>
+    <h1>每天一句话，每周一本账</h1>
+    <p class="lead-dek hero-dek">日报开头是今日要点，每条写清发生了什么、对应股票涨跌多少并附来源，再附币圈前 10、多空、资金费与传统金融热度对照。周报到年报由每日快照累积。</p>
+  </section>
+  <section class="card" style="border-top:3px solid var(--c-plum)">
+    <div class="toolbar">
+      <span class="toolbar-note">最新在前</span>
+      <span class="news-sample-stamp">示例列表 · 接入真实报告后替换</span>
+    </div>
+    <div id="reports-list">读取中…</div>
+    <p class="card-foot">很多美股合约上线不到一年，年报一开始会缺一段历史，报告内会写明统计起始日。</p>
+  </section>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-brand">币圈美股在买啥</p>
+    <p>公开查询结果、数据口径和映射表。排名读数据文件，不在打开页面时现算；某源缺失时页面显示「数据缺失」，不用旧数冒充。</p>
+    <p class="footer-note">不构成投资建议。</p>
+  </div>
+</footer>
+<script src="common.js"></script>
+<script src="reports.js"></script>
+<script>renderTickerStrip();</script>
+</body>
+</html>

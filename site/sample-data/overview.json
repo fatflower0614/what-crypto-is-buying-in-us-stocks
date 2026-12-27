@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-12-24 15:05 +08:00",
+  "sample": true,
+  "sample_note": "示例数据 2026-12-24",
+  "source_status": {
+    "sample": "ok"
+  },
+  "headline_answer": "今天币圈美股成交最多的是 SOXL、ANT 和 NVDA，前十只合计占了全市场约八成。",
+  "total_yi": 188.0,
+  "total_note": "12-24 快照：去掉商品、外汇和 USD1 后的股票合计约 188.0 亿 USDT（PRD 4.1）；前10占 78.7%",
+  "top10_share_pct": 78.7,
+  "ticker_count": 527,
+  "compare_mode": "stocks_side_by_side",
+  "ticker_strip": [
+    {
+      "symbol": "BTC",
+      "label": "BTC 永续",
+      "turnover_yi": 412.6,
+      "kind": "crypto",
+      "sample": true
+    },
+    {
+      "symbol": "ETH",
+      "label": "ETH 永续",
+      "turnover_yi": 186.3,
+      "kind": "crypto",
+      "sample": true
+    },
+    {
+      "symbol": "HYPE",
+      "label": "HYPE 永续",
+      "turnover_yi": 27.8,
+      "kind": "crypto",
+      "sample": true
+    },
+    {
+      "symbol": "SOXL",
+      "label": "SOXL",
+      "turnover_yi": 47.31,
+      "kind": "stock"
+    },
+    {
+      "symbol": "ANT",
+      "label": "ANT",
+      "turnover_yi": 38.43,
+      "kind": "stock"
+    },
+    {
+      "symbol": "NVDA",
+      "label": "NVDA",
+      "turnover_yi": 14.41,
+      "kind": "stock"
+    },
+    {
+      "symbol": "SNDK",
+      "label": "SNDK",
+      "turnover_yi": 11.2,
+      "kind": "stock"
+    },
+    {
+      "symbol": "SOXS",
+      "label": "SOXS",
+      "turnover_yi": 8.78,
+      "kind": "stock"
+    },
+    {
+      "symbol": "SPCX",
+      "label": "SPCX",
+      "turnover_yi": 6.96,
+      "kind": "stock"
+    },
+    {
+      "symbol": "XAU",
+      "label": "黄金",
+      "turnover_yi": 26.6,
+      "kind": "commodity"
+    },
+    {
+      "symbol": "WTI",
+      "label": "石油",
+      "turnover_yi": 8.9,
+      "kind": "commodity"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-24 15:05 +08:00",
+  "sample": true,
+  "sample_note": "示例数据 2026-12-24：传统金融一侧为示例值，接入 ApeWisdom / TradingView 后替换",
+  "source_status": {
+    "apewisdom": "sample",
+    "tradingview": "sample"
+  },
+  "tradfi_total_volume": {
+    "turnover_yi_usd": 4850,
+    "sample": true,
+    "source": "TradingView scanner（示例值）",
+    "note": "美股全市场单日成交额示例：真实版由后端用 TradingView scanner 按成交额（股数×股价）汇总，过滤 OTC 与仙股后求和；与币圈 24h 滚动成交额对照时注意时段口径不同（美股单日 vs 币圈 24 小时滚动，含周末/夜盘），USDT 与 USD 按 1:1 对照、未做汇率折算。"
+  },
+  "volume_compare": [
+    {
+      "ticker": "SOXL",
+      "crypto_yi": 47.31,
+      "tradfi_yi_usd": 96.5,
+      "sample": true
+    },
+    {
+      "ticker": "ANT",
+      "crypto_yi": 38.43,
+      "tradfi_yi_usd": 21.6,
+      "sample": true
+    },
+    {
+      "ticker": "NVDA",
+      "crypto_yi": 14.41,
+      "tradfi_yi_usd": 182.4,
+      "sample": true
+    }
+  ],
+  "wsb_mentions": [
+    {
+      "rank": 1,
+      "ticker": "NVDA",
+      "mentions": 1842,
+      "rank_change_24h": 0
+    },
+    {
+      "rank": 2,
+      "ticker": "MSTR",
+      "mentions": 1206,
+      "rank_change_24h": 2
+    },
+    {
+      "rank": 3,
+      "ticker": "MU",
+      "mentions": 987,
+      "rank_change_24h": 1
+    },
+    {
+      "rank": 4,
+      "ticker": "TSLA",
+      "mentions": 912,
+      "rank_change_24h": -2
+    },
+    {
+      "rank": 5,
+      "ticker": "PLTR",
+      "mentions": 764,
+      "rank_change_24h": 3
+    },
+    {
+      "rank": 6,
+      "ticker": "AMD",
+      "mentions": 701,
+      "rank_change_24h": -1
+    },
+    {
+      "rank": 7,
+      "ticker": "QQQ",
+      "mentions": 655,
+      "rank_change_24h": 0
+    },
+    {
+      "rank": 8,
+      "ticker": "SNDK",
+      "mentions": 588,
+      "rank_change_24h": 4
+    }
+  ],
+  "tradfi_turnover": [
+    {
+      "rank": 1,
+      "ticker": "NVDA",
+      "turnover_yi_usd": 182.4,
+      "rank_change_24h": 0
+    },
+    {
+      "rank": 2,
+      "ticker": "TSLA",
+      "turnover_yi_usd": 141.7,
+      "rank_change_24h": 1
+    },
+    {
+      "rank": 3,
+      "ticker": "QQQ",
+      "turnover_yi_usd": 128.9,
+      "rank_change_24h": -1
+    },
+    {
+      "rank": 4,
+      "ticker": "SPY",
+      "turnover_yi_usd": 119.2,
+      "rank_change_24h": 0
+    },
+    {
+      "rank": 5,
+      "ticker": "MU",
+      "turnover_yi_usd": 86.5,
+      "rank_change_24h": 2
+    },
+    {
+      "rank": 6,
+      "ticker": "AMD",
+      "turnover_yi_usd": 74.1,
+      "rank_change_24h": -2
+    },
+    {
+      "rank": 7,
+      "ticker": "MSTR",
+      "turnover_yi_usd": 63.8,
+      "rank_change_24h": 1
+    },
+    {
+      "rank": 8,
+      "ticker": "PLTR",
+      "turnover_yi_usd": 58.4,
+      "rank_change_24h": 0
+    }
+  ]
+}

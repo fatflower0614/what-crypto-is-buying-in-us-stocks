@@ -1,0 +1,171 @@
+{
+ "generated_at": "2026-12-26 21:45 +08:00",
+ "sample": false,
+ "source_status": {
+  "binance_perp": "ok",
+  "binance_bstocks": "ok",
+  "okx": "ok",
+  "bitget": "ok",
+  "gate": "ok",
+  "tradexyz": "ok",
+  "tradingview": "ok",
+  "apewisdom": "ok",
+  "headline": "template",
+  "okx_strip": "ok"
+ },
+ "basis": "前10合计口径",
+ "top10_total_yi": 11.88,
+ "venues": [
+  {
+   "name": "Binance",
+   "share_pct": 55.6,
+   "turnover_yi": 6.6,
+   "total_turnover_yi": 10.0,
+   "intro": "美股永续 + bStocks 代币化现货，量最大的一家。",
+   "top_tickers": [
+    {
+     "ticker": "MSTR",
+     "turnover_yi": 1.22
+    },
+    {
+     "ticker": "SOXL",
+     "turnover_yi": 1.15
+    },
+    {
+     "ticker": "ANT",
+     "turnover_yi": 0.97
+    }
+   ],
+   "profile": {
+    "products": "永续合约 + bStocks 代币化股票",
+    "listings": 219,
+    "max_leverage": null,
+    "tagline": "全球最大的一家",
+    "sample": false
+   }
+  },
+  {
+   "name": "OKX",
+   "share_pct": 19.9,
+   "turnover_yi": 2.37,
+   "total_turnover_yi": 2.83,
+   "intro": "美股永续 + X 前缀代币化现货。",
+   "top_tickers": [
+    {
+     "ticker": "SOXL",
+     "turnover_yi": 0.67
+    },
+    {
+     "ticker": "ANT",
+     "turnover_yi": 0.46
+    },
+    {
+     "ticker": "NVDA",
+     "turnover_yi": 0.4
+    }
+   ],
+   "profile": {
+    "products": "永续合约 + X 前缀代币化股票",
+    "listings": 229,
+    "max_leverage": null,
+    "tagline": "第二大，代币化现货跟进快",
+    "sample": false
+   }
+  },
+  {
+   "name": "Bitget",
+   "share_pct": 10.1,
+   "turnover_yi": 1.19,
+   "total_turnover_yi": 1.75,
+   "intro": "RWA 永续 + rToken 现货，rToken 只算平台成交。",
+   "top_tickers": [
+    {
+     "ticker": "SOXL",
+     "turnover_yi": 0.39
+    },
+    {
+     "ticker": "ANT",
+     "turnover_yi": 0.16
+    },
+    {
+     "ticker": "NVDA",
+     "turnover_yi": 0.14
+    }
+   ],
+   "profile": {
+    "products": "RWA 永续 + rToken 代币化股票",
+    "listings": 3127,
+    "max_leverage": "200×",
+    "tagline": "rToken 标的最全",
+    "sample": false
+   }
+  },
+  {
+   "name": "trade.xyz",
+   "share_pct": 8.6,
+   "turnover_yi": 1.02,
+   "total_turnover_yi": 1.4,
+   "intro": "Hyperliquid 上的 HIP-3 市场，单独列。",
+   "top_tickers": [
+    {
+     "ticker": "COIN",
+     "turnover_yi": 0.3
+    },
+    {
+     "ticker": "ANT",
+     "turnover_yi": 0.24
+    },
+    {
+     "ticker": "NVDA",
+     "turnover_yi": 0.12
+    }
+   ],
+   "profile": {
+    "products": "HIP-3 永续（Hyperliquid 生态）",
+    "listings": 112,
+    "max_leverage": "20×",
+    "tagline": "链上永续，单独列",
+    "sample": false
+   }
+  },
+  {
+   "name": "Gate",
+   "share_pct": 5.9,
+   "turnover_yi": 0.7,
+   "total_turnover_yi": 1.05,
+   "intro": "美股永续 + xStocks/Ondo 代币化现货。Bybit 把美国 IP 全拦了，连公开行情都不给看——行吧，我们换 Gate 了。",
+   "top_tickers": [
+    {
+     "ticker": "SOXL",
+     "turnover_yi": 0.2
+    },
+    {
+     "ticker": "MU",
+     "turnover_yi": 0.12
+    },
+    {
+     "ticker": "ANT",
+     "turnover_yi": 0.1
+    }
+   ],
+   "profile": {
+    "products": "美股永续 + xStocks/Ondo 代币化股票",
+    "listings": 378,
+    "max_leverage": "100×",
+    "tagline": "美股永续标的齐，量还在长",
+    "sample": false
+   }
+  }
+ ],
+ "history_30d": [
+  {
+   "Binance": 10.0,
+   "OKX": 2.83,
+   "Bitget": 1.75,
+   "trade.xyz": 1.4,
+   "Gate": 1.05,
+   "date": "2026-12-26",
+   "total_yi": 17.03
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "generated_at": "2026-12-24 15:05 +08:00",
+ "sample": true,
+ "sample_note": "示例报告列表",
+ "source_status": {
+  "sample": "ok"
+ },
+ "items": [
+  {
+   "type": "日报",
+   "date": "2026-12-24",
+   "headline": "半导体三倍杠杆与 Anthropic，占币圈美股近半壁江山",
+   "dek": "前十占全市场约八成，SOXL 与 ANT 合计 45.6%。",
+   "tickers": [
+    "SOXL",
+    "ANT",
+    "NVDA"
+   ]
+  },
+  {
+   "type": "日报",
+   "date": "2026-12-23",
+   "headline": "圣诞前夜提前收市，币圈合约照常交易",
+   "dek": "美股 13:00（美东）提前收市，夜间流动性通常变薄。",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ]
+  },
+  {
+   "type": "周报",
+   "date": "2026-12-22",
+   "headline": "这一周币圈在买什么：杠杆 ETF 还是主角",
+   "dek": "周度前十与传统金融热度对照，附多空与资金费变化。",
+   "tickers": [
+    "SOXL",
+    "SOXS",
+    "MSTR"
+   ]
+  },
+  {
+   "type": "月报",
+   "date": "2026-11-30",
+   "headline": "11 月月报：代币化现货占比慢慢抬头",
+   "dek": "rToken 与 bStocks 纳入主排名后的首个月度口径说明。",
+   "tickers": [
+    "NVDA",
+    "MU"
+   ]
+  },
+  {
+   "type": "季报",
+   "date": "2026-09-30",
+   "headline": "三季度季报：美股永续从小众变主菜",
+   "dek": "统计起始日与缺失历史说明见报告内页。",
+   "tickers": [
+    "QQQ",
+    "TSLA"
+   ]
+  }
+ ]
+}
