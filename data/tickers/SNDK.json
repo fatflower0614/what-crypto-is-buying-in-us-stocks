@@ -2,8 +2,8 @@
  "rank": 7,
  "ticker": "SNDK",
  "name": "Sandisk Corporation",
- "total_yi": 0.493,
- "contract_yi": 0.483,
+ "total_yi": 0.4949,
+ "contract_yi": 0.4849,
  "tokenized_yi": 0.01,
  "rank_change_24h": -2,
  "long_short_accounts": {
@@ -57,7 +57,7 @@
   "trade.xyz": 0.02,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 20:29 +08:00",
+ "generated_at": "2026-12-27 20:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -69,7 +69,7 @@
   "apewisdom": "ok",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -93,9 +93,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 5.632e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 4.5056e-05
   },
   {
    "venue": "Bitget",
@@ -118,17 +118,6 @@
   },
   {
    "kicker": "个股 · SNDK",
-   "headline": "Investor: Sandisk Is Now His “Top Pick and Largest Position” After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-26 00:36",
-   "tickers": [
-    "SNDK"
-   ],
-   "url": "https://www.tikr.com/blog/investor-sandisk-is-now-his-top-pick-and-largest-position-after-selling-anthropic-its-88-9-billion-of-contracts-explain-why?ref=yahoofinance&tlnk=yf-261225-45pw395m&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SNDK",
    "headline": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?",
    "dek": "",
    "source": "Yahoo Finance",
@@ -137,6 +126,17 @@
     "SNDK"
    ],
    "url": "https://247wallst.com/investing/2026/12/25/sandisk-is-down-9-in-a-week-even-after-a-195-run-this-year-as-wall-street-splits-on-memory-can-sndk-stock-hit-100-in-2027/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "Here's What I Think Sandisk Stock Will Be Worth When 2028 Ends",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-25 19:13",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/25/here-s-what-i-think-sandisk-stock-will-be-worth-when-2028-ends/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [

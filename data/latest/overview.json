@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:29 +08:00",
+ "generated_at": "2026-12-27 20:32 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -12,11 +12,11 @@
   "apewisdom": "ok",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
- "headline_answer": "美股那边成交最热的名单里有 SPY，币圈却没跟，币圈成交最多的是 ANT、NVDA、SOXL，前十只合计占了全市场约 70%。",
- "total_yi": 11.65,
+ "headline_answer": "两极分化是今天最明显的信号。ANT、NVDA、SOXL、MU、SNDK、SPCX 属于两边都热，在币圈与传统美股成交榜同时占住头部。真正的反差来自另一组：SPY、QQQ、TSLA、AAPL 在美股传统成交额榜上都很靠前，但币圈成交榜上只排到 17、11、20、18 名；KORU、EWY、CRCL 则完全反过来，币圈成交榜进前 10，传统美股对应排名只有 301、66、168。成交集中度同样突出：币圈美股成交前 2 名为 ANT、NVDA，合计占比 24.4%；前 10 名合计占比 70.1%。",
+ "total_yi": 11.7,
  "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，USD1 不计；含 rToken/bStocks/Gate gStocks/xStocks 与 Ondo/X 前缀代币化现货",
  "top10_share_pct": 70.1,
  "ticker_count": 3145,
@@ -25,13 +25,13 @@
   {
    "symbol": "BTC",
    "label": "BTC 永续",
-   "turnover_yi": 132.0,
+   "turnover_yi": 132.8,
    "kind": "crypto"
   },
   {
    "symbol": "ETH",
    "label": "ETH 永续",
-   "turnover_yi": 85.3,
+   "turnover_yi": 85.6,
    "kind": "crypto"
   },
   {
@@ -43,13 +43,13 @@
   {
    "symbol": "ANT",
    "label": "ANT",
-   "turnover_yi": 1.46,
+   "turnover_yi": 1.47,
    "kind": "stock"
   },
   {
    "symbol": "NVDA",
    "label": "NVDA",
-   "turnover_yi": 1.36,
+   "turnover_yi": 1.38,
    "kind": "stock"
   },
   {
@@ -61,7 +61,7 @@
   {
    "symbol": "MSTR",
    "label": "MSTR",
-   "turnover_yi": 0.89,
+   "turnover_yi": 0.9,
    "kind": "stock"
   },
   {

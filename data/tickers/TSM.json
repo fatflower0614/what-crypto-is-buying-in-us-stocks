@@ -48,7 +48,7 @@
   null,
   null,
   0.03,
-  0.02
+  0.03
  ],
  "by_venue_yi": {
   "Binance": 0.01,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.01,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 20:29 +08:00",
+ "generated_at": "2026-12-27 20:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -69,7 +69,7 @@
   "apewisdom": "ok",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -81,15 +81,15 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -5.1494e-06,
+   "rate_raw": -4.9892e-06,
    "interval_hours": 1,
-   "rate_8h": -4.11952e-05
+   "rate_8h": -3.99136e-05
   },
   {
    "venue": "Gate",
-   "rate_raw": 9.64e-05,
+   "rate_raw": 9.75e-05,
    "interval_hours": 8.0,
-   "rate_8h": 9.64e-05
+   "rate_8h": 9.75e-05
   },
   {
    "venue": "Bitget",
@@ -470,6 +470,6 @@
   null,
   null,
   0.03,
-  0.02
+  0.03
  ]
 }

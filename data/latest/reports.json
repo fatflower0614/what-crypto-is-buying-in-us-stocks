@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:29 +08:00",
+ "generated_at": "2026-12-27 20:32 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -12,15 +12,15 @@
   "apewisdom": "ok",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "items": [
   {
    "type": "日报",
    "date": "2026-12-27",
-   "headline": "美股在炒 SPY，币圈都在买 ANT、NVDA",
-   "dek": "SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 11.7 亿 USDT，排第一的是 ANT（1.46 亿），第二是 NVDA（1.36 亿），前十只合计占 70.1%。",
+   "headline": "SPY、TSLA 美股热，币圈却只认 KORU、EWY、CRCL",
+   "dek": "ANT、NVDA、SOXL、MU、SNDK、SPCX 两边同时上榜；QQQ、AAPL 等美股热门未入币圈前 10",
    "tickers": [
     "ANT",
     "NVDA",

@@ -2,9 +2,9 @@
  "rank": 15,
  "ticker": "COIN",
  "name": "Coinbase Global, Inc. Class A",
- "total_yi": 0.2038,
- "contract_yi": 0.1937,
- "tokenized_yi": 0.0102,
+ "total_yi": 0.2042,
+ "contract_yi": 0.1941,
+ "tokenized_yi": 0.0101,
  "rank_change_24h": -9,
  "long_short_accounts": {
   "venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.05,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 20:29 +08:00",
+ "generated_at": "2026-12-27 20:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -69,7 +69,7 @@
   "apewisdom": "ok",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -81,9 +81,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -2.78009e-05,
+   "rate_raw": -3.48964e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0002224072
+   "rate_8h": -0.0002791712
   },
   {
    "venue": "Bitget",
@@ -99,9 +99,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0002284433214219,
+   "rate_raw": 0.0002060694618745,
    "interval_hours": 8,
-   "rate_8h": 0.0002284433214219
+   "rate_8h": 0.0002060694618745
   }
  ],
  "news": [],

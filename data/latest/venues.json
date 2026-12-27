@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:29 +08:00",
+ "generated_at": "2026-12-27 20:32 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -12,30 +12,30 @@
   "apewisdom": "ok",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "basis": "前10合计口径",
- "top10_total_yi": 8.16,
+ "top10_total_yi": 8.2,
  "venues": [
   {
    "name": "Binance",
-   "share_pct": 57.1,
-   "turnover_yi": 4.66,
-   "total_turnover_yi": 6.79,
+   "share_pct": 57.0,
+   "turnover_yi": 4.68,
+   "total_turnover_yi": 6.81,
    "intro": "美股永续 + bStocks 代币化现货，量最大的一家。",
    "top_tickers": [
     {
      "ticker": "NVDA",
-     "turnover_yi": 0.76
+     "turnover_yi": 0.77
     },
     {
      "ticker": "ANT",
-     "turnover_yi": 0.69
+     "turnover_yi": 0.7
     },
     {
      "ticker": "MSTR",
-     "turnover_yi": 0.68
+     "turnover_yi": 0.69
     }
    ],
    "profile": {
@@ -48,14 +48,14 @@
   },
   {
    "name": "OKX",
-   "share_pct": 19.8,
-   "turnover_yi": 1.61,
-   "total_turnover_yi": 1.97,
+   "share_pct": 19.9,
+   "turnover_yi": 1.63,
+   "total_turnover_yi": 1.99,
    "intro": "美股永续 + X 前缀代币化现货。",
    "top_tickers": [
     {
      "ticker": "ANT",
-     "turnover_yi": 0.37
+     "turnover_yi": 0.38
     },
     {
      "ticker": "SOXL",
@@ -63,7 +63,7 @@
     },
     {
      "ticker": "NVDA",
-     "turnover_yi": 0.3
+     "turnover_yi": 0.31
     }
    ],
    "profile": {
@@ -104,9 +104,9 @@
   },
   {
    "name": "trade.xyz",
-   "share_pct": 9.0,
+   "share_pct": 8.9,
    "turnover_yi": 0.73,
-   "total_turnover_yi": 1.05,
+   "total_turnover_yi": 1.06,
    "intro": "Hyperliquid 上的 HIP-3 市场，单独列。",
    "top_tickers": [
     {
@@ -170,13 +170,13 @@
    "total_yi": 17.03
   },
   {
-   "Binance": 6.79,
-   "OKX": 1.97,
+   "Binance": 6.81,
+   "OKX": 1.99,
    "Bitget": 1.12,
-   "trade.xyz": 1.05,
+   "trade.xyz": 1.06,
    "Gate": 0.73,
    "date": "2026-12-27",
-   "total_yi": 11.66
+   "total_yi": 11.71
   }
  ]
 }

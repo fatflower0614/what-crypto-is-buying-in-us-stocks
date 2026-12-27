@@ -2,9 +2,9 @@
  "rank": 10,
  "ticker": "CRCL",
  "name": "Circle Internet Group, Inc. Class A",
- "total_yi": 0.3266,
- "contract_yi": 0.2947,
- "tokenized_yi": 0.0319,
+ "total_yi": 0.3276,
+ "contract_yi": 0.2958,
+ "tokenized_yi": 0.0318,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.02,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 20:29 +08:00",
+ "generated_at": "2026-12-27 20:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -69,7 +69,7 @@
   "apewisdom": "ok",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -87,9 +87,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001074096939866,
+   "rate_raw": 8.58869457419e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0001074096939866
+   "rate_8h": 8.58869457419e-05
   },
   {
    "venue": "Gate",
@@ -99,9 +99,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 3.0032e-06,
+   "rate_raw": -9.1371e-06,
    "interval_hours": 1,
-   "rate_8h": 2.40256e-05
+   "rate_8h": -7.30968e-05
   }
  ],
  "news": [

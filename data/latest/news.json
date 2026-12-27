@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:29 +08:00",
+ "generated_at": "2026-12-27 20:32 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -12,23 +12,23 @@
   "apewisdom": "ok",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "lead": {
   "kicker": "头条 · 数据解读",
-  "headline": "美股在炒 SPY，币圈都在买 ANT、NVDA",
-  "dek": "SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 11.7 亿 USDT，排第一的是 ANT（1.46 亿），第二是 NVDA（1.36 亿），前十只合计占 70.1%。",
+  "headline": "SPY、TSLA 美股热，币圈却只认 KORU、EWY、CRCL",
+  "dek": "ANT、NVDA、SOXL、MU、SNDK、SPCX 两边同时上榜；QQQ、AAPL 等美股热门未入币圈前 10",
   "byline": "数据编辑部",
-  "time": "20:29",
+  "time": "20:33",
   "tickers": [
    {
     "ticker": "ANT",
-    "turnover_yi": 1.46
+    "turnover_yi": 1.47
    },
    {
     "ticker": "NVDA",
-    "turnover_yi": 1.36
+    "turnover_yi": 1.38
    },
    {
     "ticker": "SOXL",
@@ -36,7 +36,7 @@
    }
   ],
   "stat": {
-   "value": "24.2%",
+   "value": "24.4%",
    "label": "ANT + NVDA 占全市场成交"
   },
   "url": null
@@ -110,14 +110,14 @@
   },
   {
    "kicker": "个股 · EWY",
-   "headline": "EWY Jun 2027 269.900 put (EWY270617P00269900) Stock Price, News, Quote & History",
+   "headline": "EWY Jan 2027 140.000 call (EWY270122C00140000) Stock Price, News, Quote & History",
    "dek": "",
    "source": "Yahoo! Finance Canada",
-   "time": "12-27 17:23",
+   "time": "12-27 14:46",
    "tickers": [
     "EWY"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54X0Z4YXpYUHVuamwtUktaVzBUZ2pNWkxHdlU5QmRxNlpzeUdCcXg1dTVUTl9oOFJpX1BQcTlVMTNQOTQ4bG1HcnBjcDRKWW5rRTh3YVZyWEc2YkxXdU95eGh5YWY?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Ic0ZZRGFVd29RcDVnRjc2Uk1meVZWc0lIRjBjX2lycUZTa1MwQk1yTUJXRmhuZVM1WXFkRVpaVHJOZmhndVQ0UjBiQmxLNnFyR2tqZzcyeTdzeWdMNnZjcGpQRzc?oc=5"
   },
   {
    "kicker": "个股 · ANT",
@@ -153,17 +153,6 @@
    "url": "https://www.tikr.com/blog/sandisk-is-up-154-2-in-2026-but-70-below-its-high-88-9-billion-of-contracts-must-hold?ref=yahoofinance&tlnk=yf-261226-jhxgh3mc&.tsrc=rss"
   },
   {
-   "kicker": "个股 · SNDK",
-   "headline": "Investor: Sandisk Is Now His “Top Pick and Largest Position” After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-26 00:36",
-   "tickers": [
-    "SNDK"
-   ],
-   "url": "https://www.tikr.com/blog/investor-sandisk-is-now-his-top-pick-and-largest-position-after-selling-anthropic-its-88-9-billion-of-contracts-explain-why?ref=yahoofinance&tlnk=yf-261225-45pw395m&.tsrc=rss"
-  },
-  {
    "kicker": "个股 · MSTR",
    "headline": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque",
    "dek": "",
@@ -173,6 +162,17 @@
     "MSTR"
    ],
    "url": "https://247wallst.com/investing/2026/12/25/strategy-is-bleeding-with-bitcoin-while-bears-scream-collapse-i-cant-stop-buying-the-torque/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-25 23:09",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://247wallst.com/investing/2026/12/25/sandisk-is-down-9-in-a-week-even-after-a-195-run-this-year-as-wall-street-splits-on-memory-can-sndk-stock-hit-100-in-2027/?.tsrc=rss"
   },
   {
    "kicker": "个股 · MSTR",

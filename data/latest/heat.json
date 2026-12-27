@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:29 +08:00",
+ "generated_at": "2026-12-27 20:32 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -12,7 +12,7 @@
   "apewisdom": "ok",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "wsb_mentions": [
@@ -148,13 +148,13 @@
  "volume_compare": [
   {
    "ticker": "ANT",
-   "crypto_yi": 1.46,
+   "crypto_yi": 1.47,
    "tradfi_yi_usd": 163.37,
    "sample": false
   },
   {
    "ticker": "NVDA",
-   "crypto_yi": 1.36,
+   "crypto_yi": 1.38,
    "tradfi_yi_usd": 165.69,
    "sample": false
   },
