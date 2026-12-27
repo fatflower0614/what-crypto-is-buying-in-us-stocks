@@ -3,13 +3,13 @@
  "ticker": "INTC",
  "name": "Intel Corporation",
  "total_yi": 0.0756,
- "contract_yi": 0.0724,
- "tokenized_yi": 0.0033,
+ "contract_yi": 0.0722,
+ "tokenized_yi": 0.0035,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7823,
-  "short_share": 0.2177
+  "long_share": 0.7859,
+  "short_share": 0.2141
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.01,
   "Gate": 0.01
  },
- "generated_at": "2026-12-27 14:59 +08:00",
+ "generated_at": "2026-12-27 15:08 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -79,9 +79,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 3.68693e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 0.0002949544
   },
   {
    "venue": "OKX",

@@ -65,8 +65,8 @@
   }
 
   function cols(){
-    const vol = ["total_yi","币圈 24h 成交额","n"], cap = ["market_cap_yi","市值（示例）","n"],
-          tv = ["tradfi_turnover_yi_usd","美股成交额（示例）","n"];
+    const vol = ["total_yi","币圈 24h 成交额","n"], cap = ["market_cap_yi", isSample ? "市值（示例）" : "市值","n"],
+          tv = ["tradfi_turnover_yi_usd", isSample ? "美股成交额（示例）" : "美股成交额","n"];
     if(basis === "cap") return [["cap_rank","#",""], ["ticker","代码",""], ["name","公司",""], cap, vol,
          ["cap_share_pct","占样本市值","n"], ["rank","币圈成交额名次","n"], ["funding_8h_pct","资金费/8h","n"]];
     if(basis === "tv") return [["tv_rank","#",""], ["ticker","代码",""], ["name","公司",""], tv, vol,
@@ -90,12 +90,12 @@
       });
     }
     $("count-note").textContent = q
-      ? `搜「${query.trim()}」：${rows.length} 只（全名单 ${items.length} 只示例，共 ${data.ticker_count} 个代码）`
+      ? `搜「${query.trim()}」：${rows.length} 只（全名单 ${items.length} 只${isSample?"示例":""}，共 ${data.ticker_count} 个代码）`
       : basis === "cap"
-        ? `默认市值前 50 · 样本市值合计 ${fmtMarketCap(capTotal)} 美元（示例）`
+        ? `默认市值前 50 · 样本市值合计 ${fmtMarketCap(capTotal)} 美元${isSample?"（示例）":""}`
         : basis === "tv"
-          ? `默认美股成交额前 50 · 样本美股成交额合计 ${fmt(tvTotal,1)} 亿美元（示例）`
-          : `默认前 50 · 全市场共 ${data.ticker_count} 个代码，总量 ${fmt(data.total_yi,1)} 亿 USDT（示例）`;
+          ? `默认美股成交额前 50 · 样本美股成交额合计 ${fmt(tvTotal,1)} 亿美元${isSample?"（示例）":""}`
+          : `默认前 50 · 全市场共 ${data.ticker_count} 个代码，总量 ${fmt(data.total_yi,1)} 亿 USDT${isSample?"（示例）":""}`;
     const COLS = cols();
     const head = COLS.map(([k,label,cls]) =>
       `<th class="${cls}" data-key="${k}" title="点表头排序">${label}${sortKey===k ? `<span class="arrow">${sortDir>0?"▲":"▼"}</span>` : ""}</th>`).join("")

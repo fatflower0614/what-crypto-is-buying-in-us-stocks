@@ -380,25 +380,56 @@ def fetch_gate(mapping):
         records.append(rec("Gate", base, usd, "contract", sym,
                            fnum(t.get("funding_rate")), interval_h, cls))
     # Spot tokenized stocks: xStocks (base_name "... xStock", symbol
-    # <TICKER>X_USDT) and Ondo tokenized (<TICKER>ON_USDT). quote_volume
-    # is USDT (NVDAX 20,284 USDT at $140.92). Tiny volume (~0.006亿
-    # combined) but same caliber as other venues' tokenized spot.
+    # <TICKER>X_USDT), Ondo tokenized (<TICKER>ON_USDT) and gStocks
+    # (<TICKER>G_USDT). quote_volume is USDT (NVDAX 20,284 USDT at
+    # $140.92). Tiny volume but same caliber as other venues' tokenized
+    # spot.
+    # Identity comes from the mapping table first (Gate spot rows added
+    # 2026-12-27: 79 gStocks + 50 Ondo + 38 xStocks; tradfi_ticker is
+    # authoritative, e.g. BRKBG->BRK.B, HSBCG->HSBC US ADR, while
+    # TENCENTG/SAMSUNGG/SKHYNIXG/MINIMAXG/ZHIPUG are HK/KR and classify
+    # out). Pairs not yet in the mapping fall back to raw fields, never
+    # to stripping a trailing G/X/ON blindly for gStocks: /spot/
+    # currencies category contains "gstocks" and
+    # tokenized_security_info.underlying is the real ticker (79 live
+    # 2026-12-27). Worked example: NVDAG_USDT base_volume 1029.7 x
+    # last 141.11 ~= quote_volume 144,972 USDT, so quote_volume is
+    # USDT turnover.
+    currencies = get_json("https://api.gateio.ws/api/v4/spot/currencies")
+    g_underlying = {
+        c["currency"]: (c.get("tokenized_security_info") or {}).get("underlying")
+        for c in currencies
+        if "gstocks" in (c.get("category") or [])}
     pairs = get_json("https://api.gateio.ws/api/v4/spot/currency_pairs")
     spot = {t["currency_pair"]: t for t in get_json(
         "https://api.gateio.ws/api/v4/spot/tickers")}
     for pair in pairs:
-        name = (pair.get("base_name") or "").lower()
-        base = pair.get("base") or ""
-        if "xstock" in name and base.endswith("X"):
-            ticker = base[:-1]
-        elif "tokenized" in name and base.endswith("ON"):
-            ticker = base[:-2]
-        else:
+        # Aggregate pairs (e.g. PG_USDT with trade_bases
+        # ["PGG", "PGON", "PGX"]) roll up their component tokenized
+        # pairs; counting both would double-count, so skip aggregates
+        # and count only the components.
+        if pair.get("trade_bases"):
             continue
         if pair.get("quote") != "USDT" or pair.get("trade_status") != "tradable":
             continue
-        if mapping.classify_ticker(ticker) != "stock":
-            continue
+        row = mapping.lookup("Gate", pair["id"])
+        if row is not None and row["product"].startswith("现货"):
+            if mapping.classify(row) != "stock":
+                continue
+            ticker = row["tradfi_ticker"]
+        else:  # not in mapping yet: raw-field fallback, stock-only
+            name = (pair.get("base_name") or "").lower()
+            base = pair.get("base") or ""
+            if base in g_underlying and g_underlying[base]:
+                ticker = g_underlying[base]
+            elif "xstock" in name and base.endswith("X"):
+                ticker = base[:-1]
+            elif "tokenized" in name and base.endswith("ON"):
+                ticker = base[:-2]
+            else:
+                continue
+            if mapping.classify_ticker(ticker) != "stock":
+                continue
         records.append(rec("Gate", ticker,
                            fnum(spot.get(pair["id"], {}).get("quote_volume"), 0.0),
                            "tokenized", pair["id"]))
@@ -590,9 +621,26 @@ def llm_headline(facts):
     if not key or not model:
         return None
     base = os.environ.get("LLM_BASE_URL", "https://api.deepseek.com/v1").rstrip("/")
-    prompt = ("你是财经数据站编辑。只用下面 JSON 里的数字和代码，写一句今日答案和一个头条。"
-              "不许编造数字。只输出 JSON: {\"answer\":...,\"headline\":...,\"dek\":...}\n"
-              + json.dumps(facts, ensure_ascii=False))
+    # 2026-12-27 first Bailian run invented "14" and validation rightly
+    # rejected it (template fallback worked). Ambiguity sources: facts
+    # carried a "time" ("14:59") the validator does not allow, and the
+    # prompt never said derived numbers (sums, counts, ranks, "24h")
+    # are banned. So: drop time, list the exact allowed numbers (the
+    # same set the validator checks), ban everything else numeric.
+    allowed_numbers = sorted(
+        {round(facts[k], 1) for k in
+         ("total_yi", "top10_share_pct", "top2_share_pct")}
+        | {round(t["total_yi"], 1) for t in facts["top"]})
+    llm_facts = {k: v for k, v in facts.items() if k != "time"}
+    prompt = (
+        "你是财经数据站编辑。只用下面 JSON 里的代码，写一句今日答案和一个头条。\n"
+        "数字规则（硬性）：全文出现的每个数字（含百分比）必须原样来自这份"
+        f"允许数字清单：{allowed_numbers}。清单外的任何数字都不许出现，"
+        "包括你自己算出来的合计/占比/名次/只数、日期时间、24 小时这类说法"
+        "（要表达就用汉字，如「前十」「一天」）。不许四舍五入成清单外的值，"
+        "不许把 1.3 亿写成 13 或 130。宁可少写数字，也不要多写。\n"
+        "只输出 JSON: {\"answer\":...,\"headline\":...,\"dek\":...}\n"
+        + json.dumps(llm_facts, ensure_ascii=False))
     r = SESSION.post(base + "/chat/completions", timeout=30,
                      headers={"Authorization": f"Bearer {key}"},
                      json={"model": model, "temperature": 0.4,
@@ -605,9 +653,7 @@ def llm_headline(facts):
                                out["answer"] + out["headline"] + out["dek"]))
     if not mentioned <= allowed_tickers | {"USDT", "USD"}:
         raise ValueError(f"LLM mentioned unknown tickers {mentioned - allowed_tickers}")
-    fact_numbers = {round(facts[k], 1) for k in
-                    ("total_yi", "top10_share_pct", "top2_share_pct")}
-    fact_numbers |= {round(t["total_yi"], 1) for t in facts["top"]}
+    fact_numbers = set(allowed_numbers)  # same list the prompt gave
     for n in re.findall(r"\d+(?:\.\d+)?", out["answer"] + out["headline"] + out["dek"]):
         if not any(abs(float(n) - fn) <= 0.6 for fn in fact_numbers):
             raise ValueError(f"LLM number {n} not in facts")
@@ -657,14 +703,14 @@ VENUE_PROFILE = {
     "OKX": ("永续合约 + X 前缀代币化股票", "第二大，代币化现货跟进快"),
     "Bitget": ("RWA 永续 + rToken 代币化股票", "rToken 标的最全"),
     "trade.xyz": ("HIP-3 永续（Hyperliquid 生态）", "链上永续，单独列"),
-    "Gate": ("美股永续 + xStocks/Ondo 代币化股票", "美股永续标的齐，量还在长"),
+    "Gate": ("美股永续 + gStocks/xStocks/Ondo 代币化股票", "美股永续标的齐，量还在长"),
 }
 VENUE_INTRO = {
     "Binance": "美股永续 + bStocks 代币化现货，量最大的一家。",
     "OKX": "美股永续 + X 前缀代币化现货。",
     "Bitget": "RWA 永续 + rToken 现货，rToken 只算平台成交。",
     "trade.xyz": "Hyperliquid 上的 HIP-3 市场，单独列。",
-    "Gate": "美股永续 + xStocks/Ondo 代币化现货。Bybit 把美国 IP 全拦了，连公开行情都不给看——行吧，我们换 Gate 了。",
+    "Gate": "美股永续 + gStocks/xStocks/Ondo 代币化现货。Bybit 把美国 IP 全拦了，连公开行情都不给看——行吧，我们换 Gate 了。",
 }
 
 
@@ -854,7 +900,7 @@ def main():
     write_json(latest / "overview.json", {**base,
         "headline_answer": answer, "total_yi": yi(total_usd, 2),
         "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，"
-                      "USD1 不计；含 rToken/bStocks/Gate xStocks 与 Ondo/X 前缀代币化现货",
+                      "USD1 不计；含 rToken/bStocks/Gate gStocks/xStocks 与 Ondo/X 前缀代币化现货",
         "top10_share_pct": facts["top10_share_pct"],
         "ticker_count": len(ranked), "compare_mode": "stocks_side_by_side",
         "ticker_strip": strip})

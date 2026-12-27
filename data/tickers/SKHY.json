@@ -2,18 +2,18 @@
  "rank": 13,
  "ticker": "SKHY",
  "name": "SKHY",
- "total_yi": 0.2177,
- "contract_yi": 0.2137,
- "tokenized_yi": 0.004,
+ "total_yi": 0.216,
+ "contract_yi": 0.2115,
+ "tokenized_yi": 0.0044,
  "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6517,
-  "short_share": 0.3483
+  "long_share": 0.6526,
+  "short_share": 0.3474
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.99,
+ "share_pct": 1.97,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
@@ -51,13 +51,13 @@
   0.22
  ],
  "by_venue_yi": {
-  "Binance": 0.11,
+  "Binance": 0.12,
   "OKX": 0.02,
   "Bitget": 0.03,
   "trade.xyz": 0.01,
-  "Gate": 0.04
+  "Gate": 0.03
  },
- "generated_at": "2026-12-27 14:59 +08:00",
+ "generated_at": "2026-12-27 15:08 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -91,15 +91,15 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001341799011155,
+   "rate_raw": 0.0001512084610845,
    "interval_hours": 8,
-   "rate_8h": 0.0001341799011155
+   "rate_8h": 0.0001512084610845
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.23906e-05,
+   "rate_raw": 4.28286e-05,
    "interval_hours": 1,
-   "rate_8h": 9.91248e-05
+   "rate_8h": 0.0003426288
   }
  ],
  "turnover_history_yi": [
