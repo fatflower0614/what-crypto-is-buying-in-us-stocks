@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 14:59 +08:00",
+ "generated_at": "2026-12-27 15:08 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -15,26 +15,26 @@
  },
  "lead": {
   "kicker": "头条 · 数据解读",
-  "headline": "NVDA 与 ANT，占币圈美股 24.2%",
-  "dek": "币圈美股 24 小时成交约 10.9 亿 USDT，前十只合计占 68.5%。排第一的是 NVDA（1.35 亿），第二是 ANT（1.31 亿）。",
+  "headline": "NVDA 与 ANT，占币圈美股 24.3%",
+  "dek": "币圈美股 24 小时成交约 10.9 亿 USDT，前十只合计占 68.6%。排第一的是 NVDA（1.34 亿），第二是 ANT（1.32 亿）。",
   "byline": "数据编辑部",
-  "time": "14:59",
+  "time": "15:10",
   "tickers": [
    {
     "ticker": "NVDA",
-    "turnover_yi": 1.35
+    "turnover_yi": 1.34
    },
    {
     "ticker": "ANT",
-    "turnover_yi": 1.31
+    "turnover_yi": 1.32
    },
    {
     "ticker": "SOXL",
-    "turnover_yi": 1.26
+    "turnover_yi": 1.25
    }
   ],
   "stat": {
-   "value": "24.2%",
+   "value": "24.3%",
    "label": "NVDA + ANT 占全市场成交"
   },
   "url": null

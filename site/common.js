@@ -1,8 +1,9 @@
 /* 币圈美股在买啥 — 全站共享
-   读 sample-data/ 下的示例 JSON；真实数据接入时把 DATA_BASE 换成 ../data/latest/ 即可，
-   字段结构按 PRD 第 7 节。某个文件读不到时，对应区块显示「数据缺失」，不拿旧数冒充。 */
+   读 ../data/latest/ 下的真实数据 JSON（后端 backend/update_data.py 每 2–4 小时生成），
+   字段结构按 PRD 第 7 节。某个文件读不到时，对应区块显示「数据缺失」，不拿旧数冒充。
+   site/sample-data/ 仅作离线示例保留，不再被页面读取。 */
 "use strict";
-const DATA_BASE = "sample-data/";
+const DATA_BASE = "../data/latest/";
 const cssVar = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const VENUE_ORDER = ["Binance","OKX","Bitget","trade.xyz","Gate"];
 const VENUE_COLORS = Object.fromEntries(VENUE_ORDER.map((v,i)=>[v, cssVar("--chart-"+(i+1)) || "#888"]));

@@ -8,8 +8,8 @@
  "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.505,
-  "short_share": 0.495
+  "long_share": 0.4927,
+  "short_share": 0.5073
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 14:59 +08:00",
+ "generated_at": "2026-12-27 15:08 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

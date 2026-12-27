@@ -2,18 +2,18 @@
  "rank": 33,
  "ticker": "AVGO",
  "name": "Broadcom Inc.",
- "total_yi": 0.0414,
- "contract_yi": 0.0405,
- "tokenized_yi": 0.0009,
+ "total_yi": 0.041,
+ "contract_yi": 0.04,
+ "tokenized_yi": 0.0011,
  "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4889,
-  "short_share": 0.5111
+  "long_share": 0.4956,
+  "short_share": 0.5044
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.38,
+ "share_pct": 0.37,
  "market_cap_yi": 19058.4,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 38.86,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 14:59 +08:00",
+ "generated_at": "2026-12-27 15:08 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -84,12 +84,6 @@
    "rate_8h": 0.0
   },
   {
-   "venue": "Gate",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0
-  },
-  {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
@@ -97,9 +91,15 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 1.59245e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 0.000127396
+  },
+  {
+   "venue": "Gate",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0
   }
  ],
  "turnover_history_yi": [

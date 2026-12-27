@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 14:51 +08:00",
+ "generated_at": "2026-12-27 14:52 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -97,9 +97,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -2.21083e-05,
+   "rate_raw": -2.19945e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0001768664
+   "rate_8h": -0.000175956
   }
  ],
  "turnover_history_yi": [

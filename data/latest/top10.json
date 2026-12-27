@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 14:59 +08:00",
+ "generated_at": "2026-12-27 15:08 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -18,18 +18,18 @@
    "rank": 1,
    "ticker": "NVDA",
    "name": "NVIDIA Corporation",
-   "total_yi": 1.3453,
-   "contract_yi": 1.309,
-   "tokenized_yi": 0.0363,
+   "total_yi": 1.3424,
+   "contract_yi": 1.3048,
+   "tokenized_yi": 0.0376,
    "rank_change_24h": 2,
    "long_short_accounts": {
     "venue": "Binance",
-    "long_share": 0.748,
-    "short_share": 0.252
+    "long_share": 0.7477,
+    "short_share": 0.2523
    },
    "funding_8h_pct": 0.0,
    "funding_venue": "Binance",
-   "share_pct": 12.3,
+   "share_pct": 12.27,
    "market_cap_yi": 34039.2,
    "cap_kind": "市值",
    "tradfi_turnover_yi_usd": 165.69,
@@ -64,10 +64,10 @@
     null,
     null,
     1.68,
-    1.35
+    1.34
    ],
    "by_venue_yi": {
-    "Binance": 0.73,
+    "Binance": 0.72,
     "OKX": 0.33,
     "Bitget": 0.07,
     "trade.xyz": 0.19,
@@ -78,9 +78,9 @@
    "rank": 2,
    "ticker": "ANT",
    "name": "Anthropic, PBC Class A",
-   "total_yi": 1.3054,
-   "contract_yi": 1.288,
-   "tokenized_yi": 0.0174,
+   "total_yi": 1.3196,
+   "contract_yi": 1.302,
+   "tokenized_yi": 0.0175,
    "rank_change_24h": 0,
    "long_short_accounts": {
     "venue": "Binance",
@@ -89,7 +89,7 @@
    },
    "funding_8h_pct": 0.0,
    "funding_venue": "Binance",
-   "share_pct": 11.93,
+   "share_pct": 12.06,
    "market_cap_yi": 20992.3,
    "cap_kind": "市值",
    "tradfi_turnover_yi_usd": 163.37,
@@ -124,12 +124,12 @@
     null,
     null,
     1.93,
-    1.31
+    1.32
    ],
    "by_venue_yi": {
-    "Binance": 0.63,
+    "Binance": 0.64,
     "OKX": 0.33,
-    "Bitget": 0.09,
+    "Bitget": 0.1,
     "trade.xyz": 0.19,
     "Gate": 0.06
    }
@@ -138,18 +138,18 @@
    "rank": 3,
    "ticker": "SOXL",
    "name": "Direxion Daily Semiconductor Bull 3X ETF",
-   "total_yi": 1.2556,
-   "contract_yi": 1.2364,
-   "tokenized_yi": 0.0192,
+   "total_yi": 1.2538,
+   "contract_yi": 1.2344,
+   "tokenized_yi": 0.0194,
    "rank_change_24h": -2,
    "long_short_accounts": {
     "venue": "Binance",
-    "long_share": 0.7431,
-    "short_share": 0.2569
+    "long_share": 0.7397,
+    "short_share": 0.2603
    },
    "funding_8h_pct": 0.0,
    "funding_venue": "Binance",
-   "share_pct": 11.48,
+   "share_pct": 11.46,
    "market_cap_yi": 158.1,
    "cap_kind": "基金规模",
    "tradfi_turnover_yi_usd": 44.39,
@@ -184,32 +184,32 @@
     null,
     null,
     2.49,
-    1.26
+    1.25
    ],
    "by_venue_yi": {
     "Binance": 0.6,
     "OKX": 0.34,
     "Bitget": 0.2,
     "trade.xyz": 0.04,
-    "Gate": 0.08
+    "Gate": 0.07
    }
   },
   {
    "rank": 4,
    "ticker": "MSTR",
    "name": "Strategy Inc Class A",
-   "total_yi": 0.8469,
-   "contract_yi": 0.8167,
-   "tokenized_yi": 0.0302,
+   "total_yi": 0.85,
+   "contract_yi": 0.8193,
+   "tokenized_yi": 0.0307,
    "rank_change_24h": 0,
    "long_short_accounts": {
     "venue": "Binance",
-    "long_share": 0.6979,
-    "short_share": 0.3021
+    "long_share": 0.7041,
+    "short_share": 0.2959
    },
    "funding_8h_pct": 0.0,
    "funding_venue": "Binance",
-   "share_pct": 7.74,
+   "share_pct": 7.77,
    "market_cap_yi": 278.3,
    "cap_kind": "市值",
    "tradfi_turnover_yi_usd": 22.58,
@@ -247,7 +247,7 @@
     0.85
    ],
    "by_venue_yi": {
-    "Binance": 0.65,
+    "Binance": 0.66,
     "OKX": 0.1,
     "Bitget": 0.06,
     "trade.xyz": 0.01,
@@ -258,18 +258,18 @@
    "rank": 5,
    "ticker": "KORU",
    "name": "Direxion Daily MSCI South Korea Bull 3X ETF",
-   "total_yi": 0.6847,
-   "contract_yi": 0.681,
-   "tokenized_yi": 0.0037,
+   "total_yi": 0.6892,
+   "contract_yi": 0.6854,
+   "tokenized_yi": 0.0038,
    "rank_change_24h": 3,
    "long_short_accounts": {
     "venue": "Binance",
-    "long_share": 0.7768,
-    "short_share": 0.2232
+    "long_share": 0.7717,
+    "short_share": 0.2283
    },
    "funding_8h_pct": 0.0,
    "funding_venue": "Binance",
-   "share_pct": 6.26,
+   "share_pct": 6.3,
    "market_cap_yi": 8.6,
    "cap_kind": "基金规模",
    "tradfi_turnover_yi_usd": 1.82,
@@ -304,13 +304,13 @@
     null,
     null,
     0.62,
-    0.68
+    0.69
    ],
    "by_venue_yi": {
     "Binance": 0.44,
     "OKX": 0.06,
     "Bitget": 0.09,
-    "trade.xyz": 0.06,
+    "trade.xyz": 0.07,
     "Gate": 0.04
    }
   },
@@ -318,18 +318,18 @@
    "rank": 6,
    "ticker": "MU",
    "name": "Micron Technology, Inc.",
-   "total_yi": 0.4918,
-   "contract_yi": 0.4838,
-   "tokenized_yi": 0.008,
+   "total_yi": 0.4903,
+   "contract_yi": 0.482,
+   "tokenized_yi": 0.0083,
    "rank_change_24h": 1,
    "long_short_accounts": {
     "venue": "Binance",
-    "long_share": 0.673,
-    "short_share": 0.327
+    "long_share": 0.6738,
+    "short_share": 0.3262
    },
    "funding_8h_pct": 0.0,
    "funding_venue": "Binance",
-   "share_pct": 4.5,
+   "share_pct": 4.48,
    "market_cap_yi": 8595.1,
    "cap_kind": "市值",
    "tradfi_turnover_yi_usd": 118.6,
@@ -378,18 +378,18 @@
    "rank": 7,
    "ticker": "EWY",
    "name": "iShares MSCI South Korea ETF",
-   "total_yi": 0.476,
-   "contract_yi": 0.4749,
-   "tokenized_yi": 0.0011,
+   "total_yi": 0.4768,
+   "contract_yi": 0.4757,
+   "tokenized_yi": 0.0012,
    "rank_change_24h": 11,
    "long_short_accounts": {
     "venue": "Binance",
-    "long_share": 0.5226,
-    "short_share": 0.4774
+    "long_share": 0.5292,
+    "short_share": 0.4708
    },
    "funding_8h_pct": 0.0,
    "funding_venue": "Binance",
-   "share_pct": 4.35,
+   "share_pct": 4.36,
    "market_cap_yi": 188.8,
    "cap_kind": "基金规模",
    "tradfi_turnover_yi_usd": 7.29,
@@ -438,18 +438,18 @@
    "rank": 8,
    "ticker": "SNDK",
    "name": "Sandisk Corporation",
-   "total_yi": 0.4238,
-   "contract_yi": 0.4159,
+   "total_yi": 0.4209,
+   "contract_yi": 0.413,
    "tokenized_yi": 0.0079,
    "rank_change_24h": -3,
    "long_short_accounts": {
     "venue": "Binance",
-    "long_share": 0.7298,
-    "short_share": 0.2702
+    "long_share": 0.7288,
+    "short_share": 0.2712
    },
    "funding_8h_pct": 0.0,
    "funding_venue": "Binance",
-   "share_pct": 3.87,
+   "share_pct": 3.85,
    "market_cap_yi": 995.6,
    "cap_kind": "市值",
    "tradfi_turnover_yi_usd": 45.05,
@@ -488,7 +488,7 @@
    ],
    "by_venue_yi": {
     "Binance": 0.22,
-    "OKX": 0.14,
+    "OKX": 0.15,
     "Bitget": 0.02,
     "trade.xyz": 0.02,
     "Gate": 0.02
@@ -496,20 +496,80 @@
   },
   {
    "rank": 9,
-   "ticker": "SPCX",
-   "name": "Space Exploration Technologies Corp",
-   "total_yi": 0.3331,
-   "contract_yi": 0.321,
-   "tokenized_yi": 0.0121,
-   "rank_change_24h": 0,
+   "ticker": "CRCL",
+   "name": "Circle Internet Group, Inc. Class A",
+   "total_yi": 0.3311,
+   "contract_yi": 0.3014,
+   "tokenized_yi": 0.0298,
+   "rank_change_24h": 2,
    "long_short_accounts": {
     "venue": "Binance",
-    "long_share": 0.5797,
-    "short_share": 0.4203
+    "long_share": 0.783,
+    "short_share": 0.217
    },
    "funding_8h_pct": 0.0,
    "funding_venue": "Binance",
-   "share_pct": 3.04,
+   "share_pct": 3.03,
+   "market_cap_yi": 122.9,
+   "cap_kind": "市值",
+   "tradfi_turnover_yi_usd": 3.08,
+   "tradfi_sample": false,
+   "turnover_30d_yi": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0.47,
+    0.33
+   ],
+   "by_venue_yi": {
+    "Binance": 0.22,
+    "OKX": 0.04,
+    "Bitget": 0.04,
+    "trade.xyz": 0.02,
+    "Gate": 0.02
+   }
+  },
+  {
+   "rank": 10,
+   "ticker": "SPCX",
+   "name": "Space Exploration Technologies Corp",
+   "total_yi": 0.3308,
+   "contract_yi": 0.3181,
+   "tokenized_yi": 0.0127,
+   "rank_change_24h": -1,
+   "long_short_accounts": {
+    "venue": "Binance",
+    "long_share": 0.5771,
+    "short_share": 0.4229
+   },
+   "funding_8h_pct": 0.0,
+   "funding_venue": "Binance",
+   "share_pct": 3.02,
    "market_cap_yi": 21071.0,
    "cap_kind": "市值",
    "tradfi_turnover_yi_usd": 68.8,
@@ -551,66 +611,6 @@
     "OKX": 0.05,
     "Bitget": 0.02,
     "trade.xyz": 0.05,
-    "Gate": 0.02
-   }
-  },
-  {
-   "rank": 10,
-   "ticker": "CRCL",
-   "name": "Circle Internet Group, Inc. Class A",
-   "total_yi": 0.328,
-   "contract_yi": 0.2986,
-   "tokenized_yi": 0.0294,
-   "rank_change_24h": 1,
-   "long_short_accounts": {
-    "venue": "Binance",
-    "long_share": 0.7823,
-    "short_share": 0.2177
-   },
-   "funding_8h_pct": 0.0,
-   "funding_venue": "Binance",
-   "share_pct": 3.0,
-   "market_cap_yi": 122.9,
-   "cap_kind": "市值",
-   "tradfi_turnover_yi_usd": 3.08,
-   "tradfi_sample": false,
-   "turnover_30d_yi": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    0.47,
-    0.33
-   ],
-   "by_venue_yi": {
-    "Binance": 0.22,
-    "OKX": 0.03,
-    "Bitget": 0.04,
-    "trade.xyz": 0.02,
     "Gate": 0.02
    }
   }

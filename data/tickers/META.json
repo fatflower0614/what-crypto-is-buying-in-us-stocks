@@ -2,18 +2,18 @@
  "rank": 16,
  "ticker": "META",
  "name": "Meta Platforms Inc Class A",
- "total_yi": 0.1675,
- "contract_yi": 0.1666,
- "tokenized_yi": 0.0009,
+ "total_yi": 0.1646,
+ "contract_yi": 0.1636,
+ "tokenized_yi": 0.001,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.2927,
-  "short_share": 0.7073
+  "long_share": 0.2915,
+  "short_share": 0.7085
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.53,
+ "share_pct": 1.5,
  "market_cap_yi": 18836.7,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 39.68,
@@ -48,7 +48,7 @@
   null,
   null,
   0.21,
-  0.17
+  0.16
  ],
  "by_venue_yi": {
   "Binance": 0.13,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.03,
   "Gate": 0.01
  },
- "generated_at": "2026-12-27 14:59 +08:00",
+ "generated_at": "2026-12-27 15:08 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -467,6 +467,6 @@
   null,
   null,
   0.21,
-  0.17
+  0.16
  ]
 }

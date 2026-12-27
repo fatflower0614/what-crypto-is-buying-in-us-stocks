@@ -2,14 +2,14 @@
  "rank": 30,
  "ticker": "DRAM",
  "name": "DRAM",
- "total_yi": 0.0461,
- "contract_yi": 0.045,
+ "total_yi": 0.046,
+ "contract_yi": 0.0448,
  "tokenized_yi": 0.0011,
  "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5802,
-  "short_share": 0.4198
+  "long_share": 0.5825,
+  "short_share": 0.4175
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.01,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 14:59 +08:00",
+ "generated_at": "2026-12-27 15:08 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -79,9 +79,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.6843e-06,
+   "rate_raw": 4.53416e-05,
    "interval_hours": 1,
-   "rate_8h": 5.34744e-05
+   "rate_8h": 0.0003627328
   },
   {
    "venue": "Bitget",
