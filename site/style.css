@@ -776,3 +776,14 @@ html[data-palette="p2"] .page-hero .news-kicker{color:var(--c-teal)}
 .news-link:hover{text-decoration:underline;text-underline-offset:3px}
 .x-card-link{position:absolute;inset:0;z-index:1}
 .x-card .x-tks{position:relative;z-index:2}
+
+/* 手机端小修：集中度标签单行、各家分布数值靠右不折行、表格横向滚动 */
+.stat-cell .sl{white-space:nowrap}
+.detail-rail .venue-legend-row .vs{margin-left:auto;white-space:nowrap;font-family:var(--mono)}
+.detail-rail .venue-legend-row .vv{margin-left:10px}
+@media (max-width:680px){
+  .stat-cell{padding:13px 14px}
+  .stat-cell .sv{font-size:25px}
+  .stocks-table{min-width:720px}
+  .table-scroll{-webkit-overflow-scrolling:touch}
+}

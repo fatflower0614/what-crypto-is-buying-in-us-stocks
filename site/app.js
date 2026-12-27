@@ -42,7 +42,7 @@ function renderHero(overview, news){
   }
 }
 
-/* 成交量对照带：币圈美股 24h 总量 vs 美股全市场单日成交额（TradingView 口径，示例）。
+/* 成交量对照带：币圈美股 24h 总量 vs 美股全市场单日成交额（TradingView 口径）。
    比例条按真实比例等比画（币圈约占 3.9%，就是一小段），另加放大示意并明确标注非等比，
    不偷偷拉长。个股小对照：同一只股票币圈成交 vs 美股成交。 */
 function renderVolumeCompare(overview, heat){
@@ -165,7 +165,7 @@ async function renderTop10(top10){
     : `数据时间 ${g?g.time:""}（北京时间），含 Bitget rToken、Binance bStocks 与 USDC 计价合约；${coverageNote(top10)}。`;
   const max = Math.max(...top10.items.map(it => it.total_yi));
   const head = `<div class="top10-head"><span>#</span><span>代码</span><span>24h 成交额（合约 / 代币化现货）</span>
-    <span class="r">总额</span><span>多空（账户数）</span><span class="r">资金费</span><span class="r">近30天成交额</span></div>`;
+    <span class="r">总额</span><span>多空（账户数）</span><span class="r">资金费</span><span class="r">成交额趋势（积累中）</span></div>`;
   const rows = top10.items.map(it => {
     const w = it.total_yi/max*100, cw = it.contract_yi/it.total_yi*100;
     const ls = it.long_short_accounts;
@@ -236,7 +236,7 @@ async function renderVenues(){
   const v = await load("venues.json");
   const vs=$("venues-sub"), vt=$("venues-chart-title"), g=genParts(v);
   if(vs) vs.textContent = `左边看各家交易所各占多少、每家最热的三只${v.sample?"（示例）":""}；右边是今日大事和个股新闻。贡献占比为 ${g?g.time:""} 前 10 合计口径，trade.xyz 单独列。${v.sample?"":"" + coverageNote(v) + "。"}`;
-  if(vt) vt.textContent = "近 30 天各家成交额" + (v.sample?"（示例序列）":"");
+  if(vt) vt.textContent = "各家成交额 · 历史积累中（已收集 " + (v.history_30d||[]).length + " 天）";
   $("donut").innerHTML = donut(v.venues, v.top10_total_yi);
   $("venue-legend").innerHTML = v.venues.map(x=>`
     <div class="venue-legend-row"><span class="sw" style="background:${VENUE_COLORS[x.name]}"></span>

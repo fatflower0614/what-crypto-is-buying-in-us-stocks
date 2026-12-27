@@ -29,24 +29,26 @@
       dek: "默认列出成交额前 50，前 50 以外也能搜。黄金、白银、原油和外汇不算股票，不进这个名单；未上市公司在 <a href=\"preipo.html\">pre-IPO</a> 单独一块。",
       stamp: isSample ? "示例数据 · 11 名以后为版式示例" : `数据时间 · ${when}（北京时间）`,
       foot: isSample ? `前 10 总额为 ${when}（北京时间）快照；集中度按当天总量计算。多空为账户数，不是资金金额；资金费统一为 8 小时口径。点代码进详情页。` : `数据时间 ${when}（北京时间）；${coverageNote(data)}，集中度按当天总量计算。多空为账户数，不是资金金额；资金费统一为 8 小时口径。点代码进详情页。`,
-      conc: data.concentration || {}, concLabel: "占全市场", concNote: g ? `（${g.date}）` : "",
+      conc: data.concentration || {}, concLabel: "占全市场",
     },
     cap: {
       kicker: "全部股票 · 按市值",
       dek: "同一批币圈在交易的美股标的，改按公司市值排：成交最热的 SOXL、ANT 不一定是体量最大的。ETF 没有市值，用基金规模代替并标明；未上市公司在 <a href=\"preipo.html\">pre-IPO</a> 单独一块。",
       stamp: isSample ? "市值示例 · 量级示意" : "市值 · 后端数据",
       foot: (isSample ? "市值是示例值（亿美元，量级示意）；" : "市值由后端填（亿美元）；") + "ETF 无市值，显示基金规模。集中度按本页样本市值合计计算。多空为账户数，不是资金金额；资金费统一为 8 小时口径。点代码进详情页。",
-      conc: data.cap_concentration || {}, concLabel: "占样本市值", concNote: isSample ? "（示例）" : "",
+      conc: data.cap_concentration || {}, concLabel: "占样本市值",
     },
     tv: {
       kicker: "全部股票 · 按 TradingView 交易量",
       dek: "同一批币圈在交易的美股标的，改按美股成交额排（TradingView 口径）：华尔街那边谁成交最多，再对照币圈名次，看两边热度差多远。未上市公司在 <a href=\"preipo.html\">pre-IPO</a> 单独一块。",
       stamp: isSample ? "美股成交额示例 · 接入 TradingView 后替换" : "美股成交额 · TradingView 口径",
       foot: (isSample ? "美股成交额是示例值（亿美元，单日，TradingView 口径）；" : "美股成交额由后端从 TradingView scanner 按成交额（股数×股价）取、过滤 OTC 与仙股；") + "币圈为 24 小时滚动成交额，两边时段不完全对齐，USDT 与 USD 按 1:1 对照。集中度按本页样本美股成交额合计计算。多空为账户数，不是资金金额；资金费统一为 8 小时口径。点代码进详情页。",
-      conc: concOf(byTv, "tradfi_turnover_yi_usd", tvTotal), concLabel: "占样本美股成交", concNote: isSample ? "（示例）" : "",
+      conc: concOf(byTv, "tradfi_turnover_yi_usd", tvTotal), concLabel: "占样本美股成交",
     },
   };
 
+  const titleEl = $("stocks-title");
+  if(titleEl && data.ticker_count) titleEl.textContent = `币圈美股全量榜：共 ${data.ticker_count} 只，默认看前 50，全量可搜`;
   function renderChrome(){
     const t = TEXT[basis];
     $("basis-kicker").textContent = t.kicker;
@@ -61,7 +63,7 @@
     $("conc-strip").innerHTML = [
       [t.conc.top10_pct, "前 10 " + t.concLabel], [t.conc.top20_pct, "前 20 " + t.concLabel],
       [t.conc.top30_pct, "前 30 " + t.concLabel], [t.conc.top50_pct, "前 50 " + t.concLabel],
-    ].map(([v,l]) => `<div class="stat-cell"><span class="sv">${v != null ? v.toFixed(1) + "%" : "—"}</span><span class="sl">${l}${t.concNote}</span></div>`).join("");
+    ].map(([v,l]) => `<div class="stat-cell"><span class="sv">${v != null ? v.toFixed(1) + "%" : "—"}</span><span class="sl">${l}</span></div>`).join("");
   }
 
   function cols(){
@@ -99,7 +101,7 @@
     const COLS = cols();
     const head = COLS.map(([k,label,cls]) =>
       `<th class="${cls}" data-key="${k}" title="点表头排序">${label}${sortKey===k ? `<span class="arrow">${sortDir>0?"▲":"▼"}</span>` : ""}</th>`).join("")
-      + `<th>合约 / 代币化</th><th>多空（账户数）</th>`;
+      + `<th>多空（账户数）</th>`;
     const maxVol = Math.max(...items.map(it => it.total_yi), 0.01);
     const maxTv = Math.max(...items.map(it => it.tradfi_turnover_yi_usd||0), 0.01);
     const maxLogCap = Math.log10(Math.max(...items.map(it => it.market_cap_yi||1)));
@@ -132,11 +134,9 @@
         <td class="name">${esc(it.name)}</td>
         ${mid}
         <td class="n">${f == null ? "暂无" : `<span class="chg ${f>=0?"up":"down"}">${f>=0?"+":""}${f.toFixed(4)}%</span>`}</td>
-        <td><div class="mini-bar" style="width:${barW.toFixed(0)}%" title="合约 ${fmt(it.contract_yi)} 亿 · 代币化 ${fmt(it.tokenized_yi)} 亿">
-          <div class="seg-contract" style="width:${cw.toFixed(1)}%"></div><div class="seg-token" style="width:${(100-cw).toFixed(1)}%"></div></div></td>
         <td class="n" style="white-space:nowrap">${ls ? `多 ${(ls.long_share*100).toFixed(0)}% · 空 ${(ls.short_share*100).toFixed(0)}%` : "暂无"}</td>
       </tr>`;
-    }).join("") : `<tr class="empty-row"><td colspan="10">没搜到「${esc(query.trim())}」。换个代码试试，或去 <a href="preipo.html">pre-IPO</a> 看看未上市公司。</td></tr>`;
+    }).join("") : `<tr class="empty-row"><td colspan="9">没搜到「${esc(query.trim())}」。换个代码试试，或去 <a href="preipo.html">pre-IPO</a> 看看未上市公司。</td></tr>`;
     $("stocks-table").innerHTML = `<table class="stocks-table"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`;
     document.querySelectorAll(".stocks-table th[data-key]").forEach(th => {
       th.addEventListener("click", () => {
