@@ -2,14 +2,14 @@
  "rank": 50,
  "ticker": "ARM",
  "name": "ARM",
- "total_yi": 0.0126,
- "contract_yi": 0.0126,
+ "total_yi": 0.0128,
+ "contract_yi": 0.0128,
  "tokenized_yi": 0.0,
  "rank_change_24h": 7,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5163,
-  "short_share": 0.4837
+  "long_share": 0.517,
+  "short_share": 0.483
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 19:01 +08:00",
+ "generated_at": "2026-12-27 20:05 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +67,8 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
   "headline": "template",
   "okx_strip": "ok"
  },
@@ -102,6 +104,7 @@
    "rate_8h": 0.0
   }
  ],
+ "news": [],
  "turnover_history_yi": [
   null,
   null,

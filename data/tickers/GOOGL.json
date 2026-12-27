@@ -2,14 +2,14 @@
  "rank": 13,
  "ticker": "GOOGL",
  "name": "Alphabet Inc. Class A",
- "total_yi": 0.2342,
- "contract_yi": 0.2183,
- "tokenized_yi": 0.016,
+ "total_yi": 0.2415,
+ "contract_yi": 0.225,
+ "tokenized_yi": 0.0164,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8068,
-  "short_share": 0.1932
+  "long_share": 0.8069,
+  "short_share": 0.1931
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -48,7 +48,7 @@
   null,
   null,
   0.28,
-  0.23
+  0.24
  ],
  "by_venue_yi": {
   "Binance": 0.13,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.05,
   "Gate": 0.01
  },
- "generated_at": "2026-12-27 19:01 +08:00",
+ "generated_at": "2026-12-27 20:05 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +67,8 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
   "headline": "template",
   "okx_strip": "ok"
  },
@@ -102,6 +104,7 @@
    "rate_8h": 0.0
   }
  ],
+ "news": [],
  "turnover_history_yi": [
   null,
   null,
@@ -467,6 +470,6 @@
   null,
   null,
   0.28,
-  0.23
+  0.24
  ]
 }

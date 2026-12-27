@@ -591,6 +591,203 @@ def okx_funding(symbol):
         return None, 8
 
 
+# ---------------------------------------------------------------- news/events
+# CEV-OS (free, no key; both endpoints returned 200 on 2026-12-27).
+# macro-calendar events carry eventType/name/releaseAt(UTC); catalysts
+# carry kind/title/at(UTC)/impact_tier/ticker. We keep US-stock-relevant
+# macro (FOMC/CPI/payrolls/PCE/GDP/jobless) + medium/high auctions and
+# earnings; low-impact T-bill auctions are dropped.
+MACRO_KEEP = {"fomc", "fomc_minutes", "cpi", "ppi", "nonfarm_payrolls",
+              "payrolls", "employment_situation", "pce", "gdp",
+              "jobless_claims", "retail_sales", "ism_manufacturing",
+              "ism_services"}
+MACRO_ZH = {"fomc": "FOMC 利率决议", "fomc_minutes": "FOMC 会议纪要",
+            "cpi": "美国 CPI", "ppi": "美国 PPI",
+            "nonfarm_payrolls": "美国非农就业", "payrolls": "美国非农就业",
+            "employment_situation": "美国非农就业", "pce": "美国 PCE 物价",
+            "gdp": "美国 GDP", "jobless_claims": "美国初请失业金",
+            "retail_sales": "美国零售销售"}
+WEEKDAY_ZH = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"]
+# NYSE holidays / early closes 2026-2027 (nyse.com/markets/hours-calendars).
+# CEV-OS has no market-closed calendar, so this fixed table fills it;
+# weekends are generated. Extend yearly.
+NYSE_CLOSED = {
+    "2026-01-01": "元旦", "2026-01-19": "马丁·路德·金日",
+    "2026-02-16": "华盛顿诞辰", "2026-04-03": "耶稣受难日",
+    "2026-05-25": "阵亡将士纪念日", "2026-06-19": "六月节",
+    "2026-07-03": "独立日（提前休市）", "2026-09-07": "劳动节",
+    "2026-11-26": "感恩节", "2026-12-25": "圣诞节",
+    "2027-01-01": "元旦", "2027-01-18": "马丁·路德·金日",
+    "2027-02-15": "华盛顿诞辰", "2027-03-26": "耶稣受难日",
+    "2027-05-31": "阵亡将士纪念日", "2027-06-18": "六月节（提前休市）",
+    "2027-07-05": "独立日（延后休市）", "2027-09-06": "劳动节",
+    "2027-11-25": "感恩节", "2027-12-24": "圣诞节（提前休市）"}
+NYSE_EARLY = {"2026-11-27": "感恩节次日", "2026-12-24": "平安夜",
+              "2027-11-26": "感恩节次日"}
+
+
+def _event_row(dt_bj, title, detail, tickers):
+    today = now_bj().date()
+    return {"date": dt_bj.strftime("%m-%d"),
+            "weekday": WEEKDAY_ZH[dt_bj.weekday()],
+            "time": dt_bj.strftime("%H:%M") + " 北京时间",
+            "title": title, "detail": detail, "tickers": tickers,
+            "today": dt_bj.date() == today, "_sort": dt_bj.isoformat()}
+
+
+def fetch_events(days=7):
+    """今日大事：CEV-OS macro + catalysts merged with NYSE calendar."""
+    today = now_bj().date()
+    rows, seen = [], set()
+    macro = get_json("https://api.cev-os.com/v1/macro-calendar",
+                     params={"from": today.isoformat(),
+                             "to": (today + timedelta(days=days)).isoformat()})
+    for e in (macro.get("data") or {}).get("events") or []:
+        et = e.get("eventType") or ""
+        if et not in MACRO_KEEP or not e.get("releaseAt"):
+            continue
+        dt = datetime.fromisoformat(
+            e["releaseAt"].replace("Z", "+00:00")).astimezone(BJ)
+        title = MACRO_ZH.get(et, e.get("name") or et)
+        prior = (e.get("prior") or {}).get("display")
+        detail = f"{e.get('agency') or ''} 发布" + (f"；前值 {prior}" if prior else "")
+        key = (title, dt.date().isoformat())
+        if key not in seen:
+            seen.add(key); rows.append(_event_row(dt, title, detail, []))
+    cat = get_json("https://api.cev-os.com/v1/catalysts",
+                   params={"hours": days * 24})
+    for c in (cat.get("data") or {}).get("catalysts") or []:
+        if c.get("impact_tier") not in ("medium", "high"):
+            continue  # drops low T-bill auctions / jobless duplicates
+        kind = c.get("kind")
+        if kind not in ("treasury_auction", "earnings", "fed", "macro"):
+            continue
+        if c.get("at"):
+            dt = datetime.fromisoformat(
+                c["at"].replace("Z", "+00:00")).astimezone(BJ)
+        elif c.get("date_et"):
+            d = datetime.fromisoformat(c["date_et"]).date()
+            dt = datetime(d.year, d.month, d.day, 21, 30, tzinfo=BJ)
+        else:
+            continue
+        if kind == "treasury_auction":
+            amt = (c.get("detail") or {}).get("offeringAmountUsd")
+            term = (c.get("detail") or {}).get("securityTerm") or ""
+            title = f"美国 {term} 国债拍卖"
+            detail = (f"发行规模 {amt/1e8:.0f} 亿美元" if amt else "国债拍卖")
+            tickers = []
+        elif kind == "earnings":
+            tk = c.get("ticker") or ""
+            est = "（预估日期）" if c.get("basis") == "estimated" else ""
+            title, detail, tickers = f"{tk} 财报{est}", "公司财报发布", [tk] if tk else []
+        else:
+            continue  # fed/macro already covered by macro-calendar
+        key = (title, dt.date().isoformat())
+        if key not in seen:
+            seen.add(key); rows.append(_event_row(dt, title, detail, tickers))
+    for i in range(days + 1):  # NYSE closed / early-close / weekend
+        d = today + timedelta(days=i)
+        iso = d.isoformat()
+        if iso in NYSE_CLOSED:
+            rows.append(_event_row(datetime(d.year, d.month, d.day, 21, 30, tzinfo=BJ),
+                        "美股休市", f"{NYSE_CLOSED[iso]}，纽交所休市", []))
+        elif iso in NYSE_EARLY:
+            rows.append(_event_row(datetime(d.year, d.month, d.day, 2, 0, tzinfo=BJ)
+                        + timedelta(days=1),
+                        "美股提前收市", f"{NYSE_EARLY[iso]}，美东 13:00 收市", []))
+        elif d.weekday() >= 5:
+            rows.append(_event_row(datetime(d.year, d.month, d.day, 21, 30, tzinfo=BJ),
+                        "美股休市", "周末休市", []))
+    rows.sort(key=lambda r: r["_sort"])
+    # Keep today + next days, cap for the rail; never return empty when
+    # the calendar alone has entries.
+    out = [{k: v for k, v in r.items() if k != "_sort"} for r in rows[:12]]
+    if not out:
+        raise ValueError("CEV-OS returned no usable events")
+    return out
+
+
+# Company-name aliases for RSS relevance filtering (title must mention
+# ticker or company; listicles like "2 Dividend Stocks" get dropped).
+NEWS_ALIASES = {"NVDA": ["nvidia"], "ANT": ["anthropic"], "SOXL": ["soxl", "semiconductor bull"],
+    "SOXS": ["soxs"], "TSLA": ["tesla"], "AAPL": ["apple"], "MSFT": ["microsoft"],
+    "AMZN": ["amazon"], "META": ["meta platforms", "facebook"], "GOOGL": ["alphabet", "google"],
+    "GOOG": ["alphabet", "google"], "MSTR": ["strategy", "microstrategy"],
+    "AMD": ["advanced micro"], "MU": ["micron"], "PLTR": ["palantir"],
+    "COIN": ["coinbase"], "SPCX": ["spacex"], "QQQ": ["qqq", "nasdaq-100"],
+    "SPY": ["spy", "s&p 500"], "KORU": ["koru"], "SNDK": ["sandisk"],
+    "HOOD": ["robinhood"], "CRCL": ["circle"], "AVGO": ["broadcom"],
+    "INTC": ["intel"], "NFLX": ["netflix"], "ORCL": ["oracle"]}
+LISTICLE_RE = re.compile(r"^\d+\s|dividend stocks|stocks to buy|best stocks|"
+                         r"etfs? to buy|should you buy.*\bor\b", re.I)
+
+
+def _rss_items(url):
+    import xml.etree.ElementTree as ET
+    r = requests.get(url, timeout=20, headers=SESSION.headers)
+    r.raise_for_status()
+    root = ET.fromstring(r.content)
+    out = []
+    for it in root.iter("item"):
+        def txt(tag):
+            el = it.find(tag)
+            return (el.text or "").strip() if el is not None else ""
+        src_el = it.find("source")
+        out.append({"title": txt("title"), "link": txt("link"),
+                    "pub": txt("pubDate"),
+                    "source": (src_el.text or "").strip() if src_el is not None else ""})
+    return out
+
+
+def fetch_stock_news(top10):
+    """个股新闻 for crypto top10: Yahoo RSS + Google News RSS, title+link
+    only. Returns (items, per_ticker). Raises if nothing usable."""
+    from email.utils import parsedate_to_datetime
+    items, per_ticker, seen = [], {}, set()
+    for a in top10:
+        tk = a["ticker"]
+        aliases = [tk.lower()] + NEWS_ALIASES.get(tk, [])
+        got = []
+        for feed, src_name in (
+                (f"https://feeds.finance.yahoo.com/rss/2.0/headline?s={tk}&region=US&lang=en-US", "Yahoo Finance"),
+                (f"https://news.google.com/rss/search?q={tk}+stock&hl=en-US&gl=US&ceid=US:en", "Google News")):
+            try:
+                rows = _rss_items(feed)
+            except Exception as e:  # noqa: BLE001 - one feed down is fine
+                print(f"rss {tk} {src_name} failed: {e}")
+                continue
+            for row in rows:
+                title = re.sub(r"\s+-\s+[^-]+$", "", row["title"]).strip() \
+                    if src_name == "Google News" else row["title"]
+                low = title.lower()
+                if not title or not row["link"] or LISTICLE_RE.search(title):
+                    continue
+                if not any(al in low for al in aliases):
+                    continue
+                if title.lower() in seen:
+                    continue
+                seen.add(title.lower())
+                try:
+                    t_bj = parsedate_to_datetime(row["pub"]).astimezone(BJ)
+                    time_s = t_bj.strftime("%m-%d %H:%M")
+                except Exception:  # noqa: BLE001
+                    time_s = ""
+                got.append({"kicker": f"个股 · {tk}", "headline": title,
+                            "dek": "", "source": row["source"] or src_name,
+                            "time": time_s, "tickers": [tk],
+                            "url": row["link"]})
+                if len(got) >= 3:
+                    break
+            if len(got) >= 3:
+                break
+        per_ticker[tk] = got
+        items.extend(got[:2])  # homepage rail: up to 2 per top10 name
+    items.sort(key=lambda x: x["time"], reverse=True)
+    if not items:
+        raise ValueError("RSS returned no usable stock news")
+    return items[:16], per_ticker
+
+
 # ---------------------------------------------------------------- headline
 def headline_news(prev_news):
     """Editorial material for the headline prompt: news items, 今日大事,
@@ -756,7 +953,7 @@ def llm_headline(facts):
         "不许把 1.3 亿写成 13 或 130。宁可少写数字，也不要多写。\n"
         "只输出 JSON: {\"answer\":...,\"headline\":...,\"dek\":...}\n"
         + json.dumps(llm_facts, ensure_ascii=False))
-    r = SESSION.post(base + "/chat/completions", timeout=30,
+    r = SESSION.post(base + "/chat/completions", timeout=120,
                      headers={"Authorization": f"Bearer {key}"},
                      json={"model": model, "temperature": 0.4,
                            "messages": [{"role": "user", "content": prompt}]})
@@ -991,6 +1188,18 @@ def main():
             if tradfi_rank.get(a["ticker"]) is None
             or tradfi_rank[a["ticker"]] > 20][:5],
     }
+    prev_news = load_json(latest / "news.json", {}) or {}
+    try:
+        news_events = fetch_events(); status["events_cev"] = "ok"
+    except Exception as e:  # noqa: BLE001 - keep previous, never fake empty
+        news_events = prev_news.get("events") or []
+        status["events_cev"] = f"missing: {type(e).__name__}: {e}"[:160]
+    try:
+        news_items, news_by_ticker = fetch_stock_news(top10)
+        status["stock_news_rss"] = "ok"
+    except Exception as e:  # noqa: BLE001
+        news_items, news_by_ticker = prev_news.get("items") or [], {}
+        status["stock_news_rss"] = f"missing: {type(e).__name__}: {e}"[:160]
     facts = {"total_yi": yi(total_usd, 2),
              "top10_share_pct": round(sum(a["share_pct"] for a in top10), 1),
              "top2_share_pct": round(sum(a["share_pct"] for a in ranked[:2]), 1),
@@ -1001,7 +1210,8 @@ def main():
              "contrast": contrast,
              # 资讯材料: previous news.json editorial content (items /
              # 今日大事 events / 大佬 voices), capped + truncated.
-             "news": headline_news(load_json(latest / "news.json", {}) or {})}
+             "news": headline_news({**prev_news, "items": news_items,
+                                    "events": news_events})}
     answer, lead = template_headline(facts)
     headline_source = "template"
     try:
@@ -1145,12 +1355,11 @@ def main():
 
     # ---- news: generated lead; items/events/voices preserved from previous
     # file (editorial/X content is not fabricated by this pipeline)
-    prev_news = load_json(latest / "news.json", {}) or {}
     if prev_news.get("lead", {}).get("image"):
         lead["image"] = prev_news["lead"]["image"]
     write_json(latest / "news.json", {**base, "lead": lead,
-        "items": prev_news.get("items", []),
-        "events": prev_news.get("events", []),
+        "items": news_items,
+        "events": news_events,
         "voices": prev_news.get("voices", [])})
 
     # ---- per-ticker detail files (top 50)
@@ -1158,6 +1367,7 @@ def main():
         item = stock_item(a, with_trend=True)
         item.update({"generated_at": generated, "source_status": status,
                      "funding": a.get("funding_detail", []),
+                     "news": news_by_ticker.get(a["ticker"], []),
                      "turnover_history_yi": history_series(
                          data_dir, ["ticker_total_yi", a["ticker"]],
                          yi(a["total"], 2), days=365)})

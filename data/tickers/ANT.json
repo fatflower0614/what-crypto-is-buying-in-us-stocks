@@ -2,18 +2,18 @@
  "rank": 1,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 1.3843,
- "contract_yi": 1.3677,
- "tokenized_yi": 0.0166,
+ "total_yi": 1.4131,
+ "contract_yi": 1.3969,
+ "tokenized_yi": 0.0162,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.1448,
-  "short_share": 0.8552
+  "long_share": 0.145,
+  "short_share": 0.855
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 12.38,
+ "share_pct": 12.23,
  "market_cap_yi": 20992.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 163.37,
@@ -48,16 +48,16 @@
   null,
   null,
   1.93,
-  1.38
+  1.41
  ],
  "by_venue_yi": {
-  "Binance": 0.66,
-  "OKX": 0.36,
+  "Binance": 0.67,
+  "OKX": 0.37,
   "Bitget": 0.1,
   "trade.xyz": 0.21,
   "Gate": 0.06
  },
- "generated_at": "2026-12-27 19:01 +08:00",
+ "generated_at": "2026-12-27 20:05 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +67,8 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
   "headline": "template",
   "okx_strip": "ok"
  },
@@ -85,9 +87,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 2.0078e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 1.60624e-05
   },
   {
    "venue": "Bitget",
@@ -100,6 +102,41 @@
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0
+  }
+ ],
+ "news": [
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 19:01",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/27/nvidia-vs-anthropic-usd10000-investment-stock-worth-more-by-year-end-2027/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 14:40",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/27/the-usd120-5-billion-deal-linking-spacex-and-anthropic-and-what-it-could-mean-for-both-stocks-by-year-end-2027/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 10:20",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/26/here-s-what-usd500-invested-in-anthropic-stock-could-be-worth-by-the-end-of-2027/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -467,6 +504,6 @@
   null,
   null,
   1.93,
-  1.38
+  1.41
  ]
 }

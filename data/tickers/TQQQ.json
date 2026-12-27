@@ -1,19 +1,19 @@
 {
- "rank": 22,
+ "rank": 23,
  "ticker": "TQQQ",
  "name": "ProShares UltraPro QQQ",
- "total_yi": 0.0841,
- "contract_yi": 0.0828,
+ "total_yi": 0.0839,
+ "contract_yi": 0.0826,
  "tokenized_yi": 0.0013,
- "rank_change_24h": -2,
+ "rank_change_24h": -3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6471,
-  "short_share": 0.3529
+  "long_share": 0.6502,
+  "short_share": 0.3498
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.75,
+ "share_pct": 0.73,
  "market_cap_yi": 345.5,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 26.13,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 19:01 +08:00",
+ "generated_at": "2026-12-27 20:05 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +67,8 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
   "headline": "template",
   "okx_strip": "ok"
  },
@@ -91,11 +93,12 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 2.07716e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 0.0001661728
   }
  ],
+ "news": [],
  "turnover_history_yi": [
   null,
   null,

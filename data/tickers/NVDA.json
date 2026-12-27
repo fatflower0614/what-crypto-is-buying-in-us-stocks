@@ -2,18 +2,18 @@
  "rank": 2,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 1.2813,
- "contract_yi": 1.243,
- "tokenized_yi": 0.0383,
+ "total_yi": 1.3633,
+ "contract_yi": 1.3231,
+ "tokenized_yi": 0.0402,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7481,
-  "short_share": 0.2519
+  "long_share": 0.7476,
+  "short_share": 0.2524
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 11.46,
+ "share_pct": 11.8,
  "market_cap_yi": 34039.2,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 165.69,
@@ -48,16 +48,16 @@
   null,
   null,
   1.68,
-  1.28
+  1.36
  ],
  "by_venue_yi": {
-  "Binance": 0.71,
-  "OKX": 0.29,
-  "Bitget": 0.06,
+  "Binance": 0.77,
+  "OKX": 0.3,
+  "Bitget": 0.07,
   "trade.xyz": 0.19,
-  "Gate": 0.03
+  "Gate": 0.04
  },
- "generated_at": "2026-12-27 19:01 +08:00",
+ "generated_at": "2026-12-27 20:05 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +67,8 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
   "headline": "template",
   "okx_strip": "ok"
  },
@@ -85,9 +87,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 5.5109e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 4.40872e-05
   },
   {
    "venue": "Bitget",
@@ -100,6 +102,41 @@
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0
+  }
+ ],
+ "news": [
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "Should You Buy Nvidia Stock Right Now?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 19:40",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/27/should-you-buy-nvidia-stock-right-now/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "If You Buy Nvidia Today, Here's What It Needs to Do to Double Your Money in 2027",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 17:30",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/27/if-you-buy-nvidia-today-here-s-what-it-needs-to-do-to-double-your-money-in-2027/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027.",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 17:26",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/27/nvidia-stock-has-a-history-of-big-january-price-swings-here-s-what-to-expect-for-2027/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -467,6 +504,6 @@
   null,
   null,
   1.68,
-  1.28
+  1.36
  ]
 }

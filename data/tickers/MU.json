@@ -2,18 +2,18 @@
  "rank": 6,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 0.5582,
- "contract_yi": 0.5491,
- "tokenized_yi": 0.0091,
+ "total_yi": 0.594,
+ "contract_yi": 0.584,
+ "tokenized_yi": 0.0101,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6757,
-  "short_share": 0.3243
+  "long_share": 0.6792,
+  "short_share": 0.3208
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.99,
+ "share_pct": 5.14,
  "market_cap_yi": 8595.1,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 118.6,
@@ -48,16 +48,16 @@
   null,
   null,
   0.75,
-  0.56
+  0.59
  ],
  "by_venue_yi": {
-  "Binance": 0.28,
+  "Binance": 0.31,
   "OKX": 0.09,
-  "Bitget": 0.03,
+  "Bitget": 0.04,
   "trade.xyz": 0.02,
-  "Gate": 0.13
+  "Gate": 0.14
  },
- "generated_at": "2026-12-27 19:01 +08:00",
+ "generated_at": "2026-12-27 20:05 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +67,8 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
   "headline": "template",
   "okx_strip": "ok"
  },
@@ -100,6 +102,41 @@
    "rate_raw": 6.25e-06,
    "interval_hours": 1,
    "rate_8h": 5e-05
+  }
+ ],
+ "news": [
+  {
+   "kicker": "个股 · MU",
+   "headline": "A US Chip Blockade Invites China’s “Chokehold on Rare Earths.” Micron’s $3 Billion Supply-Chain Plan Looks Like Smart Insurance",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 19:25",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://www.tikr.com/blog/a-us-chip-blockade-invites-chinas-chokehold-on-rare-earths-microns-3-billion-supply-chain-plan-looks-like-smart-insurance?ref=yahoofinance&tlnk=yf-261227-xx878p3x&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "Micron’s “Great Earnings” Went Unrewarded Under AI Spending “Scrutiny.” Oracle’s 24% Week Says Memory Is the Real Worry",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 09:52",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://www.tikr.com/blog/microns-great-earnings-went-unrewarded-under-ai-spending-scrutiny-oracles-24-week-says-memory-is-the-real-worry?ref=yahoofinance&tlnk=yf-261226-9fh9qr69&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "“The Company Is Paying You to Wait”: Micron’s Buyback Lets Holders Sit Through the Cycle Debate",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 07:58",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://www.tikr.com/blog/the-company-is-paying-you-to-wait-microns-buyback-lets-holders-sit-through-the-cycle-debate?ref=yahoofinance&tlnk=yf-261226-mp6x6jj7&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -467,6 +504,6 @@
   null,
   null,
   0.75,
-  0.56
+  0.59
  ]
 }

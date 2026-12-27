@@ -1,19 +1,19 @@
 {
- "rank": 36,
+ "rank": 35,
  "ticker": "MSFT",
  "name": "Microsoft Corporation",
- "total_yi": 0.0281,
- "contract_yi": 0.027,
- "tokenized_yi": 0.0011,
- "rank_change_24h": 7,
+ "total_yi": 0.0303,
+ "contract_yi": 0.0291,
+ "tokenized_yi": 0.0012,
+ "rank_change_24h": 8,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.622,
-  "short_share": 0.378
+  "long_share": 0.6366,
+  "short_share": 0.3634
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.25,
+ "share_pct": 0.26,
  "market_cap_yi": 34652.9,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 33.9,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.01,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 19:01 +08:00",
+ "generated_at": "2026-12-27 20:05 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +67,8 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
   "headline": "template",
   "okx_strip": "ok"
  },
@@ -79,9 +81,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 1.4764e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 1.18112e-05
   },
   {
    "venue": "Bitget",
@@ -102,6 +104,7 @@
    "rate_8h": 0.0
   }
  ],
+ "news": [],
  "turnover_history_yi": [
   null,
   null,

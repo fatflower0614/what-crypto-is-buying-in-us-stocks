@@ -271,8 +271,8 @@ async function renderNews(n){
     <article class="news-item">
       ${newsFigureHtml(it.image, "news-thumb")}
       <p class="news-kicker kicker-sm">${esc(it.kicker)}</p>
-      <h4 class="news-headline">${esc(it.headline)}</h4>
-      <p class="news-dek">${esc(it.dek)}</p>
+      <h4 class="news-headline">${it.url?`<a class="news-link" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.headline)}</a>`:esc(it.headline)}</h4>
+      ${it.dek?`<p class="news-dek">${esc(it.dek)}</p>`:""}
       <div class="news-item-foot">
         ${newsMeta(it)}
         <span class="news-item-tks">${(it.tickers||[]).map(t=>logoHtml(t,"logo-sm")).join("")}</span>
@@ -291,7 +291,7 @@ async function renderNews(n){
   }).join("");
   /* 两个声音栏目：voices 按 side 分币圈 / 传统金融，后端负责给账号分类 */
   const voiceCard = (x) => `
-    <figure class="x-card">
+    <figure class="x-card">${x.url?`<a class="x-card-link" href="${esc(x.url)}" target="_blank" rel="noopener" aria-label="查看原帖"></a>`:""}
       <div class="x-quote" aria-hidden="true">“</div>
       <blockquote class="x-excerpt">${esc(x.excerpt)}</blockquote>
       <figcaption class="x-author">

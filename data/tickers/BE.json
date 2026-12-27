@@ -1,19 +1,19 @@
 {
- "rank": 44,
+ "rank": 43,
  "ticker": "BE",
  "name": "Bloom Energy Corporation Class A",
- "total_yi": 0.018,
- "contract_yi": 0.0177,
+ "total_yi": 0.0194,
+ "contract_yi": 0.0191,
  "tokenized_yi": 0.0004,
- "rank_change_24h": 4,
+ "rank_change_24h": 5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5485,
-  "short_share": 0.4515
+  "long_share": 0.5535,
+  "short_share": 0.4465
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.16,
+ "share_pct": 0.17,
  "market_cap_yi": 628.0,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 9.36,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 19:01 +08:00",
+ "generated_at": "2026-12-27 20:05 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +67,8 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
   "headline": "template",
   "okx_strip": "ok"
  },
@@ -85,9 +87,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.88e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 1.504e-05
+   "rate_8h": 5e-05
   },
   {
    "venue": "Gate",
@@ -102,6 +104,7 @@
    "rate_8h": 0.0
   }
  ],
+ "news": [],
  "turnover_history_yi": [
   null,
   null,
