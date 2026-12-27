@@ -592,6 +592,26 @@ def okx_funding(symbol):
 
 
 # ---------------------------------------------------------------- headline
+def headline_news(prev_news):
+    """Editorial material for the headline prompt: news items, 今日大事,
+    大佬 voices from the previous news.json (this pipeline never
+    fabricates them). Titles/excerpts/authors only, capped."""
+    def cut(text, n=220):
+        return str(text or "")[:n]
+    return {
+        "items": [{"headline": cut(r.get("headline")), "dek": cut(r.get("dek")),
+                   "source": r.get("source"), "tickers": r.get("tickers") or []}
+                  for r in (prev_news.get("items") or [])[:4]],
+        "events": [{"title": cut(r.get("title")), "detail": cut(r.get("detail")),
+                    "tickers": r.get("tickers") or []}
+                   for r in (prev_news.get("events") or [])[:3]],
+        "voices": [{"side": r.get("side"), "author": r.get("author"),
+                    "excerpt": cut(r.get("excerpt")),
+                    "tickers": r.get("tickers") or []}
+                   for r in (prev_news.get("voices") or [])[:8]],
+    }
+
+
 def template_headline(facts):
     top = facts["top"]
     names = "、".join(t["ticker"] for t in top[:3])
@@ -645,7 +665,22 @@ def allowed_headline_numbers(facts):
             for k in ("tradfi_rank", "crypto_rank", "wsb_rank"):
                 if r.get(k):
                     nums.add(float(r[k]))
+    # Numbers quoted from fed news/voices text are allowed (extracted,
+    # so the validator and prompt list agree); anything else numeric
+    # in news must not be quoted.
+    for text in _news_texts(facts):
+        nums |= {float(n) for n in re.findall(r"\d+(?:\.\d+)?", text)}
     return sorted(nums)
+
+
+def _news_texts(facts):
+    news = facts.get("news") or {}
+    texts = []
+    for rows in news.values():
+        for r in rows:
+            texts += [str(r.get(k) or "") for k in
+                      ("headline", "dek", "title", "detail", "excerpt")]
+    return texts
 
 
 def allowed_headline_tickers(facts):
@@ -654,6 +689,12 @@ def allowed_headline_tickers(facts):
         tickers |= {t["ticker"] for t in facts.get(key) or []}
     for rows in (facts.get("contrast") or {}).values():
         tickers |= {r["ticker"] for r in rows}
+    news = facts.get("news") or {}
+    for rows in news.values():
+        for r in rows:
+            tickers |= set(r.get("tickers") or [])
+    for text in _news_texts(facts):
+        tickers |= set(re.findall(r"\b[A-Z]{2,6}\b", text))
     return tickers
 
 
@@ -699,6 +740,12 @@ def llm_headline(facts):
         "说某只币圈不感兴趣，它必须在 tradfi_hot_crypto_cold 里；说某只"
         "币圈独热，它必须在 crypto_hot_tradfi_cold 里；两边都热只能说 "
         "both_hot 里的。没有反差材料时老实报币圈前几名，不要硬编反差。\n"
+        "资讯材料 news 里有新闻条目 items、今日大事 events、大佬帖子 "
+        "voices（side 分币圈/传统金融，含作者和原文摘录）。相关时可以把"
+        "一条资讯或帖子的观点织进头条或导语，必须注明出处，如「据 X 上"
+        "某作者…」「消息面上…」；只能转述材料里写了的，材料外事件、"
+        "原因、预测一律不许编。资讯里的数字只有在允许数字清单里才许引用，"
+        "且只能放在资讯语境里，不要安到成交数据上。\n"
         "代码规则（硬性）：只能出现材料里出现过的股票代码，不许提材料外"
         "的公司或代码；除代码和 USDT 外不要写英文单词。\n"
         "数字规则（硬性）：全文出现的每个数字（含百分比、名次、提及次数）"
@@ -951,7 +998,10 @@ def main():
              "top": [{"ticker": a["ticker"], "total_yi": yi(a["total"], 2)}
                      for a in top10],
              "tradfi_top": tradfi_top, "wsb_top": wsb_top,
-             "contrast": contrast}
+             "contrast": contrast,
+             # 资讯材料: previous news.json editorial content (items /
+             # 今日大事 events / 大佬 voices), capped + truncated.
+             "news": headline_news(load_json(latest / "news.json", {}) or {})}
     answer, lead = template_headline(facts)
     headline_source = "template"
     try:
