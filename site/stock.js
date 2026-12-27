@@ -223,19 +223,41 @@ function drawVol(canvas, series, leftLabel){
   ].map(([label, url]) =>
     `<a href="${url}" target="_blank" rel="noopener">${esc(TICKER)} · ${label} ↗</a>`).join("<br>");
 
-  /* 各家分布（示例份额） */
-  let weights = VENUE_ORDER.map(() => 0.3 + rnd());
-  weights[0] *= 3.2; /* Binance 通常最大 */
-  const wSum = weights.reduce((a,b) => a+b, 0);
-  const shares = VENUE_ORDER.map((v,i) => ({venue: v, pct: weights[i]/wSum*100}));
-  $("st-venues").innerHTML = `
-    <div class="venue-stack">${shares.map(s =>
-      `<div style="width:${s.pct.toFixed(1)}%;background:${VENUE_COLORS[s.venue]}" title="${esc(s.venue)} ${s.pct.toFixed(1)}%">${s.pct >= 9 ? s.pct.toFixed(0) + "%" : ""}</div>`).join("")}</div>
-    <div class="venue-legend">${shares.map(s => `
-      <div class="venue-legend-row"><span class="sw" style="background:${VENUE_COLORS[s.venue]}"></span>
-      <span class="vn">${esc(s.venue)}</span><span class="vs">${s.pct.toFixed(1)}%</span>
-      <span class="vv">${fmt(total * s.pct / 100)} 亿</span></div>`).join("")}</div>
-    <p class="chart-note">100% 横向堆叠条，示例份额；真实版按各家该股成交额计算。</p>`;
+  /* 各家分布 + 五家资金费：读 data/tickers/{CODE}.json 真实字段。
+     by_venue_yi 为各家 24h 成交额（亿 USDT），funding 为各家费率数组。
+     读不到就如实显示暂无，不用随机份额冒充。 */
+  let detail = null;
+  try{
+    const r = await fetch("../data/tickers/" + encodeURIComponent(TICKER) + ".json", {cache:"no-store"});
+    if(r.ok) detail = await r.json();
+  }catch(e){ console.error(e); }
+  const byVenue = (detail && detail.by_venue_yi) || null;
+  if(byVenue && Object.keys(byVenue).length){
+    const vTotal = VENUE_ORDER.reduce((sum,v) => sum + (byVenue[v]||0), 0);
+    const shares = VENUE_ORDER.map(v => ({venue:v, yi:byVenue[v]||0,
+      pct: vTotal ? (byVenue[v]||0)/vTotal*100 : 0}));
+    $("st-venues").innerHTML = `
+    <div class="venue-stack">${shares.filter(x=>x.pct>0).map(x =>
+      `<div style="width:${x.pct.toFixed(1)}%;background:${VENUE_COLORS[x.venue]}" title="${esc(x.venue)} ${x.pct.toFixed(1)}%">${x.pct >= 9 ? x.pct.toFixed(0) + "%" : ""}</div>`).join("")}</div>
+    <div class="venue-legend">${shares.map(x => `
+      <div class="venue-legend-row"><span class="sw" style="background:${VENUE_COLORS[x.venue]}"></span>
+      <span class="vn">${esc(x.venue)}</span><span class="vs">${fmt(x.yi)} 亿 · ${x.pct.toFixed(1)}%</span></div>`).join("")}</div>
+    <p class="chart-note">各家 24h 成交额（亿 USDT）与占比，合计 ${fmt(vTotal)} 亿。</p>`;
+  } else {
+    $("st-venues").innerHTML = `<div class="missing">暂无各家分布数据。</div>`;
+  }
+  const fundingRows = (detail && detail.funding) || [];
+  const fundingByVenue = Object.fromEntries(fundingRows.map(f => [f.venue, f]));
+  $("st-funding-venues").innerHTML = `
+    <div class="venue-legend">${VENUE_ORDER.map(v => {
+      const f = fundingByVenue[v];
+      const rate = f && f.rate_8h != null ? f.rate_8h * 100 : null;
+      return `<div class="venue-legend-row"><span class="sw" style="background:${VENUE_COLORS[v]}"></span>
+      <span class="vn">${esc(v)}</span>
+      <span class="vs">${rate == null ? "暂无" : `<span class="chg ${rate>=0?"up":"down"}">${rate>=0?"+":""}${rate.toFixed(4)}%</span>`}</span>
+      <span class="vv">${f && f.interval_hours ? "每 " + f.interval_hours + " 小时结算" : ""}</span></div>`;
+    }).join("")}</div>
+    <p class="chart-note">统一换算为 8 小时口径对比。美股休市期间，Binance/Bitget/Gate 等会把股票合约资金费设为 0（接口原始值，合约照常交易），美股开市后恢复计费；trade.xyz 链上仍逐小时计费。显示「暂无」才是没取到。</p>`;
 
   /* 多空 */
   $("st-ls").innerHTML = `
