@@ -2,9 +2,9 @@
  "rank": 7,
  "ticker": "SNDK",
  "name": "Sandisk Corporation",
- "total_yi": 0.4996,
- "contract_yi": 0.4896,
- "tokenized_yi": 0.01,
+ "total_yi": 0.4951,
+ "contract_yi": 0.4852,
+ "tokenized_yi": 0.0099,
  "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
@@ -13,11 +13,12 @@
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.24,
+ "share_pct": 4.28,
  "market_cap_yi": 995.6,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 45.05,
  "tradfi_sample": false,
+ "etf_leverage": null,
  "turnover_30d_yi": [
   null,
   null,
@@ -52,12 +53,12 @@
  ],
  "by_venue_yi": {
   "Binance": 0.25,
-  "OKX": 0.19,
+  "OKX": 0.18,
   "Bitget": 0.02,
   "trade.xyz": 0.02,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +68,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -77,33 +79,45 @@
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 75
   },
   {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 75
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
    "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 5e-05,
+   "max_leverage": 10
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 75,
+  "OKX": 75,
+  "Bitget": 100,
+  "trade.xyz": 10,
+  "Gate": 100
+ },
  "news": [
   {
    "kicker": "个股 · SNDK",
@@ -118,17 +132,6 @@
   },
   {
    "kicker": "个股 · SNDK",
-   "headline": "Investor: Sandisk Is Now His “Top Pick and Largest Position” After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-26 00:36",
-   "tickers": [
-    "SNDK"
-   ],
-   "url": "https://www.tikr.com/blog/investor-sandisk-is-now-his-top-pick-and-largest-position-after-selling-anthropic-its-88-9-billion-of-contracts-explain-why?ref=yahoofinance&tlnk=yf-261225-45pw395m&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SNDK",
    "headline": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?",
    "dek": "",
    "source": "Yahoo Finance",
@@ -137,6 +140,17 @@
     "SNDK"
    ],
    "url": "https://247wallst.com/investing/2026/12/25/sandisk-is-down-9-in-a-week-even-after-a-195-run-this-year-as-wall-street-splits-on-memory-can-sndk-stock-hit-100-in-2027/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "Here's What I Think Sandisk Stock Will Be Worth When 2028 Ends",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-25 19:13",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/25/here-s-what-i-think-sandisk-stock-will-be-worth-when-2028-ends/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [

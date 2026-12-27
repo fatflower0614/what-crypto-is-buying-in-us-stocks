@@ -2,14 +2,14 @@
  "rank": 48,
  "ticker": "AAOI",
  "name": "Applied Optoelectronics, Inc.",
- "total_yi": 0.0152,
- "contract_yi": 0.0142,
+ "total_yi": 0.0149,
+ "contract_yi": 0.0139,
  "tokenized_yi": 0.001,
  "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6894,
-  "short_share": 0.3106
+  "long_share": 0.6897,
+  "short_share": 0.3103
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -18,6 +18,7 @@
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 1.37,
  "tradfi_sample": false,
+ "etf_leverage": null,
  "turnover_30d_yi": [
   null,
   null,
@@ -48,7 +49,7 @@
   null,
   null,
   0.02,
-  0.02
+  0.01
  ],
  "by_venue_yi": {
   "Binance": 0.01,
@@ -57,7 +58,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +68,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -77,33 +79,45 @@
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 20
   },
   {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
    "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 5e-05,
+   "max_leverage": 10
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 20
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 20,
+  "OKX": 20,
+  "Bitget": 20,
+  "trade.xyz": 10,
+  "Gate": 50
+ },
  "news": [],
  "turnover_history_yi": [
   null,
@@ -470,6 +484,6 @@
   null,
   null,
   0.02,
-  0.02
+  0.01
  ]
 }

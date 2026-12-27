@@ -2,22 +2,23 @@
  "rank": 1,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 1.4774,
- "contract_yi": 1.4606,
- "tokenized_yi": 0.0167,
+ "total_yi": 1.5169,
+ "contract_yi": 1.5,
+ "tokenized_yi": 0.0169,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.145,
-  "short_share": 0.855
+  "long_share": 0.1458,
+  "short_share": 0.8542
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 12.53,
+ "share_pct": 13.1,
  "market_cap_yi": 20992.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 163.37,
  "tradfi_sample": false,
+ "etf_leverage": null,
  "turnover_30d_yi": [
   null,
   null,
@@ -48,16 +49,16 @@
   null,
   null,
   1.93,
-  1.48
+  1.52
  ],
  "by_venue_yi": {
-  "Binance": 0.71,
-  "OKX": 0.38,
+  "Binance": 0.75,
+  "OKX": 0.37,
   "Bitget": 0.11,
   "trade.xyz": 0.21,
   "Gate": 0.07
  },
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +68,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -77,34 +79,57 @@
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 20
   },
   {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -5.70362e-05,
+   "rate_raw": -3.18836e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0004562896
+   "rate_8h": -0.0002550688,
+   "max_leverage": 10
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 20,
+  "OKX": 50,
+  "Bitget": 100,
+  "trade.xyz": 10,
+  "Gate": 100
+ },
  "news": [
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Barclays Sees Anthropic’s Growth Slowing. That’s Bad News for Broadcom, Which Backstops Its Racks",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 20:20",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://www.tikr.com/blog/barclays-sees-anthropics-growth-slowing-thats-bad-news-for-broadcom-which-backstops-its-racks?ref=yahoofinance&tlnk=yf-261227-jrwrpx4h&.tsrc=rss"
+  },
   {
    "kicker": "个股 · ANT",
    "headline": "Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy?",
@@ -126,17 +151,6 @@
     "ANT"
    ],
    "url": "https://www.fool.com/investing/2026/12/27/nvidia-vs-anthropic-usd10000-investment-stock-worth-more-by-year-end-2027/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · ANT",
-   "headline": "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-27 14:40",
-   "tickers": [
-    "ANT"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/27/the-usd120-5-billion-deal-linking-spacex-and-anthropic-and-what-it-could-mean-for-both-stocks-by-year-end-2027/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -504,6 +518,6 @@
   null,
   null,
   1.93,
-  1.48
+  1.52
  ]
 }

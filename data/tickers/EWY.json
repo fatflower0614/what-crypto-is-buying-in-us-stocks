@@ -2,22 +2,23 @@
  "rank": 8,
  "ticker": "EWY",
  "name": "iShares MSCI South Korea ETF",
- "total_yi": 0.4839,
- "contract_yi": 0.4821,
+ "total_yi": 0.4623,
+ "contract_yi": 0.4605,
  "tokenized_yi": 0.0018,
  "rank_change_24h": 10,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5289,
-  "short_share": 0.4711
+  "long_share": 0.5312,
+  "short_share": 0.4688
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.11,
+ "share_pct": 3.99,
  "market_cap_yi": 188.8,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 7.29,
  "tradfi_sample": false,
+ "etf_leverage": null,
  "turnover_30d_yi": [
   null,
   null,
@@ -48,16 +49,16 @@
   null,
   null,
   0.2,
-  0.48
+  0.46
  ],
  "by_venue_yi": {
-  "Binance": 0.37,
+  "Binance": 0.36,
   "OKX": 0.03,
   "Bitget": 0.01,
   "trade.xyz": 0.05,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +68,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -77,33 +79,45 @@
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 3.5041e-06,
+   "rate_raw": 5.1088e-06,
    "interval_hours": 1,
-   "rate_8h": 2.80328e-05
+   "rate_8h": 4.08704e-05,
+   "max_leverage": 20
   },
   {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 50,
+  "OKX": 50,
+  "Bitget": 100,
+  "trade.xyz": 20,
+  "Gate": 100
+ },
  "news": [
   {
    "kicker": "个股 · EWY",
@@ -118,14 +132,14 @@
   },
   {
    "kicker": "个股 · EWY",
-   "headline": "EWY Jun 2027 269.900 put (EWY270617P00269900) Stock Price, News, Quote & History",
+   "headline": "EWY Jun 2027 274.900 put (EWY270617P00274900) stock price, news, quote and history",
    "dek": "",
-   "source": "Yahoo! Finance Canada",
-   "time": "12-27 17:23",
+   "source": "Yahoo Finance Australia",
+   "time": "12-27 16:29",
    "tickers": [
     "EWY"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54X0Z4YXpYUHVuamwtUktaVzBUZ2pNWkxHdlU5QmRxNlpzeUdCcXg1dTVUTl9oOFJpX1BQcTlVMTNQOTQ4bG1HcnBjcDRKWW5rRTh3YVZyWEc2YkxXdU95eGh5YWY?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4cGNyN1MwMl80T1JxcWVjTk9lQjY0VzA5N3F2WndXZTQyYVpjZUdJODlwdG1rQjFfM1BZSVpRZ2lYYjdPQnBxVU9SaXBMMmxiSFQxRkw5U2xLV0FoRU1qTGpQYmQ?oc=5"
   },
   {
    "kicker": "个股 · EWY",
@@ -504,6 +518,6 @@
   null,
   null,
   0.2,
-  0.48
+  0.46
  ]
 }

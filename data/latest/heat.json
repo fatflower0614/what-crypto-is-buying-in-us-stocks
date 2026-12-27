@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -10,6 +10,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -19,13 +20,13 @@
   {
    "rank": 1,
    "ticker": "SPY",
-   "mentions": 22,
+   "mentions": 23,
    "rank_change_24h": 0
   },
   {
    "rank": 2,
    "ticker": "NVDA",
-   "mentions": 18,
+   "mentions": 17,
    "rank_change_24h": 1
   },
   {
@@ -42,15 +43,15 @@
   },
   {
    "rank": 5,
-   "ticker": "TSLA",
-   "mentions": 6,
-   "rank_change_24h": 11
+   "ticker": "QQQ",
+   "mentions": 8,
+   "rank_change_24h": 3
   },
   {
    "rank": 6,
-   "ticker": "QQQ",
+   "ticker": "TSLA",
    "mentions": 6,
-   "rank_change_24h": 2
+   "rank_change_24h": 10
   },
   {
    "rank": 7,
@@ -62,19 +63,19 @@
    "rank": 8,
    "ticker": "EU",
    "mentions": 6,
-   "rank_change_24h": 13
+   "rank_change_24h": 11
   },
   {
    "rank": 9,
-   "ticker": "MU",
+   "ticker": "BJ",
    "mentions": 5,
-   "rank_change_24h": 90
+   "rank_change_24h": 218
   },
   {
    "rank": 10,
-   "ticker": "BJ",
-   "mentions": 5,
-   "rank_change_24h": 219
+   "ticker": "GOOG",
+   "mentions": 4,
+   "rank_change_24h": 3
   }
  ],
  "tradfi_turnover": [
@@ -148,20 +149,20 @@
  "volume_compare": [
   {
    "ticker": "ANT",
-   "crypto_yi": 1.48,
+   "crypto_yi": 1.52,
    "tradfi_yi_usd": 163.37,
    "sample": false
   },
   {
-   "ticker": "NVDA",
-   "crypto_yi": 1.39,
-   "tradfi_yi_usd": 165.69,
+   "ticker": "SOXL",
+   "crypto_yi": 1.37,
+   "tradfi_yi_usd": 44.39,
    "sample": false
   },
   {
-   "ticker": "SOXL",
-   "crypto_yi": 1.35,
-   "tradfi_yi_usd": 44.39,
+   "ticker": "NVDA",
+   "crypto_yi": 1.36,
+   "tradfi_yi_usd": 165.69,
    "sample": false
   }
  ]

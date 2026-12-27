@@ -1,23 +1,24 @@
 {
- "rank": 45,
+ "rank": 44,
  "ticker": "SKDD",
  "name": "GraniteShares 2x Short SK Hynix Daily ETF",
- "total_yi": 0.0177,
- "contract_yi": 0.0172,
+ "total_yi": 0.0167,
+ "contract_yi": 0.0161,
  "tokenized_yi": 0.0005,
- "rank_change_24h": 4,
+ "rank_change_24h": 5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5834,
-  "short_share": 0.4166
+  "long_share": 0.5859,
+  "short_share": 0.4141
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.15,
+ "share_pct": 0.14,
  "market_cap_yi": 0.1,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 0.07,
  "tradfi_sample": false,
+ "etf_leverage": "2x空",
  "turnover_30d_yi": [
   null,
   null,
@@ -53,11 +54,11 @@
  "by_venue_yi": {
   "Binance": 0.01,
   "OKX": 0.0,
-  "Bitget": 0.01,
+  "Bitget": 0.0,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +68,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -77,27 +79,37 @@
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 7
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 20
   },
   {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 20
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 25
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 7,
+  "OKX": 20,
+  "Bitget": 20,
+  "Gate": 25
+ },
  "news": [],
  "turnover_history_yi": [
   null,

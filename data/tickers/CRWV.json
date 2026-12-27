@@ -1,23 +1,24 @@
 {
- "rank": 36,
+ "rank": 37,
  "ticker": "CRWV",
  "name": "CoreWeave, Inc. Class A",
- "total_yi": 0.0265,
- "contract_yi": 0.0257,
+ "total_yi": 0.0273,
+ "contract_yi": 0.0266,
  "tokenized_yi": 0.0007,
- "rank_change_24h": 4,
+ "rank_change_24h": 3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5237,
-  "short_share": 0.4763
+  "long_share": 0.5051,
+  "short_share": 0.4949
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.22,
+ "share_pct": 0.24,
  "market_cap_yi": 321.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 15.44,
  "tradfi_sample": false,
+ "etf_leverage": null,
  "turnover_30d_yi": [
   null,
   null,
@@ -57,7 +58,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +68,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -77,33 +79,45 @@
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 25
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -1.975e-07,
+   "rate_raw": 1.40172e-05,
    "interval_hours": 1,
-   "rate_8h": -1.58e-06
+   "rate_8h": 0.0001121376,
+   "max_leverage": 10
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 20
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 20
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 25,
+  "OKX": 20,
+  "Bitget": 20,
+  "trade.xyz": 10,
+  "Gate": 50
+ },
  "news": [],
  "turnover_history_yi": [
   null,

@@ -2,22 +2,23 @@
  "rank": 4,
  "ticker": "MSTR",
  "name": "Strategy Inc Class A",
- "total_yi": 0.9088,
- "contract_yi": 0.8731,
- "tokenized_yi": 0.0357,
+ "total_yi": 0.9053,
+ "contract_yi": 0.8698,
+ "tokenized_yi": 0.0355,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6996,
-  "short_share": 0.3004
+  "long_share": 0.6954,
+  "short_share": 0.3046
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 7.71,
+ "share_pct": 7.82,
  "market_cap_yi": 278.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 22.58,
  "tradfi_sample": false,
+ "etf_leverage": null,
  "turnover_30d_yi": [
   null,
   null,
@@ -57,7 +58,7 @@
   "trade.xyz": 0.01,
   "Gate": 0.03
  },
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +68,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -77,33 +79,45 @@
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -1.99291e-05,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": -0.0001594328
+   "rate_8h": 5e-05,
+   "max_leverage": 10
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 50,
+  "OKX": 50,
+  "Bitget": 50,
+  "trade.xyz": 10,
+  "Gate": 50
+ },
  "news": [
   {
    "kicker": "个股 · MSTR",

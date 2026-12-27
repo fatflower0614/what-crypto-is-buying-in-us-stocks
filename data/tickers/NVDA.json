@@ -1,23 +1,24 @@
 {
- "rank": 2,
+ "rank": 3,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 1.3868,
- "contract_yi": 1.3454,
- "tokenized_yi": 0.0414,
- "rank_change_24h": 1,
+ "total_yi": 1.3604,
+ "contract_yi": 1.3194,
+ "tokenized_yi": 0.041,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7476,
-  "short_share": 0.2524
+  "long_share": 0.748,
+  "short_share": 0.252
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 11.77,
+ "share_pct": 11.75,
  "market_cap_yi": 34039.2,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 165.69,
  "tradfi_sample": false,
+ "etf_leverage": null,
  "turnover_30d_yi": [
   null,
   null,
@@ -48,16 +49,16 @@
   null,
   null,
   1.68,
-  1.39
+  1.36
  ],
  "by_venue_yi": {
-  "Binance": 0.77,
-  "OKX": 0.31,
+  "Binance": 0.76,
+  "OKX": 0.3,
   "Bitget": 0.07,
   "trade.xyz": 0.19,
   "Gate": 0.04
  },
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +68,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -77,33 +79,45 @@
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
    "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 5e-05,
+   "max_leverage": 10
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 50,
+  "OKX": 50,
+  "Bitget": 100,
+  "trade.xyz": 10,
+  "Gate": 100
+ },
  "news": [
   {
    "kicker": "个股 · NVDA",
@@ -504,6 +518,6 @@
   null,
   null,
   1.68,
-  1.39
+  1.36
  ]
 }

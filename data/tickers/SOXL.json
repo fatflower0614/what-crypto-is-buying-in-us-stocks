@@ -1,23 +1,24 @@
 {
- "rank": 3,
+ "rank": 2,
  "ticker": "SOXL",
  "name": "Direxion Daily Semiconductor Bull 3X ETF",
- "total_yi": 1.3528,
- "contract_yi": 1.3209,
+ "total_yi": 1.3681,
+ "contract_yi": 1.3363,
  "tokenized_yi": 0.0318,
- "rank_change_24h": -2,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.746,
-  "short_share": 0.254
+  "long_share": 0.7456,
+  "short_share": 0.2544
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 11.48,
+ "share_pct": 11.82,
  "market_cap_yi": 158.1,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 44.39,
  "tradfi_sample": false,
+ "etf_leverage": "3x多",
  "turnover_30d_yi": [
   null,
   null,
@@ -48,16 +49,16 @@
   null,
   null,
   2.49,
-  1.35
+  1.37
  ],
  "by_venue_yi": {
-  "Binance": 0.65,
+  "Binance": 0.67,
   "OKX": 0.35,
   "Bitget": 0.21,
   "trade.xyz": 0.06,
   "Gate": 0.08
  },
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +68,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -77,33 +79,45 @@
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 11
   },
   {
    "venue": "OKX",
-   "rate_raw": 5.2635198187e-05,
+   "rate_raw": 6.18688342126e-05,
    "interval_hours": 8,
-   "rate_8h": 5.2635198187e-05
+   "rate_8h": 6.18688342126e-05,
+   "max_leverage": 50
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.17745e-05,
+   "rate_raw": 2.56832e-05,
    "interval_hours": 1,
-   "rate_8h": 0.000494196
+   "rate_8h": 0.0002054656,
+   "max_leverage": 10
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 11,
+  "OKX": 50,
+  "Bitget": 100,
+  "trade.xyz": 10,
+  "Gate": 100
+ },
  "news": [
   {
    "kicker": "个股 · SOXL",
@@ -504,6 +518,6 @@
   null,
   null,
   2.49,
-  1.35
+  1.37
  ]
 }

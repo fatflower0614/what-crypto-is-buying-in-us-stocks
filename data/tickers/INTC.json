@@ -3,21 +3,22 @@
  "ticker": "INTC",
  "name": "Intel Corporation",
  "total_yi": 0.0896,
- "contract_yi": 0.0859,
+ "contract_yi": 0.0857,
  "tokenized_yi": 0.0038,
  "rank_change_24h": 4,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7894,
-  "short_share": 0.2106
+  "long_share": 0.7884,
+  "short_share": 0.2116
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.76,
+ "share_pct": 0.77,
  "market_cap_yi": 3033.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 22.59,
  "tradfi_sample": false,
+ "etf_leverage": null,
  "turnover_30d_yi": [
   null,
   null,
@@ -57,7 +58,7 @@
   "trade.xyz": 0.02,
   "Gate": 0.01
  },
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +68,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -77,33 +79,45 @@
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 25
   },
   {
    "venue": "trade.xyz",
    "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 5e-05,
+   "max_leverage": 10
   },
   {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 20
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 75
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 25,
+  "OKX": 20,
+  "Bitget": 50,
+  "trade.xyz": 10,
+  "Gate": 75
+ },
  "news": [],
  "turnover_history_yi": [
   null,

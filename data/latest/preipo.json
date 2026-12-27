@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -10,6 +10,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -19,7 +20,7 @@
   {
    "company": "OpenAI",
    "code": "OPENAI",
-   "turnover_usd": 2114852.36,
+   "turnover_usd": 2005644.69,
    "turnover_yi": 0.02,
    "venues": [
     "Binance",
@@ -33,7 +34,7 @@
   {
    "company": "Anduril",
    "code": "ANDURIL",
-   "turnover_usd": 1152989.86,
+   "turnover_usd": 1154776.07,
    "turnover_yi": 0.01,
    "venues": [
     "Gate",
@@ -44,7 +45,7 @@
   {
    "company": "Kalshi",
    "code": "KALSHI",
-   "turnover_usd": 762819.34,
+   "turnover_usd": 776540.95,
    "turnover_yi": 0.01,
    "venues": [
     "Gate",
@@ -55,7 +56,7 @@
   {
    "company": "Stripe",
    "code": "STRIPE",
-   "turnover_usd": 387444.14,
+   "turnover_usd": 376256.57,
    "turnover_yi": 0.0,
    "venues": [
     "trade.xyz"
@@ -65,7 +66,7 @@
   {
    "company": "Moonshot AI",
    "code": "MOONSHOT",
-   "turnover_usd": 157017.6,
+   "turnover_usd": 84892.76,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -78,7 +79,7 @@
   {
    "company": "DeepSeek",
    "code": "DEEPSEEK",
-   "turnover_usd": 39697.0,
+   "turnover_usd": 39724.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -88,7 +89,7 @@
   {
    "company": "Neuralink",
    "code": "NEURALINK",
-   "turnover_usd": 28270.0,
+   "turnover_usd": 33881.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -98,7 +99,7 @@
   {
    "company": "Oura",
    "code": "OURA",
-   "turnover_usd": 19215.34,
+   "turnover_usd": 18885.38,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -111,7 +112,7 @@
   {
    "company": "Polymarket",
    "code": "POLYMARKET",
-   "turnover_usd": 4477.16,
+   "turnover_usd": 4477.66,
    "turnover_yi": 0.0,
    "venues": [
     "Bitget",

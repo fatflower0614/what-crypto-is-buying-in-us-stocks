@@ -1,23 +1,24 @@
 {
- "rank": 19,
+ "rank": 18,
  "ticker": "AAPL",
  "name": "Apple Inc.",
- "total_yi": 0.1082,
- "contract_yi": 0.0977,
+ "total_yi": 0.1076,
+ "contract_yi": 0.0971,
  "tokenized_yi": 0.0105,
- "rank_change_24h": 4,
+ "rank_change_24h": 5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4491,
-  "short_share": 0.5509
+  "long_share": 0.4487,
+  "short_share": 0.5513
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.92,
+ "share_pct": 0.93,
  "market_cap_yi": 50233.4,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 44.69,
  "tradfi_sample": false,
+ "etf_leverage": null,
  "turnover_30d_yi": [
   null,
   null,
@@ -57,7 +58,7 @@
   "trade.xyz": 0.02,
   "Gate": 0.01
  },
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +68,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -77,33 +79,45 @@
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 25
   },
   {
    "venue": "trade.xyz",
    "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 5e-05,
+   "max_leverage": 20
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   },
   {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 20
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 25,
+  "OKX": 20,
+  "Bitget": 100,
+  "trade.xyz": 20,
+  "Gate": 100
+ },
  "news": [],
  "turnover_history_yi": [
   null,

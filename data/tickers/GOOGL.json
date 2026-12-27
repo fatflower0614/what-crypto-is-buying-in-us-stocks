@@ -2,22 +2,23 @@
  "rank": 13,
  "ticker": "GOOGL",
  "name": "Alphabet Inc. Class A",
- "total_yi": 0.2452,
- "contract_yi": 0.2284,
- "tokenized_yi": 0.0167,
+ "total_yi": 0.2392,
+ "contract_yi": 0.2226,
+ "tokenized_yi": 0.0165,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8069,
-  "short_share": 0.1931
+  "long_share": 0.8064,
+  "short_share": 0.1936
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.08,
+ "share_pct": 2.07,
  "market_cap_yi": 35597.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 38.8,
  "tradfi_sample": false,
+ "etf_leverage": null,
  "turnover_30d_yi": [
   null,
   null,
@@ -48,16 +49,16 @@
   null,
   null,
   0.28,
-  0.25
+  0.24
  ],
  "by_venue_yi": {
-  "Binance": 0.14,
+  "Binance": 0.13,
   "OKX": 0.02,
   "Bitget": 0.02,
   "trade.xyz": 0.05,
   "Gate": 0.01
  },
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +68,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -77,33 +79,45 @@
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
    "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 5e-05,
+   "max_leverage": 20
   },
   {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 50,
+  "OKX": 50,
+  "Bitget": 100,
+  "trade.xyz": 20,
+  "Gate": 100
+ },
  "news": [],
  "turnover_history_yi": [
   null,
@@ -470,6 +484,6 @@
   null,
   null,
   0.28,
-  0.25
+  0.24
  ]
 }

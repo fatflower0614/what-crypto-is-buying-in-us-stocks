@@ -2,22 +2,23 @@
  "rank": 9,
  "ticker": "SPCX",
  "name": "Space Exploration Technologies Corp",
- "total_yi": 0.3497,
- "contract_yi": 0.3363,
+ "total_yi": 0.3376,
+ "contract_yi": 0.3242,
  "tokenized_yi": 0.0134,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5682,
-  "short_share": 0.4318
+  "long_share": 0.5702,
+  "short_share": 0.4298
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.97,
+ "share_pct": 2.92,
  "market_cap_yi": 21071.0,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 68.8,
  "tradfi_sample": false,
+ "etf_leverage": null,
  "turnover_30d_yi": [
   null,
   null,
@@ -48,16 +49,16 @@
   null,
   null,
   0.59,
-  0.35
+  0.34
  ],
  "by_venue_yi": {
-  "Binance": 0.2,
+  "Binance": 0.19,
   "OKX": 0.06,
   "Bitget": 0.03,
   "trade.xyz": 0.05,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +68,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -77,33 +79,45 @@
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 75
   },
   {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 75
   },
   {
    "venue": "trade.xyz",
    "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 5e-05,
+   "max_leverage": 20
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 75,
+  "OKX": 75,
+  "Bitget": 100,
+  "trade.xyz": 20,
+  "Gate": 100
+ },
  "news": [
   {
    "kicker": "个股 · SPCX",
@@ -504,6 +518,6 @@
   null,
   null,
   0.59,
-  0.35
+  0.34
  ]
 }

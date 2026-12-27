@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -10,6 +10,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -17,27 +18,27 @@
  },
  "lead": {
   "kicker": "头条 · 数据解读",
-  "headline": "NVDA 回购与 ANT 估值热议之际，币圈美股前十占其总成交七成",
-  "dek": "据 Beth Kindig 帖文，NVDA 扩大回购授权；TrendSpider 称 ANT 估值超十一家公司合计。币圈美股总成交中，前十占 70.3%，ANT 与 NVDA 两只占 24.3%；而 SPY 虽列传统美股成交第一，却未进币圈前十。",
+  "headline": "ANT 估值超十一家巨头，币圈美股前二由它与 SOXL 包揽，SPY 遭冷落",
+  "dek": "据 TrendSpider 对比，ANT 市值 2.1 万亿美元，超甲骨文、英特尔、奈飞等十一家公司合计；币圈美股前十名占全部币圈美股总成交的 70.6%，其中前二 ANT 与 SOXL 合计占 24.9%。反差在于：SPY 在传统美股成交居首，在币圈却只排第十六位。",
   "byline": "数据编辑部",
-  "time": "20:50",
+  "time": "21:27",
   "tickers": [
    {
     "ticker": "ANT",
-    "turnover_yi": 1.48
-   },
-   {
-    "ticker": "NVDA",
-    "turnover_yi": 1.39
+    "turnover_yi": 1.52
    },
    {
     "ticker": "SOXL",
-    "turnover_yi": 1.35
+    "turnover_yi": 1.37
+   },
+   {
+    "ticker": "NVDA",
+    "turnover_yi": 1.36
    }
   ],
   "stat": {
-   "value": "24.3%",
-   "label": "ANT + NVDA 占全市场成交"
+   "value": "24.9%",
+   "label": "ANT + SOXL 占全市场成交"
   },
   "url": null
  },
@@ -52,6 +53,17 @@
     "NVDA"
    ],
    "url": "https://www.fool.com/investing/2026/12/27/a-25-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Barclays Sees Anthropic’s Growth Slowing. That’s Bad News for Broadcom, Which Backstops Its Racks",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 20:20",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://www.tikr.com/blog/barclays-sees-anthropics-growth-slowing-thats-bad-news-for-broadcom-which-backstops-its-racks?ref=yahoofinance&tlnk=yf-261227-jrwrpx4h&.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
@@ -87,17 +99,6 @@
    "url": "https://www.tikr.com/blog/barclays-sees-anthropics-quarterly-growth-slowing-to-about-14-we-see-4q-as-the-trough-time-to-buy?ref=yahoofinance&tlnk=yf-261227-f3mp242x&.tsrc=rss"
   },
   {
-   "kicker": "个股 · ANT",
-   "headline": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-27 19:01",
-   "tickers": [
-    "ANT"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/27/nvidia-vs-anthropic-usd10000-investment-stock-worth-more-by-year-end-2027/?.tsrc=rss"
-  },
-  {
    "kicker": "个股 · SPCX",
    "headline": "SpaceX Stock: $10,000 Invested Today Could Be Worth This Much in 10 Years, According to a Wall Street Billionaire",
    "dek": "",
@@ -121,14 +122,14 @@
   },
   {
    "kicker": "个股 · EWY",
-   "headline": "EWY Jun 2027 269.900 put (EWY270617P00269900) Stock Price, News, Quote & History",
+   "headline": "EWY Jun 2027 274.900 put (EWY270617P00274900) stock price, news, quote and history",
    "dek": "",
-   "source": "Yahoo! Finance Canada",
-   "time": "12-27 17:23",
+   "source": "Yahoo Finance Australia",
+   "time": "12-27 16:29",
    "tickers": [
     "EWY"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54X0Z4YXpYUHVuamwtUktaVzBUZ2pNWkxHdlU5QmRxNlpzeUdCcXg1dTVUTl9oOFJpX1BQcTlVMTNQOTQ4bG1HcnBjcDRKWW5rRTh3YVZyWEc2YkxXdU95eGh5YWY?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4cGNyN1MwMl80T1JxcWVjTk9lQjY0VzA5N3F2WndXZTQyYVpjZUdJODlwdG1rQjFfM1BZSVpRZ2lYYjdPQnBxVU9SaXBMMmxiSFQxRkw5U2xLV0FoRU1qTGpQYmQ?oc=5"
   },
   {
    "kicker": "个股 · MU",
@@ -153,17 +154,6 @@
    "url": "https://www.tikr.com/blog/sandisk-is-up-154-2-in-2026-but-70-below-its-high-88-9-billion-of-contracts-must-hold?ref=yahoofinance&tlnk=yf-261226-jhxgh3mc&.tsrc=rss"
   },
   {
-   "kicker": "个股 · SNDK",
-   "headline": "Investor: Sandisk Is Now His “Top Pick and Largest Position” After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-26 00:36",
-   "tickers": [
-    "SNDK"
-   ],
-   "url": "https://www.tikr.com/blog/investor-sandisk-is-now-his-top-pick-and-largest-position-after-selling-anthropic-its-88-9-billion-of-contracts-explain-why?ref=yahoofinance&tlnk=yf-261225-45pw395m&.tsrc=rss"
-  },
-  {
    "kicker": "个股 · MSTR",
    "headline": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque",
    "dek": "",
@@ -173,6 +163,17 @@
     "MSTR"
    ],
    "url": "https://247wallst.com/investing/2026/12/25/strategy-is-bleeding-with-bitcoin-while-bears-scream-collapse-i-cant-stop-buying-the-torque/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-25 23:09",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://247wallst.com/investing/2026/12/25/sandisk-is-down-9-in-a-week-even-after-a-195-run-this-year-as-wall-street-splits-on-memory-can-sndk-stock-hit-100-in-2027/?.tsrc=rss"
   },
   {
    "kicker": "个股 · MSTR",

@@ -1,23 +1,24 @@
 {
- "rank": 18,
+ "rank": 17,
  "ticker": "META",
  "name": "Meta Platforms Inc Class A",
- "total_yi": 0.1116,
- "contract_yi": 0.1105,
+ "total_yi": 0.1083,
+ "contract_yi": 0.1071,
  "tokenized_yi": 0.0011,
- "rank_change_24h": -1,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.294,
-  "short_share": 0.706
+  "long_share": 0.2959,
+  "short_share": 0.7041
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.95,
+ "share_pct": 0.94,
  "market_cap_yi": 18836.7,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 39.68,
  "tradfi_sample": false,
+ "etf_leverage": null,
  "turnover_30d_yi": [
   null,
   null,
@@ -54,10 +55,10 @@
   "Binance": 0.07,
   "OKX": 0.0,
   "Bitget": 0.0,
-  "trade.xyz": 0.03,
+  "trade.xyz": 0.02,
   "Gate": 0.01
  },
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +68,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -77,33 +79,45 @@
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
    "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": 5e-05,
+   "max_leverage": 20
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   },
   {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 20
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 20,
+  "OKX": 20,
+  "Bitget": 100,
+  "trade.xyz": 20,
+  "Gate": 100
+ },
  "news": [],
  "turnover_history_yi": [
   null,

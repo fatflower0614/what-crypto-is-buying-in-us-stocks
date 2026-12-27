@@ -2,22 +2,23 @@
  "rank": 46,
  "ticker": "SQQQ",
  "name": "ProShares UltraPro Short QQQ",
- "total_yi": 0.0176,
- "contract_yi": 0.017,
- "tokenized_yi": 0.0006,
+ "total_yi": 0.0154,
+ "contract_yi": 0.0149,
+ "tokenized_yi": 0.0005,
  "rank_change_24h": -10,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5456,
-  "short_share": 0.4544
+  "long_share": 0.5465,
+  "short_share": 0.4535
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.15,
+ "share_pct": 0.13,
  "market_cap_yi": 14.2,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 6.94,
  "tradfi_sample": false,
+ "etf_leverage": "3x空",
  "turnover_30d_yi": [
   null,
   null,
@@ -57,7 +58,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +68,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
@@ -77,27 +79,37 @@
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 20
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   },
   {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 10
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 100
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 20,
+  "OKX": 10,
+  "Bitget": 100,
+  "Gate": 100
+ },
  "news": [],
  "turnover_history_yi": [
   null,

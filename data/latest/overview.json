@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:50 +08:00",
+ "generated_at": "2026-12-27 21:27 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -10,52 +10,53 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
- "headline_answer": "币圈美股成交前二是 ANT 和 NVDA，占币圈美股总成交 24.3%；主线是 NVDA 回购与 ANT 估值热议。传统美股由 SPY 领跑，SPY 未进币圈前十。",
- "total_yi": 11.79,
+ "headline_answer": "币圈美股成交额前二是 ANT 和 SOXL，主线是 ANT 市值超十一家巨头；而 SPY 在传统美股居首，在币圈仅排第十六位。",
+ "total_yi": 11.58,
  "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，USD1 不计；含 rToken/bStocks/Gate gStocks/xStocks 与 Ondo/X 前缀代币化现货",
- "top10_share_pct": 70.3,
+ "top10_share_pct": 70.6,
  "ticker_count": 3145,
  "compare_mode": "stocks_side_by_side",
  "ticker_strip": [
   {
    "symbol": "BTC",
    "label": "BTC 永续",
-   "turnover_yi": 134.0,
+   "turnover_yi": 133.1,
    "kind": "crypto"
   },
   {
    "symbol": "ETH",
    "label": "ETH 永续",
-   "turnover_yi": 85.8,
+   "turnover_yi": 84.0,
    "kind": "crypto"
   },
   {
    "symbol": "HYPE",
    "label": "HYPE 永续",
-   "turnover_yi": 3.4,
+   "turnover_yi": 3.3,
    "kind": "crypto"
   },
   {
    "symbol": "ANT",
    "label": "ANT",
-   "turnover_yi": 1.48,
-   "kind": "stock"
-  },
-  {
-   "symbol": "NVDA",
-   "label": "NVDA",
-   "turnover_yi": 1.39,
+   "turnover_yi": 1.52,
    "kind": "stock"
   },
   {
    "symbol": "SOXL",
    "label": "SOXL",
-   "turnover_yi": 1.35,
+   "turnover_yi": 1.37,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NVDA",
+   "label": "NVDA",
+   "turnover_yi": 1.36,
    "kind": "stock"
   },
   {
@@ -67,7 +68,7 @@
   {
    "symbol": "KORU",
    "label": "KORU",
-   "turnover_yi": 0.89,
+   "turnover_yi": 0.8,
    "kind": "stock"
   },
   {
@@ -88,5 +89,8 @@
    "turnover_yi": 0.3,
    "kind": "commodity"
   }
- ]
+ ],
+ "leveraged_etf_yi": 2.97,
+ "leveraged_etf_share_pct": 25.7,
+ "leveraged_etf_count": 39
 }
