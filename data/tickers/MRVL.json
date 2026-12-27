@@ -1,19 +1,19 @@
 {
- "rank": 33,
+ "rank": 34,
  "ticker": "MRVL",
  "name": "Marvell Technology, Inc.",
- "total_yi": 0.053,
- "contract_yi": 0.0497,
- "tokenized_yi": 0.0033,
- "rank_change_24h": null,
+ "total_yi": 0.0353,
+ "contract_yi": 0.0336,
+ "tokenized_yi": 0.0017,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6303,
-  "short_share": 0.3697
+  "long_share": 0.6328,
+  "short_share": 0.3672
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.31,
+ "share_pct": 0.32,
  "market_cap_yi": 1410.5,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 12.02,
@@ -47,17 +47,17 @@
   null,
   null,
   null,
-  null,
-  0.05
+  0.05,
+  0.04
  ],
  "by_venue_yi": {
-  "Binance": 0.03,
-  "OKX": 0.0,
-  "Bitget": 0.01,
+  "Binance": 0.02,
+  "OKX": 0.01,
+  "Bitget": 0.0,
   "trade.xyz": 0.0,
-  "Gate": 0.01
+  "Gate": 0.0
  },
- "generated_at": "2026-12-26 21:45 +08:00",
+ "generated_at": "2026-12-27 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -78,6 +78,12 @@
    "rate_8h": 0.0
   },
   {
+   "venue": "OKX",
+   "rate_raw": 0.0,
+   "interval_hours": 8,
+   "rate_8h": 0.0
+  },
+  {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
@@ -87,12 +93,6 @@
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
-  },
-  {
-   "venue": "OKX",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
    "rate_8h": 0.0
   },
   {
@@ -466,7 +466,7 @@
   null,
   null,
   null,
-  null,
-  0.05
+  0.05,
+  0.04
  ]
 }

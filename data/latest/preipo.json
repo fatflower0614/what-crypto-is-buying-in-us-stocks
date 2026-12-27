@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 21:45 +08:00",
+ "generated_at": "2026-12-27 14:51 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -17,12 +17,22 @@
   {
    "company": "OpenAI",
    "code": "OPENAI",
-   "turnover_yi": 0.06,
+   "turnover_yi": 0.03,
    "venues": [
     "Binance",
     "Bitget",
     "Gate",
     "OKX",
+    "trade.xyz"
+   ],
+   "note": "未上市公司合约，单独统计，不进主排名"
+  },
+  {
+   "company": "Anduril",
+   "code": "ANDURIL",
+   "turnover_yi": 0.01,
+   "venues": [
+    "Gate",
     "trade.xyz"
    ],
    "note": "未上市公司合约，单独统计，不进主排名"
@@ -40,7 +50,7 @@
   {
    "company": "Stripe",
    "code": "STRIPE",
-   "turnover_yi": 0.01,
+   "turnover_yi": 0.0,
    "venues": [
     "trade.xyz"
    ],
@@ -49,28 +59,6 @@
   {
    "company": "Moonshot AI",
    "code": "MOONSHOT",
-   "turnover_yi": 0.0,
-   "venues": [
-    "Binance",
-    "Bitget",
-    "Gate",
-    "OKX"
-   ],
-   "note": "未上市公司合约，单独统计，不进主排名"
-  },
-  {
-   "company": "Anduril",
-   "code": "ANDURIL",
-   "turnover_yi": 0.0,
-   "venues": [
-    "Gate",
-    "trade.xyz"
-   ],
-   "note": "未上市公司合约，单独统计，不进主排名"
-  },
-  {
-   "company": "Oura",
-   "code": "OURA",
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -90,20 +78,32 @@
    "note": "未上市公司合约，单独统计，不进主排名"
   },
   {
-   "company": "Polymarket",
-   "code": "POLYMARKET",
+   "company": "Neuralink",
+   "code": "NEURALINK",
    "turnover_yi": 0.0,
    "venues": [
-    "Bitget",
     "Gate"
    ],
    "note": "未上市公司合约，单独统计，不进主排名"
   },
   {
-   "company": "Neuralink",
-   "code": "NEURALINK",
+   "company": "Oura",
+   "code": "OURA",
    "turnover_yi": 0.0,
    "venues": [
+    "Binance",
+    "Bitget",
+    "Gate",
+    "OKX"
+   ],
+   "note": "未上市公司合约，单独统计，不进主排名"
+  },
+  {
+   "company": "Polymarket",
+   "code": "POLYMARKET",
+   "turnover_yi": 0.0,
+   "venues": [
+    "Bitget",
     "Gate"
    ],
    "note": "未上市公司合约，单独统计，不进主排名"

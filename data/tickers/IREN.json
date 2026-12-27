@@ -1,19 +1,19 @@
 {
- "rank": 38,
+ "rank": 45,
  "ticker": "IREN",
  "name": "IREN Limited",
- "total_yi": 0.0381,
- "contract_yi": 0.037,
- "tokenized_yi": 0.0011,
- "rank_change_24h": null,
+ "total_yi": 0.0185,
+ "contract_yi": 0.0175,
+ "tokenized_yi": 0.001,
+ "rank_change_24h": -7,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6443,
-  "short_share": 0.3557
+  "long_share": 0.6473,
+  "short_share": 0.3527
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.22,
+ "share_pct": 0.17,
  "market_cap_yi": 58.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 8.44,
@@ -47,17 +47,17 @@
   null,
   null,
   null,
-  null,
-  0.04
+  0.04,
+  0.02
  ],
  "by_venue_yi": {
-  "Binance": 0.02,
+  "Binance": 0.01,
   "OKX": 0.0,
   "Bitget": 0.0,
-  "trade.xyz": 0.01,
+  "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-26 21:45 +08:00",
+ "generated_at": "2026-12-27 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -79,9 +79,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 2.99571e-05,
+   "rate_raw": 2.4541e-05,
    "interval_hours": 1,
-   "rate_8h": 0.0002396568
+   "rate_8h": 0.000196328
   },
   {
    "venue": "Bitget",
@@ -466,7 +466,7 @@
   null,
   null,
   null,
-  null,
-  0.04
+  0.04,
+  0.02
  ]
 }

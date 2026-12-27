@@ -1,19 +1,19 @@
 {
- "rank": 37,
+ "rank": 32,
  "ticker": "NVDL",
  "name": "GraniteShares 2x Long NVDA Daily ETF",
- "total_yi": 0.0389,
- "contract_yi": 0.0388,
- "tokenized_yi": 0.0002,
- "rank_change_24h": null,
+ "total_yi": 0.0429,
+ "contract_yi": 0.0422,
+ "tokenized_yi": 0.0007,
+ "rank_change_24h": 5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6829,
-  "short_share": 0.3171
+  "long_share": 0.6672,
+  "short_share": 0.3328
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.23,
+ "share_pct": 0.39,
  "market_cap_yi": 19.7,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 3.3,
@@ -47,7 +47,7 @@
   null,
   null,
   null,
-  null,
+  0.04,
   0.04
  ],
  "by_venue_yi": {
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-26 21:45 +08:00",
+ "generated_at": "2026-12-27 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -460,7 +460,7 @@
   null,
   null,
   null,
-  null,
+  0.04,
   0.04
  ]
 }

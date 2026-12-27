@@ -2,18 +2,18 @@
  "rank": 14,
  "ticker": "GOOGL",
  "name": "Alphabet Inc. Class A",
- "total_yi": 0.28,
- "contract_yi": 0.2668,
- "tokenized_yi": 0.0132,
- "rank_change_24h": null,
+ "total_yi": 0.2022,
+ "contract_yi": 0.1871,
+ "tokenized_yi": 0.0151,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8067,
-  "short_share": 0.1933
+  "long_share": 0.8091,
+  "short_share": 0.1909
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.64,
+ "share_pct": 1.86,
  "market_cap_yi": 35597.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 38.8,
@@ -47,17 +47,17 @@
   null,
   null,
   null,
-  null,
-  0.28
+  0.28,
+  0.2
  ],
  "by_venue_yi": {
-  "Binance": 0.17,
+  "Binance": 0.11,
   "OKX": 0.02,
   "Bitget": 0.02,
-  "trade.xyz": 0.06,
+  "trade.xyz": 0.04,
   "Gate": 0.01
  },
- "generated_at": "2026-12-26 21:45 +08:00",
+ "generated_at": "2026-12-27 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -90,13 +90,13 @@
    "rate_8h": 0.0
   },
   {
-   "venue": "Gate",
+   "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0
   },
   {
-   "venue": "Bitget",
+   "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0
@@ -466,7 +466,7 @@
   null,
   null,
   null,
-  null,
-  0.28
+  0.28,
+  0.2
  ]
 }

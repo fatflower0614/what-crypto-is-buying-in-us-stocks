@@ -1,19 +1,19 @@
 {
- "rank": 47,
+ "rank": 49,
  "ticker": "COHR",
  "name": "Coherent Corp.",
- "total_yi": 0.0235,
- "contract_yi": 0.0232,
- "tokenized_yi": 0.0003,
- "rank_change_24h": null,
+ "total_yi": 0.0121,
+ "contract_yi": 0.0119,
+ "tokenized_yi": 0.0002,
+ "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5137,
-  "short_share": 0.4863
+  "long_share": 0.5321,
+  "short_share": 0.4679
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.14,
+ "share_pct": 0.11,
  "market_cap_yi": 507.0,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 7.44,
@@ -47,17 +47,17 @@
   null,
   null,
   null,
-  null,
-  0.02
+  0.02,
+  0.01
  ],
  "by_venue_yi": {
-  "Binance": 0.02,
+  "Binance": 0.01,
   "OKX": 0.0,
   "Bitget": 0.0,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-26 21:45 +08:00",
+ "generated_at": "2026-12-27 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -97,9 +97,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -5.16078e-05,
+   "rate_raw": -2.21083e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0004128624
+   "rate_8h": -0.0001768664
   }
  ],
  "turnover_history_yi": [
@@ -466,7 +466,7 @@
   null,
   null,
   null,
-  null,
-  0.02
+  0.02,
+  0.01
  ]
 }

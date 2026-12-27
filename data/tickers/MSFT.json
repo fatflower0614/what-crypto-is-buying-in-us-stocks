@@ -1,19 +1,19 @@
 {
- "rank": 43,
+ "rank": 36,
  "ticker": "MSFT",
  "name": "Microsoft Corporation",
- "total_yi": 0.0307,
- "contract_yi": 0.0294,
- "tokenized_yi": 0.0013,
- "rank_change_24h": null,
+ "total_yi": 0.0282,
+ "contract_yi": 0.0275,
+ "tokenized_yi": 0.0007,
+ "rank_change_24h": 7,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6222,
-  "short_share": 0.3778
+  "long_share": 0.6237,
+  "short_share": 0.3763
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.18,
+ "share_pct": 0.26,
  "market_cap_yi": 34652.9,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 33.9,
@@ -47,7 +47,7 @@
   null,
   null,
   null,
-  null,
+  0.03,
   0.03
  ],
  "by_venue_yi": {
@@ -57,7 +57,7 @@
   "trade.xyz": 0.01,
   "Gate": 0.0
  },
- "generated_at": "2026-12-26 21:45 +08:00",
+ "generated_at": "2026-12-27 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -466,7 +466,7 @@
   null,
   null,
   null,
-  null,
+  0.03,
   0.03
  ]
 }

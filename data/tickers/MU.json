@@ -1,19 +1,19 @@
 {
- "rank": 7,
+ "rank": 6,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 0.7466,
- "contract_yi": 0.7331,
- "tokenized_yi": 0.0135,
- "rank_change_24h": null,
+ "total_yi": 0.4797,
+ "contract_yi": 0.4719,
+ "tokenized_yi": 0.0078,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6656,
-  "short_share": 0.3344
+  "long_share": 0.673,
+  "short_share": 0.327
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.38,
+ "share_pct": 4.41,
  "market_cap_yi": 8595.1,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 118.6,
@@ -47,17 +47,17 @@
   null,
   null,
   null,
-  null,
-  0.75
+  0.75,
+  0.48
  ],
  "by_venue_yi": {
-  "Binance": 0.42,
-  "OKX": 0.12,
-  "Bitget": 0.05,
-  "trade.xyz": 0.04,
-  "Gate": 0.12
+  "Binance": 0.25,
+  "OKX": 0.07,
+  "Bitget": 0.03,
+  "trade.xyz": 0.02,
+  "Gate": 0.1
  },
- "generated_at": "2026-12-26 21:45 +08:00",
+ "generated_at": "2026-12-27 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -97,9 +97,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.40587e-05,
+   "rate_raw": 7.0324e-06,
    "interval_hours": 1,
-   "rate_8h": 0.0001124696
+   "rate_8h": 5.62592e-05
   }
  ],
  "turnover_history_yi": [
@@ -466,7 +466,7 @@
   null,
   null,
   null,
-  null,
-  0.75
+  0.75,
+  0.48
  ]
 }
