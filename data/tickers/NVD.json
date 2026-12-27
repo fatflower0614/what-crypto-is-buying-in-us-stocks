@@ -1,19 +1,19 @@
 {
- "rank": 20,
+ "rank": 17,
  "ticker": "NVD",
  "name": "NVD",
- "total_yi": 0.1094,
- "contract_yi": 0.1094,
+ "total_yi": 0.134,
+ "contract_yi": 0.134,
  "tokenized_yi": 0.0,
- "rank_change_24h": 9,
+ "rank_change_24h": 12,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.584,
-  "short_share": 0.416
+  "long_share": 0.5785,
+  "short_share": 0.4215
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.0,
+ "share_pct": 1.17,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
@@ -48,16 +48,16 @@
   null,
   null,
   0.08,
-  0.11
+  0.13
  ],
  "by_venue_yi": {
-  "Binance": 0.06,
-  "OKX": 0.01,
-  "Bitget": 0.03,
+  "Binance": 0.07,
+  "OKX": 0.03,
+  "Bitget": 0.04,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 15:08 +08:00",
+ "generated_at": "2026-12-27 17:02 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,7 +67,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -85,9 +85,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0064410616413057,
+   "rate_raw": -0.0032960727765133,
    "interval_hours": 8,
-   "rate_8h": -0.0064410616413057
+   "rate_8h": -0.0032960727765133
   },
   {
    "venue": "Gate",
@@ -461,6 +461,6 @@
   null,
   null,
   0.08,
-  0.11
+  0.13
  ]
 }

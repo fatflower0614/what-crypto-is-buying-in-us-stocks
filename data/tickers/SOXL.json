@@ -2,18 +2,18 @@
  "rank": 3,
  "ticker": "SOXL",
  "name": "Direxion Daily Semiconductor Bull 3X ETF",
- "total_yi": 1.2538,
- "contract_yi": 1.2344,
- "tokenized_yi": 0.0194,
+ "total_yi": 1.2701,
+ "contract_yi": 1.248,
+ "tokenized_yi": 0.0222,
  "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7397,
-  "short_share": 0.2603
+  "long_share": 0.7451,
+  "short_share": 0.2549
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 11.46,
+ "share_pct": 11.09,
  "market_cap_yi": 158.1,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 44.39,
@@ -48,16 +48,16 @@
   null,
   null,
   2.49,
-  1.25
+  1.27
  ],
  "by_venue_yi": {
-  "Binance": 0.6,
+  "Binance": 0.61,
   "OKX": 0.34,
-  "Bitget": 0.2,
-  "trade.xyz": 0.04,
+  "Bitget": 0.19,
+  "trade.xyz": 0.06,
   "Gate": 0.07
  },
- "generated_at": "2026-12-27 15:08 +08:00",
+ "generated_at": "2026-12-27 17:02 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,7 +67,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -79,9 +79,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 5.15502767813e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": 5.15502767813e-05
   },
   {
    "venue": "Bitget",
@@ -97,9 +97,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 7.7785e-05,
+   "rate_raw": 5.721e-07,
    "interval_hours": 1,
-   "rate_8h": 0.00062228
+   "rate_8h": 4.5768e-06
   }
  ],
  "turnover_history_yi": [
@@ -467,6 +467,6 @@
   null,
   null,
   2.49,
-  1.25
+  1.27
  ]
 }

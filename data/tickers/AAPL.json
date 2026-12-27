@@ -1,19 +1,19 @@
 {
- "rank": 19,
+ "rank": 20,
  "ticker": "AAPL",
  "name": "Apple Inc.",
- "total_yi": 0.1164,
- "contract_yi": 0.1058,
- "tokenized_yi": 0.0105,
- "rank_change_24h": 4,
+ "total_yi": 0.1056,
+ "contract_yi": 0.0953,
+ "tokenized_yi": 0.0103,
+ "rank_change_24h": 3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4504,
-  "short_share": 0.5496
+  "long_share": 0.4488,
+  "short_share": 0.5512
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.06,
+ "share_pct": 0.92,
  "market_cap_yi": 50233.4,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 44.69,
@@ -48,16 +48,16 @@
   null,
   null,
   0.12,
-  0.12
+  0.11
  ],
  "by_venue_yi": {
-  "Binance": 0.07,
+  "Binance": 0.06,
   "OKX": 0.01,
   "Bitget": 0.02,
   "trade.xyz": 0.02,
   "Gate": 0.01
  },
- "generated_at": "2026-12-27 15:08 +08:00",
+ "generated_at": "2026-12-27 17:02 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,7 +67,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -467,6 +467,6 @@
   null,
   null,
   0.12,
-  0.12
+  0.11
  ]
 }

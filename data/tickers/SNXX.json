@@ -2,18 +2,18 @@
  "rank": 21,
  "ticker": "SNXX",
  "name": "SNXX",
- "total_yi": 0.0947,
- "contract_yi": 0.0933,
- "tokenized_yi": 0.0015,
+ "total_yi": 0.0914,
+ "contract_yi": 0.0896,
+ "tokenized_yi": 0.0019,
  "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7192,
-  "short_share": 0.2808
+  "long_share": 0.7219,
+  "short_share": 0.2781
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.87,
+ "share_pct": 0.8,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
@@ -51,13 +51,13 @@
   0.09
  ],
  "by_venue_yi": {
-  "Binance": 0.05,
+  "Binance": 0.04,
   "OKX": 0.02,
   "Bitget": 0.01,
   "trade.xyz": 0.0,
   "Gate": 0.01
  },
- "generated_at": "2026-12-27 15:08 +08:00",
+ "generated_at": "2026-12-27 17:02 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,7 +67,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -97,9 +97,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 5.19983e-05,
+   "rate_raw": -3.54206e-05,
    "interval_hours": 1,
-   "rate_8h": 0.0004159864
+   "rate_8h": -0.0002833648
   }
  ],
  "turnover_history_yi": [

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 15:08 +08:00",
+ "generated_at": "2026-12-27 17:02 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -10,26 +10,26 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
- "headline_answer": "今天币圈美股成交最多的是 NVDA、ANT、SOXL，前十只合计占了全市场约 69%。",
- "total_yi": 10.94,
+ "headline_answer": "今日数据显示，前十标的的成交占比为 69.5%，前二标的合计占比为 24.5%。",
+ "total_yi": 11.45,
  "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，USD1 不计；含 rToken/bStocks/Gate gStocks/xStocks 与 Ondo/X 前缀代币化现货",
- "top10_share_pct": 68.6,
+ "top10_share_pct": 69.5,
  "ticker_count": 3145,
  "compare_mode": "stocks_side_by_side",
  "ticker_strip": [
   {
    "symbol": "BTC",
    "label": "BTC 永续",
-   "turnover_yi": 125.3,
+   "turnover_yi": 131.1,
    "kind": "crypto"
   },
   {
    "symbol": "ETH",
    "label": "ETH 永续",
-   "turnover_yi": 78.1,
+   "turnover_yi": 85.2,
    "kind": "crypto"
   },
   {
@@ -39,39 +39,39 @@
    "kind": "crypto"
   },
   {
+   "symbol": "ANT",
+   "label": "ANT",
+   "turnover_yi": 1.46,
+   "kind": "stock"
+  },
+  {
    "symbol": "NVDA",
    "label": "NVDA",
    "turnover_yi": 1.34,
    "kind": "stock"
   },
   {
-   "symbol": "ANT",
-   "label": "ANT",
-   "turnover_yi": 1.32,
-   "kind": "stock"
-  },
-  {
    "symbol": "SOXL",
    "label": "SOXL",
-   "turnover_yi": 1.25,
+   "turnover_yi": 1.27,
    "kind": "stock"
   },
   {
    "symbol": "MSTR",
    "label": "MSTR",
-   "turnover_yi": 0.85,
+   "turnover_yi": 0.88,
    "kind": "stock"
   },
   {
    "symbol": "KORU",
    "label": "KORU",
-   "turnover_yi": 0.69,
+   "turnover_yi": 0.84,
    "kind": "stock"
   },
   {
    "symbol": "MU",
    "label": "MU",
-   "turnover_yi": 0.49,
+   "turnover_yi": 0.53,
    "kind": "stock"
   },
   {

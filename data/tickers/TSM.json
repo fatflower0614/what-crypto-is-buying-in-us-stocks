@@ -2,14 +2,14 @@
  "rank": 38,
  "ticker": "TSM",
  "name": "TSM",
- "total_yi": 0.0241,
- "contract_yi": 0.0237,
- "tokenized_yi": 0.0004,
+ "total_yi": 0.0249,
+ "contract_yi": 0.0246,
+ "tokenized_yi": 0.0003,
  "rank_change_24h": 4,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.743,
-  "short_share": 0.257
+  "long_share": 0.7445,
+  "short_share": 0.2555
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.01,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 15:08 +08:00",
+ "generated_at": "2026-12-27 17:02 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,7 +67,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -79,9 +79,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 2.1911e-05,
+   "rate_raw": -2.0927e-06,
    "interval_hours": 1,
-   "rate_8h": 0.000175288
+   "rate_8h": -1.67416e-05
   },
   {
    "venue": "Gate",

@@ -1,15 +1,15 @@
 {
- "rank": 49,
+ "rank": 50,
  "ticker": "CEG",
  "name": "Constellation Energy Corporation",
- "total_yi": 0.0124,
- "contract_yi": 0.0124,
+ "total_yi": 0.0126,
+ "contract_yi": 0.0126,
  "tokenized_yi": 0.0,
- "rank_change_24h": 2,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4927,
-  "short_share": 0.5073
+  "long_share": 0.542,
+  "short_share": 0.458
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 15:08 +08:00",
+ "generated_at": "2026-12-27 17:02 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,7 +67,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [

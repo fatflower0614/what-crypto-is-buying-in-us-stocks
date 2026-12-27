@@ -1,19 +1,19 @@
 {
- "rank": 28,
+ "rank": 30,
  "ticker": "AMZN",
  "name": "Amazon.com, Inc.",
- "total_yi": 0.0612,
- "contract_yi": 0.0607,
- "tokenized_yi": 0.0005,
- "rank_change_24h": -3,
+ "total_yi": 0.0509,
+ "contract_yi": 0.0502,
+ "tokenized_yi": 0.0007,
+ "rank_change_24h": -5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4019,
-  "short_share": 0.5981
+  "long_share": 0.4071,
+  "short_share": 0.5929
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.56,
+ "share_pct": 0.44,
  "market_cap_yi": 29650.7,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 38.25,
@@ -48,16 +48,16 @@
   null,
   null,
   0.1,
-  0.06
+  0.05
  ],
  "by_venue_yi": {
-  "Binance": 0.05,
+  "Binance": 0.03,
   "OKX": 0.0,
   "Bitget": 0.0,
   "trade.xyz": 0.01,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 15:08 +08:00",
+ "generated_at": "2026-12-27 17:02 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,7 +67,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -467,6 +467,6 @@
   null,
   null,
   0.1,
-  0.06
+  0.05
  ]
 }

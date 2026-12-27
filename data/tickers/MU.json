@@ -2,18 +2,18 @@
  "rank": 6,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 0.4903,
- "contract_yi": 0.482,
- "tokenized_yi": 0.0083,
+ "total_yi": 0.5277,
+ "contract_yi": 0.5189,
+ "tokenized_yi": 0.0088,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6738,
-  "short_share": 0.3262
+  "long_share": 0.6758,
+  "short_share": 0.3242
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.48,
+ "share_pct": 4.61,
  "market_cap_yi": 8595.1,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 118.6,
@@ -48,16 +48,16 @@
   null,
   null,
   0.75,
-  0.49
+  0.53
  ],
  "by_venue_yi": {
-  "Binance": 0.26,
-  "OKX": 0.07,
+  "Binance": 0.29,
+  "OKX": 0.08,
   "Bitget": 0.03,
   "trade.xyz": 0.02,
-  "Gate": 0.1
+  "Gate": 0.11
  },
- "generated_at": "2026-12-27 15:08 +08:00",
+ "generated_at": "2026-12-27 17:02 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,7 +67,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -97,9 +97,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 4.186e-05,
+   "rate_raw": 5.4128e-06,
    "interval_hours": 1,
-   "rate_8h": 0.00033488
+   "rate_8h": 4.33024e-05
   }
  ],
  "turnover_history_yi": [
@@ -467,6 +467,6 @@
   null,
   null,
   0.75,
-  0.49
+  0.53
  ]
 }

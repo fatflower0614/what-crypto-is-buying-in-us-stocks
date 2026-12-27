@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 15:08 +08:00",
+ "generated_at": "2026-12-27 17:02 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -10,69 +10,69 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "wsb_mentions": [
   {
    "rank": 1,
    "ticker": "SPY",
-   "mentions": 21,
+   "mentions": 22,
    "rank_change_24h": 0
   },
   {
    "rank": 2,
    "ticker": "NVDA",
-   "mentions": 16,
+   "mentions": 18,
    "rank_change_24h": 0
   },
   {
    "rank": 3,
    "ticker": "AGI",
-   "mentions": 10,
+   "mentions": 12,
    "rank_change_24h": 0
   },
   {
    "rank": 4,
-   "ticker": "TSLA",
-   "mentions": 8,
-   "rank_change_24h": 28
+   "ticker": "AMD",
+   "mentions": 7,
+   "rank_change_24h": 0
   },
   {
    "rank": 5,
-   "ticker": "QQQ",
+   "ticker": "TSLA",
    "mentions": 6,
-   "rank_change_24h": 5
+   "rank_change_24h": 26
   },
   {
    "rank": 6,
-   "ticker": "META",
+   "ticker": "QQQ",
    "mentions": 6,
-   "rank_change_24h": 10
+   "rank_change_24h": 3
   },
   {
    "rank": 7,
-   "ticker": "EU",
+   "ticker": "META",
    "mentions": 6,
-   "rank_change_24h": 10
+   "rank_change_24h": 9
   },
   {
    "rank": 8,
-   "ticker": "AMD",
-   "mentions": 5,
-   "rank_change_24h": -4
+   "ticker": "EU",
+   "mentions": 6,
+   "rank_change_24h": 12
   },
   {
    "rank": 9,
    "ticker": "BJ",
    "mentions": 5,
-   "rank_change_24h": 235
+   "rank_change_24h": 233
   },
   {
    "rank": 10,
    "ticker": "SPCX",
    "mentions": 5,
-   "rank_change_24h": -3
+   "rank_change_24h": -2
   }
  ],
  "tradfi_turnover": [
@@ -145,20 +145,20 @@
  },
  "volume_compare": [
   {
+   "ticker": "ANT",
+   "crypto_yi": 1.46,
+   "tradfi_yi_usd": 163.37,
+   "sample": false
+  },
+  {
    "ticker": "NVDA",
    "crypto_yi": 1.34,
    "tradfi_yi_usd": 165.69,
    "sample": false
   },
   {
-   "ticker": "ANT",
-   "crypto_yi": 1.32,
-   "tradfi_yi_usd": 163.37,
-   "sample": false
-  },
-  {
    "ticker": "SOXL",
-   "crypto_yi": 1.25,
+   "crypto_yi": 1.27,
    "tradfi_yi_usd": 44.39,
    "sample": false
   }
