@@ -87,6 +87,179 @@ def post_json(url, payload, **kw):
     return r.json()
 
 
+
+# ---------------------------------------------------------------- leverage
+# Max leverage is the venue's maximum allowed leverage for that contract
+# (smallest-notional risk bracket), NOT the leverage traders actually chose.
+# CEX user leverage is private and is not published.
+
+# Terse names: stocks.json stores the ticker itself when TradingView's scan
+# drops the fund (close < $5) or has no US row. Verified 2026-12-27 against
+# TradingView descriptions, Gate currency names, and mapping notes.
+# UVXY is pinned: ProShares cut the daily objective from 2x to 1.5x on
+# 2018-02-27, while the name still says "Ultra".
+LEVERAGED_ETF_MAP = {
+    "NVD": "2x空",    # GraniteShares 2x Short NVDA Daily ETF
+    "SNXX": "2x多",   # Tradr 2X Long SNDK Daily ETF
+    "MSTU": "2x多",   # T-Rex 2X Long MSTR Daily Target ETF
+    "INTW": "2x多",   # GraniteShares 2x Long INTC Daily ETF
+    "UVXY": "1.5x多", # ProShares Ultra VIX Short-Term Futures ETF, 1.5x
+    "ANUU": "2x多",   # Leverage Shares 2X Long Anthropic Daily ETF
+    "ANDD": "2x空",   # Leverage Shares 2X Short Anthropic Daily ETF
+    "RAM": "2x多",    # Roundhill T-REX 2X Long DRAM Daily Target ETF
+    "STXX": "2x多",   # Tradr 2X Long STX Daily ETF
+    "ANTD": "2x空",   # Direxion Daily Anthropic Bear 2X ETF
+    "CONL": "2x多",   # GraniteShares 2x Long COIN Daily ETF
+    "SPCH": "2x多",   # Leverage Shares 2X Long SPCX Daily ETF
+    "SSPC": "2x空",   # Leverage Shares 2X Short SPCX Daily ETF
+    "SNDQ": "2x空",   # Tradr 2X Short SNDK Daily ETF
+    "CRCA": "2x多",   # ProShares Ultra CRCL
+    "MSTZ": "2x空",   # T-Rex 2X Inverse MSTR Daily Target ETF
+    "BITX": "2x多",   # Volatility Shares 2x Bitcoin ETF
+    "NVDX": "2x多",   # T-Rex 2X Long NVIDIA Daily Target ETF
+    "AAOX": "2x多",   # Tradr 2X Long AAOI Daily ETF
+    "BTCZ": "2x空",   # T-Rex 2X Inverse Bitcoin Daily Target ETF
+    "TSLG": "2x多",   # Leverage Shares 2X Long TSLA Daily ETF
+    "PLTD": "1x空",   # Direxion Daily PLTR Bear 1X ETF
+    "CBRG": "2x多",   # Leverage Shares 2X Long CBRS Daily ETF
+    "ASTX": "2x多",   # Tradr 2X Long ASTS Daily ETF
+    "IBX": "2x多",    # Tradr 2X Long IBM Daily ETF
+    "CRCD": "2x空",   # T-REX 2X Inverse CRCL Daily Target ETF
+    "CRCG": "2x多",   # Leverage Shares 2X Long CRCL Daily ETF
+    "SNDU": "2x多",   # T-REX 2X Long SNDK Daily Target ETF
+    "UVIX": "2x多",   # 2x Long VIX Futures ETF
+}
+
+
+def _lev_int(v):
+    x = fnum(v)
+    if x is None or x <= 0:
+        return None
+    return int(x)
+
+
+def _fmt_mult(mult):
+    if abs(mult - round(mult)) < 1e-9:
+        return str(int(round(mult)))
+    return ("%g" % mult)
+
+
+def parse_leverage_name(name):
+    """Badge like '3x多' / '2x空' / '1.5x多' / '1x空', or None.
+
+    Requires fund-like context so company names (10x Genomics, Bullish,
+    Ultra Clean, Short-Term bond ETFs) stay unlabeled.
+    """
+    if not name:
+        return None
+    low = name.replace("×", "x").lower()
+    # Duration, not direction: "Short-Term", "Ultra-Short Income".
+    cleaned = re.sub(r"ultra[\s-]*short[\s-]*income", " ", low)
+    cleaned = re.sub(r"short[\s-]*term", " ", cleaned)
+    inverse = bool(re.search(r"\b(short|inverse|bear)\b", cleaned))
+    if re.search(r"ultra[\s-]*short", cleaned):
+        inverse = True
+
+    mult = None
+    m = re.search(r"(?<![a-z0-9])(-?\d+(?:\.\d+)?)\s*x(?![a-z])", cleaned)
+    if m:
+        mult = abs(float(m.group(1)))
+        if m.group(1).startswith("-"):
+            inverse = True
+    else:
+        m = re.search(r"(?<![a-z0-9])(\d+(?:\.\d+)?)\s+leveraged\b", cleaned)
+        if m:
+            mult = float(m.group(1))
+
+    context = bool(re.search(
+        r"\b(etf|etn|etns|daily|bull|bear|long|short|leveraged|inverse|ultrapro|ultrashort)\b",
+        cleaned)) or bool(re.search(r"\bultra\b", cleaned))
+
+    if mult is not None:
+        if not context:
+            return None
+        if mult == 1 and inverse:
+            return "1x空"
+        if mult <= 1:
+            return None
+        return f"{_fmt_mult(mult)}x{'空' if inverse else '多'}"
+
+    if re.search(r"\bultrapro\b", cleaned):
+        return "3x空" if inverse else "3x多"
+    if re.search(r"ultra[\s-]*short", cleaned):
+        return "2x空"
+    # ProShares "Ultra" = 2x long. Do not match Ultra Clean / Ultrapar.
+    if re.search(r"\bultra\b", cleaned) and re.search(r"\b(proshares|etf|shares)\b", cleaned):
+        return "2x空" if inverse else "2x多"
+    if re.search(r"\bproshares short\b", cleaned) or (
+            re.search(r"\bshort\b", cleaned) and re.search(r"\b(etf|etn)\b", cleaned)):
+        return "1x空"
+    return None
+
+
+def etf_leverage(ticker, name):
+    if ticker in LEVERAGED_ETF_MAP:
+        return LEVERAGED_ETF_MAP[ticker]
+    return parse_leverage_name(name)
+
+
+def leveraged_etf_stats(ranked, total_usd, name_of):
+    """Turnover of leveraged/inverse ETFs among listed-stock ranking items."""
+    usd = 0.0
+    count = 0
+    for a in ranked:
+        if etf_leverage(a["ticker"], name_of(a["ticker"])) and a["total"] > 0:
+            usd += a["total"]
+            count += 1
+    return {
+        "leveraged_etf_yi": yi(usd, 2),
+        "leveraged_etf_share_pct": round(usd / total_usd * 100, 1) if total_usd else None,
+        "leveraged_etf_count": count,
+    }
+
+
+def fetch_binance_brackets():
+    """symbol -> max allowed leverage. Never raises: geo/UA blocks must not
+    fail the run. www.binance.com returns 403 to the pipeline User-Agent
+    (CloudFront) even from some networks; a browser UA, and the
+    www.binance.info mirror, answered 200 from this US host on 2026-12-27.
+    """
+    urls = [
+        "https://www.binance.com/bapi/futures/v1/friendly/future/common/brackets",
+        "https://www.binance.info/bapi/futures/v1/friendly/future/common/brackets",
+        "https://accounts.binance.com/bapi/futures/v1/friendly/future/common/brackets",
+    ]
+    headers = {
+        "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                       "AppleWebKit/537.36 (KHTML, like Gecko) "
+                       "Chrome/124.0.0.0 Safari/537.36"),
+        "Accept": "application/json",
+    }
+    errors = []
+    for url in urls:
+        try:
+            r = requests.get(url, timeout=TIMEOUT, headers=headers)
+            if r.status_code != 200:
+                errors.append(f"{url.split('/')[2]} HTTP {r.status_code}")
+                continue
+            payload = r.json()
+            brackets = (payload.get("data") or {}).get("brackets") or []
+            out = {}
+            for item in brackets:
+                sym = item.get("symbol")
+                levs = [_lev_int(rb.get("maxOpenPosLeverage"))
+                        for rb in item.get("riskBrackets") or []]
+                levs = [x for x in levs if x]
+                if sym and levs:
+                    out[sym] = max(levs)
+            if out:
+                return out, "ok:" + url.split("/")[2]
+            errors.append(f"{url.split('/')[2]} empty brackets")
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"{url.split('/')[2]} {type(e).__name__}: {e}"[:120])
+    return {}, "missing: " + "; ".join(errors)[:180]
+
+
 # ---------------------------------------------------------------- mapping
 class Mapping:
     """docs/tradfi_ticker_map.csv: (venue, venue_symbol) -> row."""
@@ -160,9 +333,11 @@ class Mapping:
                     if r["venue"] == venue and self.classify(r) == "stock"})
 
 
-def rec(venue, ticker, usd, kind, symbol, funding=None, interval_h=None, cls="stock"):
+def rec(venue, ticker, usd, kind, symbol, funding=None, interval_h=None, cls="stock",
+        max_leverage=None):
     return {"venue": venue, "ticker": ticker, "usd": usd or 0.0, "kind": kind,
-            "symbol": symbol, "funding": funding, "interval_h": interval_h, "cls": cls}
+            "symbol": symbol, "funding": funding, "interval_h": interval_h, "cls": cls,
+            "max_leverage": max_leverage}
 
 
 # ---------------------------------------------------------------- fetchers
@@ -264,7 +439,8 @@ def fetch_okx(mapping):
         coins = (fnum(t.get("vol24h"), 0) * ct_val if ct_val
                  else fnum(t.get("volCcy24h"), 0))
         usd = coins * fnum(t.get("last"), 0)
-        records.append(rec("OKX", row["tradfi_ticker"], usd, "contract", t["instId"], cls=cls))
+        records.append(rec("OKX", row["tradfi_ticker"], usd, "contract", t["instId"], cls=cls,
+                           max_leverage=_lev_int(inst.get("lever"))))
     spots = get_json("https://www.okx.com/api/v5/market/tickers",
                      params={"instType": "SPOT"})["data"]
     for t in spots:  # X-prefix tokenized; USDT+USDC both count 1:1.
@@ -310,7 +486,8 @@ def fetch_bitget(mapping):
         lev = fnum(c.get("maxLever"))
         max_lev = max(max_lev or 0, lev or 0) or None
         records.append(rec("Bitget", ticker, usd, "contract", sym,
-                           fnum(t.get("fundingRate")), fnum(c.get("fundInterval"), 8), cls))
+                           fnum(t.get("fundingRate")), fnum(c.get("fundInterval"), 8), cls,
+                           max_leverage=_lev_int(c.get("maxLever"))))
     # rToken spot: v3 platformTurnover24h ONLY (PRD: v2/turnover24h inflated ~100x).
     # Units verified 2026-12-26: RNVDAUSDT volume24h 7,443币 x $140.67 ≈
     # turnover24h $1.04M; platformTurnover24h $1.80M is the platform-wide
@@ -378,7 +555,8 @@ def fetch_gate(mapping):
             GATE_LONG_SHORT[sym] = long_u / (long_u + short_u)
         interval_h = (fnum(c.get("funding_interval"), 28800) or 28800) / 3600
         records.append(rec("Gate", base, usd, "contract", sym,
-                           fnum(t.get("funding_rate")), interval_h, cls))
+                           fnum(t.get("funding_rate")), interval_h, cls,
+                           max_leverage=_lev_int(c.get("leverage_max"))))
     # Spot tokenized stocks: xStocks (base_name "... xStock", symbol
     # <TICKER>X_USDT), Ondo tokenized (<TICKER>ON_USDT) and gStocks
     # (<TICKER>G_USDT). quote_volume is USDT (NVDAX 20,284 USDT at
@@ -468,7 +646,8 @@ def fetch_tradexyz(mapping):
         max_lev = max(max_lev or 0, asset.get("maxLeverage") or 0) or None
         # HL funding is hourly
         records.append(rec("trade.xyz", ticker, usd, "contract",
-                           name, fnum(ctx.get("funding")), 1, cls))
+                           name, fnum(ctx.get("funding")), 1, cls,
+                           max_leverage=_lev_int(asset.get("maxLeverage"))))
     return records, {"strip": strip, "max_leverage": max_lev}
 
 
@@ -1056,6 +1235,14 @@ def main():
         status["apewisdom"] = f"missing: {type(e).__name__}: {e}"[:200]
         print(f"apewisdom: MISSING {e}")
 
+    bn_brackets, bn_lev_status = fetch_binance_brackets()
+    status["binance_leverage"] = bn_lev_status
+    print(f"binance_leverage: {bn_lev_status}, {len(bn_brackets)} symbols")
+    if bn_brackets:
+        for r in records:
+            if r["venue"] == "Binance" and r["kind"] == "contract":
+                r["max_leverage"] = bn_brackets.get(r["symbol"])
+
     stocks = [r for r in records if r["cls"] == "stock"]
     if not stocks:
         print("FATAL: no stock records from any venue; writing nothing",
@@ -1069,11 +1256,16 @@ def main():
                                          "contract": 0.0, "tokenized": 0.0,
                                          "by_venue": defaultdict(float),
                                          "venue_contract": defaultdict(float),
-                                         "funding_by_venue": {}})
+                                         "funding_by_venue": {},
+                                         "max_leverage_by_venue": {}})
         a["total"] += r["usd"]; a[r["kind"]] += r["usd"]
         a["by_venue"][r["venue"]] += r["usd"]
         if r["kind"] == "contract":
             a["venue_contract"][r["venue"]] += r["usd"]
+            lev = r.get("max_leverage")
+            if lev:
+                prev = a["max_leverage_by_venue"].get(r["venue"])
+                a["max_leverage_by_venue"][r["venue"]] = max(prev or 0, lev)
             if r["funding"] is not None:
                 a["funding_by_venue"][r["venue"]] = (r["funding"], r["interval_h"] or 8,
                                                      r["symbol"])
@@ -1116,9 +1308,12 @@ def main():
                 if sym:
                     rate, interval = okx_funding(sym)
             if rate is not None:
-                a["funding_detail"].append(
-                    {"venue": v, "rate_raw": rate, "interval_hours": interval,
-                     "rate_8h": rate * 8 / interval})
+                row = {"venue": v, "rate_raw": rate, "interval_hours": interval,
+                       "rate_8h": rate * 8 / interval}
+                lev = a.get("max_leverage_by_venue", {}).get(v)
+                if lev:
+                    row["max_leverage"] = lev
+                a["funding_detail"].append(row)
         if a["funding_detail"]:
             a["funding_8h_pct"] = round(a["funding_detail"][0]["rate_8h"] * 100, 4)
             a["funding_venue"] = a["funding_detail"][0]["venue"]
@@ -1142,7 +1337,8 @@ def main():
                 "market_cap_yi": yi(t["cap_usd"], 1) if t and t["cap_usd"] else None,
                 "cap_kind": t["cap_kind"] if t else None,
                 "tradfi_turnover_yi_usd": yi(t["turnover_usd"], 2) if t else None,
-                "tradfi_sample": False}
+                "tradfi_sample": False,
+                "etf_leverage": etf_leverage(a["ticker"], name_of(a["ticker"]))}
         if with_trend:
             series = history_series(data_dir, ["ticker_total_yi", a["ticker"]],
                                     yi(a["total"], 2))
@@ -1255,7 +1451,8 @@ def main():
                       "USD1 不计；含 rToken/bStocks/Gate gStocks/xStocks 与 Ondo/X 前缀代币化现货",
         "top10_share_pct": facts["top10_share_pct"],
         "ticker_count": len(ranked), "compare_mode": "stocks_side_by_side",
-        "ticker_strip": strip})
+        "ticker_strip": strip,
+        **leveraged_etf_stats(ranked, total_usd, name_of)})
 
     write_json(latest / "top10.json",
                {**base, "items": [stock_item(a, with_trend=True) for a in top10]})
@@ -1300,11 +1497,11 @@ def main():
             if r["venue"] == v:
                 per_ticker[r["ticker"]] += r["usd"]
         products, tagline = VENUE_PROFILE[v]
-        lev = (extras.get("bitget", {}).get("max_leverage") if v == "Bitget"
-               else extras.get("tradexyz", {}).get("max_leverage")
-               if v == "trade.xyz"
-               else extras.get("gate", {}).get("max_leverage")
-               if v == "Gate" else None)
+        # Max allowed leverage across this venue's matched US-stock perps
+        # (not pre-IPO, not crypto). None if that venue published none.
+        levs = [r.get("max_leverage") for r in stocks
+                if r["venue"] == v and r["kind"] == "contract" and r.get("max_leverage")]
+        lev = max(levs) if levs else None
         venues_out.append({
             "name": v,
             "share_pct": round(venue_top10[v] / top10_total * 100, 1)
@@ -1319,6 +1516,7 @@ def main():
                         "listings": (extras.get("gate", {}).get("listings")
                          if v == "Gate" else mapping.listings_count(v)),
                         "max_leverage": f"{int(lev)}×" if lev else None,
+                        "max_leverage_num": int(lev) if lev else None,
                         "tagline": tagline, "sample": False}})
     hist30 = []
     for i in range(29, -1, -1):
@@ -1381,6 +1579,9 @@ def main():
         item = stock_item(a, with_trend=True)
         item.update({"generated_at": generated, "source_status": status,
                      "funding": a.get("funding_detail", []),
+                     "max_leverage_by_venue": {
+                         v: a["max_leverage_by_venue"][v] for v in VENUES
+                         if v in a.get("max_leverage_by_venue", {})},
                      "news": news_by_ticker.get(a["ticker"], []),
                      "turnover_history_yi": history_series(
                          data_dir, ["ticker_total_yi", a["ticker"]],
