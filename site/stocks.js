@@ -4,9 +4,10 @@
    均为亿美元示例值（ETF 市值为基金规模，cap_kind 标明），真实版后端填。 */
 "use strict";
 (async () => {
-  let data;
+  let data, overview = null;
   try { data = await load("stocks.json"); }
   catch(e){ missing($("stocks-table"), "全部股票数据"); missing($("conc-strip"), "集中度"); console.error(e); return; }
+  try { overview = await load("overview.json"); } catch(e){ console.error(e); }
   const items = data.items || [];
   /* 两种口径的名次都预先算好，切换只换展示，不重排数据文件 */
   const byCap = [...items].sort((a,b) => (b.market_cap_yi||0) - (a.market_cap_yi||0));
@@ -63,7 +64,9 @@
     $("conc-strip").innerHTML = [
       [t.conc.top10_pct, "前 10 " + t.concLabel], [t.conc.top20_pct, "前 20 " + t.concLabel],
       [t.conc.top30_pct, "前 30 " + t.concLabel], [t.conc.top50_pct, "前 50 " + t.concLabel],
-    ].map(([v,l]) => `<div class="stat-cell"><span class="sv">${v != null ? v.toFixed(1) + "%" : "—"}</span><span class="sl">${l}</span></div>`).join("");
+    ].map(([v,l]) => `<div class="stat-cell"><span class="sv">${v != null ? v.toFixed(1) + "%" : "—"}</span><span class="sl">${l}</span></div>`).join("")
+      + (overview && overview.leveraged_etf_share_pct != null
+        ? `<div class="stat-cell stat-cell-etf"><span class="sv">${overview.leveraged_etf_share_pct.toFixed(1)}%</span><span class="sl">杠杆 ETF 成交占比（${fmt(overview.leveraged_etf_yi)} 亿${overview.leveraged_etf_count ? " · " + overview.leveraged_etf_count + " 只" : ""}）</span></div>` : "");
   }
 
   function cols(){
@@ -130,7 +133,7 @@
              <td class="n">${chgHtml(it.rank_change_24h)}</td>`;
       return `<tr>
         <td class="rank">${basis === "cap" ? it.cap_rank : basis === "tv" ? it.tv_rank : it.rank}</td>
-        <td class="tk"><a class="tk-link" href="${detailUrl(it.ticker)}">${logoHtml(it.ticker)}${esc(it.ticker)}</a></td>
+        <td class="tk"><a class="tk-link" href="${detailUrl(it.ticker)}">${logoHtml(it.ticker)}${esc(it.ticker)}</a>${etfBadgeHtml(it.etf_leverage)}</td>
         <td class="name">${esc(it.name)}</td>
         ${mid}
         <td class="n">${f == null ? "暂无" : `<span class="chg ${f>=0?"up":"down"}">${f>=0?"+":""}${f.toFixed(4)}%</span>`}</td>
