@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:36 +08:00",
+ "generated_at": "2026-12-27 20:50 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -148,19 +148,19 @@
  "volume_compare": [
   {
    "ticker": "ANT",
-   "crypto_yi": 1.47,
+   "crypto_yi": 1.48,
    "tradfi_yi_usd": 163.37,
    "sample": false
   },
   {
    "ticker": "NVDA",
-   "crypto_yi": 1.38,
+   "crypto_yi": 1.39,
    "tradfi_yi_usd": 165.69,
    "sample": false
   },
   {
    "ticker": "SOXL",
-   "crypto_yi": 1.33,
+   "crypto_yi": 1.35,
    "tradfi_yi_usd": 44.39,
    "sample": false
   }

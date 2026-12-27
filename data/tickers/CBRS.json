@@ -1,11 +1,11 @@
 {
- "rank": 39,
+ "rank": 40,
  "ticker": "CBRS",
  "name": "Cerebras Systems, Inc. Class A",
- "total_yi": 0.0214,
- "contract_yi": 0.0213,
+ "total_yi": 0.0205,
+ "contract_yi": 0.0203,
  "tokenized_yi": 0.0002,
- "rank_change_24h": -9,
+ "rank_change_24h": -10,
  "long_short_accounts": {
   "venue": "Binance",
   "long_share": 0.5269,
@@ -13,7 +13,7 @@
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.18,
+ "share_pct": 0.17,
  "market_cap_yi": 301.1,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 3.27,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 20:36 +08:00",
+ "generated_at": "2026-12-27 20:50 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

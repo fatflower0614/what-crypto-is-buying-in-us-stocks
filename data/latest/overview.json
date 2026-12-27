@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:36 +08:00",
+ "generated_at": "2026-12-27 20:50 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -15,17 +15,17 @@
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
- "headline_answer": "成交前二为ANT、NVDA，主线是AI估值辩论；SPY、QQQ等传统美股虽热，却与币圈独热的KORU、EWY反差明显。",
- "total_yi": 11.72,
+ "headline_answer": "币圈美股成交前二是 ANT 和 NVDA，占币圈美股总成交 24.3%；主线是 NVDA 回购与 ANT 估值热议。传统美股由 SPY 领跑，SPY 未进币圈前十。",
+ "total_yi": 11.79,
  "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，USD1 不计；含 rToken/bStocks/Gate gStocks/xStocks 与 Ondo/X 前缀代币化现货",
- "top10_share_pct": 70.2,
+ "top10_share_pct": 70.3,
  "ticker_count": 3145,
  "compare_mode": "stocks_side_by_side",
  "ticker_strip": [
   {
    "symbol": "BTC",
    "label": "BTC 永续",
-   "turnover_yi": 133.3,
+   "turnover_yi": 134.0,
    "kind": "crypto"
   },
   {
@@ -43,25 +43,25 @@
   {
    "symbol": "ANT",
    "label": "ANT",
-   "turnover_yi": 1.47,
+   "turnover_yi": 1.48,
    "kind": "stock"
   },
   {
    "symbol": "NVDA",
    "label": "NVDA",
-   "turnover_yi": 1.38,
+   "turnover_yi": 1.39,
    "kind": "stock"
   },
   {
    "symbol": "SOXL",
    "label": "SOXL",
-   "turnover_yi": 1.33,
+   "turnover_yi": 1.35,
    "kind": "stock"
   },
   {
    "symbol": "MSTR",
    "label": "MSTR",
-   "turnover_yi": 0.9,
+   "turnover_yi": 0.91,
    "kind": "stock"
   },
   {

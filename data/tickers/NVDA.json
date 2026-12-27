@@ -2,8 +2,8 @@
  "rank": 2,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 1.3838,
- "contract_yi": 1.3424,
+ "total_yi": 1.3868,
+ "contract_yi": 1.3454,
  "tokenized_yi": 0.0414,
  "rank_change_24h": 1,
  "long_short_accounts": {
@@ -13,7 +13,7 @@
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 11.81,
+ "share_pct": 11.77,
  "market_cap_yi": 34039.2,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 165.69,
@@ -48,7 +48,7 @@
   null,
   null,
   1.68,
-  1.38
+  1.39
  ],
  "by_venue_yi": {
   "Binance": 0.77,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.19,
   "Gate": 0.04
  },
- "generated_at": "2026-12-27 20:36 +08:00",
+ "generated_at": "2026-12-27 20:50 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -107,6 +107,17 @@
  "news": [
   {
    "kicker": "个股 · NVDA",
+   "headline": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 20:41",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/27/a-25-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
    "headline": "Should You Buy Nvidia Stock Right Now?",
    "dek": "",
    "source": "Yahoo Finance",
@@ -126,17 +137,6 @@
     "NVDA"
    ],
    "url": "https://www.tikr.com/blog/jim-chanos-asks-why-any-ai-business-wholly-dependent-on-nvidia-should-trade-above-it-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261227-hv48xj68&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · NVDA",
-   "headline": "If You Buy Nvidia Today, Here's What It Needs to Do to Double Your Money in 2027",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-27 17:30",
-   "tickers": [
-    "NVDA"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/27/if-you-buy-nvidia-today-here-s-what-it-needs-to-do-to-double-your-money-in-2027/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -504,6 +504,6 @@
   null,
   null,
   1.68,
-  1.38
+  1.39
  ]
 }

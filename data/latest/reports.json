@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:36 +08:00",
+ "generated_at": "2026-12-27 20:50 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -19,8 +19,8 @@
   {
    "type": "日报",
    "date": "2026-12-27",
-   "headline": "AI估值争议叠加NVDA回购计划，币股资金仍抱团ANT与NVDA",
-   "dek": "据TrendSpider帖文，ANT市值2.1万亿美元，超甲骨文等多家公司合计；币股成交前十占比70.2%，前二合计24.3%；反差在于：SPY、QQQ等传统美股虽热，却仍未进币圈前十。",
+   "headline": "NVDA 回购与 ANT 估值热议之际，币圈美股前十占其总成交七成",
+   "dek": "据 Beth Kindig 帖文，NVDA 扩大回购授权；TrendSpider 称 ANT 估值超十一家公司合计。币圈美股总成交中，前十占 70.3%，ANT 与 NVDA 两只占 24.3%；而 SPY 虽列传统美股成交第一，却未进币圈前十。",
    "tickers": [
     "ANT",
     "NVDA",

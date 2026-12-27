@@ -2,7 +2,7 @@
  "rank": 46,
  "ticker": "SQQQ",
  "name": "ProShares UltraPro Short QQQ",
- "total_yi": 0.0175,
+ "total_yi": 0.0176,
  "contract_yi": 0.017,
  "tokenized_yi": 0.0006,
  "rank_change_24h": -10,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 20:36 +08:00",
+ "generated_at": "2026-12-27 20:50 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
