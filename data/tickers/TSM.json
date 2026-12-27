@@ -2,8 +2,8 @@
  "rank": 38,
  "ticker": "TSM",
  "name": "TSM",
- "total_yi": 0.0242,
- "contract_yi": 0.0238,
+ "total_yi": 0.024,
+ "contract_yi": 0.0236,
  "tokenized_yi": 0.0003,
  "rank_change_24h": 4,
  "long_short_accounts": {
@@ -57,7 +57,7 @@
   "trade.xyz": 0.01,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 14:51 +08:00",
+ "generated_at": "2026-12-27 14:59 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

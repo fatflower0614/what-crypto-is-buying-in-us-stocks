@@ -2,9 +2,9 @@
  "rank": 12,
  "ticker": "QQQ",
  "name": "Invesco QQQ Trust Series I",
- "total_yi": 0.2483,
- "contract_yi": 0.2439,
- "tokenized_yi": 0.0044,
+ "total_yi": 0.2493,
+ "contract_yi": 0.2448,
+ "tokenized_yi": 0.0045,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.04
  },
- "generated_at": "2026-12-27 14:51 +08:00",
+ "generated_at": "2026-12-27 14:59 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

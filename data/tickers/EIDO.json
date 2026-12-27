@@ -1,11 +1,11 @@
 {
- "rank": 42,
+ "rank": 45,
  "ticker": "EIDO",
  "name": "iShares MSCI Indonesia ETF",
- "total_yi": 0.0192,
- "contract_yi": 0.0192,
+ "total_yi": 0.0185,
+ "contract_yi": 0.0185,
  "tokenized_yi": 0.0,
- "rank_change_24h": 23,
+ "rank_change_24h": 20,
  "long_short_accounts": {
   "venue": "Binance",
   "long_share": 0.4775,
@@ -13,7 +13,7 @@
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.18,
+ "share_pct": 0.17,
  "market_cap_yi": 4.7,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 0.05,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 14:51 +08:00",
+ "generated_at": "2026-12-27 14:59 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

@@ -2,8 +2,8 @@
  "rank": 35,
  "ticker": "MUU",
  "name": "Direxion Daily MU Bull 2X ETF",
- "total_yi": 0.0294,
- "contract_yi": 0.029,
+ "total_yi": 0.0299,
+ "contract_yi": 0.0295,
  "tokenized_yi": 0.0003,
  "rank_change_24h": -1,
  "long_short_accounts": {
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 14:51 +08:00",
+ "generated_at": "2026-12-27 14:59 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -85,9 +85,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 3.96668e-05,
+   "rate_raw": 4.0422e-05,
    "interval_hours": 1,
-   "rate_8h": 0.0003173344
+   "rate_8h": 0.000323376
   },
   {
    "venue": "Gate",

@@ -1,11 +1,11 @@
 {
- "rank": 43,
+ "rank": 41,
  "ticker": "PLTR",
  "name": "Palantir Technologies Inc. Class A",
  "total_yi": 0.0191,
  "contract_yi": 0.0187,
  "tokenized_yi": 0.0004,
- "rank_change_24h": 1,
+ "rank_change_24h": 3,
  "long_short_accounts": {
   "venue": "Binance",
   "long_share": 0.203,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 14:51 +08:00",
+ "generated_at": "2026-12-27 14:59 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
