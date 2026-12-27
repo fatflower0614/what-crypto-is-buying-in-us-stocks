@@ -944,6 +944,8 @@ def llm_headline(facts):
         "3. answer（一句话回答「今天币圈美股在买啥」，30 到 75 个汉字）：先点出成交前二和主线事件，"
         "再补一句与传统美股的差异。\n"
         "4. 只能转述材料里明确写了的事件和观点，材料外的事件、因果臆测、价格预测一律不许编。\n"
+        "5. 用语清晰：禁用「币股」这种生造简称，统一写「币圈美股」；写占比或份额时必须把分母写清楚，"
+        "例如「前十只占全部币圈美股总成交的 70.2%，ANT 和 NVDA 两只合计占 24.3%」，不要只写「前十占比」「前二合计」。\n"
         "代码规则（硬性）：全大写英文只许用材料里出现过的股票代码，以及 USDT、USD、WSB、AI、ETF、IPO、"
         "FOMC、CPI、PPI、PCE、GDP、NYSE、FED；不要出现材料外的公司代码或其他全大写英文缩写。\n"
         "数字规则（硬性）：全文出现的每个阿拉伯数字（含百分比、名次）必须原样来自这份允许数字清单："
@@ -1346,10 +1348,23 @@ def main():
                                r["ticker"], r["ticker"].title()),
                             "code": r["ticker"], "usd": 0.0, "venues": set()})
         p["usd"] += r["usd"]; p["venues"].add(r["venue"])
+    PREIPO_DESC = {
+        "OPENAI": "ChatGPT 背后公司，头部通用大模型厂商",
+        "ANDURIL": "美国国防科技与自主无人机系统公司",
+        "KALSHI": "美国受 CFTC 监管的合规事件预测市场",
+        "STRIPE": "全球头部在线支付与商户结算基础设施",
+        "MOONSHOT": "月之暗面，Kimi 背后中国大模型公司",
+        "DEEPSEEK": "深度求索，中国开源大模型研究公司",
+        "NEURALINK": "马斯克旗下植入式脑机接口公司",
+        "OURA": "芬兰智能健康监测戒指硬件厂商",
+        "POLYMARKET": "基于区块链的全球事件预测市场",
+        "DANGOTE": "尼日利亚大型工业、水泥与炼油集团",
+    }
     write_json(latest / "preipo.json", {**base, "items": [
         {"company": p["company"], "code": p["code"],
+         "turnover_usd": round(p["usd"], 2),
          "turnover_yi": yi(p["usd"], 2), "venues": sorted(p["venues"]),
-         "note": "未上市公司合约，单独统计，不进主排名"}
+         "note": PREIPO_DESC.get(p["code"], "未上市公司合约，单独统计，不进主排名")}
         for p in sorted(pre.values(), key=lambda p: -p["usd"])]})
 
     # ---- news: generated lead; items/events/voices preserved from previous
