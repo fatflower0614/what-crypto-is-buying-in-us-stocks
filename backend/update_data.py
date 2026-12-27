@@ -595,15 +595,30 @@ def okx_funding(symbol):
 def template_headline(facts):
     top = facts["top"]
     names = "、".join(t["ticker"] for t in top[:3])
-    answer = (f"今天币圈美股成交最多的是 {names}，"
-              f"前十只合计占了全市场约 {facts['top10_share_pct']:.0f}%。")
-    lead = {"kicker": "头条 · 数据解读",
-            "headline": f"{top[0]['ticker']} 与 {top[1]['ticker']}，占币圈美股 "
-                        f"{facts['top2_share_pct']:.1f}%",
-            "dek": (f"币圈美股 24 小时成交约 {facts['total_yi']:.1f} 亿 USDT，"
-                    f"前十只合计占 {facts['top10_share_pct']:.1f}%。排第一的是 "
-                    f"{top[0]['ticker']}（{top[0]['total_yi']:.2f} 亿），第二是 "
-                    f"{top[1]['ticker']}（{top[1]['total_yi']:.2f} 亿）。"),
+    cold = (facts.get("contrast") or {}).get("tradfi_hot_crypto_cold") or []
+    # Contrast template only when computed lists support it: a tradfi
+    # top-10 name outside crypto top-10 vs what crypto actually trades.
+    if cold:
+        x = cold[0]["ticker"]
+        answer = (f"美股那边成交最热的名单里有 {x}，币圈却没跟，"
+                  f"币圈成交最多的是 {names}，前十只合计占了全市场约 "
+                  f"{facts['top10_share_pct']:.0f}%。")
+        headline = f"美股在炒 {x}，币圈都在买 {top[0]['ticker']}、{top[1]['ticker']}"
+        dek = (f"{x} 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 "
+               f"{facts['total_yi']:.1f} 亿 USDT，排第一的是 {top[0]['ticker']}"
+               f"（{top[0]['total_yi']:.2f} 亿），第二是 {top[1]['ticker']}"
+               f"（{top[1]['total_yi']:.2f} 亿），前十只合计占 "
+               f"{facts['top10_share_pct']:.1f}%。")
+    else:
+        answer = (f"今天币圈美股成交最多的是 {names}，"
+                  f"前十只合计占了全市场约 {facts['top10_share_pct']:.0f}%。")
+        headline = (f"{top[0]['ticker']} 与 {top[1]['ticker']}，占币圈美股 "
+                    f"{facts['top2_share_pct']:.1f}%")
+        dek = (f"币圈美股 24 小时成交约 {facts['total_yi']:.1f} 亿 USDT，"
+               f"前十只合计占 {facts['top10_share_pct']:.1f}%。排第一的是 "
+               f"{top[0]['ticker']}（{top[0]['total_yi']:.2f} 亿），第二是 "
+               f"{top[1]['ticker']}（{top[1]['total_yi']:.2f} 亿）。")
+    lead = {"kicker": "头条 · 数据解读", "headline": headline, "dek": dek,
             "byline": "数据编辑部", "time": facts["time"],
             "tickers": [{"ticker": t["ticker"], "turnover_yi": t["total_yi"]}
                         for t in top[:3]],
@@ -611,6 +626,50 @@ def template_headline(facts):
                      "label": f"{top[0]['ticker']} + {top[1]['ticker']} 占全市场成交"},
             "url": None}
     return answer, lead
+
+
+def allowed_headline_numbers(facts):
+    """Exact numeric whitelist shared by prompt and validator, including
+    tradfi turnover / WSB mentions / ranks actually fed to the model."""
+    nums = {round(facts[k], 1) for k in
+            ("total_yi", "top10_share_pct", "top2_share_pct")}
+    nums |= {round(t["total_yi"], 1) for t in facts["top"]}
+    for t in facts.get("tradfi_top") or []:
+        nums.add(round(t["turnover_yi_usd"], 1))
+        nums.add(float(t["rank"]))
+    for t in facts.get("wsb_top") or []:
+        nums.add(float(t["mentions"]))
+        nums.add(float(t["rank"]))
+    for rows in (facts.get("contrast") or {}).values():
+        for r in rows:
+            for k in ("tradfi_rank", "crypto_rank", "wsb_rank"):
+                if r.get(k):
+                    nums.add(float(r[k]))
+    return sorted(nums)
+
+
+def allowed_headline_tickers(facts):
+    tickers = {t["ticker"] for t in facts["top"]}
+    for key in ("tradfi_top", "wsb_top"):
+        tickers |= {t["ticker"] for t in facts.get(key) or []}
+    for rows in (facts.get("contrast") or {}).values():
+        tickers |= {r["ticker"] for r in rows}
+    return tickers
+
+
+def validate_llm_output(out, facts):
+    allowed_tickers = allowed_headline_tickers(facts)
+    text = " ".join((out["answer"], out["headline"], out["dek"]))
+    mentioned = set(re.findall(r"\b[A-Z]{2,6}\b", text))
+    if not mentioned <= allowed_tickers | {"USDT", "USD", "WSB"}:
+        raise ValueError(f"LLM mentioned unknown tickers {mentioned - allowed_tickers}")
+    fact_numbers = set(allowed_headline_numbers(facts))
+    for n in re.findall(r"\d+(?:\.\d+)?", text):
+        if not any(abs(float(n) - fn) <= 0.6 for fn in fact_numbers):
+            raise ValueError(f"LLM number {n} not in facts")
+    if len(out["headline"]) > 60 or len(out["answer"]) > 120:
+        raise ValueError("LLM output too long")
+    return out
 
 
 def llm_headline(facts):
@@ -627,16 +686,25 @@ def llm_headline(facts):
     # prompt never said derived numbers (sums, counts, ranks, "24h")
     # are banned. So: drop time, list the exact allowed numbers (the
     # same set the validator checks), ban everything else numeric.
-    allowed_numbers = sorted(
-        {round(facts[k], 1) for k in
-         ("total_yi", "top10_share_pct", "top2_share_pct")}
-        | {round(t["total_yi"], 1) for t in facts["top"]})
+    allowed_numbers = allowed_headline_numbers(facts)
     llm_facts = {k: v for k, v in facts.items() if k != "time"}
     prompt = (
-        "你是财经数据站编辑。只用下面 JSON 里的代码，写一句今日答案和一个头条。\n"
-        "数字规则（硬性）：全文出现的每个数字（含百分比）必须原样来自这份"
-        f"允许数字清单：{allowed_numbers}。清单外的任何数字都不许出现，"
-        "包括你自己算出来的合计/占比/名次/只数、日期时间、24 小时这类说法"
+        "你是财经数据站编辑。材料 JSON 里有三份榜：top 是币圈美股成交前十，"
+        "tradfi_top 是传统美股成交额前十，wsb_top 是散户论坛提及榜；"
+        "contrast 是后端算好的对照：both_hot 两边都热、"
+        "tradfi_hot_crypto_cold 美股热但没进币圈前十、"
+        "crypto_hot_tradfi_cold 币圈热但美股排名靠后或不在榜。\n"
+        "写法：点出具体股票代码，优先写两边反差，例如「美股那边在炒 X，"
+        "但币圈根本不感兴趣、都在买 Y」。反差只能用 contrast 名单支撑："
+        "说某只币圈不感兴趣，它必须在 tradfi_hot_crypto_cold 里；说某只"
+        "币圈独热，它必须在 crypto_hot_tradfi_cold 里；两边都热只能说 "
+        "both_hot 里的。没有反差材料时老实报币圈前几名，不要硬编反差。\n"
+        "代码规则（硬性）：只能出现材料里出现过的股票代码，不许提材料外"
+        "的公司或代码；除代码和 USDT 外不要写英文单词。\n"
+        "数字规则（硬性）：全文出现的每个数字（含百分比、名次、提及次数）"
+        "必须原样来自这份允许数字清单："
+        f"{allowed_numbers}。清单外的任何数字都不许出现，"
+        "包括你自己算出来的合计/占比/只数、日期时间、24 小时这类说法"
         "（要表达就用汉字，如「前十」「一天」）。不许四舍五入成清单外的值，"
         "不许把 1.3 亿写成 13 或 130。宁可少写数字，也不要多写。\n"
         "只输出 JSON: {\"answer\":...,\"headline\":...,\"dek\":...}\n"
@@ -648,18 +716,7 @@ def llm_headline(facts):
     r.raise_for_status()
     text = r.json()["choices"][0]["message"]["content"]
     out = json.loads(re.search(r"\{.*\}", text, re.S).group(0))
-    allowed_tickers = {t["ticker"] for t in facts["top"]}
-    mentioned = set(re.findall(r"\b[A-Z]{2,6}\b",
-                               out["answer"] + out["headline"] + out["dek"]))
-    if not mentioned <= allowed_tickers | {"USDT", "USD"}:
-        raise ValueError(f"LLM mentioned unknown tickers {mentioned - allowed_tickers}")
-    fact_numbers = set(allowed_numbers)  # same list the prompt gave
-    for n in re.findall(r"\d+(?:\.\d+)?", out["answer"] + out["headline"] + out["dek"]):
-        if not any(abs(float(n) - fn) <= 0.6 for fn in fact_numbers):
-            raise ValueError(f"LLM number {n} not in facts")
-    if len(out["headline"]) > 60 or len(out["answer"]) > 120:
-        raise ValueError("LLM output too long")
-    return out
+    return validate_llm_output(out, facts)
 
 
 # ---------------------------------------------------------------- helpers
@@ -855,12 +912,46 @@ def main():
                 for n in (10, 20, 30, 50)}
 
     top10 = ranked[:10]
+    # Tradfi heat for the headline: tv/ape already fetched above; feed the
+    # same lists the heat section shows plus computed contrast, so the
+    # model never has to infer overlap itself.
+    tradfi_top = tv["ranking"][:10] if tv else []
+    wsb_top = [{"rank": r["rank"], "ticker": r["ticker"],
+                "mentions": r["mentions"]} for r in (ape or [])[:5]]
+    crypto_rank = {a["ticker"]: a["rank"] for a in ranked}
+    tradfi_rank = {}
+    if tv:  # full rank from per_ticker (ranking list is top-N only)
+        tradfi_rank = {t: i + 1 for i, (t, _) in enumerate(
+            sorted(tv["per_ticker"].items(),
+                   key=lambda kv: -kv[1]["turnover_usd"]))}
+    wsb_rank = {r["ticker"]: r["rank"] for r in (ape or [])}
+    crypto_top_set = {a["ticker"] for a in top10}
+    tradfi_top_set = {r["ticker"] for r in tradfi_top}
+    contrast = {
+        "both_hot": [{"ticker": t, "crypto_rank": crypto_rank[t],
+                      "tradfi_rank": tradfi_rank.get(t)}
+                     for t in sorted(crypto_top_set & tradfi_top_set,
+                                     key=lambda t: crypto_rank[t])],
+        "tradfi_hot_crypto_cold": [
+            {"ticker": r["ticker"], "tradfi_rank": r["rank"],
+             "crypto_rank": crypto_rank.get(r["ticker"]),
+             "wsb_rank": wsb_rank.get(r["ticker"])}
+            for r in tradfi_top if r["ticker"] not in crypto_top_set][:5],
+        "crypto_hot_tradfi_cold": [
+            {"ticker": a["ticker"], "crypto_rank": a["rank"],
+             "tradfi_rank": tradfi_rank.get(a["ticker"])}
+            for a in top10
+            if tradfi_rank.get(a["ticker"]) is None
+            or tradfi_rank[a["ticker"]] > 20][:5],
+    }
     facts = {"total_yi": yi(total_usd, 2),
              "top10_share_pct": round(sum(a["share_pct"] for a in top10), 1),
              "top2_share_pct": round(sum(a["share_pct"] for a in ranked[:2]), 1),
              "time": now_bj().strftime("%H:%M"),
              "top": [{"ticker": a["ticker"], "total_yi": yi(a["total"], 2)}
-                     for a in top10]}
+                     for a in top10],
+             "tradfi_top": tradfi_top, "wsb_top": wsb_top,
+             "contrast": contrast}
     answer, lead = template_headline(facts)
     headline_source = "template"
     try:
