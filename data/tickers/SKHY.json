@@ -2,24 +2,24 @@
  "rank": 13,
  "ticker": "SKHY",
  "name": "SKHY",
- "total_yi": 0.2713,
- "contract_yi": 0.2652,
- "tokenized_yi": 0.0061,
+ "total_yi": 0.3642,
+ "contract_yi": 0.3562,
+ "tokenized_yi": 0.008,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6426,
-  "short_share": 0.3574
+  "long_share": 0.6332,
+  "short_share": 0.3668
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.03,
+ "share_pct": 2.06,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.65,
+ "change_24h_pct": 1.62,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   0.27,
   0.23,
-  0.27
+  0.36
  ],
  "by_venue_yi": {
-  "Binance": 0.13,
-  "OKX": 0.03,
-  "Bitget": 0.03,
-  "trade.xyz": 0.02,
-  "Gate": 0.06
+  "Binance": 0.19,
+  "OKX": 0.04,
+  "Bitget": 0.04,
+  "trade.xyz": 0.03,
+  "Gate": 0.07
  },
- "generated_at": "2026-12-28 02:07 +08:00",
+ "generated_at": "2026-12-28 06:24 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -93,13 +93,6 @@
    "max_leverage": 100
   },
   {
-   "venue": "OKX",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
-   "rate_8h": 0.0,
-   "max_leverage": 50
-  },
-  {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
@@ -107,10 +100,17 @@
    "max_leverage": 100
   },
   {
+   "venue": "OKX",
+   "rate_raw": 0.0003848582757641,
+   "interval_hours": 8,
+   "rate_8h": 0.0003848582757641,
+   "max_leverage": 50
+  },
+  {
    "venue": "trade.xyz",
-   "rate_raw": 1.3281e-05,
+   "rate_raw": 0.0001236341,
    "interval_hours": 1,
-   "rate_8h": 0.000106248,
+   "rate_8h": 0.0009890728,
    "max_leverage": 10
   }
  ],
@@ -487,6 +487,6 @@
   null,
   0.27,
   0.23,
-  0.27
+  0.36
  ]
 }

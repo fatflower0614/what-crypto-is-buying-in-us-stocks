@@ -1,25 +1,25 @@
 {
- "rank": 5,
+ "rank": 7,
  "ticker": "KORU",
  "name": "Direxion Daily MSCI South Korea Bull 3X ETF",
- "total_yi": 0.7491,
- "contract_yi": 0.7443,
- "tokenized_yi": 0.0048,
- "rank_change_24h": 0,
+ "total_yi": 0.862,
+ "contract_yi": 0.854,
+ "tokenized_yi": 0.0081,
+ "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7686,
-  "short_share": 0.2314
+  "long_share": 0.7657,
+  "short_share": 0.2343
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0166,
  "funding_venue": "Binance",
- "share_pct": 5.6,
+ "share_pct": 4.89,
  "market_cap_yi": 8.6,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 1.82,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
- "change_24h_pct": 1.21,
+ "change_24h_pct": 3.1,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   0.62,
   0.73,
-  0.75
+  0.86
  ],
  "by_venue_yi": {
-  "Binance": 0.44,
-  "OKX": 0.12,
-  "Bitget": 0.07,
+  "Binance": 0.51,
+  "OKX": 0.15,
+  "Bitget": 0.08,
   "trade.xyz": 0.07,
   "Gate": 0.05
  },
- "generated_at": "2026-12-28 02:07 +08:00",
+ "generated_at": "2026-12-28 06:24 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,43 +74,43 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 0.00016625,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.00016625,
    "max_leverage": 10
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0002548656393532,
+   "rate_raw": 0.0007486880774426,
    "interval_hours": 8,
-   "rate_8h": 0.0002548656393532,
+   "rate_8h": 0.0007486880774426,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": 0.000475,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 0.000475,
    "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 0.0001299575,
+   "rate_raw": 0.0002119826,
    "interval_hours": 1,
-   "rate_8h": 0.00103966,
+   "rate_8h": 0.0016958608,
    "max_leverage": 10
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0002097,
    "interval_hours": 1.0,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0016776,
    "max_leverage": 100
   }
  ],
@@ -521,6 +521,6 @@
   null,
   0.62,
   0.73,
-  0.75
+  0.86
  ]
 }

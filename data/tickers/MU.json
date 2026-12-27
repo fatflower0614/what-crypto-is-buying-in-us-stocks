@@ -1,25 +1,25 @@
 {
- "rank": 6,
+ "rank": 5,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 0.7267,
- "contract_yi": 0.7129,
- "tokenized_yi": 0.0137,
- "rank_change_24h": 0,
+ "total_yi": 0.9515,
+ "contract_yi": 0.9304,
+ "tokenized_yi": 0.0211,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6801,
-  "short_share": 0.3199
+  "long_share": 0.6748,
+  "short_share": 0.3252
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0086,
  "funding_venue": "Binance",
- "share_pct": 5.44,
+ "share_pct": 5.39,
  "market_cap_yi": 8595.1,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 118.6,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.24,
+ "change_24h_pct": 1.24,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   0.75,
   0.66,
-  0.73
+  0.95
  ],
  "by_venue_yi": {
-  "Binance": 0.38,
-  "OKX": 0.1,
-  "Bitget": 0.06,
-  "trade.xyz": 0.03,
-  "Gate": 0.17
+  "Binance": 0.51,
+  "OKX": 0.13,
+  "Bitget": 0.07,
+  "trade.xyz": 0.05,
+  "Gate": 0.19
  },
- "generated_at": "2026-12-28 02:07 +08:00",
+ "generated_at": "2026-12-28 06:24 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,43 +74,43 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 8.592e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 8.592e-05,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": 4.25e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 4.25e-05,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0001526549570513,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0001526549570513,
    "max_leverage": 50
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": 5e-06,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 5e-06,
    "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 0.0001714047,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.0013712376,
    "max_leverage": 10
   }
  ],
@@ -124,36 +124,36 @@
  "news": [
   {
    "kicker": "个股 · MU",
-   "headline": "Memory Prices Stick Because “Demand Running Ahead of Supply,” per Nick Timiraos. The Fed’s Hikes Aim at Micron’s Margins",
+   "headline": "SK Hynix Has Begun Mass Production of HBM4E, Before Samsung’s Reported March Start. So Where Does That Leave Micron?",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 01:06",
+   "time": "12-28 03:37",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.tikr.com/blog/memory-prices-stick-because-demand-running-ahead-of-supply-per-nick-timiraos-the-feds-hikes-aim-at-microns-margins?ref=yahoofinance&tlnk=yf-261227-hq7mv925&.tsrc=rss"
+   "url": "https://www.tikr.com/blog/sk-hynix-has-begun-mass-production-of-hbm4e-before-samsungs-reported-march-start-so-where-does-that-leave-micron?ref=yahoofinance&tlnk=yf-261227-746q6px5&.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "Micron Is Down More Than 30% From Its Peak. Is It Time to Buy the Stock?",
+   "headline": "Where Will Micron Stock Be in 5 Years?",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 00:25",
+   "time": "12-28 02:23",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.fool.com/investing/2026/12/27/micron-is-down-more-than-30-from-its-peak-is-it-time-to-buy-the-stock/?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/27/where-will-micron-stock-be-in-5-years/?.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "“90% of Chip Materials Come From China,” per Dan Ives. How Much of That Does Micron’s $3 Billion Plan Cover?",
+   "headline": "Why Micron Stock Could Soar in 2027",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 00:20",
+   "time": "12-28 02:05",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.tikr.com/blog/90-of-chip-materials-come-from-china-per-dan-ives-how-much-of-that-does-microns-3-billion-plan-cover?ref=yahoofinance&tlnk=yf-261227-3hjh4h6h&.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/27/why-micron-stock-could-soar-in-2027/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -521,6 +521,6 @@
   null,
   0.75,
   0.66,
-  0.73
+  0.95
  ]
 }

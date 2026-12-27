@@ -1,25 +1,25 @@
 {
- "rank": 8,
+ "rank": 9,
  "ticker": "SPCX",
  "name": "Space Exploration Technologies Corp",
- "total_yi": 0.3931,
- "contract_yi": 0.3777,
- "tokenized_yi": 0.0154,
- "rank_change_24h": 0,
+ "total_yi": 0.4717,
+ "contract_yi": 0.4541,
+ "tokenized_yi": 0.0176,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5727,
-  "short_share": 0.4273
+  "long_share": 0.5738,
+  "short_share": 0.4262
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.94,
+ "share_pct": 2.67,
  "market_cap_yi": 21071.0,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 68.8,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.21,
+ "change_24h_pct": 0.65,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   0.59,
   0.36,
-  0.39
+  0.47
  ],
  "by_venue_yi": {
-  "Binance": 0.23,
-  "OKX": 0.06,
-  "Bitget": 0.03,
-  "trade.xyz": 0.05,
-  "Gate": 0.02
+  "Binance": 0.27,
+  "OKX": 0.07,
+  "Bitget": 0.04,
+  "trade.xyz": 0.07,
+  "Gate": 0.03
  },
- "generated_at": "2026-12-28 02:07 +08:00",
+ "generated_at": "2026-12-28 06:24 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -86,18 +86,18 @@
    "max_leverage": 75
   },
   {
+   "venue": "trade.xyz",
+   "rate_raw": 1.56184e-05,
+   "interval_hours": 1,
+   "rate_8h": 0.0001249472,
+   "max_leverage": 20
+  },
+  {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
    "rate_8h": 0.0,
    "max_leverage": 75
-  },
-  {
-   "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
-   "interval_hours": 1,
-   "rate_8h": 5e-05,
-   "max_leverage": 20
   },
   {
    "venue": "Bitget",
@@ -124,36 +124,36 @@
  "news": [
   {
    "kicker": "个股 · SPCX",
-   "headline": "Musk Calls Exponential Growth “the Most Powerful Force in the Universe.” SpaceX’s Revenue Forecasts Count on It",
+   "headline": "Prediction: When SpaceX Retires the Falcon 9, It Will Create a Bonanza for Boeing",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 01:20",
+   "time": "12-28 05:35",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://www.tikr.com/blog/musk-calls-exponential-growth-the-most-powerful-force-in-the-universe-spacexs-revenue-forecasts-count-on-it?ref=yahoofinance&tlnk=yf-261227-8xq6f3wh&.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/27/prediction-when-spacex-retires-the-falcon-9-it-will-create-a-bonanza-for-boeing/?.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "SpaceX (SPCX) Used A Portable Texas Air Permit For A Major Gas Plant",
+   "headline": "Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64%",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 01:06",
+   "time": "12-28 04:55",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://finance.yahoo.com/energy/articles/spacex-spcx-used-portable-texas-170647273.html?.tsrc=rss"
+   "url": "https://247wallst.com/investing/2026/12/27/billionaire-carl-icahn-slashed-his-stake-in-a-company-with-a-20-billion-spacex-deal-by-64/?.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival",
+   "headline": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 23:51",
+   "time": "12-28 03:53",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://www.tikr.com/blog/jensen-huang-nvidia-is-going-to-be-a-frontier-ai-model-company-its-reported-biggest-customer-spacex-becomes-a-rival?ref=yahoofinance&tlnk=yf-261227-gqf58j38&.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/27/i-own-alphabet-stock-do-i-really-need-to-buy-spacex-and-anthropic-in-2027/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -521,6 +521,6 @@
   null,
   0.59,
   0.36,
-  0.39
+  0.47
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28 02:07 +08:00",
+ "generated_at": "2026-12-28 06:24 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -13,69 +13,69 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "wsb_mentions": [
   {
    "rank": 1,
    "ticker": "SPY",
-   "mentions": 24,
+   "mentions": 33,
    "rank_change_24h": 0
   },
   {
    "rank": 2,
    "ticker": "NVDA",
-   "mentions": 20,
+   "mentions": 28,
    "rank_change_24h": 0
   },
   {
    "rank": 3,
-   "ticker": "AGI",
-   "mentions": 8,
-   "rank_change_24h": 4
+   "ticker": "QQQ",
+   "mentions": 13,
+   "rank_change_24h": 2
   },
   {
    "rank": 4,
-   "ticker": "AMD",
-   "mentions": 6,
-   "rank_change_24h": -1
+   "ticker": "DTE",
+   "mentions": 7,
+   "rank_change_24h": 2
   },
   {
    "rank": 5,
-   "ticker": "QQQ",
-   "mentions": 6,
-   "rank_change_24h": -1
+   "ticker": "MU",
+   "mentions": 7,
+   "rank_change_24h": 22
   },
   {
    "rank": 6,
-   "ticker": "DTE",
-   "mentions": 5,
-   "rank_change_24h": -1
+   "ticker": "SOXL",
+   "mentions": 7,
+   "rank_change_24h": 220
   },
   {
    "rank": 7,
-   "ticker": "BJ",
-   "mentions": 5,
-   "rank_change_24h": 202
+   "ticker": "EU",
+   "mentions": 7,
+   "rank_change_24h": 362
   },
   {
    "rank": 8,
-   "ticker": "SOXL",
-   "mentions": 5,
-   "rank_change_24h": 23
+   "ticker": "GOOG",
+   "mentions": 6,
+   "rank_change_24h": 14
   },
   {
    "rank": 9,
-   "ticker": "EU",
-   "mentions": 5,
-   "rank_change_24h": 13
+   "ticker": "AMD",
+   "mentions": 6,
+   "rank_change_24h": -6
   },
   {
    "rank": 10,
    "ticker": "TSLA",
-   "mentions": 4,
-   "rank_change_24h": 7
+   "mentions": 5,
+   "rank_change_24h": 0
   }
  ],
  "tradfi_turnover": [
@@ -149,20 +149,20 @@
  "volume_compare": [
   {
    "ticker": "SOXL",
-   "crypto_yi": 1.92,
+   "crypto_yi": 2.9,
    "tradfi_yi_usd": 44.39,
    "sample": false
   },
   {
-   "ticker": "ANT",
-   "crypto_yi": 1.56,
-   "tradfi_yi_usd": 163.37,
+   "ticker": "NVDA",
+   "crypto_yi": 2.37,
+   "tradfi_yi_usd": 165.69,
    "sample": false
   },
   {
-   "ticker": "NVDA",
-   "crypto_yi": 1.49,
-   "tradfi_yi_usd": 165.69,
+   "ticker": "ANT",
+   "crypto_yi": 1.73,
+   "tradfi_yi_usd": 163.37,
    "sample": false
   }
  ]

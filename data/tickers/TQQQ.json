@@ -1,25 +1,25 @@
 {
- "rank": 22,
+ "rank": 20,
  "ticker": "TQQQ",
  "name": "ProShares UltraPro QQQ",
- "total_yi": 0.0974,
- "contract_yi": 0.0948,
- "tokenized_yi": 0.0025,
- "rank_change_24h": 1,
+ "total_yi": 0.1377,
+ "contract_yi": 0.1342,
+ "tokenized_yi": 0.0035,
+ "rank_change_24h": 3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6528,
-  "short_share": 0.3472
+  "long_share": 0.6496,
+  "short_share": 0.3504
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.73,
+ "share_pct": 0.78,
  "market_cap_yi": 345.5,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 26.13,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
- "change_24h_pct": 0.17,
+ "change_24h_pct": 0.78,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   0.14,
   0.09,
-  0.1
+  0.14
  ],
  "by_venue_yi": {
-  "Binance": 0.07,
+  "Binance": 0.11,
   "OKX": 0.01,
-  "Bitget": 0.01,
+  "Bitget": 0.02,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-28 02:07 +08:00",
+ "generated_at": "2026-12-28 06:24 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,19 +74,12 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
-   "rate_8h": 0.0,
-   "max_leverage": 20
-  },
-  {
-   "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
    "rate_8h": 0.0,
@@ -100,10 +93,17 @@
    "max_leverage": 100
   },
   {
+   "venue": "OKX",
+   "rate_raw": 0.0,
+   "interval_hours": 8,
+   "rate_8h": 0.0,
+   "max_leverage": 20
+  },
+  {
    "venue": "trade.xyz",
-   "rate_raw": 1.3848e-06,
+   "rate_raw": 7.30684e-05,
    "interval_hours": 1,
-   "rate_8h": 1.10784e-05,
+   "rate_8h": 0.0005845472,
    "max_leverage": 10
   }
  ],
@@ -479,6 +479,6 @@
   null,
   0.14,
   0.09,
-  0.1
+  0.14
  ]
 }

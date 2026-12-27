@@ -1,25 +1,25 @@
 {
- "rank": 11,
+ "rank": 10,
  "ticker": "QQQ",
  "name": "Invesco QQQ Trust Series I",
- "total_yi": 0.3493,
- "contract_yi": 0.3393,
- "tokenized_yi": 0.0099,
- "rank_change_24h": 1,
+ "total_yi": 0.4695,
+ "contract_yi": 0.4572,
+ "tokenized_yi": 0.0123,
+ "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5748,
-  "short_share": 0.4252
+  "long_share": 0.5721,
+  "short_share": 0.4279
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.61,
+ "share_pct": 2.66,
  "market_cap_yi": 4760.8,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 125.53,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.07,
+ "change_24h_pct": 0.28,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   0.47,
   0.29,
-  0.35
+  0.47
  ],
  "by_venue_yi": {
-  "Binance": 0.22,
-  "OKX": 0.04,
-  "Bitget": 0.03,
+  "Binance": 0.31,
+  "OKX": 0.06,
+  "Bitget": 0.04,
   "trade.xyz": 0.0,
-  "Gate": 0.05
+  "Gate": 0.06
  },
- "generated_at": "2026-12-28 02:07 +08:00",
+ "generated_at": "2026-12-28 06:24 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -113,7 +113,41 @@
   "Bitget": 100,
   "Gate": 100
  },
- "news": [],
+ "news": [
+  {
+   "kicker": "个股 · QQQ",
+   "headline": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-25 22:36",
+   "tickers": [
+    "QQQ"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · QQQ",
+   "headline": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-25 00:50",
+   "tickers": [
+    "QQQ"
+   ],
+   "url": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · QQQ",
+   "headline": "Here's Where Wall Street Analysts Think QQQ Is Headed Next Year",
+   "dek": "",
+   "source": "The Motley Fool",
+   "time": "12-11 16:00",
+   "tickers": [
+    "QQQ"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGYtRmN3a0NnbU1YX1o3TG5iTEpnY05nbzRLUWstUnBveld6UzhuRmF3TVZiZ0xFRVg5dmtEMjNmSV9wZEZOUzhRZXYtcGMxLVFxVVNKdlpKb1g4NFlFSHdFcEJobGIwZVE1NkpnVVdkVVpkWHpBaXNxa3dqTTdnRHBUREwtNmE5R1pYODhoUXJTX3BaNGo4WllMTXBkU3VG?oc=5"
+  }
+ ],
  "turnover_history_yi": [
   null,
   null,
@@ -479,6 +513,6 @@
   null,
   0.47,
   0.29,
-  0.35
+  0.47
  ]
 }

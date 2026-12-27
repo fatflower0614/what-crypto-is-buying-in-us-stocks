@@ -1,25 +1,25 @@
 {
- "rank": 36,
+ "rank": 39,
  "ticker": "NVDL",
  "name": "GraniteShares 2x Long NVDA Daily ETF",
- "total_yi": 0.0293,
- "contract_yi": 0.0286,
- "tokenized_yi": 0.0008,
- "rank_change_24h": -2,
+ "total_yi": 0.0399,
+ "contract_yi": 0.0391,
+ "tokenized_yi": 0.0007,
+ "rank_change_24h": -5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6794,
-  "short_share": 0.3206
+  "long_share": 0.6619,
+  "short_share": 0.3381
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0169,
  "funding_venue": "Binance",
- "share_pct": 0.22,
+ "share_pct": 0.23,
  "market_cap_yi": 19.7,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 3.3,
  "tradfi_sample": false,
  "etf_leverage": "2x多",
- "change_24h_pct": 1.68,
+ "change_24h_pct": 2.55,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   0.04,
   0.04,
-  0.03
+  0.04
  ],
  "by_venue_yi": {
-  "Binance": 0.02,
+  "Binance": 0.03,
   "OKX": 0.0,
   "Bitget": 0.01,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-28 02:07 +08:00",
+ "generated_at": "2026-12-28 06:24 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,36 +74,36 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 0.00016858,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.00016858,
    "max_leverage": 7
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": 0.000446,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 0.000446,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 6.32706835275e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 6.32706835275e-05,
    "max_leverage": 10
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0001883,
    "interval_hours": 1.0,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0015064,
    "max_leverage": 20
   }
  ],
@@ -479,6 +479,6 @@
   null,
   0.04,
   0.04,
-  0.03
+  0.04
  ]
 }

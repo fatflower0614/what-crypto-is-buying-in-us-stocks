@@ -2,24 +2,24 @@
  "rank": 1,
  "ticker": "SOXL",
  "name": "Direxion Daily Semiconductor Bull 3X ETF",
- "total_yi": 1.9163,
- "contract_yi": 1.8519,
- "tokenized_yi": 0.0644,
+ "total_yi": 2.9001,
+ "contract_yi": 2.8107,
+ "tokenized_yi": 0.0894,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7462,
-  "short_share": 0.2538
+  "long_share": 0.7332,
+  "short_share": 0.2668
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0184,
  "funding_venue": "Binance",
- "share_pct": 14.33,
+ "share_pct": 16.44,
  "market_cap_yi": 158.1,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 44.39,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
- "change_24h_pct": 0.95,
+ "change_24h_pct": 2.9,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   2.49,
   1.56,
-  1.92
+  2.9
  ],
  "by_venue_yi": {
-  "Binance": 0.92,
-  "OKX": 0.49,
-  "Bitget": 0.32,
-  "trade.xyz": 0.07,
-  "Gate": 0.12
+  "Binance": 1.45,
+  "OKX": 0.68,
+  "Bitget": 0.46,
+  "trade.xyz": 0.14,
+  "Gate": 0.18
  },
- "generated_at": "2026-12-28 02:07 +08:00",
+ "generated_at": "2026-12-28 06:24 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,43 +74,43 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 0.00018363,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.00018363,
    "max_leverage": 11
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0003534708894989,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0003534708894989,
    "max_leverage": 50
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": 0.000494,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 0.000494,
    "max_leverage": 100
   },
   {
    "venue": "Gate",
-   "rate_raw": 3.88e-05,
+   "rate_raw": 0.0005286,
    "interval_hours": 1.0,
-   "rate_8h": 0.0003104,
+   "rate_8h": 0.0042288,
    "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 4.61006e-05,
+   "rate_raw": 0.0002455149,
    "interval_hours": 1,
-   "rate_8h": 0.0003688048,
+   "rate_8h": 0.0019641192,
    "max_leverage": 10
   }
  ],
@@ -521,6 +521,6 @@
   null,
   2.49,
   1.56,
-  1.92
+  2.9
  ]
 }

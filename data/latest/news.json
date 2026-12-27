@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28 02:07 +08:00",
+ "generated_at": "2026-12-28 06:24 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -13,57 +13,123 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "lead": {
   "kicker": "头条 · 数据解读",
-  "headline": "美股在炒 SPY，币圈都在买 SOXL、ANT",
-  "dek": "SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 13.4 亿 USDT，排第一的是 SOXL（1.92 亿），第二是 ANT（1.56 亿），前十只合计占 69.9%。",
+  "headline": "今日美债拍卖连发，SOXL与NVDA领衔币圈美股总成交",
+  "dek": "消息面上，美国2年期、5年期、7年期国债拍卖今日登场，发行规模分别为690亿、700亿和440亿美元；全部币圈美股成交中，前十合计占比70.8%，SOXL与NVDA两只合计占29.8%。对比传统美股，SPY成交居首却未进币圈前十。",
   "byline": "数据编辑部",
-  "time": "02:07",
+  "time": "06:25",
   "tickers": [
    {
     "ticker": "SOXL",
-    "turnover_yi": 1.92
-   },
-   {
-    "ticker": "ANT",
-    "turnover_yi": 1.56
+    "turnover_yi": 2.9
    },
    {
     "ticker": "NVDA",
-    "turnover_yi": 1.49
+    "turnover_yi": 2.37
+   },
+   {
+    "ticker": "ANT",
+    "turnover_yi": 1.73
    }
   ],
   "stat": {
-   "value": "26.0%",
-   "label": "SOXL + ANT 占全市场成交"
+   "value": "29.8%",
+   "label": "SOXL + NVDA 占全市场成交"
   },
   "url": null
  },
  "items": [
   {
-   "kicker": "个股 · NVDA",
-   "headline": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip.",
+   "kicker": "个股 · SPCX",
+   "headline": "Prediction: When SpaceX Retires the Falcon 9, It Will Create a Bonanza for Boeing",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 01:50",
+   "time": "12-28 05:35",
    "tickers": [
-    "NVDA"
+    "SPCX"
    ],
-   "url": "https://www.fool.com/investing/2026/12/27/not-nvidia-not-taiwan-semi-this-dutch-company-controls-the-machines-behind-every-ai-chip/?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/27/prediction-when-spacex-retires-the-falcon-9-it-will-create-a-bonanza-for-boeing/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SPCX",
+   "headline": "Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64%",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 04:55",
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://247wallst.com/investing/2026/12/27/billionaire-carl-icahn-slashed-his-stake-in-a-company-with-a-20-billion-spacex-deal-by-64/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Forget Anthropic: SpaceX Has $1.25 Billion a Month Riding on Its Slowdown",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 04:37",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://www.tikr.com/blog/forget-anthropic-spacex-has-1-25-billion-a-month-riding-on-its-slowdown?ref=yahoofinance&tlnk=yf-261227-hgwq4gww&.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "Nvidia Stock Is Cheaper Than Walmart And 90 Giants",
+   "headline": "Prediction: $5,000 Invested in Nvidia Will Be Worth This Much by 2030",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 01:40",
+   "time": "12-28 04:35",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.trefis.com/stock/nvda/articles/638693/nvidia-stock-is-cheaper-than-walmart-and-90-giants/2026-12-27?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/27/prediction-usd5-000-invested-in-nvidia-will-be-worth-this-much-by-2030/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Anthropic’s Growth Is Set to Slow to About 14%, per Barclays. Cipher Digital Has a $9.1 Billion Problem",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 04:20",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://www.tikr.com/blog/anthropics-growth-is-set-to-slow-to-about-14-per-barclays-cipher-digital-has-a-9-1-billion-problem?ref=yahoofinance&tlnk=yf-261227-f7f375q4&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "SK Hynix Has Begun Mass Production of HBM4E, Before Samsung’s Reported March Start. So Where Does That Leave Micron?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 03:37",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://www.tikr.com/blog/sk-hynix-has-begun-mass-production-of-hbm4e-before-samsungs-reported-march-start-so-where-does-that-leave-micron?ref=yahoofinance&tlnk=yf-261227-746q6px5&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "Jensen Huang Maps Nvidia's 2027 Vision With Space Computing Amid 'Personal Failings' in Holiday Memo, Backs 'Open' and Safe AI",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 03:30",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-maps-nvidias-2027-193005271.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "Where Will Micron Stock Be in 5 Years?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 02:23",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/27/where-will-micron-stock-be-in-5-years/?.tsrc=rss"
   },
   {
    "kicker": "个股 · SNDK",
@@ -75,83 +141,6 @@
     "SNDK"
    ],
    "url": "https://247wallst.com/investing/2026/12/27/sandisk-could-become-one-of-the-biggest-winners-of-the-next-storage-boom/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SPCX",
-   "headline": "Musk Calls Exponential Growth “the Most Powerful Force in the Universe.” SpaceX’s Revenue Forecasts Count on It",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 01:20",
-   "tickers": [
-    "SPCX"
-   ],
-   "url": "https://www.tikr.com/blog/musk-calls-exponential-growth-the-most-powerful-force-in-the-universe-spacexs-revenue-forecasts-count-on-it?ref=yahoofinance&tlnk=yf-261227-8xq6f3wh&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MU",
-   "headline": "Memory Prices Stick Because “Demand Running Ahead of Supply,” per Nick Timiraos. The Fed’s Hikes Aim at Micron’s Margins",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 01:06",
-   "tickers": [
-    "MU"
-   ],
-   "url": "https://www.tikr.com/blog/memory-prices-stick-because-demand-running-ahead-of-supply-per-nick-timiraos-the-feds-hikes-aim-at-microns-margins?ref=yahoofinance&tlnk=yf-261227-hq7mv925&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SPCX",
-   "headline": "SpaceX (SPCX) Used A Portable Texas Air Permit For A Major Gas Plant",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 01:06",
-   "tickers": [
-    "SPCX"
-   ],
-   "url": "https://finance.yahoo.com/energy/articles/spacex-spcx-used-portable-texas-170647273.html?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · ANT",
-   "headline": "Will Anthropic Stock Be Worth More Than Amazon?",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 00:50",
-   "tickers": [
-    "ANT"
-   ],
-   "url": "https://www.trefis.com/stock/amzn/articles/638681/will-anthropic-stock-be-worth-more-than-amazon/2026-12-27?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · ANT",
-   "headline": "Should You Bet Against Anthropic Stock At $157?",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 00:40",
-   "tickers": [
-    "ANT"
-   ],
-   "url": "https://www.trefis.com/stock/ant/articles/638657/should-you-bet-against-anthropic-stock-at-157/2026-12-27?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MU",
-   "headline": "Micron Is Down More Than 30% From Its Peak. Is It Time to Buy the Stock?",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 00:25",
-   "tickers": [
-    "MU"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/27/micron-is-down-more-than-30-from-its-peak-is-it-time-to-buy-the-stock/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · CRCL",
-   "headline": "Coinbase’s Christmas Hack “Could Be Costly.” Circle Has 31% of USDC Riding on Coinbase",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-27 17:57",
-   "tickers": [
-    "CRCL"
-   ],
-   "url": "https://www.tikr.com/blog/coinbases-christmas-hack-could-be-costly-circle-has-31-of-usdc-riding-on-coinbase?ref=yahoofinance&tlnk=yf-261227-3pq8pvqg&.tsrc=rss"
   },
   {
    "kicker": "个股 · SNDK",
@@ -176,6 +165,17 @@
    "url": "https://247wallst.com/investing/2026/12/25/strategy-is-bleeding-with-bitcoin-while-bears-scream-collapse-i-cant-stop-buying-the-torque/?.tsrc=rss"
   },
   {
+   "kicker": "个股 · QQQ",
+   "headline": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-25 22:36",
+   "tickers": [
+    "QQQ"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/?.tsrc=rss"
+  },
+  {
    "kicker": "个股 · MSTR",
    "headline": "Strategy Inc. (MSTR) Stock Gets a Festive Lift. Here’s What’s Happening",
    "dek": "",
@@ -187,15 +187,15 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-inc-mstr-stock-gets-113128463.html?.tsrc=rss"
   },
   {
-   "kicker": "个股 · CRCL",
-   "headline": "Coinbase, Circle and Block compared amid crypto equity rebound",
+   "kicker": "个股 · QQQ",
+   "headline": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-25 02:39",
+   "time": "12-25 00:50",
    "tickers": [
-    "CRCL"
+    "QQQ"
    ],
-   "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-circle-block-compared-amid-183942649.html?.tsrc=rss"
+   "url": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24?.tsrc=rss"
   },
   {
    "kicker": "个股 · KORU",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28 02:07 +08:00",
+ "generated_at": "2026-12-28 06:24 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -13,14 +13,14 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "items": [
   {
    "company": "OpenAI",
    "code": "OPENAI",
-   "turnover_usd": 2539797.67,
+   "turnover_usd": 2736920.0,
    "turnover_yi": 0.03,
    "venues": [
     "Binance",
@@ -34,7 +34,7 @@
   {
    "company": "Anduril",
    "code": "ANDURIL",
-   "turnover_usd": 1093363.29,
+   "turnover_usd": 1070420.58,
    "turnover_yi": 0.01,
    "venues": [
     "Gate",
@@ -45,7 +45,7 @@
   {
    "company": "Kalshi",
    "code": "KALSHI",
-   "turnover_usd": 643682.74,
+   "turnover_usd": 652957.1,
    "turnover_yi": 0.01,
    "venues": [
     "Gate",
@@ -56,7 +56,7 @@
   {
    "company": "Stripe",
    "code": "STRIPE",
-   "turnover_usd": 275698.51,
+   "turnover_usd": 120820.23,
    "turnover_yi": 0.0,
    "venues": [
     "trade.xyz"
@@ -66,7 +66,7 @@
   {
    "company": "Moonshot AI",
    "code": "MOONSHOT",
-   "turnover_usd": 48952.6,
+   "turnover_usd": 46759.49,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -79,7 +79,7 @@
   {
    "company": "DeepSeek",
    "code": "DEEPSEEK",
-   "turnover_usd": 40755.0,
+   "turnover_usd": 39418.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -89,7 +89,7 @@
   {
    "company": "Oura",
    "code": "OURA",
-   "turnover_usd": 19948.39,
+   "turnover_usd": 18346.23,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -102,7 +102,7 @@
   {
    "company": "Neuralink",
    "code": "NEURALINK",
-   "turnover_usd": 8208.0,
+   "turnover_usd": 16362.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -112,7 +112,7 @@
   {
    "company": "Polymarket",
    "code": "POLYMARKET",
-   "turnover_usd": 3929.54,
+   "turnover_usd": 3526.43,
    "turnover_yi": 0.0,
    "venues": [
     "Bitget",
@@ -123,7 +123,7 @@
   {
    "company": "Dangote",
    "code": "DANGOTE",
-   "turnover_usd": 31.0,
+   "turnover_usd": 646.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"

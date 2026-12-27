@@ -1,25 +1,25 @@
 {
- "rank": 31,
+ "rank": 28,
  "ticker": "MRVL",
  "name": "Marvell Technology, Inc.",
- "total_yi": 0.0557,
- "contract_yi": 0.0523,
- "tokenized_yi": 0.0035,
- "rank_change_24h": 2,
+ "total_yi": 0.0881,
+ "contract_yi": 0.0833,
+ "tokenized_yi": 0.0048,
+ "rank_change_24h": 5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6363,
-  "short_share": 0.3637
+  "long_share": 0.6285,
+  "short_share": 0.3715
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.42,
+ "share_pct": 0.5,
  "market_cap_yi": 1410.5,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 12.02,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.1,
+ "change_24h_pct": 0.85,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   0.05,
   0.05,
-  0.06
+  0.09
  ],
  "by_venue_yi": {
-  "Binance": 0.03,
+  "Binance": 0.05,
   "OKX": 0.01,
-  "Bitget": 0.01,
-  "trade.xyz": 0.0,
-  "Gate": 0.0
+  "Bitget": 0.02,
+  "trade.xyz": 0.01,
+  "Gate": 0.01
  },
- "generated_at": "2026-12-28 02:07 +08:00",
+ "generated_at": "2026-12-28 06:24 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -93,13 +93,6 @@
    "max_leverage": 50
   },
   {
-   "venue": "OKX",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
-   "rate_8h": 0.0,
-   "max_leverage": 50
-  },
-  {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
@@ -107,10 +100,17 @@
    "max_leverage": 50
   },
   {
+   "venue": "OKX",
+   "rate_raw": 0.0,
+   "interval_hours": 8,
+   "rate_8h": 0.0,
+   "max_leverage": 50
+  },
+  {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 0.0001007228,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.0008057824,
    "max_leverage": 10
   }
  ],
@@ -487,6 +487,6 @@
   null,
   0.05,
   0.05,
-  0.06
+  0.09
  ]
 }

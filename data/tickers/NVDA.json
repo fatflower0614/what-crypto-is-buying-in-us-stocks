@@ -1,25 +1,25 @@
 {
- "rank": 3,
+ "rank": 2,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 1.4929,
- "contract_yi": 1.4475,
- "tokenized_yi": 0.0454,
- "rank_change_24h": 0,
+ "total_yi": 2.3657,
+ "contract_yi": 2.3038,
+ "tokenized_yi": 0.0619,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7485,
-  "short_share": 0.2515
+  "long_share": 0.747,
+  "short_share": 0.253
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 11.17,
+ "share_pct": 13.41,
  "market_cap_yi": 34039.2,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 165.69,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.81,
+ "change_24h_pct": 1.2,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   1.68,
   1.49,
-  1.49
+  2.37
  ],
  "by_venue_yi": {
-  "Binance": 0.87,
-  "OKX": 0.31,
-  "Bitget": 0.08,
-  "trade.xyz": 0.19,
-  "Gate": 0.05
+  "Binance": 1.4,
+  "OKX": 0.47,
+  "Bitget": 0.12,
+  "trade.xyz": 0.31,
+  "Gate": 0.07
  },
- "generated_at": "2026-12-28 02:07 +08:00",
+ "generated_at": "2026-12-28 06:24 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -94,9 +94,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 2.82112e-05,
+   "rate_raw": 7.91009e-05,
    "interval_hours": 1,
-   "rate_8h": 0.0002256896,
+   "rate_8h": 0.0006328072,
    "max_leverage": 10
   },
   {
@@ -124,36 +124,36 @@
  "news": [
   {
    "kicker": "个股 · NVDA",
-   "headline": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip.",
+   "headline": "Prediction: $5,000 Invested in Nvidia Will Be Worth This Much by 2030",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 01:50",
+   "time": "12-28 04:35",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.fool.com/investing/2026/12/27/not-nvidia-not-taiwan-semi-this-dutch-company-controls-the-machines-behind-every-ai-chip/?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/27/prediction-usd5-000-invested-in-nvidia-will-be-worth-this-much-by-2030/?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "Nvidia Stock Is Cheaper Than Walmart And 90 Giants",
+   "headline": "Jensen Huang Maps Nvidia's 2027 Vision With Space Computing Amid 'Personal Failings' in Holiday Memo, Backs 'Open' and Safe AI",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 01:40",
+   "time": "12-28 03:30",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.trefis.com/stock/nvda/articles/638693/nvidia-stock-is-cheaper-than-walmart-and-90-giants/2026-12-27?.tsrc=rss"
+   "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-maps-nvidias-2027-193005271.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street",
+   "headline": "Nvidia Or Anthropic? Own Both, But Not Equally",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 00:48",
+   "time": "12-28 02:50",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.fool.com/investing/2026/12/27/here-s-how-much-nvidia-stock-you-need-today-to-have-usd100-000-by-year-end-2027-according-to-wall-street/?.tsrc=rss"
+   "url": "https://www.trefis.com/stock/nvda/articles/638691/nvidia-or-anthropic-own-both-but-not-equally/2026-12-27?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -521,6 +521,6 @@
   null,
   1.68,
   1.49,
-  1.49
+  2.37
  ]
 }

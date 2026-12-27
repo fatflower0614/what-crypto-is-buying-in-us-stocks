@@ -1,25 +1,25 @@
 {
- "rank": 38,
+ "rank": 42,
  "ticker": "MSFT",
  "name": "Microsoft Corporation",
- "total_yi": 0.0279,
- "contract_yi": 0.0267,
+ "total_yi": 0.0337,
+ "contract_yi": 0.0325,
  "tokenized_yi": 0.0012,
- "rank_change_24h": -3,
+ "rank_change_24h": -7,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6291,
-  "short_share": 0.3709
+  "long_share": 0.636,
+  "short_share": 0.364
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.21,
+ "share_pct": 0.19,
  "market_cap_yi": 34652.9,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 33.9,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.06,
+ "change_24h_pct": 0.07,
  "change_venue": "Binance",
  "sector": "科技蓝筹",
  "turnover_30d_yi": [
@@ -58,10 +58,10 @@
   "Binance": 0.02,
   "OKX": 0.0,
   "Bitget": 0.0,
-  "trade.xyz": 0.0,
+  "trade.xyz": 0.01,
   "Gate": 0.0
  },
- "generated_at": "2026-12-28 02:07 +08:00",
+ "generated_at": "2026-12-28 06:24 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
