@@ -2,18 +2,18 @@
  "rank": 10,
  "ticker": "CRCL",
  "name": "Circle Internet Group, Inc. Class A",
- "total_yi": 0.3217,
- "contract_yi": 0.2924,
- "tokenized_yi": 0.0294,
+ "total_yi": 0.3285,
+ "contract_yi": 0.2968,
+ "tokenized_yi": 0.0317,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7779,
-  "short_share": 0.2221
+  "long_share": 0.7789,
+  "short_share": 0.2211
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.88,
+ "share_pct": 2.84,
  "market_cap_yi": 122.9,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 3.08,
@@ -48,7 +48,7 @@
   null,
   null,
   0.47,
-  0.32
+  0.33
  ],
  "by_venue_yi": {
   "Binance": 0.21,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.02,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 19:01 +08:00",
+ "generated_at": "2026-12-27 20:05 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +67,8 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
   "headline": "template",
   "okx_strip": "ok"
  },
@@ -85,9 +87,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001089972693607,
+   "rate_raw": 0.0002087256203619,
    "interval_hours": 8,
-   "rate_8h": 0.0001089972693607
+   "rate_8h": 0.0002087256203619
   },
   {
    "venue": "Gate",
@@ -97,9 +99,44 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 8.004e-07,
+   "rate_raw": 5.5502e-05,
    "interval_hours": 1,
-   "rate_8h": 6.4032e-06
+   "rate_8h": 0.000444016
+  }
+ ],
+ "news": [
+  {
+   "kicker": "个股 · CRCL",
+   "headline": "Coinbase, Circle and Block compared amid crypto equity rebound",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-25 02:39",
+   "tickers": [
+    "CRCL"
+   ],
+   "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-circle-block-compared-amid-183942649.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · CRCL",
+   "headline": "Circle Is Betting $300 Million on Moving Wall Street Onchain",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-24 20:01",
+   "tickers": [
+    "CRCL"
+   ],
+   "url": "https://thewolfden.substack.com/p/circle-is-betting-300-million-on?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · CRCL",
+   "headline": "Circle Soars 15% in a Week, Coinbase Up 13%: “The Market Has Lost the Plot,” Says Circle’s CEO",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-24 11:23",
+   "tickers": [
+    "CRCL"
+   ],
+   "url": "https://www.tikr.com/blog/circle-soars-15-in-a-week-coinbase-up-13-the-market-has-lost-the-plot-says-circles-ceo?ref=yahoofinance&tlnk=yf-261224-q9pj53pf&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -467,6 +504,6 @@
   null,
   null,
   0.47,
-  0.32
+  0.33
  ]
 }

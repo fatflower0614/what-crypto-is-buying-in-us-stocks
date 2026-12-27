@@ -2,14 +2,14 @@
  "rank": 46,
  "ticker": "SKDD",
  "name": "GraniteShares 2x Short SK Hynix Daily ETF",
- "total_yi": 0.017,
- "contract_yi": 0.0165,
+ "total_yi": 0.0175,
+ "contract_yi": 0.017,
  "tokenized_yi": 0.0005,
  "rank_change_24h": 3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.597,
-  "short_share": 0.403
+  "long_share": 0.5834,
+  "short_share": 0.4166
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -53,11 +53,11 @@
  "by_venue_yi": {
   "Binance": 0.01,
   "OKX": 0.0,
-  "Bitget": 0.0,
+  "Bitget": 0.01,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 19:01 +08:00",
+ "generated_at": "2026-12-27 20:05 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +67,8 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
   "headline": "template",
   "okx_strip": "ok"
  },
@@ -96,6 +98,7 @@
    "rate_8h": 0.0
   }
  ],
+ "news": [],
  "turnover_history_yi": [
   null,
   null,

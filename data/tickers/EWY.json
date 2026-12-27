@@ -1,19 +1,19 @@
 {
- "rank": 7,
+ "rank": 8,
  "ticker": "EWY",
  "name": "iShares MSCI South Korea ETF",
- "total_yi": 0.482,
- "contract_yi": 0.4803,
+ "total_yi": 0.4826,
+ "contract_yi": 0.4809,
  "tokenized_yi": 0.0017,
- "rank_change_24h": 11,
+ "rank_change_24h": 10,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5248,
-  "short_share": 0.4752
+  "long_share": 0.5289,
+  "short_share": 0.4711
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.31,
+ "share_pct": 4.18,
  "market_cap_yi": 188.8,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 7.29,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.05,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 19:01 +08:00",
+ "generated_at": "2026-12-27 20:05 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +67,8 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
   "headline": "template",
   "okx_strip": "ok"
  },
@@ -100,6 +102,19 @@
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0
+  }
+ ],
+ "news": [
+  {
+   "kicker": "个股 · EWY",
+   "headline": "EWY Is a Bet on South Korea. $129,525 of Every $300,000 Sits in Two Chipmakers",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "11-26 07:03",
+   "tickers": [
+    "EWY"
+   ],
+   "url": "https://247wallst.com/investing/etf/2026/11/25/ewy-is-a-bet-on-south-korea-129525-of-every-300000-sits-in-two-chipmakers/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [

@@ -243,18 +243,22 @@ function drawVol(canvas, series, leftLabel){
     <div class="ls-note" style="font-size:13px">多 ${(ls.long_share*100).toFixed(1)}% · 空 ${(ls.short_share*100).toFixed(1)}%（${esc(ls.venue)}，账户数）</div>
     <p class="chart-note">账户数比例，不是资金金额；显示成交额最大那一家的口径，取不到时显示「暂无」。</p>`;
 
-  /* 个股新闻（示例） */
-  $("st-news").innerHTML = [
-    ["个股", TICKER + " 成交额排全网第 " + (row ? row.rank : "—") + "，币圈这边比传统金融热", "示例摘要：真实版放 Yahoo 按代码 RSS 与 Google News 标题和外链，只放标题不转载正文。"],
-    ["资金面", "多头账户 " + (ls.long_share*100).toFixed(0) + "%，资金费 " + (funding >= 0 ? "为正，多头在付钱" : "为负，空头在付钱"), "示例摘要：热度归因只给带来源的「可能原因」，注明不是因果。"],
-    ["X 热帖", "大佬们在 X 上怎么聊 " + TICKER, "示例占位：真实版只放帖子链接、作者、时间、互动数和一句短摘录。"],
-  ].map(([k,h,d]) => `<article class="news-item" style="border-bottom:1px solid var(--line-soft)">
-      <p class="news-kicker kicker-sm">${esc(k)}</p>
-      <h4 class="news-headline">${esc(h)}</h4>
-      <p class="news-dek">${esc(d)}</p>
-      <div class="news-item-foot"><p class="news-meta">示例来源<span class="dot">·</span>接入后替换</p>
+  /* 个股新闻：读 news.json 里该代码的真实标题+外链（后端 RSS，
+     范围为币圈成交前十）；不在前十或读不到就如实显示暂无。 */
+  try{
+    const news = await load("news.json");
+    const rows = (news.items || []).filter(it => (it.tickers || []).includes(TICKER));
+    $("st-news").innerHTML = rows.length ? rows.map(it => `<article class="news-item" style="border-bottom:1px solid var(--line-soft)">
+      <p class="news-kicker kicker-sm">${esc(it.kicker || "个股")}</p>
+      <h4 class="news-headline">${it.url?`<a class="news-link" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.headline)}</a>`:esc(it.headline)}</h4>
+      <div class="news-item-foot"><p class="news-meta">${esc(it.source || "")}<span class="dot">·</span>${esc(it.time || "")}</p>
       <span class="news-item-tks">${logoHtml(TICKER,"logo-sm")}</span></div>
-    </article>`).join("");
+    </article>`).join("")
+      : `<div class="missing">暂无 ${esc(TICKER)} 的个股新闻（新闻范围为币圈成交前十，每轮更新刷新）。</div>`;
+  }catch(e){
+    console.error(e);
+    $("st-news").innerHTML = `<div class="missing">数据缺失：个股新闻暂时读不到。</div>`;
+  }
 
   /* 资金费计算器 */
   $("c-rate").value = funding.toFixed(4);

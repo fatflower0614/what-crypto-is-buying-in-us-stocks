@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 19:01 +08:00",
+ "generated_at": "2026-12-27 20:05 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -10,37 +10,320 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
   "headline": "template",
   "okx_strip": "ok"
  },
  "lead": {
   "kicker": "头条 · 数据解读",
   "headline": "美股在炒 SPY，币圈都在买 ANT、NVDA",
-  "dek": "SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 11.2 亿 USDT，排第一的是 ANT（1.38 亿），第二是 NVDA（1.28 亿），前十只合计占 69.7%。",
+  "dek": "SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 11.6 亿 USDT，排第一的是 ANT（1.41 亿），第二是 NVDA（1.36 亿），前十只合计占 70.0%。",
   "byline": "数据编辑部",
-  "time": "19:02",
+  "time": "20:07",
   "tickers": [
    {
     "ticker": "ANT",
-    "turnover_yi": 1.38
+    "turnover_yi": 1.41
    },
    {
     "ticker": "NVDA",
-    "turnover_yi": 1.28
+    "turnover_yi": 1.36
    },
    {
     "ticker": "SOXL",
-    "turnover_yi": 1.25
+    "turnover_yi": 1.31
    }
   ],
   "stat": {
-   "value": "23.8%",
+   "value": "24.0%",
    "label": "ANT + NVDA 占全市场成交"
   },
   "url": null
  },
- "items": [],
- "events": [],
+ "items": [
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "Should You Buy Nvidia Stock Right Now?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 19:40",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/27/should-you-buy-nvidia-stock-right-now/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "A US Chip Blockade Invites China’s “Chokehold on Rare Earths.” Micron’s $3 Billion Supply-Chain Plan Looks Like Smart Insurance",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 19:25",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://www.tikr.com/blog/a-us-chip-blockade-invites-chinas-chokehold-on-rare-earths-microns-3-billion-supply-chain-plan-looks-like-smart-insurance?ref=yahoofinance&tlnk=yf-261227-xx878p3x&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 19:01",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/27/nvidia-vs-anthropic-usd10000-investment-stock-worth-more-by-year-end-2027/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SPCX",
+   "headline": "SpaceX Stock: $10,000 Invested Today Could Be Worth This Much in 10 Years, According to a Wall Street Billionaire",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 18:13",
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/27/spacex-stock-invested-today-worth-this-much-10-years-wall-street/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "If You Buy Nvidia Today, Here's What It Needs to Do to Double Your Money in 2027",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 17:30",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/27/if-you-buy-nvidia-today-here-s-what-it-needs-to-do-to-double-your-money-in-2027/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SPCX",
+   "headline": "SpaceX at $155 a Share: Here's the Valuation Math to Run Before You Buy",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 17:30",
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/27/spacex-at-usd155-a-share-here-s-the-valuation-math-to-run-before-you-buy/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 14:40",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/27/the-usd120-5-billion-deal-linking-spacex-and-anthropic-and-what-it-could-mean-for-both-stocks-by-year-end-2027/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "Micron’s “Great Earnings” Went Unrewarded Under AI Spending “Scrutiny.” Oracle’s 24% Week Says Memory Is the Real Worry",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 09:52",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://www.tikr.com/blog/microns-great-earnings-went-unrewarded-under-ai-spending-scrutiny-oracles-24-week-says-memory-is-the-real-worry?ref=yahoofinance&tlnk=yf-261226-9fh9qr69&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "Sandisk Is Up 154.2% in 2026 but 70% Below Its High. $88.9 Billion of Contracts Must Hold",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 01:50",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://www.tikr.com/blog/sandisk-is-up-154-2-in-2026-but-70-below-its-high-88-9-billion-of-contracts-must-hold?ref=yahoofinance&tlnk=yf-261226-jhxgh3mc&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "Investor: Sandisk Is Now His “Top Pick and Largest Position” After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-26 00:36",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://www.tikr.com/blog/investor-sandisk-is-now-his-top-pick-and-largest-position-after-selling-anthropic-its-88-9-billion-of-contracts-explain-why?ref=yahoofinance&tlnk=yf-261225-45pw395m&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MSTR",
+   "headline": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-25 23:13",
+   "tickers": [
+    "MSTR"
+   ],
+   "url": "https://247wallst.com/investing/2026/12/25/strategy-is-bleeding-with-bitcoin-while-bears-scream-collapse-i-cant-stop-buying-the-torque/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MSTR",
+   "headline": "Strategy Inc. (MSTR) Stock Gets a Festive Lift. Here’s What’s Happening",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-25 19:31",
+   "tickers": [
+    "MSTR"
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-inc-mstr-stock-gets-113128463.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · CRCL",
+   "headline": "Coinbase, Circle and Block compared amid crypto equity rebound",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-25 02:39",
+   "tickers": [
+    "CRCL"
+   ],
+   "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-circle-block-compared-amid-183942649.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · CRCL",
+   "headline": "Circle Is Betting $300 Million on Moving Wall Street Onchain",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-24 20:01",
+   "tickers": [
+    "CRCL"
+   ],
+   "url": "https://thewolfden.substack.com/p/circle-is-betting-300-million-on?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · KORU",
+   "headline": "KORU: Why South Korea Stocks Could Stabilize In 2027 (Rating Upgrade) (NYSEARCA:KORU)",
+   "dek": "",
+   "source": "Seeking Alpha",
+   "time": "12-22 04:23",
+   "tickers": [
+    "KORU"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ29EMXJZMS1YMm5neEhVZU5iZnYwSElsLUFNSTRXbEMzMlQ2MXh5UC1LMFo5VnpZOU1UXzUweGhac2d2RFVqTmJSNUkxTks5cEtackdRblB0UU5yTGtZMU1DLUtnTkhwQ3l2eE56bW9wTk1ZZkljcTV1MFJ0eUc3MjRoZ2gxSktieC1EcW9NR3pUSFB6ZjJiZkVRRDc0dlh5elE?oc=5"
+  },
+  {
+   "kicker": "个股 · SOXL",
+   "headline": "Kash Patel’s Disclosure Shows a Big SOXL Buy the Day Trump Said “Great Time to Buy”",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-10 20:07",
+   "tickers": [
+    "SOXL"
+   ],
+   "url": "https://247wallst.com/investing/2026/12/10/kash-patels-disclosure-shows-a-big-soxl-buy-the-day-trump-said-great-time-to-buy/?.tsrc=rss"
+  }
+ ],
+ "events": [
+  {
+   "date": "12-27",
+   "weekday": "周日",
+   "time": "21:30 北京时间",
+   "title": "美股休市",
+   "detail": "周末休市",
+   "tickers": [],
+   "today": true
+  },
+  {
+   "date": "12-29",
+   "weekday": "周二",
+   "time": "00:30 北京时间",
+   "title": "美国 2-Year 国债拍卖",
+   "detail": "发行规模 690 亿美元",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "12-29",
+   "weekday": "周二",
+   "time": "02:00 北京时间",
+   "title": "美国 5-Year 国债拍卖",
+   "detail": "发行规模 700 亿美元",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "12-30",
+   "weekday": "周三",
+   "time": "02:00 北京时间",
+   "title": "美国 7-Year 国债拍卖",
+   "detail": "发行规模 440 亿美元",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "12-31",
+   "weekday": "周四",
+   "time": "03:00 北京时间",
+   "title": "FOMC 会议纪要",
+   "detail": "Federal Reserve 发布",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "12-31",
+   "weekday": "周四",
+   "time": "21:30 北京时间",
+   "title": "美国初请失业金",
+   "detail": "DOL 发布；前值 181K",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "01-01",
+   "weekday": "周五",
+   "time": "21:30 北京时间",
+   "title": "NEE 财报（预估日期）",
+   "detail": "公司财报发布",
+   "tickers": [
+    "NEE"
+   ],
+   "today": false
+  },
+  {
+   "date": "01-01",
+   "weekday": "周五",
+   "time": "21:30 北京时间",
+   "title": "TSLA 财报（预估日期）",
+   "detail": "公司财报发布",
+   "tickers": [
+    "TSLA"
+   ],
+   "today": false
+  },
+  {
+   "date": "01-01",
+   "weekday": "周五",
+   "time": "21:30 北京时间",
+   "title": "美股休市",
+   "detail": "元旦，纽交所休市",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "01-02",
+   "weekday": "周六",
+   "time": "21:30 北京时间",
+   "title": "美股休市",
+   "detail": "周末休市",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "01-03",
+   "weekday": "周日",
+   "time": "21:30 北京时间",
+   "title": "美股休市",
+   "detail": "周末休市",
+   "tickers": [],
+   "today": false
+  }
+ ],
  "voices": [
   {
    "side": "tradfi",

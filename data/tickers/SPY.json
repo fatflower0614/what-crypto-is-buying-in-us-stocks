@@ -2,18 +2,18 @@
  "rank": 17,
  "ticker": "SPY",
  "name": "State Street SPDR S&P 500 ETF",
- "total_yi": 0.1251,
- "contract_yi": 0.1238,
- "tokenized_yi": 0.0013,
+ "total_yi": 0.1305,
+ "contract_yi": 0.1286,
+ "tokenized_yi": 0.0019,
  "rank_change_24h": -4,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4676,
-  "short_share": 0.5324
+  "long_share": 0.4702,
+  "short_share": 0.5298
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.12,
+ "share_pct": 1.13,
  "market_cap_yi": 7845.7,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 207.25,
@@ -51,13 +51,13 @@
   0.13
  ],
  "by_venue_yi": {
-  "Binance": 0.08,
+  "Binance": 0.09,
   "OKX": 0.02,
   "Bitget": 0.01,
   "trade.xyz": 0.0,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 19:01 +08:00",
+ "generated_at": "2026-12-27 20:05 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,6 +67,8 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
   "headline": "template",
   "okx_strip": "ok"
  },
@@ -96,6 +98,7 @@
    "rate_8h": 0.0
   }
  ],
+ "news": [],
  "turnover_history_yi": [
   null,
   null,
