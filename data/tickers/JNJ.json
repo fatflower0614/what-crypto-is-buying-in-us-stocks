@@ -2,7 +2,7 @@
  "rank": 47,
  "ticker": "JNJ",
  "name": "Johnson & Johnson",
- "total_yi": 0.0155,
+ "total_yi": 0.0154,
  "contract_yi": 0.0154,
  "tokenized_yi": 0.0,
  "rank_change_24h": 20,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 18:26 +08:00",
+ "generated_at": "2026-12-27 19:01 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,7 +67,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [

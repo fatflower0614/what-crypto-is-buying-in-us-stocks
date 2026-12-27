@@ -2,14 +2,14 @@
  "rank": 11,
  "ticker": "SOXS",
  "name": "Direxion Daily Semiconductor Bear 3X ETF",
- "total_yi": 0.2796,
- "contract_yi": 0.2699,
- "tokenized_yi": 0.0096,
+ "total_yi": 0.2751,
+ "contract_yi": 0.2658,
+ "tokenized_yi": 0.0094,
  "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6066,
-  "short_share": 0.3934
+  "long_share": 0.6057,
+  "short_share": 0.3943
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -57,7 +57,7 @@
   "trade.xyz": 0.01,
   "Gate": 0.01
  },
- "generated_at": "2026-12-27 18:26 +08:00",
+ "generated_at": "2026-12-27 19:01 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,7 +67,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -97,9 +97,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -6.80779e-05,
+   "rate_raw": 1.47074e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0005446232
+   "rate_8h": 0.0001176592
   }
  ],
  "turnover_history_yi": [

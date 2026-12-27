@@ -2,18 +2,18 @@
  "rank": 45,
  "ticker": "SQQQ",
  "name": "ProShares UltraPro Short QQQ",
- "total_yi": 0.0176,
- "contract_yi": 0.0171,
+ "total_yi": 0.0173,
+ "contract_yi": 0.0167,
  "tokenized_yi": 0.0006,
  "rank_change_24h": -9,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5519,
-  "short_share": 0.4481
+  "long_share": 0.5488,
+  "short_share": 0.4512
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.16,
+ "share_pct": 0.15,
  "market_cap_yi": 14.2,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 6.94,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 18:26 +08:00",
+ "generated_at": "2026-12-27 19:01 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,7 +67,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [

@@ -2,14 +2,14 @@
  "rank": 8,
  "ticker": "SNDK",
  "name": "Sandisk Corporation",
- "total_yi": 0.4776,
- "contract_yi": 0.468,
+ "total_yi": 0.4698,
+ "contract_yi": 0.4602,
  "tokenized_yi": 0.0096,
  "rank_change_24h": -3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7277,
-  "short_share": 0.2723
+  "long_share": 0.7267,
+  "short_share": 0.2733
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -48,16 +48,16 @@
   null,
   null,
   0.89,
-  0.48
+  0.47
  ],
  "by_venue_yi": {
-  "Binance": 0.24,
-  "OKX": 0.18,
+  "Binance": 0.23,
+  "OKX": 0.17,
   "Bitget": 0.02,
   "trade.xyz": 0.02,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 18:26 +08:00",
+ "generated_at": "2026-12-27 19:01 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,7 +67,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -91,9 +91,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 3.345e-05,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 0.0002676
+   "rate_8h": 5e-05
   },
   {
    "venue": "Bitget",
@@ -467,6 +467,6 @@
   null,
   null,
   0.89,
-  0.48
+  0.47
  ]
 }

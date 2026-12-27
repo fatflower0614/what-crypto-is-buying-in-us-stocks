@@ -2,18 +2,18 @@
  "rank": 2,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 1.3266,
- "contract_yi": 1.2871,
- "tokenized_yi": 0.0395,
+ "total_yi": 1.2813,
+ "contract_yi": 1.243,
+ "tokenized_yi": 0.0383,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7471,
-  "short_share": 0.2529
+  "long_share": 0.7481,
+  "short_share": 0.2519
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 11.67,
+ "share_pct": 11.46,
  "market_cap_yi": 34039.2,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 165.69,
@@ -48,16 +48,16 @@
   null,
   null,
   1.68,
-  1.33
+  1.28
  ],
  "by_venue_yi": {
-  "Binance": 0.73,
-  "OKX": 0.3,
-  "Bitget": 0.07,
-  "trade.xyz": 0.2,
+  "Binance": 0.71,
+  "OKX": 0.29,
+  "Bitget": 0.06,
+  "trade.xyz": 0.19,
   "Gate": 0.03
  },
- "generated_at": "2026-12-27 18:26 +08:00",
+ "generated_at": "2026-12-27 19:01 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,7 +67,7 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -85,9 +85,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 4.15938e-05,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 0.0003327504
+   "rate_8h": 5e-05
   },
   {
    "venue": "Bitget",
@@ -467,6 +467,6 @@
   null,
   null,
   1.68,
-  1.33
+  1.28
  ]
 }
