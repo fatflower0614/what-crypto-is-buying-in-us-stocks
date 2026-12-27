@@ -787,3 +787,12 @@ html[data-palette="p2"] .page-hero .news-kicker{color:var(--c-teal)}
   .stocks-table{min-width:720px}
   .table-scroll{-webkit-overflow-scrolling:touch}
 }
+
+/* 杠杆 ETF 标签 + 详情最高杠杆列（Issue #6） */
+.etf-badge{display:inline-block;margin-left:6px;padding:0 5px;border-radius:2px;font-family:var(--mono);font-size:11px;font-weight:700;line-height:1.7;vertical-align:1px;white-space:nowrap}
+.etf-badge.etf-long{background:var(--c-teal,#0e7c6b);color:#fff}
+.etf-badge.etf-short{background:var(--c-red,#c0392b);color:#fff}
+.venue-legend-row .vlev{font-family:var(--mono);font-size:12.5px;color:var(--ink-2);white-space:nowrap}
+#conc-strip{grid-template-columns:repeat(5,1fr)}
+#conc-strip .stat-cell-etf .sv{color:var(--c-red,#c0392b)}
+@media (max-width:640px){#conc-strip{grid-template-columns:1fr 1fr}.venue-legend-row{flex-wrap:wrap}}

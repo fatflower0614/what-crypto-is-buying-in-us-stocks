@@ -90,7 +90,7 @@ function drawVol(canvas, series, leftLabel){
   const ls = row && row.long_short_accounts ? {...row.long_short_accounts} : null;
   if(ls && ls.short_share == null) ls.short_share = Math.round((1 - ls.long_share) * 1000) / 1000;
   const funding = row && row.funding_8h_pct != null ? row.funding_8h_pct : null;
-  $("st-name").textContent = row ? (row.name || "") : "（暂无该代码数据）";
+  $("st-name").innerHTML = row ? esc(row.name || "") + etfBadgeHtml(row.etf_leverage || (detail && detail.etf_leverage)) : "（暂无该代码数据）";
 
   /* 成交量对照：币圈 24h vs 美股单日（TradingView 口径）。
      SOXL/ANT/NVDA 复用 heat.json volume_compare，其余读 stocks.json 的
@@ -229,6 +229,7 @@ function drawVol(canvas, series, leftLabel){
   }
   const fundingRows = (detail && detail.funding) || [];
   const fundingByVenue = Object.fromEntries(fundingRows.map(f => [f.venue, f]));
+  const levByVenue = (detail && detail.max_leverage_by_venue) || {};
   $("st-funding-venues").innerHTML = `
     <div class="venue-legend">${VENUE_ORDER.map(v => {
       const f = fundingByVenue[v];
@@ -236,9 +237,10 @@ function drawVol(canvas, series, leftLabel){
       return `<div class="venue-legend-row"><span class="sw" style="background:${VENUE_COLORS[v]}"></span>
       <span class="vn">${esc(v)}</span>
       <span class="vs">${rate == null ? "暂无" : `<span class="chg ${rate>=0?"up":"down"}">${rate>=0?"+":""}${rate.toFixed(4)}%</span>`}</span>
+      <span class="vlev" title="该所对本合约允许的最高杠杆（不是用户实际杠杆）">最高杠杆 ${(levByVenue[v] != null ? levByVenue[v] : (f && f.max_leverage != null ? f.max_leverage : null)) != null ? (levByVenue[v] != null ? levByVenue[v] : f.max_leverage) + "×" : "暂无"}</span>
       <span class="vv">${f && f.interval_hours ? "每 " + f.interval_hours + " 小时结算" : ""}</span></div>`;
     }).join("")}</div>
-    <p class="chart-note">统一换算为 8 小时口径对比。美股休市期间，Binance/Bitget/Gate 等会把股票合约资金费设为 0（接口原始值，合约照常交易），美股开市后恢复计费；trade.xyz 链上仍逐小时计费。显示「暂无」才是没取到。</p>`;
+    <p class="chart-note">统一换算为 8 小时口径对比。美股休市期间，Binance/Bitget/Gate 等会把股票合约资金费设为 0（接口原始值，合约照常交易），美股开市后恢复计费；trade.xyz 链上仍逐小时计费。显示「暂无」才是没取到。最高杠杆是交易所对该合约允许的上限，不是用户实际开了几倍。</p>`;
 
   /* 多空 */
   $("st-ls").innerHTML = ls ? `

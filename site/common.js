@@ -54,6 +54,12 @@ function chgHtml(c){
   if(c < 0) return `<span class="chg down">↓${-c}</span>`;
   return `<span class="chg flat">—</span>`;
 }
+/* 杠杆 ETF 标签：etf_leverage 非空才显示（如 3x多/2x空），null 不显示 */
+function etfBadgeHtml(v){
+  if(!v) return "";
+  const cls = String(v).includes("空") ? "etf-short" : "etf-long";
+  return `<span class="etf-badge ${cls}" title="杠杆/反向 ETF">${esc(v)}</span>`;
+}
 function tickerChip(t){
   const tk = typeof t === "string" ? t : t.ticker;
   const vol = (t && t.turnover_yi != null) ? `<span class="chip-vol">${fmt(t.turnover_yi)} 亿</span>` : "";
