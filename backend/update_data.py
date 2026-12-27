@@ -334,10 +334,23 @@ class Mapping:
 
 
 def rec(venue, ticker, usd, kind, symbol, funding=None, interval_h=None, cls="stock",
-        max_leverage=None):
+        max_leverage=None, change_24h_pct=None):
     return {"venue": venue, "ticker": ticker, "usd": usd or 0.0, "kind": kind,
             "symbol": symbol, "funding": funding, "interval_h": interval_h, "cls": cls,
-            "max_leverage": max_leverage}
+            "max_leverage": max_leverage, "change_24h_pct": change_24h_pct}
+
+
+def pct_round(v):
+    x = fnum(v)
+    return None if x is None else round(x, 2)
+
+
+def pct_from_prices(last, prev):
+    """24h percent change from two prices, e.g. +3.45. None if unusable."""
+    last, prev = fnum(last), fnum(prev)
+    if last is None or prev is None or prev == 0:
+        return None
+    return round((last - prev) / prev * 100, 2)
 
 
 # ---------------------------------------------------------------- fetchers
@@ -391,7 +404,9 @@ def fetch_binance_perp(mapping):
         if sym == "ANTHROPICUSDT":
             continue  # only ANTUSDT counts for ANT
         funding = fnum(premium.get(sym, {}).get("lastFundingRate"))
-        records.append(rec("Binance", ticker, usd, "contract", sym, funding, 8, cls))
+        chg = pct_round(tickers.get(sym, {}).get("priceChangePercent"))
+        records.append(rec("Binance", ticker, usd, "contract", sym, funding, 8, cls,
+                           change_24h_pct=chg))
     return records, {"strip": strip}
 
 
@@ -439,8 +454,10 @@ def fetch_okx(mapping):
         coins = (fnum(t.get("vol24h"), 0) * ct_val if ct_val
                  else fnum(t.get("volCcy24h"), 0))
         usd = coins * fnum(t.get("last"), 0)
+        # OKX publishes no percent field; open24h is the rolling 24h open.
         records.append(rec("OKX", row["tradfi_ticker"], usd, "contract", t["instId"], cls=cls,
-                           max_leverage=_lev_int(inst.get("lever"))))
+                           max_leverage=_lev_int(inst.get("lever")),
+                           change_24h_pct=pct_from_prices(t.get("last"), t.get("open24h"))))
     spots = get_json("https://www.okx.com/api/v5/market/tickers",
                      params={"instType": "SPOT"})["data"]
     for t in spots:  # X-prefix tokenized; USDT+USDC both count 1:1.
@@ -485,9 +502,13 @@ def fetch_bitget(mapping):
             continue
         lev = fnum(c.get("maxLever"))
         max_lev = max(max_lev or 0, lev or 0) or None
+        # change24h is a decimal ratio, not a percent (live 2026-12-27:
+        # NVDA change24h 0.00646 vs (141.77/140.86-1) = 0.646%).
+        bg_chg = fnum(t.get("change24h"))
         records.append(rec("Bitget", ticker, usd, "contract", sym,
                            fnum(t.get("fundingRate")), fnum(c.get("fundInterval"), 8), cls,
-                           max_leverage=_lev_int(c.get("maxLever"))))
+                           max_leverage=_lev_int(c.get("maxLever")),
+                           change_24h_pct=None if bg_chg is None else round(bg_chg * 100, 2)))
     # rToken spot: v3 platformTurnover24h ONLY (PRD: v2/turnover24h inflated ~100x).
     # Units verified 2026-12-26: RNVDAUSDT volume24h 7,443币 x $140.67 ≈
     # turnover24h $1.04M; platformTurnover24h $1.80M is the platform-wide
@@ -554,9 +575,12 @@ def fetch_gate(mapping):
         if long_u + short_u > 0:  # account counts, same caliber as others
             GATE_LONG_SHORT[sym] = long_u / (long_u + short_u)
         interval_h = (fnum(c.get("funding_interval"), 28800) or 28800) / 3600
+        # change_percentage is already in percent (live 2026-12-27: NVDA
+        # 0.65 with change_price 0.91 on last 141.8).
         records.append(rec("Gate", base, usd, "contract", sym,
                            fnum(t.get("funding_rate")), interval_h, cls,
-                           max_leverage=_lev_int(c.get("leverage_max"))))
+                           max_leverage=_lev_int(c.get("leverage_max")),
+                           change_24h_pct=pct_round(t.get("change_percentage"))))
     # Spot tokenized stocks: xStocks (base_name "... xStock", symbol
     # <TICKER>X_USDT), Ondo tokenized (<TICKER>ON_USDT) and gStocks
     # (<TICKER>G_USDT). quote_volume is USDT (NVDAX 20,284 USDT at
@@ -647,7 +671,9 @@ def fetch_tradexyz(mapping):
         # HL funding is hourly
         records.append(rec("trade.xyz", ticker, usd, "contract",
                            name, fnum(ctx.get("funding")), 1, cls,
-                           max_leverage=_lev_int(asset.get("maxLeverage"))))
+                           max_leverage=_lev_int(asset.get("maxLeverage")),
+                           change_24h_pct=pct_from_prices(ctx.get("markPx"),
+                                                         ctx.get("prevDayPx"))))
     return records, {"strip": strip, "max_leverage": max_lev}
 
 
@@ -1143,6 +1169,271 @@ def llm_headline(facts):
     return validate_llm_output(out, facts)
 
 
+
+# ---------------------------------------------------------------- sector
+# Crypto-native grouping for the Finviz-style treemap. A leveraged/inverse
+# ETF (etf_leverage set) is always "杠杆 ETF", so KORU (3x Korea) sits with
+# the leveraged funds rather than with EWY. Explicit tickers first, then a
+# few name keywords for the long tail; anything else is "其他".
+SECTORS = ["AI 与大模型", "半导体与存储", "杠杆 ETF", "加密概念",
+           "韩国与亚太", "科技蓝筹", "大盘与稀缺", "其他"]
+SECTOR_TICKERS = {
+    "AI 与大模型": {"ANT", "PLTR", "NBIS", "CRWV", "ORCL", "TEM", "AI", "SOUN",
+                  "BBAI", "PATH", "APP", "SHAZ"},
+    "半导体与存储": {"NVDA", "MU", "SNDK", "SKHY", "AMD", "TSM", "AVGO", "INTC",
+                   "MRVL", "LITE", "AAOI", "DRAM", "ARM", "COHR", "ASML", "AMAT",
+                   "QCOM", "WDC", "STX", "SMH", "SOXX", "CRDO", "ALAB", "AXTI",
+                   "TER", "LRCX", "KLAC", "AMKR", "ON", "TXN", "ADI", "NXPI",
+                   "CIEN", "GLW", "SMCI", "DELL"},
+    "加密概念": {"MSTR", "CRCL", "COIN", "HOOD", "BMNR", "IREN", "STRC", "MARA",
+               "RIOT", "CLSK", "CIFR", "HUT", "GLXY", "SBET", "BTBT", "WULF",
+               "IBIT", "ETHA", "BITO", "CRCL"},
+    "韩国与亚太": {"EWY", "EIDO", "EWJ", "FXI", "KWEB", "MCHI", "ASHR", "EWT",
+                 "INDA", "BABA", "PDD", "JD", "BIDU", "TCOM", "NIO", "XPEV",
+                 "LI", "BILI", "TME", "YINN", "YANG", "KSTR"},
+    "科技蓝筹": {"GOOGL", "GOOG", "META", "AAPL", "TSLA", "MSFT", "AMZN", "NFLX",
+               "CRM", "ADBE", "IBM", "UBER", "SHOP", "NOW", "SNOW", "INTU"},
+    "大盘与稀缺": {"QQQ", "SPY", "DIA", "IWM", "SPCX", "JNJ", "USAR", "BE", "CBRS",
+                 "RKLB", "ASTS", "CEG", "VST", "OKLO", "SMR", "NNE", "MP",
+                 "CRML", "GLD", "SLV", "TLT", "VXX", "UVXY"},
+}
+_SECTOR_OF = {}
+for _sec, _tks in SECTOR_TICKERS.items():
+    for _tk in _tks:
+        _SECTOR_OF.setdefault(_tk, _sec)
+
+
+def sector_of(ticker, name, lev=None):
+    if lev:
+        return "杠杆 ETF"
+    if ticker in _SECTOR_OF:
+        return _SECTOR_OF[ticker]
+    low = (name or "").lower()
+    if re.search(r"semiconductor|memory|storage", low):
+        return "半导体与存储"
+    if re.search(r"bitcoin|crypto|ether", low):
+        return "加密概念"
+    if re.search(r"korea|japan|china|india|taiwan|indonesia", low):
+        return "韩国与亚太"
+    return "其他"
+
+
+# ---------------------------------------------------------------- radar
+def _rank_change(a, prev_ranks):
+    return prev_ranks[a["ticker"]] - a["rank"] if a["ticker"] in prev_ranks else None
+
+
+def _mentions(ticker, text):
+    if not text or not ticker:
+        return False
+    return re.search(r"(?<![A-Za-z0-9])\$?" + re.escape(ticker) + r"(?![A-Za-z0-9])",
+                     text) is not None
+
+
+def matched_events(ticker, news_items, voices, limit=2):
+    """Real news/voice rows for this ticker, news first, then X voices.
+    Only rows that already exist in news.json; nothing is generated."""
+    out, seen = [], set()
+    for it in news_items or []:
+        url = it.get("url") or ""
+        if not url or url in seen:
+            continue
+        if ticker in (it.get("tickers") or []):
+            seen.add(url)
+            out.append({"title": it.get("headline") or "", "url": url,
+                        "source": it.get("source") or "", "kind": "news",
+                        "time": it.get("time") or ""})
+    for v in voices or []:
+        url = v.get("url") or ""
+        if not url or url in seen:
+            continue
+        tagged = ticker in (v.get("tickers") or [])
+        if tagged or _mentions(ticker, v.get("excerpt") or ""):
+            seen.add(url)
+            excerpt = (v.get("excerpt") or "").strip()
+            out.append({"title": excerpt[:160], "url": url,
+                        "source": v.get("author") or v.get("handle") or "X",
+                        "kind": "voice", "time": v.get("time") or ""})
+    return out[:limit]
+
+
+def _event_dt(ev, year):
+    """Beijing datetime of a news.json event row (date is MM-DD)."""
+    try:
+        mm, dd = (int(x) for x in ev["date"].split("-"))
+        hh, mi = (int(x) for x in ev["time"].split()[0].split(":"))
+    except Exception:  # noqa: BLE001
+        return None
+    y = year + 1 if mm < 6 and datetime.now(BJ).month >= 11 else year
+    try:
+        return datetime(y, mm, dd, hh, mi, tzinfo=BJ)
+    except ValueError:
+        return None
+
+
+def build_radar(ranked, prev_ranks, name_of, news_items, news_events, voices,
+                heat_tradfi, heat_wsb, status, generated, base):
+    by_ticker = {a["ticker"]: a for a in ranked}
+    venue_ok = {
+        "Binance": status.get("binance_perp") == "ok" or status.get("binance_bstocks") == "ok",
+        "OKX": status.get("okx") == "ok",
+        "Bitget": status.get("bitget") == "ok",
+        "Gate": status.get("gate") == "ok",
+        "trade.xyz": status.get("tradexyz") == "ok",
+    }
+
+    def lev_of(a):
+        return etf_leverage(a["ticker"], name_of(a["ticker"]))
+
+    def sec_of(a):
+        return sector_of(a["ticker"], name_of(a["ticker"]), lev_of(a))
+
+    def top_venue(a):
+        if not a["by_venue"]:
+            return None
+        return max(a["by_venue"], key=a["by_venue"].get)
+
+    heatmap = []
+    for a in ranked[:40]:
+        evs = matched_events(a["ticker"], news_items, voices, limit=1)
+        heatmap.append({
+            "ticker": a["ticker"], "name": name_of(a["ticker"]),
+            "sector": sec_of(a), "total_yi": yi(a["total"]),
+            "share_pct": round(a["share_pct"], 2),
+            "change_24h_pct": a.get("change_24h_pct"),
+            "change_venue": a.get("change_venue"),
+            "rank_change_24h": _rank_change(a, prev_ranks),
+            "etf_leverage": lev_of(a),
+            "top_venue": top_venue(a),
+            "event": evs[0] if evs else None,
+        })
+
+    # Movers among the top 50. Transparent rule, applied in order, no
+    # duplicates: (1) up to 6 with the largest |24h % change|; (2) up to 3
+    # with the largest |rank change vs previous daily snapshot|, only if
+    # that jump is at least 5 places; (3) fill to 10 with the highest
+    # turnover names that have a real matched news/voice.
+    pool = ranked[:50]
+    chosen, movers = set(), []
+
+    def add(a, tag):
+        if a["ticker"] in chosen or len(movers) >= 10:
+            return
+        chosen.add(a["ticker"])
+        movers.append((a, tag))
+
+    by_chg = sorted((a for a in pool if a.get("change_24h_pct") is not None),
+                    key=lambda a: -abs(a["change_24h_pct"]))
+    for a in by_chg[:6]:
+        add(a, "24h 涨跌幅前列")
+    by_rank = sorted((a for a in pool if _rank_change(a, prev_ranks) is not None),
+                     key=lambda a: -abs(_rank_change(a, prev_ranks)))
+    n_rank = 0
+    for a in by_rank:
+        if n_rank >= 3 or len(movers) >= 10:
+            break
+        if abs(_rank_change(a, prev_ranks)) < 5:
+            break
+        before = len(movers)
+        add(a, "排名跃升")
+        if len(movers) > before:
+            n_rank += 1
+    for a in pool:
+        if len(movers) >= 10:
+            break
+        if matched_events(a["ticker"], news_items, voices, limit=1):
+            add(a, "成交领跑")
+
+    movers_out = []
+    for a, tag in movers:
+        movers_out.append({
+            "ticker": a["ticker"], "name": name_of(a["ticker"]),
+            "sector": sec_of(a), "total_yi": yi(a["total"]),
+            "change_24h_pct": a.get("change_24h_pct"),
+            "rank": a["rank"],
+            "rank_change_24h": _rank_change(a, prev_ranks),
+            "etf_leverage": lev_of(a),
+            "reason_tag": tag,
+            "events": matched_events(a["ticker"], news_items, voices, limit=2),
+        })
+
+    now = now_bj()
+    upcoming = []
+    for ev in news_events or []:
+        dt = _event_dt(ev, now.year)
+        if dt is None or dt < now:
+            continue
+        upcoming.append((dt, ev))
+    upcoming.sort(key=lambda x: x[0])
+    macro = [{k: ev.get(k) for k in ("date", "weekday", "time", "title",
+                                      "detail", "tickers", "today")}
+             for _, ev in upcoming[:5]]
+
+    gaps = []
+    for a in ranked[:50]:
+        venues = {}
+        missing = []
+        listed_count = 0
+        gap = False
+        for v in VENUES:
+            listed = v in a.get("listed_venues", set())
+            turnover = yi(a["by_venue"].get(v, 0.0), 4) if listed else 0.0
+            venues[v] = {"listed": listed, "turnover_yi": turnover or 0.0,
+                         "venue_ok": venue_ok.get(v, False)}
+            if listed:
+                listed_count += 1
+            else:
+                missing.append(v)
+            if (not listed) or (a["by_venue"].get(v, 0.0) <= 0):
+                gap = True
+        if not gap:
+            continue
+        gaps.append({
+            "rank": a["rank"], "ticker": a["ticker"],
+            "name": name_of(a["ticker"]), "sector": sec_of(a),
+            "total_yi": yi(a["total"]),
+            "change_24h_pct": a.get("change_24h_pct"),
+            "etf_leverage": lev_of(a),
+            "venues": venues, "listed_count": listed_count,
+            "missing_venues": missing,
+        })
+
+    tradfi_rank = {r["ticker"]: r["rank"] for r in (heat_tradfi or [])[:10]}
+    wsb_rank, wsb_mentions = {}, {}
+    for r in (heat_wsb or [])[:10]:
+        wsb_rank[r["ticker"]] = r["rank"]
+        wsb_mentions[r["ticker"]] = r.get("mentions")
+    hot = []
+    for tk in list(tradfi_rank) + [t for t in wsb_rank if t not in tradfi_rank]:
+        a = by_ticker.get(tk)
+        crypto_yi = yi(a["total"], 4) if a else 0.0
+        if a is not None and (crypto_yi or 0) >= 0.05:
+            continue
+        listed_venues = [v for v in VENUES if a and v in a.get("listed_venues", set())]
+        hot.append({
+            "ticker": tk,
+            "tradfi_rank": tradfi_rank.get(tk),
+            "wsb_rank": wsb_rank.get(tk),
+            "wsb_mentions": wsb_mentions.get(tk),
+            "crypto_yi": crypto_yi if a else 0.0,
+            "crypto_rank": a["rank"] if a else None,
+            "listed_venues": listed_venues,
+        })
+
+    return {**base,
+            "heatmap": heatmap,
+            "movers": movers_out,
+            "movers_rule": "前50名内：先取 |24h涨跌幅| 最大的至多6只；再取 |排名变化| 至少5名且最大的至多3只；不足10只时，用有真实新闻或X观点、成交额最高的票补齐。",
+            "macro_events": macro,
+            "gaps": gaps,
+            "tradfi_hot_gaps": hot,
+            "sectors": SECTORS,
+            "notes": {
+                "change_24h_pct": "取该标的成交额最大、且有有效24h涨跌幅的交易所合约行情；单位为百分比。",
+                "listed": "listed=true 表示该所本次抓到了这只美股的合约或代币化现货；listed=true 且 turnover_yi=0 表示已上架但24h零成交。venue_ok=false 表示该所本次抓取失败，不能据此判断未上架。",
+            }}
+
+
 # ---------------------------------------------------------------- helpers
 def load_json(path, default=None):
     try:
@@ -1257,10 +1548,20 @@ def main():
                                          "by_venue": defaultdict(float),
                                          "venue_contract": defaultdict(float),
                                          "funding_by_venue": {},
-                                         "max_leverage_by_venue": {}})
+                                         "max_leverage_by_venue": {},
+                                         "listed_venues": set(),
+                                         "change_by_venue": {}})
         a["total"] += r["usd"]; a[r["kind"]] += r["usd"]
         a["by_venue"][r["venue"]] += r["usd"]
+        a["listed_venues"].add(r["venue"])
         if r["kind"] == "contract":
+            chg = r.get("change_24h_pct")
+            if chg is not None:
+                prev_c = a["change_by_venue"].get(r["venue"])
+                # Same venue can have USDT and USDC contracts: keep the
+                # change from the contract with the larger turnover.
+                if prev_c is None or r["usd"] > prev_c[1]:
+                    a["change_by_venue"][r["venue"]] = (chg, r["usd"])
             a["venue_contract"][r["venue"]] += r["usd"]
             lev = r.get("max_leverage")
             if lev:
@@ -1274,6 +1575,14 @@ def main():
     for i, a in enumerate(ranked):
         a["rank"] = i + 1
         a["share_pct"] = a["total"] / total_usd * 100 if total_usd else 0
+        # 24h change: venue with the highest turnover that has a valid
+        # contract change. Tokenized spot is not used for the change.
+        a["change_24h_pct"], a["change_venue"] = None, None
+        cands = [(a["by_venue"].get(v, 0.0), v, chg)
+                 for v, (chg, _) in a["change_by_venue"].items()]
+        if cands:
+            _, venue, chg = max(cands)
+            a["change_24h_pct"], a["change_venue"] = chg, venue
 
     # rank change vs previous day's snapshot (None until history exists)
     prev_ranks = {}
@@ -1338,7 +1647,11 @@ def main():
                 "cap_kind": t["cap_kind"] if t else None,
                 "tradfi_turnover_yi_usd": yi(t["turnover_usd"], 2) if t else None,
                 "tradfi_sample": False,
-                "etf_leverage": etf_leverage(a["ticker"], name_of(a["ticker"]))}
+                "etf_leverage": etf_leverage(a["ticker"], name_of(a["ticker"])),
+                "change_24h_pct": a.get("change_24h_pct"),
+                "change_venue": a.get("change_venue"),
+                "sector": sector_of(a["ticker"], name_of(a["ticker"]),
+                                    etf_leverage(a["ticker"], name_of(a["ticker"])))}
         if with_trend:
             series = history_series(data_dir, ["ticker_total_yi", a["ticker"]],
                                     yi(a["total"], 2))
@@ -1573,6 +1886,19 @@ def main():
         "items": news_items,
         "events": news_events,
         "voices": prev_news.get("voices", [])})
+
+    # ---- radar (heatmap / movers / macro / listing gaps)
+    try:
+        radar = build_radar(
+            ranked, prev_ranks, name_of, news_items, news_events,
+            prev_news.get("voices", []), 
+            (tv["ranking"] if tv else []),
+            ape or [], status, generated, base)
+        write_json(latest / "radar.json", radar)
+        print(f"radar: heatmap {len(radar['heatmap'])}, movers {len(radar['movers'])}, "
+              f"gaps {len(radar['gaps'])}, tradfi_hot_gaps {len(radar['tradfi_hot_gaps'])}")
+    except Exception as e:  # noqa: BLE001 - radar must not block the rest
+        print(f"radar: FAILED {type(e).__name__}: {e}")
 
     # ---- per-ticker detail files (top 50)
     for a in ranked[:50]:
