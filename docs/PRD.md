@@ -1,5 +1,6 @@
 # 「币圈美股在买啥」产品需求文档（PRD）
 
+- 版本：v1.4，2026-12-27（北京时间）。v1.3 之后，Bybit 已于 2026-12-26 从统计范围去掉，第五家换成 Gate。
 - 版本：v1.3，2026-12-26（北京时间）。v1.2 之后，波奇塔决定后端也由 Muse 写，不再交给 DSH。
 - 用途：交给 Muse Spark。前端设计、前端代码和后端都由 Muse 写。数据与总指挥负责口径、映射表、X 搜索和核对。
 - 当前进度：首页与全部内页（全部股票、详情、pre-IPO、数据与口径、报告）已做（示例数据）；真数据文件（`data/`）改由 Muse 交付。
@@ -73,14 +74,15 @@
 
 | 类别 | 纳入 | 说明 |
 |---|---|---|
-| 交易所 | Binance、OKX、Bitget、Bybit | 四家的美股永续 + 各自的代币化股票现货 |
+| 交易所 | Binance、OKX、Bitget、Gate | 四家的美股永续 + 各自的代币化股票现货。Bybit 原在名单里，2026-12-26 去掉 |
 | 单独列 | trade.xyz（Hyperliquid HIP-3，dex=xyz） | 计入币圈美股统计，展示时单独列 |
 | 不纳入 | Coinbase、Robinhood、Kraken、Upbit | 波奇塔 12-24：「这几个就算了吧」，随后补充「有点垃圾」 |
+| 已去掉 | Bybit | 2026-12-26 去掉。原因是 GitHub Actions 的美国出口访问 Bybit 公开行情返回 403。网站吐槽原文：「Bybit 把美国 IP 全拦了，连公开行情都不给看——行吧，我们换 Gate 了。Bybit 你就自己玩吧。」映射表保留 Bybit 历史行，但 Bybit 不再参与统计 |
 
 ### 2.2 产品类型
 
-- 美股永续合约：Binance、OKX、Bitget（RWA 永续）、Bybit、trade.xyz。
-- 代币化股票现货：Bybit xStocks、OKX 现货 X 前缀、Bitget rToken、Binance bStocks。计入股票交易量，但**单独标类型**。
+- 美股永续合约：Binance、OKX、Bitget（RWA 永续）、Gate、trade.xyz。
+- 代币化股票现货：Gate 的 xStocks、Ondo 和 gStocks，OKX 现货 X 前缀，Bitget rToken，Binance bStocks。计入股票交易量，但**单独标类型**。Gate 的 gStocks（`spot/currencies` 的 category 含 `gstocks`，如 `NVDAG_USDT`、`QQQG_USDT`）属于应计入的代币化现货，**当前后端尚未接入**，不能当成已经计入。`ONDO_USDT` 是 Ondo 币本身，不算股票。
 
 ### 2.3 传统金融对照用的热度源【已定方向，12-24 调研】
 
@@ -148,7 +150,7 @@
 
 - 做成金融网站那种滚动行情条。不必实时跳动，用这一次更新时的快照。
 - 顺序：先放 BTC、ETH、HYPE，再接当天币圈美股成交额靠前的股票，最后放黄金和石油。
-- BTC、ETH、HYPE **分开统计，各自显示，不合成一个数**。每个币把 Binance、OKX、Bitget、Bybit 四家永续的 24 小时成交额加总。
+- BTC、ETH、HYPE **分开统计，各自显示，不合成一个数**。按当前后端代码，每个币把 Binance、OKX、Bitget、Gate 四家永续的 24 小时成交额加总。这是 2026-12-26 去掉 Bybit 之后，用 Gate 替换 Bybit 的结果，不是用户另外确认过的新口径。
 - BTC、ETH、HYPE **不进美股前 10，不算进币圈美股总量**，也不占第一屏主角。
 - 黄金和石油单独标成商品，**不并进美股排名，也不算进币圈美股总量**。外汇不放。
 - 12-24 快照，五家加总：黄金约 26.6 亿 USDT，石油约 8.9 亿 USDT。黄金按 XAU 以及 trade.xyz 的 GOLD；石油含 WTI 和布伦特。同一天去掉商品后的股票合计约 188.0 亿。这是 12-24 的数，页面引用时写明日期。
@@ -192,11 +194,11 @@
 波奇塔 12-23 原话：「币圈美股在买啥 然后就是一个总量 ，一个大家都在交易什么，然后几家核心公司的交易量 贡献数和介绍」。后来按交易所来做这一块，并加上各家成交量随时间的变化。
 
 **按交易所**
-- Binance、OKX、Bitget、Bybit，trade.xyz 单独列。
+- Binance、OKX、Bitget、Gate，trade.xyz 单独列。Bybit 已于 2026-12-26 去掉。
 - 展示：各家美股交易量、贡献占比、一段介绍。
 - 图表：饼图 / 环形图（全站唯一用饼图的地方），用来看贡献占比。
-- 变化：近 30 天每天一根柱，按 Binance、OKX、Bitget、Bybit 堆叠，trade.xyz 单独一种颜色，折线画这几家当天的合计。
-- 参考：12-24 15:10，前 10 合计的各家贡献占比（未含 USDC，补回后几乎不变）：Binance 60.4%、OKX 17.1%、Bitget 9.2%、trade.xyz 6.8%、Bybit 6.5%。
+- 变化：近 30 天每天一根柱，按 Binance、OKX、Bitget、Gate 堆叠，trade.xyz 单独一种颜色，折线画这几家当天的合计。
+- 参考：12-24 15:10，前 10 合计的各家贡献占比（未含 USDC，补回后几乎不变）：Binance 60.4%、OKX 17.1%、Bitget 9.2%、trade.xyz 6.8%、Bybit 6.5%。这是 Bybit 仍在统计里时的历史快照，不是现在的交易所范围。
 
 股票公司的新闻和 X 讨论放在新闻区，不替换这一块的交易所统计。
 
@@ -231,7 +233,7 @@
 | 分析师观点 | **只放链接**（如 StockAnalysis 预测页、Finviz 个股页、SEC 文件），不抓取存数字 |
 | 财报 | 只放财报链接，不放财报数字 |
 
-日 K 历史长度参考（12-24 核对，NVDA）：Binance 274 根（最早 2026-03-26）、OKX 296 根（2026-03-04）、Bybit 233 根（2026-05-06）、Bitget 90 根（疑似被 limit 截断）、trade.xyz NVDA 401 根（2025-11-19）、trade.xyz ANT 60 根（2026-10-26）。没有任何一家对所有标的都够 365 天。
+日 K 历史长度参考（12-24 核对，NVDA）：Binance 274 根（最早 2026-03-26）、OKX 296 根（2026-03-04）、Bybit 233 根（2026-05-06，历史核对；Bybit 现已不参与统计）、Bitget 90 根（疑似被 limit 截断）、trade.xyz NVDA 401 根（2025-11-19）、trade.xyz ANT 60 根（2026-10-26）。没有任何一家对所有标的都够 365 天。
 
 资金费计算器的算法（供后端和前端对齐）：
 - 持有期间结算次数 = 持有小时数 ÷ 该交易所该合约的结算周期（小时），**向下取整**。
@@ -282,12 +284,15 @@
 | OKX 现货代币化股票 | spot tickers；X 前缀（如 `XNVDA-USDT`），映射表 `现货股票代币` | `volCcy24h`（报价货币） |
 | Bitget RWA 永续 | mix tickers + contracts；筛选 `isRwa=="YES"` | `usdtVolume`（USDT） |
 | Bitget rToken 现货 | **v3** `/api/v3/market/tickers?category=SPOT`；`baseCoin` 以 `r` 开头，映射到美股代码 | **`platformTurnover24h`**（USDT，平台成交）。**不能用 v2 `usdtVolume` / `quoteVolume`，也不能用 v3 `turnover24h`**：这两个虚高两个数量级以上，12-24 rNVDA 的 platformTurnover24h 约 3.80e7，turnover24h 约 2.11e10 |
-| Bybit 美股永续 | `/v5/market/tickers?category=linear`；筛选 `symbolType` 为 `stock` / `ETF` | `turnover24h`（USDT） |
-| Bybit xStocks（现货） | spot tickers；筛选 `symbolType=="xstocks"` | `turnover24h`（USDT） |
+| Gate 美股永续 | `GET https://api.gateio.ws/api/v4/futures/usdt/contracts`；筛选 `contract_type=="stocks"`，且 `status=="trading"`、非 `in_delisting`。`is_pre_market` 的未上市公司进 pre-IPO。港股、韩股、A 股、日股不进主排名。ANT 已上市，算美股 | tickers 的 `volume_24h_quote`（USDT）。不要用 `volume_24h * last` |
+| Gate xStocks（现货） | `GET https://api.gateio.ws/api/v4/spot/currencies`，category 含 `xstocks`，交易对如 `NVDAX_USDT` | 现货 tickers 的 `quote_volume`（USDT） |
+| Gate Ondo（现货） | 同上，category 含 `ondo-stocks`，交易对如 `NVDAON_USDT`。`ONDO_USDT` 是 Ondo 币本身，不算 | 现货 tickers 的 `quote_volume`（USDT） |
+| Gate gStocks（现货） | 同上，category 含 `gstocks`，如 `NVDAG_USDT`、`QQQG_USDT`。属于应计入的代币化现货 | 现货 tickers 的 `quote_volume`（USDT）。**当前后端尚未接入 gStocks** |
+| Bybit（历史，已不统计） | 2026-12-26 去掉。原永续 `/v5/market/tickers?category=linear`，`symbolType` 为 `stock` / `ETF`；原 xStocks 筛选 `symbolType=="xstocks"` | 原字段 `turnover24h`（USDT）。不再拉取 |
 | trade.xyz | Hyperliquid `metaAndAssetCtxs`，`dex=xyz`；映射表 HIP-3，universe 名 `xyz:TICKER` | `dayNtlVlm`（USD 名义） |
 
 补充：
-- 代币化股票（xStocks、OKX X 前缀、rToken、bStocks）**计入股票交易量，但单独标类型**。
+- 代币化股票（Gate xStocks、Gate Ondo、Gate gStocks、OKX X 前缀、rToken、bStocks）**计入股票交易量，但单独标类型**。gStocks 应计入，当前后端尚未接入。
 - Binance 合约 `fapi.binance.com` 12-22 曾返回 451；12-24 15:05 `fapi.binance.com` 和 `www.binance.com/fapi` 都是 200。451 可能是间歇或地区问题，保留双 host 兜底。
 - ANT 在 Binance 有 `ANTHROPICUSDT`（已停止交易）和 `ANTUSDT`（交易中）。只统计交易中的 `ANTUSDT`。
 - NVD（2 倍做空 NVDA 的 ETF）不要并进 NVDA。
@@ -300,7 +305,8 @@
 - 多空是**账户数**比例，不是资金金额。页面必须标明「账户数」。
 - Binance：`/futures/data/globalLongShortAccountRatio`，返回 `longAccount` / `shortAccount`。
 - OKX：`/api/v5/rubik/stat/contracts/long-short-account-ratio`，**用 `ccy`，不是 `instId`**；ANT 要用 `ccy=ANTHROPIC`。返回的是多空**比值**，多头占比 = ratio / (1 + ratio)。
-- Bybit：`/v5/market/account-ratio`，多数 200，偶发 403。
+- Gate：合约接口的 `long_users` / `short_users`，按账户数算多头占比。
+- Bybit：`/v5/market/account-ratio`，多数 200，偶发 403。Bybit 已不参与统计，此条只保留历史核对。
 - Bitget：优先用 v3 `/api/v3/market/futures-account-long-short?symbol=...&period=1h`。旧路径 `/api/v2/mix/market/account-long-short` 对部分股票返回空，`period` 不要用 1d。12-26 15:50 核对：15:00 北京时间这一档，466 个正常交易的 RWA 永续在 v3 上都有账户多空比。
 - trade.xyz 没有多空比。代币化现货没有多空。
 - 首页每只股票显示它**成交额最大的那一家**的多空，标明来源和「账户数」。
@@ -308,7 +314,9 @@
 
 ### 6.3 资金费
 
-- Binance、OKX、Bybit：8 小时。
+- Binance、OKX：8 小时。
+- Gate：股票永续多数 `funding_interval` 为 28800 秒（8 小时）；2026-12-27 核对 479 个 `contract_type=="stocks"` 合约中，465 个为 8 小时，13 个为 4 小时，1 个为 1 小时。
+- Bybit：8 小时。Bybit 已不参与统计。
 - Bitget：多数 RWA 8 小时，少数 4 小时（约 15 个）。
 - trade.xyz：按小时。
 - **画图和比较前统一周期**（例如统一折算成 8 小时费率），数据文件同时保留原始费率和结算周期。
@@ -339,7 +347,7 @@
 
 ### 6.6 映射表
 
-- 文件：仓库 `docs/tradfi_ticker_map.csv`（4933 行）和按 ticker 横比的 `tradfi_ticker_coverage.csv`。
+- 文件：仓库 `docs/tradfi_ticker_map.csv` 和按 ticker 横比的 `tradfi_ticker_coverage.csv`。2026-12-27 映射表补了 Gate 行；Bybit 历史行保留，但 Bybit 已不参与统计。
 - 映射表字段：venue、product、venue_symbol、normalized_code、tradfi_ticker、market、kind、confidence、list_time、list_time_note、status、note。
 - 产品分布：现货 rToken 3074、股票永续 848、RWA 永续 461、现货股票代币 260、HIP-3 永续 159、现货 bStocks 131。
 - 置信度：推定 3271、代码同名 1460、已核对 168、排除 34。
@@ -532,7 +540,7 @@
 下面这些在 12-24 的版本里还标着待确认，到 12-26 已经定了。
 
 1. 首页对照比两边的热门股票，左右并排。
-2. BTC、ETH、HYPE 做成滚动行情条，分开统计，四家永续加总，不进美股排名。滚动条后面接靠前的股票，再放黄金和石油。外汇不放。
+2. BTC、ETH、HYPE 做成滚动行情条，分开统计，四家永续加总，不进美股排名。原先四家是 Binance、OKX、Bitget、Bybit。Bybit 去掉后，当前代码把 Gate 的 BTC/ETH/HYPE 永续加进滚动条。这是去掉 Bybit 后的替换，不是用户另外确认过。滚动条后面接靠前的股票，再放黄金和石油。外汇不放。
 3. 「核心公司」这一块按交易所做，并画近 30 天各家成交额的堆叠柱和合计折线。
 4. 前端代码由 Muse Spark 写。后端也由 Muse Spark 写。
 5. 主排名纳入 Bitget rToken 和 Binance bStocks。映射表已补上这两类产品行。
@@ -550,7 +558,7 @@
 
 ## 13. 当前进度
 
-- 已有：公开仓库、本文、口径、12-24 数据核对表、映射表（4933 行，已含 rToken 和 bStocks）。
+- 已有：公开仓库、本文、口径、12-24 数据核对表、映射表（已含 rToken、bStocks，以及 2026-12-27 补上的 Gate 行；Bybit 历史行保留）。
 - 注意：旧框架文档把首页顶部写成 BTC、ETH、HYPE 成交量，已被 12-24 15:46 的纠正取代，以本文为准。
 - 页面：首页与全部内页已在 Muse 的 PR 里，仍读示例数据。
 - 未做：真实数据目录 `data/`、定时更新、GitHub Pages。

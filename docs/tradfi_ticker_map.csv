@@ -4932,3 +4932,649 @@ Binance,现货bStocks,POPMARTBUSDT,POPMARTB,9992.HK,HK,股票或ETF,推定,,Bina
 Binance,现货bStocks,KUAISHOUBUSDT,KUAISHOUB,1024.HK,HK,股票或ETF,推定,,Binance 现货 exchangeInfo 没有上线时间,Trading,bStocks，去掉末尾 B 对到股票代码
 Binance,现货bStocks,MEITUANBUSDT,MEITUANB,3690.HK,HK,股票或ETF,推定,,Binance 现货 exchangeInfo 没有上线时间,Trading,bStocks，去掉末尾 B 对到股票代码
 Binance,现货bStocks,NVDLBUSDT,NVDLB,NVDL,US,股票或ETF,推定,,Binance 现货 exchangeInfo 没有上线时间,Trading,bStocks，去掉末尾 B 对到股票代码
+Gate,股票永续,AAL_USDT,AAL,AAL,US,股票或ETF,代码同名,2026-07-01 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：American Airlines Group Inc.
+Gate,股票永续,AAOI_USDT,AAOI,AAOI,US,股票或ETF,代码同名,2026-06-01 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Applied Optoelectronics, Inc."
+Gate,股票永续,AAPL_USDT,AAPL,AAPL,US,股票或ETF,代码同名,2026-09-03 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Apple Inc.
+Gate,股票永续,AAPU_USDT,AAPU,AAPU,US,股票或ETF,代码同名,2026-07-23 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Direxion Daily AAPL Bull 2X Shares
+Gate,股票永续,ABBV_USDT,ABBV,ABBV,US,股票或ETF,代码同名,2026-04-27 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：AbbVie
+Gate,股票永续,ABNB_USDT,ABNB,ABNB,US,股票或ETF,代码同名,2026-07-02 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Airbnb, Inc."
+Gate,股票永续,ACCELINK_USDT,ACCELINK,002281.SZ,CN,股票或ETF,已核对,2026-08-19 14:45,Gate launch_time，北京时间,trading,Gate 币种名称写明 Accelink Technologies 002281.SZ，非美上市，不进美股主排名
+Gate,股票永续,ACN_USDT,ACN,ACN,US,股票或ETF,代码同名,2026-01-26 16:30,Gate launch_time，北京时间,trading,Gate 币种名称：Accenture PLC
+Gate,股票永续,ADBE_USDT,ADBE,ADBE,US,股票或ETF,代码同名,2026-06-04 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Adobe Inc.
+Gate,股票永续,ADI_USDT,ADI,ADI,US,股票或ETF,代码同名,2026-06-19 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Analog Devices, Inc."
+Gate,股票永续,ADSK_USDT,ADSK,ADSK,US,股票或ETF,代码同名,2026-06-22 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Autodesk, Inc."
+Gate,股票永续,AGG_USDT,AGG,AGG,US,股票或ETF,代码同名,2026-01-30 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：iShares Core US Aggregate Bond ETF
+Gate,股票永续,AGPU_USDT,AGPU,AGPU,US,股票或ETF,代码同名,2026-09-18 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：Axe Compute Inc.
+Gate,股票永续,AKAM_USDT,AKAM,AKAM,US,股票或ETF,代码同名,2026-10-13 12:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Akamai Technologies, Inc."
+Gate,股票永续,AKESO_USDT,AKESO,9926.HK,HK,股票或ETF,已核对,2026-04-14 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 AKESO 09926.HK，非美上市，不进美股主排名
+Gate,股票永续,ALAB_USDT,ALAB,ALAB,US,股票或ETF,代码同名,2026-06-18 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Astera Labs, Inc."
+Gate,股票永续,ALB_USDT,ALB,ALB,US,股票或ETF,代码同名,2026-04-28 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Albemarle Corporation
+Gate,股票永续,AMAT_USDT,AMAT,AMAT,US,股票或ETF,代码同名,2026-05-14 13:56,Gate launch_time，北京时间,trading,Gate 币种名称：Applied Materials
+Gate,股票永续,AMDL_USDT,AMDL,AMDL,US,股票或ETF,代码同名,2026-11-25 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,AMD_USDT,AMD,AMD,US,股票或ETF,代码同名,2026-01-30 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Advanced Micro Devices
+Gate,股票永续,AMEC_USDT,AMEC,688012.SH,CN,股票或ETF,已核对,2026-08-04 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Advanced Micro-Fabrication Equipment Inc. 688012.SH，非美上市，不进美股主排名
+Gate,股票永续,AMGN_USDT,AMGN,AMGN,US,股票或ETF,代码同名,2026-06-22 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Amgen Inc.
+Gate,股票永续,AMKR_USDT,AMKR,AMKR,US,股票或ETF,代码同名,2026-07-01 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Amkor Technology, Inc."
+Gate,股票永续,AMZN_USDT,AMZN,AMZN,US,股票或ETF,代码同名,2026-08-31 18:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Amazon.com, Inc."
+Gate,股票永续,AMZU_USDT,AMZU,AMZU,US,股票或ETF,代码同名,2026-07-23 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Direxion Daily AMZN Bull 2X Shares
+Gate,股票永续,ANDD_USDT,ANDD,ANDD,US,股票或ETF,代码同名,2026-12-08 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,ANDURIL_USDT,ANDURIL,ANDURIL,未上市,盘前或未上市,已核对,2026-04-13 20:00,Gate launch_time，北京时间,trading,Gate is_pre_market=true，未上市，进 pre-IPO，不进美股主排名
+Gate,股票永续,ANET_USDT,ANET,ANET,US,股票或ETF,代码同名,2026-04-29 13:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Arista Networks, Inc."
+Gate,股票永续,ANTA_USDT,ANTA,2020.HK,HK,股票或ETF,已核对,2026-04-14 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 ANTA SPORTS 02020.HK，非美上市，不进美股主排名
+Gate,股票永续,ANT_USDT,ANT,ANT,US,股票或ETF,已核对,2026-11-16 18:56,Gate launch_time，北京时间,trading,Gate 名称 Anthropic；NASDAQ:ANT 已上市，算美股
+Gate,股票永续,ANUU_USDT,ANUU,ANUU,US,股票或ETF,代码同名,2026-12-08 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：2X Long Anthropic Daily ETF
+Gate,股票永续,APD_USDT,APD,APD,US,股票或ETF,代码同名,2026-07-01 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Air Products and Chemicals, Inc."
+Gate,股票永续,APH_USDT,APH,APH,US,股票或ETF,代码同名,2026-04-28 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Amphenol Corporation
+Gate,股票永续,APLD_USDT,APLD,APLD,US,股票或ETF,代码同名,2026-09-18 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：Applied Digital Corporation
+Gate,股票永续,APP_USDT,APP,APP,US,股票或ETF,代码同名,2026-07-14 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Applovin Corporation
+Gate,股票永续,ARM_USDT,ARM,ARM,US,股票或ETF,代码同名,2026-01-29 19:00,Gate launch_time，北京时间,trading,Gate 币种名称：Arm Holdings PLC
+Gate,股票永续,ARTY_USDT,ARTY,ARTY,US,股票或ETF,代码同名,2026-11-20 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：iShares Future AI & Tech ETF
+Gate,股票永续,ASML_USDT,ASML,ASML,US,股票或ETF,代码同名,2026-01-29 19:00,Gate launch_time，北京时间,trading,Gate 币种名称：ASML Holding NV
+Gate,股票永续,ASTS_USDT,ASTS,ASTS,US,股票或ETF,代码同名,2026-06-01 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：AST SpaceMobile
+Gate,股票永续,ASX_USDT,ASX,ASX,US,股票或ETF,代码同名,2026-07-01 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：ASE Technology Holding Co., Ltd."
+Gate,股票永续,AVGO_USDT,AVGO,AVGO,US,股票或ETF,代码同名,2026-01-30 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Broadcom
+Gate,股票永续,AXP_USDT,AXP,AXP,US,股票或ETF,代码同名,2026-10-27 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：American Express Company
+Gate,股票永续,AXTI_USDT,AXTI,AXTI,US,股票或ETF,代码同名,2026-06-08 17:00,Gate launch_time，北京时间,trading,"Gate 币种名称：AXT, Inc."
+Gate,股票永续,BABA_USDT,BABA,BABA,US,股票或ETF,代码同名,2026-01-26 16:30,Gate launch_time，北京时间,trading,Gate 币种名称：BABA
+Gate,股票永续,BAC_USDT,BAC,BAC,US,股票或ETF,代码同名,2026-07-06 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Bank of America Corporation
+Gate,股票永续,BA_USDT,BA,BA,US,股票或ETF,代码同名,2026-03-03 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：The Boeing Company
+Gate,股票永续,BEIGENE_USDT,BEIGENE,688235.SH,CN,股票或ETF,已核对,2026-08-18 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 BeiGene 688235.SH，非美上市，不进美股主排名
+Gate,股票永续,BE_USDT,BE,BE,US,股票或ETF,代码同名,2026-04-24 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Bloom Energy Corporation
+Gate,股票永续,BHP_USDT,BHP,BHP,US,股票或ETF,代码同名,2026-09-10 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：BHP Group Limited
+Gate,股票永续,BIDU_USDT,BIDU,BIDU,US,股票或ETF,代码同名,2026-10-30 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：Baidu
+Gate,股票永续,BIIB_USDT,BIIB,BIIB,US,股票或ETF,代码同名,2026-08-13 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Biogen Inc.
+Gate,股票永续,BILI_USDT,BILI,BILI,US,股票或ETF,代码同名,2026-12-02 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,BIREN_USDT,BIREN,BIREN,HK,股票或ETF,已核对,2026-12-08 17:00,Gate launch_time，北京时间,trading,港股 6082.HK，Gate 合约没有币种名称；Bitget 映射把 BIREN 标为 HK。不进美股主排名
+Gate,股票永续,BITO_USDT,BITO,BITO,US,股票或ETF,代码同名,2026-07-28 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：ProShares Bitcoin Strategy ETF
+Gate,股票永续,BIWIN_USDT,BIWIN,688525.SH,CN,股票或ETF,已核对,2026-08-18 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Biwin Storage Technology 688525.SH，非美上市，不进美股主排名
+Gate,股票永续,BKNG_USDT,BKNG,BKNG,US,股票或ETF,代码同名,2026-06-22 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Booking Holdings Inc.
+Gate,股票永续,BLSH_USDT,BLSH,BLSH,US,股票或ETF,代码同名,2026-09-24 11:00,Gate launch_time，北京时间,trading,Gate 币种名称：Bullish
+Gate,股票永续,BLUEFOCUS_USDT,BLUEFOCUS,300058.SZ,CN,股票或ETF,已核对,2026-08-04 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 BlueFocus Intelligent Creative Group 300058.SZ，非美上市，不进美股主排名
+Gate,股票永续,BMNR_USDT,BMNR,BMNR,US,股票或ETF,代码同名,2026-03-18 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：BitMine
+Gate,股票永续,BOE_USDT,BOE,000725.SZ,CN,股票或ETF,已核对,2026-08-06 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 BOE 000725.SZ，非美上市，不进美股主排名
+Gate,股票永续,BOTZ_USDT,BOTZ,BOTZ,US,股票或ETF,代码同名,2026-07-28 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：Global X Robotics & Artificial Intelligence ETF
+Gate,股票永续,BOT_USDT,BOT,BOT,US,股票或ETF,代码同名,2026-07-14 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：RoboStrategy, Inc."
+Gate,股票永续,BRKB_USDT,BRKB,BRK.B,US,股票或ETF,已核对,2026-05-14 19:10,Gate launch_time，北京时间,trading,Gate 代码 BRKB，对应 BRK.B；Gate 名称 Berkshire Hathaway，价格与 NYSE:BRK.B 接近
+Gate,股票永续,BSP_USDT,BSP,BSP,US,股票或ETF,代码同名,2026-07-06 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Bending Spoons S.P.A.
+Gate,股票永续,BSX_USDT,BSX,BSX,US,股票或ETF,代码同名,2026-06-24 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Boston Scientific Corporation
+Gate,股票永续,BTGO_USDT,BTGO,BTGO,US,股票或ETF,代码同名,2026-08-31 18:00,Gate launch_time，北京时间,trading,"Gate 币种名称：BitGo Holdings, Inc."
+Gate,股票永续,BUD_USDT,BUD,BUD,US,股票或ETF,代码同名,2026-07-02 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Anheuser-Busch InBev SA/NV
+Gate,股票永续,BWET_USDT,BWET,BWET,US,股票或ETF,代码同名,2026-09-29 20:00,Gate launch_time，北京时间,trading,Gate 币种名称：Breakwave Tanker Shipping ETF
+Gate,股票永续,BWXT_USDT,BWXT,BWXT,US,股票或ETF,代码同名,2026-04-24 13:00,Gate launch_time，北京时间,trading,"Gate 币种名称：BWX Technologies, Inc."
+Gate,股票永续,BX_USDT,BX,BX,US,股票或ETF,代码同名,2026-06-08 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：Blackstone Inc.
+Gate,股票永续,BYD_USDT,BYD,1211.HK,HK,股票或ETF,已核对,2026-08-03 15:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 BYD Company Limited 01211.HK，非美上市，不进美股主排名
+Gate,股票永续,CAMBRICON_USDT,CAMBRICON,688256.SH,CN,股票或ETF,已核对,2026-08-04 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Cambricon Technologies Corporation Limited 688256.SH，非美上市，不进美股主排名
+Gate,股票永续,CARR_USDT,CARR,CARR,US,股票或ETF,代码同名,2026-04-24 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Carrier Global Corporation
+Gate,股票永续,CATL_USDT,CATL,3750.HK,HK,股票或ETF,已核对,2026-08-03 15:00,Gate launch_time，北京时间,trading,"Gate 币种名称写明 Contemporary Amperex Technology Co., Limited 03750.HK，非美上市，不进美股主排名"
+Gate,股票永续,CAT_USDT,CAT,CAT,US,股票或ETF,代码同名,2026-07-06 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Caterpillar Inc.
+Gate,股票永续,CBRS_USDT,CBRS,CBRS,US,股票或ETF,代码同名,2026-05-15 14:12,Gate launch_time，北京时间,trading,Gate 币种名称：Cerebras Systems
+Gate,股票永续,CCJ_USDT,CCJ,CCJ,US,股票或ETF,代码同名,2026-04-24 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Cameco Corporation
+Gate,股票永续,CCL_USDT,CCL,CCL,US,股票或ETF,代码同名,2026-07-02 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Carnival Corporation & plc
+Gate,股票永续,CCTC_USDT,CCTC,300408.SZ,CN,股票或ETF,已核对,2026-08-07 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Chaozhou Three-Circle (Group) 300408.SZ，非美上市，不进美股主排名
+Gate,股票永续,CEG_USDT,CEG,CEG,US,股票或ETF,代码同名,2026-04-24 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Constellation Energy Corporation
+Gate,股票永续,CGNX_USDT,CGNX,CGNX,US,股票或ETF,代码同名,2026-06-16 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Cognex Corporation
+Gate,股票永续,CIEN_USDT,CIEN,CIEN,US,股票或ETF,代码同名,2026-06-12 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Ciena Corporation
+Gate,股票永续,CIFR_USDT,CIFR,CIFR,US,股票或ETF,代码同名,2026-08-13 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Cipher Digital, Inc."
+Gate,股票永续,CIG_USDT,CIG,603083.SH,CN,股票或ETF,已核对,2026-08-19 14:46,Gate launch_time，北京时间,trading,Gate 币种名称写明 Cambridge Industries Group 603083.SH，非美上市，不进美股主排名
+Gate,股票永续,CITIC_USDT,CITIC,0267.HK,HK,股票或ETF,已核对,2026-04-14 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 CITIC 00267.HK，非美上市，不进美股主排名
+Gate,股票永续,CJS_USDT,CJS,600176.SH,CN,股票或ETF,已核对,2026-08-07 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 China Jushi 600176.SH，非美上市，不进美股主排名
+Gate,股票永续,CLSK_USDT,CLSK,CLSK,US,股票或ETF,代码同名,2026-08-13 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：CleanSpark, Inc."
+Gate,股票永续,CLS_USDT,CLS,CLS,US,股票或ETF,代码同名,2026-04-29 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Celestica Inc.
+Gate,股票永续,CMCSA_USDT,CMCSA,CMCSA,US,股票或ETF,代码同名,2026-07-02 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Comcast Corporation
+Gate,股票永续,CMI_USDT,CMI,CMI,US,股票或ETF,代码同名,2026-04-28 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Cummins Inc.
+Gate,股票永续,CMOC_USDT,CMOC,603993.SH,CN,股票或ETF,已核对,2026-08-04 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 China Molybdenum Company Limited 603993.SH，非美上市，不进美股主排名
+Gate,股票永续,COF_USDT,COF,COF,US,股票或ETF,代码同名,2026-06-24 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Capital One Financial Corporation
+Gate,股票永续,COHR_USDT,COHR,COHR,US,股票或ETF,代码同名,2026-02-06 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：Coherent
+Gate,股票永续,COIN_USDT,COIN,COIN,US,股票或ETF,代码同名,2026-09-03 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Coinbase Global, Inc."
+Gate,股票永续,CONL_USDT,CONL,CONL,US,股票或ETF,代码同名,2026-09-18 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：2x Long COIN Daily ETF
+Gate,股票永续,COP_USDT,COP,COP,US,股票或ETF,代码同名,2026-06-24 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：ConocoPhillips
+Gate,股票永续,CORZ_USDT,CORZ,CORZ,US,股票或ETF,代码同名,2026-09-24 11:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Core Scientific, Inc."
+Gate,股票永续,COST_USDT,COST,COST,US,股票或ETF,代码同名,2026-03-03 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：Costco Wholesale Corporation
+Gate,股票永续,CPNG_USDT,CPNG,CPNG,US,股票或ETF,代码同名,2026-07-22 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：CouponGroup Inc.
+Gate,股票永续,CRCL_USDT,CRCL,CRCL,US,股票或ETF,代码同名,2026-09-03 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Circle Internet Group, Inc."
+Gate,股票永续,CRDO_USDT,CRDO,CRDO,US,股票或ETF,代码同名,2026-06-08 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：Credo Technology Group Holding Ltd
+Gate,股票永续,CRML_USDT,CRML,CRML,US,股票或ETF,代码同名,2026-09-29 20:00,Gate launch_time，北京时间,trading,Gate 币种名称：Critical Metals Corp.
+Gate,股票永续,CRM_USDT,CRM,CRM,US,股票或ETF,代码同名,2026-06-04 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Salesforce, Inc."
+Gate,股票永续,CRWV_USDT,CRWV,CRWV,US,股票或ETF,代码同名,2026-04-29 13:00,Gate launch_time，北京时间,trading,"Gate 币种名称：CoreWeave, Inc."
+Gate,股票永续,CSCO_USDT,CSCO,CSCO,US,股票或ETF,代码同名,2026-01-29 19:00,Gate launch_time，北京时间,trading,Gate 币种名称：Cisco Systems Inc
+Gate,股票永续,CSOPSAMSUNG2L_USDT,CSOPSAMSUNG2L,7747.HK,HK,股票或ETF,已核对,2026-08-12 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 CSOP Samsung Electronics Daily Max 2x 7747.HK，非美上市，不进美股主排名
+Gate,股票永续,CSOPSKHYNIX2L_USDT,CSOPSKHYNIX2L,7709.HK,HK,股票或ETF,已核对,2026-08-12 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 CSOP SK Hynix Daily Max 2x 7709.HK，非美上市，不进美股主排名
+Gate,股票永续,CSX_USDT,CSX,CSX,US,股票或ETF,代码同名,2026-10-27 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：CSX Corporation
+Gate,股票永续,CVNA_USDT,CVNA,CVNA,US,股票或ETF,代码同名,2026-09-29 20:00,Gate launch_time，北京时间,trading,Gate 币种名称：Carvana Co.
+Gate,股票永续,CVS_USDT,CVS,CVS,US,股票或ETF,代码同名,2026-06-19 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：CVS Health Corporation
+Gate,股票永续,CXMT_USDT,CXMT,688825.SH,CN,股票或ETF,已核对,2026-07-15 19:06,Gate launch_time，北京时间,trading,Gate 币种名称写明 ChangXin Memory Technologies (688825.SH)，非美上市，不进美股主排名
+Gate,股票永续,CYPH_USDT,CYPH,CYPH,US,股票或ETF,代码同名,2026-09-18 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：Cypherpunk Technologies Inc.
+Gate,股票永续,DAMD_USDT,DAMD,DAMD,US,股票或ETF,代码同名,2026-12-08 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：Daily Target 2X Short AMD ETF
+Gate,股票永续,DANGOTE_USDT,DANGOTE,DANGOTE,未上市,盘前或未上市,已核对,2026-11-11 19:16,Gate launch_time，北京时间,trading,Gate is_pre_market=true，未上市，进 pre-IPO，不进美股主排名
+Gate,股票永续,DDOG_USDT,DDOG,DDOG,US,股票或ETF,代码同名,2026-04-29 13:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Datadog, Inc."
+Gate,股票永续,DEEPSEEK_USDT,DEEPSEEK,DEEPSEEK,未上市,盘前或未上市,已核对,2026-12-23 15:18,Gate launch_time，北京时间,trading,Gate is_pre_market=true，未上市，进 pre-IPO，不进美股主排名
+Gate,股票永续,DEEPTECH_USDT,DEEPTECH,1384.HK,HK,股票或ETF,已核对,2026-04-14 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 DEEPEXI TECH 01384.HK，非美上市，不进美股主排名
+Gate,股票永续,DELL_USDT,DELL,DELL,US,股票或ETF,代码同名,2026-04-28 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Dell Technologies Inc.
+Gate,股票永续,DEMINGLI_USDT,DEMINGLI,001309.SZ,CN,股票或ETF,已核对,2026-08-18 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Demingli Technology 001309.SZ，非美上市，不进美股主排名
+Gate,股票永续,DFDVX_USDT,DFDVX,DFDV,US,股票或ETF,已核对,2025-07-05 21:00,Gate launch_time，北京时间,trading,名称 DFDV xStock，对应 NASDAQ:DFDV
+Gate,股票永续,DHR_USDT,DHR,DHR,US,股票或ETF,代码同名,2026-10-23 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：Danaher Corporation
+Gate,股票永续,DIS_USDT,DIS,DIS,US,股票或ETF,代码同名,2026-05-14 13:55,Gate launch_time，北京时间,trading,Gate 币种名称：Disney
+Gate,股票永续,DJT_USDT,DJT,DJT,US,股票或ETF,代码同名,2026-08-28 20:00,Gate launch_time，北京时间,trading,Gate 币种名称：Trump Media & Technology Group Corp.
+Gate,股票永续,DKNG_USDT,DKNG,DKNG,US,股票或ETF,代码同名,2026-06-10 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：DraftKings
+Gate,股票永续,DRAM_USDT,DRAM,DRAM,US,股票或ETF,代码同名,2026-05-18 14:30,Gate launch_time，北京时间,trading,Gate 币种名称：Roundhill Memory ETF
+Gate,股票永续,DSBJ_USDT,DSBJ,002384.SZ,CN,股票或ETF,已核对,2026-08-06 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Dongshan Precision 002384.SZ，非美上市，不进美股主排名
+Gate,股票永续,DUOL_USDT,DUOL,DUOL,US,股票或ETF,代码同名,2026-11-12 17:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Duolingo, Inc."
+Gate,股票永续,EBAY_USDT,EBAY,EBAY,US,股票或ETF,代码同名,2026-06-10 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：eBay Inc.
+Gate,股票永续,EEM_USDT,EEM,EEM,US,股票或ETF,代码同名,2026-06-17 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：iShares MSCI Emerging Markets ETF
+Gate,股票永续,EIDO_USDT,EIDO,EIDO,US,股票或ETF,代码同名,2026-10-27 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：iShares MSCI Indonesia ETF
+Gate,股票永续,EOPTOLINK_USDT,EOPTOLINK,300502.SZ,CN,股票或ETF,已核对,2026-08-04 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Eoptolink Technology 300502.SZ，非美上市，不进美股主排名
+Gate,股票永续,EQT_USDT,EQT,EQT,US,股票或ETF,代码同名,2026-10-27 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：EQT Corporation
+Gate,股票永续,ETN_USDT,ETN,ETN,US,股票或ETF,代码同名,2026-11-25 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：Eaton Corporation plc
+Gate,股票永续,EWJ_USDT,EWJ,EWJ,US,股票或ETF,代码同名,2026-03-11 18:18,Gate launch_time，北京时间,trading,Gate 币种名称：iShares MSCI Japan ETF
+Gate,股票永续,EWT_USDT,EWT,EWT,US,股票或ETF,代码同名,2026-03-25 21:43,Gate launch_time，北京时间,trading,Gate 币种名称：iShares MSCI Taiwan ETF
+Gate,股票永续,EWY_USDT,EWY,EWY,US,股票或ETF,代码同名,2026-03-11 18:18,Gate launch_time，北京时间,trading,Gate 币种名称：iShares MSCI  Korea ETF
+Gate,股票永续,EWZS_USDT,EWZS,EWZS,US,股票或ETF,代码同名,2026-10-30 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：iShares MSCI Brazil Small-Cap ETF
+Gate,股票永续,EWZ_USDT,EWZ,EWZ,US,股票或ETF,代码同名,2026-06-10 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：iShares MSCI Brazil ETF
+Gate,股票永续,FASTRETAILING_USDT,FASTRETAILING,9983.T,JP,股票或ETF,已核对,2026-10-21 17:00,Gate launch_time，北京时间,trading,东京上市迅销 9983.T。不进美股主排名
+Gate,股票永续,FCX_USDT,FCX,FCX,US,股票或ETF,代码同名,2026-06-23 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Freeport-McMoRan Inc.
+Gate,股票永续,FENGHUA_USDT,FENGHUA,000636.SZ,CN,股票或ETF,已核对,2026-08-06 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Fenghua High-Tech 000636.SZ，非美上市，不进美股主排名
+Gate,股票永续,FII_USDT,FII,601138.SH,CN,股票或ETF,已核对,2026-08-04 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Foxconn Industrial Internet 601138.SH，非美上市，不进美股主排名
+Gate,股票永续,FISV_USDT,FISV,FISV,US,股票或ETF,代码同名,2026-11-12 17:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Fiserv, Inc."
+Gate,股票永续,FIX_USDT,FIX,FIX,US,股票或ETF,代码同名,2026-06-24 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Comfort Systems USA, Inc."
+Gate,股票永续,FLEX_USDT,FLEX,FLEX,US,股票或ETF,代码同名,2026-07-01 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Flex Ltd.
+Gate,股票永续,FLNC_USDT,FLNC,FLNC,US,股票或ETF,代码同名,2026-05-18 14:30,Gate launch_time，北京时间,trading,"Gate 币种名称：Fluence Energy, Inc."
+Gate,股票永续,FN_USDT,FN,FN,US,股票或ETF,代码同名,2026-04-28 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Fabrinet
+Gate,股票永续,FOXA_USDT,FOXA,FOXA,US,股票或ETF,代码同名,2026-07-02 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Fox Corporation
+Gate,股票永续,FRHC_USDT,FRHC,FRHC,US,股票或ETF,代码同名,2026-11-12 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：Freedom Holding Corp.
+Gate,股票永续,FSLR_USDT,FSLR,FSLR,US,股票或ETF,代码同名,2026-04-24 13:00,Gate launch_time，北京时间,trading,"Gate 币种名称：First Solar, Inc."
+Gate,股票永续,FTNT_USDT,FTNT,FTNT,US,股票或ETF,代码同名,2026-10-30 17:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Fortinet, Inc."
+Gate,股票永续,FUTUON_USDT,FUTUON,FUTU,US,股票或ETF,已核对,2025-11-12 18:00,Gate launch_time，北京时间,trading,合约代码 FUTUON，价格接近 NASDAQ:FUTU；这是永续，不是现货 Ondo 交易对
+Gate,股票永续,FXI_USDT,FXI,FXI,US,股票或ETF,代码同名,2026-12-02 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,GDX_USDT,GDX,GDX,US,股票或ETF,代码同名,2026-06-18 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：VanEck Gold Miners ETF
+Gate,股票永续,GD_USDT,GD,GD,US,股票或ETF,代码同名,2026-03-03 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：General Dynamics
+Gate,股票永续,GEELY_USDT,GEELY,0175.HK,HK,股票或ETF,已核对,2026-04-13 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 GEELY 00175.HK，非美上市，不进美股主排名
+Gate,股票永续,GEV_USDT,GEV,GEV,US,股票或ETF,代码同名,2026-06-17 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：GE Vernova Inc.
+Gate,股票永续,GE_USDT,GE,GE,US,股票或ETF,代码同名,2026-01-30 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：General Electric
+Gate,股票永续,GFS_USDT,GFS,GFS,US,股票或ETF,代码同名,2026-08-12 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：GlobalFoundries Inc.
+Gate,股票永续,GGLL_USDT,GGLL,GGLL,US,股票或ETF,代码同名,2026-07-23 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Direxion Daily GOOGL Bull 2X Shares
+Gate,股票永续,GIGADEV_USDT,GIGADEV,3986.HK,HK,股票或ETF,已核对,2026-08-03 15:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 GigaDevice Semiconductor Inc. 03986.HK，非美上市，不进美股主排名
+Gate,股票永续,GILD_USDT,GILD,GILD,US,股票或ETF,代码同名,2026-07-28 16:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Gilead Sciences, Inc."
+Gate,股票永续,GLD_USDT,GLD,GLD,US,股票或ETF,代码同名,2026-06-17 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：SPDR Gold Shares
+Gate,股票永续,GLW_USDT,GLW,GLW,US,股票或ETF,代码同名,2026-04-28 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Corning Incorporated
+Gate,股票永续,GLXY_USDT,GLXY,GLXY,US,股票或ETF,代码同名,2026-11-20 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,GME_USDT,GME,GME,US,股票或ETF,代码同名,2026-06-10 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：GameStop Corp.
+Gate,股票永续,GNRC_USDT,GNRC,GNRC,US,股票或ETF,代码同名,2026-09-24 11:00,Gate launch_time，北京时间,trading,Gate 币种名称：Generac Holdings Inc.
+Gate,股票永续,GOOGL_USDT,GOOGL,GOOGL,US,股票或ETF,代码同名,2026-09-03 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Google
+Gate,股票永续,GPRO_USDT,GPRO,GPRO,US,股票或ETF,代码同名,2026-09-03 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：GoPro
+Gate,股票永续,GRAL_USDT,GRAL,GRAL,US,股票或ETF,代码同名,2026-10-19 18:00,Gate launch_time，北京时间,trading,"Gate 币种名称：GRAIL, Inc."
+Gate,股票永续,GS_USDT,GS,GS,US,股票或ETF,代码同名,2026-06-18 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Goldman Sachs Group Inc.
+Gate,股票永续,GTLB_USDT,GTLB,GTLB,US,股票或ETF,代码同名,2026-09-03 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：GitLab Inc.
+Gate,股票永续,HANMI_USDT,HANMI,042700.KS,KR,股票或ETF,已核对,2026-08-14 10:00,Gate launch_time，北京时间,trading,韩股 Hanmi Semiconductor 042700.KS。不进美股主排名
+Gate,股票永续,HD_USDT,HD,HD,US,股票或ETF,代码同名,2026-05-13 20:17,Gate launch_time，北京时间,trading,Gate 币种名称：Home Depot
+Gate,股票永续,HENGRUI_USDT,HENGRUI,600276.SH,CN,股票或ETF,已核对,2026-08-18 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Jiangsu Hengrui Pharmaceuticals 600276.SH，非美上市，不进美股主排名
+Gate,股票永续,HHGRACE_USDT,HHGRACE,1347.HK,HK,股票或ETF,已核对,2026-08-03 15:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Hua Hong Grace Semiconductor Limited 01347.HK，非美上市，不进美股主排名
+Gate,股票永续,HIMS_USDT,HIMS,HIMS,US,股票或ETF,代码同名,2026-05-18 14:30,Gate launch_time，北京时间,trading,"Gate 币种名称：Hims & Hers Health, Inc."
+Gate,股票永续,HLT_USDT,HLT,HLT,US,股票或ETF,代码同名,2026-10-23 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：Hilton Worldwide Holdings Inc.
+Gate,股票永续,HOOD_USDT,HOOD,HOOD,US,股票或ETF,代码同名,2026-09-03 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Robinhood Markets, Inc."
+Gate,股票永续,HPE_USDT,HPE,HPE,US,股票或ETF,代码同名,2026-04-28 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Hewlett Packard Enterprise Company
+Gate,股票永续,HPSP_USDT,HPSP,403870.KS,KR,股票或ETF,已核对,2026-06-24 12:43,Gate launch_time，北京时间,trading,韩股 HPSP 403870.KS，TradingView 韩国市场核对。不进美股主排名
+Gate,股票永续,HSBC_USDT,HSBC,HSBC,US,股票或ETF,代码同名,2026-04-27 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：HSBC Holdings
+Gate,股票永续,HTGD_USDT,HTGD,600487.SH,CN,股票或ETF,已核对,2026-08-06 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Hengtong Optic-electric 600487.SH，非美上市，不进美股主排名
+Gate,股票永续,HUAGONGTECH_USDT,HUAGONGTECH,000988.SZ,CN,股票或ETF,已核对,2026-08-19 14:45,Gate launch_time，北京时间,trading,Gate 币种名称写明 Huagong Tech 000988.SZ，非美上市，不进美股主排名
+Gate,股票永续,HUT_USDT,HUT,HUT,US,股票或ETF,代码同名,2026-09-18 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：Hut 8
+Gate,股票永续,HYGON_USDT,HYGON,688041.SH,CN,股票或ETF,已核对,2026-08-18 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Hygon Information Technology 688041.SH，非美上市，不进美股主排名
+Gate,股票永续,HYUNDAI_USDT,HYUNDAI,005380.KS,KR,股票或ETF,已核对,2026-06-02 14:00,Gate launch_time，北京时间,trading,韩股现代汽车 005380.KS。不进美股主排名
+Gate,股票永续,IBB_USDT,IBB,IBB,US,股票或ETF,代码同名,2026-07-28 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：iShares Nasdaq Biotechnology ETF
+Gate,股票永续,IBIT_USDT,IBIT,IBIT,US,股票或ETF,代码同名,2026-06-19 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：iShares Bitcoin Trust ETF
+Gate,股票永续,IBKR_USDT,IBKR,IBKR,US,股票或ETF,代码同名,2026-10-21 17:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Interactive Brokers Group, Inc."
+Gate,股票永续,IBM_USDT,IBM,IBM,US,股票或ETF,代码同名,2026-01-29 19:00,Gate launch_time，北京时间,trading,Gate 币种名称：IBM
+Gate,股票永续,IEFA_USDT,IEFA,IEFA,US,股票或ETF,代码同名,2026-01-30 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：iShares Core MSCI EAFE
+Gate,股票永续,IEIT_USDT,IEIT,000977.SZ,CN,股票或ETF,已核对,2026-08-04 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 IEIT SYSTEMS 000977.SZ，非美上市，不进美股主排名
+Gate,股票永续,IGV_USDT,IGV,IGV,US,股票或ETF,代码同名,2026-11-20 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,ILMN_USDT,ILMN,ILMN,US,股票或ETF,代码同名,2026-12-02 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,ILUVATAR_USDT,ILUVATAR,ILUVATAR,HK,股票或ETF,已核对,2026-12-08 17:00,Gate launch_time，北京时间,trading,港股 9903.HK，Gate 合约没有币种名称；Bitget 映射把 ILUVATAR 标为 HK。不进美股主排名
+Gate,股票永续,INFQ_USDT,INFQ,INFQ,US,股票或ETF,代码同名,2026-06-01 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Infleqtion, Inc."
+Gate,股票永续,INTC_USDT,INTC,INTC,US,股票或ETF,代码同名,2026-01-29 19:00,Gate launch_time，北京时间,trading,Gate 币种名称：Intel Corp
+Gate,股票永续,INTU_USDT,INTU,INTU,US,股票或ETF,代码同名,2026-06-19 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Intuit Inc.
+Gate,股票永续,INTW_USDT,INTW,INTW,US,股票或ETF,代码同名,2026-07-14 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：GraniteShares 2x Long INTC Daily ETF
+Gate,股票永续,IONQ_USDT,IONQ,IONQ,US,股票或ETF,代码同名,2026-06-18 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：IonQ, Inc."
+Gate,股票永续,IREN_USDT,IREN,IREN,US,股票或ETF,代码同名,2026-04-29 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Iris Energy
+Gate,股票永续,ISRG_USDT,ISRG,ISRG,US,股票或ETF,代码同名,2026-06-12 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Intuitive Surgical, Inc."
+Gate,股票永续,ITUB_USDT,ITUB,ITUB,US,股票或ETF,代码同名,2026-10-30 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：Itaú Unibanco Holding S.A.
+Gate,股票永续,IVV_USDT,IVV,IVV,US,股票或ETF,代码同名,2026-06-16 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：iShares Core S&P 500 ETF
+Gate,股票永续,IWM_USDT,IWM,IWM,US,股票或ETF,代码同名,2026-05-18 14:30,Gate launch_time，北京时间,trading,Gate 币种名称：iShares Russell 2000 ETF
+Gate,股票永续,JCI_USDT,JCI,JCI,US,股票或ETF,代码同名,2026-04-27 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：Johnson Controls International plc
+Gate,股票永续,JD_USDT,JD,JD,US,股票或ETF,代码同名,2026-08-31 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：JD
+Gate,股票永续,JEPQ_USDT,JEPQ,JEPQ,US,股票或ETF,代码同名,2026-09-24 11:00,Gate launch_time，北京时间,trading,Gate 币种名称：JPMorgan Nasdaq Equity Premium Income ETF
+Gate,股票永续,JIO_USDT,JIO,JIO,,股票或ETF,推定,2026-10-14 20:04,Gate launch_time，北京时间,trading,Gate 没有币种名称，TradingView 美股名单没有 JIO。其他交易所映射写成 US，但本次没有核对到美股上市代码，市场留空，不标成 US 已上市
+Gate,股票永续,JMKE_USDT,JMKE,JMKE,US,股票或ETF,代码同名,2026-08-03 15:00,Gate launch_time，北京时间,trading,Gate 币种名称：Jersey Mike's Subs
+Gate,股票永续,JNJ_USDT,JNJ,JNJ,US,股票或ETF,代码同名,2026-04-27 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：Johnson & Johnson
+Gate,股票永续,JPM_USDT,JPM,JPM,US,股票或ETF,代码同名,2026-01-26 16:30,Gate launch_time，北京时间,trading,Gate 币种名称：JPM
+Gate,股票永续,JUNZHENG_USDT,JUNZHENG,300223.SZ,CN,股票或ETF,已核对,2026-08-19 14:46,Gate launch_time，北京时间,trading,Gate 币种名称写明 Beijing Junzheng 300223.SZ，非美上市，不进美股主排名
+Gate,股票永续,JUSUNG_USDT,JUSUNG,036930.KS,KR,股票或ETF,已核对,2026-06-24 12:43,Gate launch_time，北京时间,trading,韩股 Jusung Engineering 036930.KS，TradingView 韩国市场核对。不进美股主排名
+Gate,股票永续,KALSHI_USDT,KALSHI,KALSHI,未上市,盘前或未上市,已核对,2026-04-13 20:00,Gate launch_time，北京时间,trading,Gate is_pre_market=true，未上市，进 pre-IPO，不进美股主排名
+Gate,股票永续,KBHLD_USDT,KBHLD,0148.HK,HK,股票或ETF,已核对,2026-06-26 15:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Kingboard Holdings Limited 00148.HK，非美上市，不进美股主排名
+Gate,股票永续,KBLAM_USDT,KBLAM,1888.HK,HK,股票或ETF,已核对,2026-06-26 15:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Kingboard Laminates 01888.HK，非美上市，不进美股主排名
+Gate,股票永续,KIOXIA_USDT,KIOXIA,285A.T,JP,股票或ETF,已核对,2026-08-06 10:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Kioxia Holdings 285A.T，非美上市，不进美股主排名
+Gate,股票永续,KLAC_USDT,KLAC,KLAC,US,股票或ETF,代码同名,2026-06-18 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：KLA Corporation
+Gate,股票永续,KMB_USDT,KMB,KMB,US,股票或ETF,代码同名,2026-11-12 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：Kimberly-Clark Corporation
+Gate,股票永续,KODEX200_USDT,KODEX200,069500.KS,KR,股票或ETF,已核对,2026-08-14 10:00,Gate launch_time，北京时间,trading,韩国 KODEX 200 ETF 069500.KS。不进美股主排名
+Gate,股票永续,KORU_USDT,KORU,KORU,US,股票或ETF,代码同名,2026-07-22 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Direxion Daily MSCI South Korea Bull 3X Shares
+Gate,股票永续,KO_USDT,KO,KO,US,股票或ETF,代码同名,2026-01-30 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Coca-Cola
+Gate,股票永续,KRE_USDT,KRE,KRE,US,股票或ETF,代码同名,2026-12-18 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,KSTR_USDT,KSTR,KSTR,US,股票或ETF,代码同名,2026-07-06 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：KraneShares SSE STAR Market 50 Index ETF
+Gate,股票永续,KUAISHOU_USDT,KUAISHOU,1024.HK,HK,股票或ETF,已核对,2026-04-13 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 KUAISHOU 01024.HK，非美上市，不进美股主排名
+Gate,股票永续,KWEB_USDT,KWEB,KWEB,US,股票或ETF,代码同名,2026-03-25 21:44,Gate launch_time，北京时间,trading,Gate 币种名称：KraneShares CSI China Internet ETF
+Gate,股票永续,LAOPU_USDT,LAOPU,6181.HK,HK,股票或ETF,已核对,2026-09-03 16:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Laopu Gold 06181.HK，非美上市，不进美股主排名
+Gate,股票永续,LENOVO_USDT,LENOVO,0992.HK,HK,股票或ETF,已核对,2026-04-14 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 LENOVO 00992.HK，非美上市，不进美股主排名
+Gate,股票永续,LEN_USDT,LEN,LEN,US,股票或ETF,代码同名,2026-10-13 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：Lennar Corporation
+Gate,股票永续,LETTALL_USDT,LETTALL,603629.SH,CN,股票或ETF,已核对,2026-08-07 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Jiangsu Lettall Electronic 603629.SH，非美上市，不进美股主排名
+Gate,股票永续,LGELECTRONICS_USDT,LGELECTRONICS,066570.KS,KR,股票或ETF,已核对,2026-08-14 10:00,Gate launch_time，北京时间,trading,韩股 LG 电子 066570.KS。不进美股主排名
+Gate,股票永续,LIN_USDT,LIN,LIN,US,股票或ETF,代码同名,2026-06-19 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Linde plc
+Gate,股票永续,LITE_USDT,LITE,LITE,US,股票或ETF,代码同名,2026-02-06 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：Lumentum Holdings
+Gate,股票永续,LI_USDT,LI,LI,US,股票或ETF,代码同名,2026-11-25 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,LLY_USDT,LLY,LLY,US,股票或ETF,代码同名,2026-01-29 19:00,Gate launch_time，北京时间,trading,Gate 币种名称：Eli Lilly And Co
+Gate,股票永续,LMT_USDT,LMT,LMT,US,股票或ETF,代码同名,2026-01-30 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Lockheed Martin
+Gate,股票永续,LNG_USDT,LNG,LNG,US,股票或ETF,代码同名,2026-11-05 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Cheniere Energy, Inc."
+Gate,股票永续,LONGSYS_USDT,LONGSYS,301308.SZ,CN,股票或ETF,已核对,2026-08-06 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Longsys 301308.SZ，非美上市，不进美股主排名
+Gate,股票永续,LQD_USDT,LQD,LQD,US,股票或ETF,代码同名,2026-06-17 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：iShares iBoxx $ Investment Grade Corporate Bond ETF
+Gate,股票永续,LRCX_USDT,LRCX,LRCX,US,股票或ETF,代码同名,2026-06-23 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Lam Research Corporation
+Gate,股票永续,LULU_USDT,LULU,LULU,US,股票或ETF,代码同名,2026-10-13 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：Lululemon
+Gate,股票永续,LUNR_USDT,LUNR,LUNR,US,股票或ETF,代码同名,2026-06-04 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Intuitive Machines Inc.
+Gate,股票永续,LUXSHARE_USDT,LUXSHARE,002475.SZ,CN,股票或ETF,已核对,2026-08-07 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Luxshare Precision Industry 002475.SZ，非美上市，不进美股主排名
+Gate,股票永续,MAGS_USDT,MAGS,MAGS,US,股票或ETF,代码同名,2026-12-18 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,MARA_USDT,MARA,MARA,US,股票或ETF,代码同名,2026-08-28 20:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Marathon Digital Holdings, Inc."
+Gate,股票永续,MAR_USDT,MAR,MAR,US,股票或ETF,代码同名,2026-07-02 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Marriott International, Inc."
+Gate,股票永续,MCD_USDT,MCD,MCD,US,股票或ETF,代码同名,2026-01-29 19:00,Gate launch_time，北京时间,trading,Gate 币种名称：McDonald's Corp
+Gate,股票永续,MCHP_USDT,MCHP,MCHP,US,股票或ETF,代码同名,2026-06-24 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Microchip Technology Incorporated
+Gate,股票永续,MDB_USDT,MDB,MDB,US,股票或ETF,代码同名,2026-04-29 13:00,Gate launch_time，北京时间,trading,"Gate 币种名称：MongoDB, Inc."
+Gate,股票永续,MDT_USDT,MDT,MDT,US,股票或ETF,代码同名,2026-10-23 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：Medtronic plc
+Gate,股票永续,MEITUAN_USDT,MEITUAN,3690.HK,HK,股票或ETF,已核对,2026-04-13 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 MEITUAN 03690.HK，非美上市，不进美股主排名
+Gate,股票永续,MELI_USDT,MELI,MELI,US,股票或ETF,代码同名,2026-06-23 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：MercadoLibre, Inc."
+Gate,股票永续,META_USDT,META,META,US,股票或ETF,代码同名,2026-09-03 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Meta Platforms, Inc."
+Gate,股票永续,METU_USDT,METU,METU,US,股票或ETF,代码同名,2026-07-23 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Direxion Daily META Bull 2X Shares
+Gate,股票永续,MIDEA_USDT,MIDEA,000333.SZ,CN,股票或ETF,已核对,2026-08-18 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Midea Group 000333.SZ，非美上市，不进美股主排名
+Gate,股票永续,MINIMAXHKD_USDT,MINIMAXHKD,0100.HK,HK,股票或ETF,已核对,2026-07-21 16:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 MINIMAX-W 00100.HK，非美上市，不进美股主排名；代码带 HKD，仍是同一港股标的，合约报价为 USDT
+Gate,股票永续,MINIMAX_USDT,MINIMAX,0100.HK,HK,股票或ETF,已核对,2026-04-14 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 MINIMAX-W 00100.HK，非美上市，不进美股主排名
+Gate,股票永续,MONTAGE_USDT,MONTAGE,688008.SH,CN,股票或ETF,已核对,2026-08-04 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Montage Technology 688008.SH，非美上市，不进美股主排名
+Gate,股票永续,MOONSHOT_USDT,MOONSHOT,MOONSHOT,未上市,盘前或未上市,已核对,2026-09-22 15:55,Gate launch_time，北京时间,trading,Gate is_pre_market=true，未上市，进 pre-IPO，不进美股主排名
+Gate,股票永续,MOUTAI_USDT,MOUTAI,600519.SH,CN,股票或ETF,已核对,2026-08-18 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Kweichow Moutai 600519.SH，非美上市，不进美股主排名
+Gate,股票永续,MO_USDT,MO,MO,US,股票或ETF,代码同名,2026-08-13 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Altria Group, Inc."
+Gate,股票永续,MPWR_USDT,MPWR,MPWR,US,股票或ETF,代码同名,2026-06-23 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Monolithic Power Systems, Inc."
+Gate,股票永续,MP_USDT,MP,MP,US,股票或ETF,代码同名,2026-10-13 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：MP Materials Corp.
+Gate,股票永续,MRK_USDT,MRK,MRK,US,股票或ETF,代码同名,2026-06-19 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Merck & Co., Inc."
+Gate,股票永续,MRNA_USDT,MRNA,MRNA,US,股票或ETF,代码同名,2026-08-19 22:41,Gate launch_time，北京时间,trading,"Gate 币种名称：Moderna, Inc."
+Gate,股票永续,MRVL_USDT,MRVL,MRVL,US,股票或ETF,代码同名,2026-01-29 19:00,Gate launch_time，北京时间,trading,Gate 币种名称：Marvell Technology Inc
+Gate,股票永续,MSCI_USDT,MSCI,MSCI,US,股票或ETF,代码同名,2026-10-23 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：MSCI Inc.
+Gate,股票永续,MSFT_USDT,MSFT,MSFT,US,股票或ETF,代码同名,2026-01-29 19:00,Gate launch_time，北京时间,trading,Gate 币种名称：Microsoft Corp
+Gate,股票永续,MSFU_USDT,MSFU,MSFU,US,股票或ETF,代码同名,2026-07-23 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Direxion Daily MSFT Bull 2X Shares
+Gate,股票永续,MSTR_USDT,MSTR,MSTR,US,股票或ETF,代码同名,2026-09-03 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：MicroStrategy Incorporated
+Gate,股票永续,MSTU_USDT,MSTU,MSTU,US,股票或ETF,代码同名,2026-09-24 11:00,Gate launch_time，北京时间,trading,Gate 币种名称：2X Long MSTR Daily Target ETF
+Gate,股票永续,MS_USDT,MS,MS,US,股票或ETF,代码同名,2026-11-12 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：Morgan Stanley
+Gate,股票永续,MUFG_USDT,MUFG,MUFG,US,股票或ETF,代码同名,2026-07-22 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Mitsubishi UFJ Financial Group, Inc."
+Gate,股票永续,MUU_USDT,MUU,MUU,US,股票或ETF,代码同名,2026-07-02 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Direxion Daily MU Bull 2X Shares
+Gate,股票永续,MU_USDT,MU,MU,US,股票或ETF,代码同名,2026-02-06 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：Micron Technology
+Gate,股票永续,MVLL_USDT,MVLL,MVLL,US,股票或ETF,代码同名,2026-07-01 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：GraniteShares 2x Long MRVL Daily ETF
+Gate,股票永续,MXL_USDT,MXL,MXL,US,股票或ETF,代码同名,2026-10-23 17:00,Gate launch_time，北京时间,trading,"Gate 币种名称：MaxLinear, Inc."
+Gate,股票永续,NANYA_USDT,NANYA,2408.TW,TW,股票或ETF,已核对,2026-11-05 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Nanya Technology Corporation 2408.TW，非美上市，不进美股主排名
+Gate,股票永续,NAURA_USDT,NAURA,002371.SZ,CN,股票或ETF,已核对,2026-08-04 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Naura Technology Group 002371.SZ，非美上市，不进美股主排名
+Gate,股票永续,NAVER_USDT,NAVER,035420.KS,KR,股票或ETF,已核对,2026-08-14 10:00,Gate launch_time，北京时间,trading,韩股 NAVER 035420.KS。不进美股主排名
+Gate,股票永续,NBIS_USDT,NBIS,NBIS,US,股票或ETF,代码同名,2026-04-29 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Nebius Group N.V.
+Gate,股票永续,NEE_USDT,NEE,NEE,US,股票或ETF,代码同名,2026-06-23 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：NextEra Energy, Inc."
+Gate,股票永续,NEM_USDT,NEM,NEM,US,股票或ETF,代码同名,2026-11-20 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,NET_USDT,NET,NET,US,股票或ETF,代码同名,2026-08-13 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Cloudflare, Inc."
+Gate,股票永续,NEURALINK_USDT,NEURALINK,NEURALINK,未上市,盘前或未上市,已核对,2026-07-15 17:21,Gate launch_time，北京时间,trading,Gate is_pre_market=true，未上市，进 pre-IPO，不进美股主排名
+Gate,股票永续,NFLX_USDT,NFLX,NFLX,US,股票或ETF,代码同名,2026-04-27 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：Netflix
+Gate,股票永续,NIO_USDT,NIO,NIO,US,股票或ETF,代码同名,2026-11-25 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,NKE_USDT,NKE,NKE,US,股票或ETF,代码同名,2026-07-02 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Nike, Inc."
+Gate,股票永续,NOC_USDT,NOC,NOC,US,股票或ETF,代码同名,2026-03-03 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：Northrop Grumman
+Gate,股票永续,NOK_USDT,NOK,NOK,US,股票或ETF,代码同名,2026-06-01 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Nokia
+Gate,股票永续,NOW_USDT,NOW,NOW,US,股票或ETF,代码同名,2026-06-04 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：ServiceNow Inc.
+Gate,股票永续,NU_USDT,NU,NU,US,股票或ETF,代码同名,2026-10-19 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：Nu Holdings Ltd.
+Gate,股票永续,NVDA_USDT,NVDA,NVDA,US,股票或ETF,代码同名,2026-09-03 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：NVIDIA
+Gate,股票永续,NVDL_USDT,NVDL,NVDL,US,股票或ETF,代码同名,2026-07-23 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：GraniteShares 2x Long NVDA Daily ETF
+Gate,股票永续,NVD_USDT,NVD,NVD,US,股票或ETF,代码同名,2026-12-02 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,NVO_USDT,NVO,NVO,US,股票或ETF,代码同名,2026-06-01 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Novo Nordisk A/S
+Gate,股票永续,NXPI_USDT,NXPI,NXPI,US,股票或ETF,代码同名,2026-11-25 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,NXT_USDT,NXT,NXT,US,股票或ETF,代码同名,2026-04-24 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Nextpower Inc.
+Gate,股票永续,OKLO_USDT,OKLO,OKLO,US,股票或ETF,代码同名,2026-09-24 11:00,Gate launch_time，北京时间,trading,Gate 币种名称：Oklo Inc.
+Gate,股票永续,OKTA_USDT,OKTA,OKTA,US,股票或ETF,代码同名,2026-08-12 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Okta, Inc."
+Gate,股票永续,ONDS_USDT,ONDS,ONDS,US,股票或ETF,代码同名,2026-06-04 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Ondas Holdings Inc.
+Gate,股票永续,OPENAI_USDT,OPENAI,OPENAI,未上市,盘前或未上市,已核对,2026-04-13 20:00,Gate launch_time，北京时间,trading,Gate is_pre_market=true，未上市，进 pre-IPO，不进美股主排名
+Gate,股票永续,ORCL_USDT,ORCL,ORCL,US,股票或ETF,代码同名,2026-08-31 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：Oracle Corporation
+Gate,股票永续,OURA_USDT,OURA,OURA,未上市,盘前或未上市,已核对,2026-09-21 22:23,Gate launch_time，北京时间,trading,Gate is_pre_market=true，未上市，进 pre-IPO，不进美股主排名
+Gate,股票永续,OUST_USDT,OUST,OUST,US,股票或ETF,代码同名,2026-08-12 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Ouster, Inc."
+Gate,股票永续,OXY_USDT,OXY,OXY,US,股票或ETF,代码同名,2026-11-05 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Occidental Petroleum Corporation
+Gate,股票永续,PANW_USDT,PANW,PANW,US,股票或ETF,代码同名,2026-06-12 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Palo Alto Networks, Inc."
+Gate,股票永续,PATH_USDT,PATH,PATH,US,股票或ETF,代码同名,2026-09-18 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：UiPath
+Gate,股票永续,PAYP_USDT,PAYP,PAYP,US,股票或ETF,代码同名,2026-03-23 16:16,Gate launch_time，北京时间,trading,Gate 币种名称：PayPay
+Gate,股票永续,PBR_USDT,PBR,PBR,US,股票或ETF,代码同名,2026-10-19 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：Petróleo Brasileiro S.A.
+Gate,股票永续,PDD_USDT,PDD,PDD,US,股票或ETF,代码同名,2026-07-01 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：PDD Holdings Inc.
+Gate,股票永续,PENG_USDT,PENG,PENG,US,股票或ETF,代码同名,2026-07-22 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Penguin Solutions, Inc."
+Gate,股票永续,PEP_USDT,PEP,PEP,US,股票或ETF,代码同名,2026-01-30 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Pepsi
+Gate,股票永续,PERIC_USDT,PERIC,688146.SH,CN,股票或ETF,已核对,2026-08-07 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Peric Special Gases 688146.SH，非美上市，不进美股主排名
+Gate,股票永续,PFE_USDT,PFE,PFE,US,股票或ETF,代码同名,2026-06-22 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Pfizer Inc.
+Gate,股票永续,PG_USDT,PG,PG,US,股票或ETF,代码同名,2026-01-30 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Procter & Gamble Company
+Gate,股票永续,PLTR_USDT,PLTR,PLTR,US,股票或ETF,代码同名,2026-09-03 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Palantir Technologies Inc.
+Gate,股票永续,POLYMARKET_USDT,POLYMARKET,POLYMARKET,未上市,盘前或未上市,已核对,2026-04-13 20:00,Gate launch_time，北京时间,trading,Gate is_pre_market=true，未上市，进 pre-IPO，不进美股主排名
+Gate,股票永续,POPMART_USDT,POPMART,9992.HK,HK,股票或ETF,已核对,2026-06-26 15:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Pop Mart 09992.HK，非美上市，不进美股主排名
+Gate,股票永续,PURR_USDT,PURR,PURR,US,股票或ETF,代码同名,2026-09-10 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：Hyperliquid Strategies Inc.
+Gate,股票永续,PUYA_USDT,PUYA,688766.SH,CN,股票或ETF,已核对,2026-08-19 14:45,Gate launch_time，北京时间,trading,Gate 币种名称写明 Puya Semiconductor 688766.SH，非美上市，不进美股主排名
+Gate,股票永续,PYPL_USDT,PYPL,PYPL,US,股票或ETF,代码同名,2026-08-03 15:00,Gate launch_time，北京时间,trading,"Gate 币种名称：PayPal Holdings, Inc."
+Gate,股票永续,QCOM_USDT,QCOM,QCOM,US,股票或ETF,代码同名,2026-05-04 16:33,Gate launch_time，北京时间,trading,Gate 币种名称：Qualcomm
+Gate,股票永续,QLD_USDT,QLD,QLD,US,股票或ETF,代码同名,2026-09-18 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：ProShares Ultra QQQ
+Gate,股票永续,QNTX_USDT,QNTX,QNT,US,股票或ETF,已核对,2026-05-29 19:06,Gate launch_time，北京时间,trading,Gate 名称 Quantinuum，价格接近 NASDAQ:QNT；不要把末尾 X 当成另一只股票
+Gate,股票永续,QQQ_USDT,QQQ,QQQ,US,股票或ETF,代码同名,2026-09-03 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Invesco QQQ Trust
+Gate,股票永续,RAM_USDT,RAM,RAM,US,股票或ETF,代码同名,2026-08-28 20:00,Gate launch_time，北京时间,trading,Gate 币种名称：Roundhill T‑REX 2X Long DRAM Daily Target ETF
+Gate,股票永续,RBLX_USDT,RBLX,RBLX,US,股票或ETF,代码同名,2026-12-18 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,RDDT_USDT,RDDT,RDDT,US,股票或ETF,代码同名,2026-08-31 18:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Reddit, Inc."
+Gate,股票永续,RDW_USDT,RDW,RDW,US,股票或ETF,代码同名,2026-06-04 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Redwire Corporation
+Gate,股票永续,REGN_USDT,REGN,REGN,US,股票或ETF,代码同名,2026-08-13 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Regeneron Pharmaceuticals, Inc."
+Gate,股票永续,RIO_USDT,RIO,RIO,US,股票或ETF,代码同名,2026-09-10 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：Rio Tinto PLC
+Gate,股票永续,RIVN_USDT,RIVN,RIVN,US,股票或ETF,代码同名,2026-06-10 17:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Rivian Automotive, Inc."
+Gate,股票永续,RKLB_USDT,RKLB,RKLB,US,股票或ETF,代码同名,2026-05-14 13:55,Gate launch_time，北京时间,trading,Gate 币种名称：Rocket Lab
+Gate,股票永续,ROK_USDT,ROK,ROK,US,股票或ETF,代码同名,2026-06-16 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Rockwell Automation, Inc."
+Gate,股票永续,RTX_USDT,RTX,RTX,US,股票或ETF,代码同名,2026-03-03 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：RTX Corporation
+Gate,股票永续,RUM_USDT,RUM,RUM,US,股票或ETF,代码同名,2026-09-29 20:00,Gate launch_time，北京时间,trading,Gate 币种名称：RUM Group Inc.
+Gate,股票永续,SAMSUNGEM_USDT,SAMSUNGEM,009150.KS,KR,股票或ETF,已核对,2026-06-24 12:42,Gate launch_time，北京时间,trading,韩股三星电机 009150.KS。不进美股主排名
+Gate,股票永续,SAMSUNG_USDT,SAMSUNG,005930.KS,KR,股票或ETF,已核对,2026-06-02 14:00,Gate launch_time，北京时间,trading,韩股三星电子 005930.KS。不进美股主排名
+Gate,股票永续,SBP_USDT,SBP,1177.HK,HK,股票或ETF,已核对,2026-04-14 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 SBP GROUP 01177.HK，非美上市，不进美股主排名
+Gate,股票永续,SBUX_USDT,SBUX,SBUX,US,股票或ETF,代码同名,2026-10-13 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：Starbucks Corporation
+Gate,股票永续,SCHW_USDT,SCHW,SCHW,US,股票或ETF,代码同名,2026-06-22 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Charles Schwab Corporation
+Gate,股票永续,SDGR_USDT,SDGR,SDGR,US,股票或ETF,代码同名,2026-09-24 11:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Schrödinger, Inc."
+Gate,股票永续,SECZ_USDT,SECZ,SECZ,US,股票或ETF,代码同名,2026-09-24 11:00,Gate launch_time，北京时间,trading,Gate 币种名称：Securitize Corp.
+Gate,股票永续,SHAZ_USDT,SHAZ,SHAZ,US,股票或ETF,代码同名,2026-07-22 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：SharonAI Holdings Inc.
+Gate,股票永续,SHEIN_USDT,SHEIN,0625.HK,HK,股票或ETF,已核对,2026-08-28 16:19,Gate launch_time，北京时间,trading,Gate 币种名称写明 Shein 00625.HK，非美上市，不进美股主排名
+Gate,股票永续,SHENHUA_USDT,SHENHUA,601088.SH,CN,股票或ETF,已核对,2026-08-18 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 China Shenhua Energy 601088.SH，非美上市，不进美股主排名
+Gate,股票永续,SHLD_USDT,SHLD,SHLD,US,股票或ETF,代码同名,2026-05-18 14:30,Gate launch_time，北京时间,trading,Gate 币种名称：Global X Defense Tech ETF
+Gate,股票永续,SHOP_USDT,SHOP,SHOP,US,股票或ETF,代码同名,2026-06-23 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Shopify Inc.
+Gate,股票永续,SHTECH_USDT,SHTECH,300476.SZ,CN,股票或ETF,已核对,2026-08-06 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Shenghong Technology 300476.SZ，非美上市，不进美股主排名
+Gate,股票永续,SINOCERA_USDT,SINOCERA,300285.SZ,CN,股票或ETF,已核对,2026-08-07 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Shandong Sinocera Functional Material 300285.SZ，非美上市，不进美股主排名
+Gate,股票永续,SKDD_USDT,SKDD,SKDD,US,股票或ETF,代码同名,2026-07-28 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：GraniteShares 2x Short SK Hynix Daily ETF
+Gate,股票永续,SKHYNIX_USDT,SKHYNIX,000660.KS,KR,股票或ETF,已核对,2026-06-02 14:00,Gate launch_time，北京时间,trading,韩股 SK 海力士 000660.KS，和美股 ADR SKHY 分开。不进美股主排名
+Gate,股票永续,SKHY_USDT,SKHY,SKHY,US,股票或ETF,代码同名,2026-07-03 12:26,Gate launch_time，北京时间,trading,Gate 币种名称：SK Hynix Inc.
+Gate,股票永续,SKSQUARE_USDT,SKSQUARE,402340.KS,KR,股票或ETF,已核对,2026-06-24 12:42,Gate launch_time，北京时间,trading,韩股 SK Square 402340.KS，TradingView 韩国市场核对。不进美股主排名
+Gate,股票永续,SKUU_USDT,SKUU,SKUU,US,股票或ETF,代码同名,2026-07-28 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：GraniteShares 2x Long SK Hynix Daily ETF
+Gate,股票永续,SMCI_USDT,SMCI,SMCI,US,股票或ETF,代码同名,2026-04-28 13:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Super Micro Computer, Inc."
+Gate,股票永续,SMH_USDT,SMH,SMH,US,股票或ETF,代码同名,2026-06-16 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：VanEck Semiconductor ETF
+Gate,股票永续,SMIC_USDT,SMIC,0981.HK,HK,股票或ETF,已核对,2026-08-03 15:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Semiconductor Manufacturing International Corporation 00981.HK，非美上市，不进美股主排名
+Gate,股票永续,SMR_USDT,SMR,SMR,US,股票或ETF,代码同名,2026-10-30 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：NuScale Power Corporation
+Gate,股票永续,SMTC_USDT,SMTC,SMTC,US,股票或ETF,代码同名,2026-11-25 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,SNDK_USDT,SNDK,SNDK,US,股票或ETF,代码同名,2026-03-04 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：SanDisk Corporation
+Gate,股票永续,SNDQ_USDT,SNDQ,SNDQ,US,股票或ETF,代码同名,2026-12-02 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,SNOW_USDT,SNOW,SNOW,US,股票或ETF,代码同名,2026-04-29 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Snowflake Inc.
+Gate,股票永续,SNPS_USDT,SNPS,SNPS,US,股票或ETF,代码同名,2026-10-13 12:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Synopsys, Inc."
+Gate,股票永续,SNXX_USDT,SNXX,SNXX,US,股票或ETF,代码同名,2026-07-14 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Tradr 2X Long SNDK Daily ETF
+Gate,股票永续,SOFI_USDT,SOFI,SOFI,US,股票或ETF,代码同名,2026-07-22 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：SoFi Technologies, Inc."
+Gate,股票永续,SOFTBANK_USDT,SOFTBANK,9984.T,JP,股票或ETF,已核对,2026-09-10 16:00,Gate launch_time，北京时间,trading,东京上市 SoftBank Group 9984.T；Gate 价格接近日元价折美元，不是美国场外 ADR。不进美股主排名
+Gate,股票永续,SONY_USDT,SONY,SONY,US,股票或ETF,代码同名,2026-06-23 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Sony Group Corporation
+Gate,股票永续,SOXL_USDT,SOXL,SOXL,US,股票或ETF,代码同名,2026-05-14 19:09,Gate launch_time，北京时间,trading,Gate 币种名称：Direxion Daily Semiconductor Bull 3X Shares
+Gate,股票永续,SOXS_USDT,SOXS,SOXS,US,股票或ETF,代码同名,2026-06-17 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Direxion Daily Semiconductor Bear 3X Shares
+Gate,股票永续,SOXX_USDT,SOXX,SOXX,US,股票或ETF,代码同名,2026-06-16 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：iShares Semiconductor ETF
+Gate,股票永续,SO_USDT,SO,SO,US,股票或ETF,代码同名,2026-06-24 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Southern Company
+Gate,股票永续,SPCH_USDT,SPCH,SPCH,US,股票或ETF,代码同名,2026-08-12 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Leverage Shares 2X Long SPCX Daily ETF
+Gate,股票永续,SPCX_USDT,SPCX,SPCX,US,股票或ETF,代码同名,2026-05-22 14:44,Gate launch_time，北京时间,trading,Gate 币种名称：SpaceX
+Gate,股票永续,SPOT_USDT,SPOT,SPOT,US,股票或ETF,代码同名,2026-06-23 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Spotify Technology S.A.
+Gate,股票永续,SPYM_USDT,SPYM,SPYM,US,股票或ETF,代码同名,2026-06-16 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：SPDR Portfolio S&P 500 ETF
+Gate,股票永续,SPY_USDT,SPY,SPY,US,股票或ETF,代码同名,2026-09-03 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：SPDR S&P 500 ETF Trust
+Gate,股票永续,SQQQ_USDT,SQQQ,SQQQ,US,股票或ETF,代码同名,2026-06-17 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：ProShares UltraPro Short QQQ
+Gate,股票永续,SSPC_USDT,SSPC,SSPC,US,股票或ETF,代码同名,2026-08-12 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Leverage Shares 2X Short SPCX Daily ETF
+Gate,股票永续,STM_USDT,STM,STM,US,股票或ETF,代码同名,2026-06-23 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：STMicroelectronics N.V.
+Gate,股票永续,STRC_USDT,STRC,STRC,US,股票或ETF,代码同名,2026-07-01 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：MicroStrategy Incorporated Variable Rate Series A Perpetual Stretch Preferred Stock
+Gate,股票永续,SUNAC_USDT,SUNAC,1918.HK,HK,股票或ETF,已核对,2026-04-14 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 SUNAC 01918.HK，非美上市，不进美股主排名
+Gate,股票永续,SUNGROW_USDT,SUNGROW,300274.SZ,CN,股票或ETF,已核对,2026-08-04 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Sungrow Power Supply 300274.SZ，非美上市，不进美股主排名
+Gate,股票永续,SYK_USDT,SYK,SYK,US,股票或ETF,代码同名,2026-06-22 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Stryker Corporation
+Gate,股票永续,SYTECH_USDT,SYTECH,600183.SH,CN,股票或ETF,已核对,2026-08-07 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Shengyi Technology 600183.SH，非美上市，不进美股主排名
+Gate,股票永续,TAIJI_USDT,TAIJI,600667.SH,CN,股票或ETF,已核对,2026-08-18 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Taiji Industry 600667.SH，非美上市，不进美股主排名
+Gate,股票永续,TAIYOYUDEN_USDT,TAIYOYUDEN,6976.T,JP,股票或ETF,已核对,2026-10-21 17:00,Gate launch_time，北京时间,trading,东京上市太阳诱电 6976.T。不进美股主排名
+Gate,股票永续,TBT_USDT,TBT,TBT,US,股票或ETF,代码同名,2026-07-28 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：ProShares UltraShort 20+ Year Treasury
+Gate,股票永续,TEAM_USDT,TEAM,TEAM,US,股票或ETF,代码同名,2026-09-03 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：Atlassian Corporation Plc
+Gate,股票永续,TEM_USDT,TEM,TEM,US,股票或ETF,代码同名,2026-08-28 20:00,Gate launch_time，北京时间,trading,Gate 币种名称：Tempus AI Inc.
+Gate,股票永续,TENCENTHKD_USDT,TENCENTHKD,0700.HK,HK,股票或ETF,已核对,2026-07-21 16:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 TENCENT 00700.HK，非美上市，不进美股主排名；代码带 HKD，仍是同一港股标的，合约报价为 USDT
+Gate,股票永续,TENCENT_USDT,TENCENT,0700.HK,HK,股票或ETF,已核对,2026-04-13 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 TENCENT 00700.HK，非美上市，不进美股主排名
+Gate,股票永续,TER_USDT,TER,TER,US,股票或ETF,代码同名,2026-06-19 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Teradyne, Inc."
+Gate,股票永续,TFC_USDT,TFC,300394.SZ,CN,股票或ETF,已核对,2026-08-06 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 TFC Optical 300394.SZ，非美上市，不进美股主排名
+Gate,股票永续,TFME_USDT,TFME,002156.SZ,CN,股票或ETF,已核对,2026-08-07 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Tongfu Microelectronics 002156.SZ，非美上市，不进美股主排名
+Gate,股票永续,TJX_USDT,TJX,TJX,US,股票或ETF,代码同名,2026-06-24 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：The TJX Companies, Inc."
+Gate,股票永续,TLT_USDT,TLT,TLT,US,股票或ETF,代码同名,2026-01-30 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：iShares 20+ Year Treasury Bond ETF
+Gate,股票永续,TMF_USDT,TMF,TMF,US,股票或ETF,代码同名,2026-07-28 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：Direxion Daily 20+ Year Treasury Bull 3X Shares
+Gate,股票永续,TMO_USDT,TMO,TMO,US,股票或ETF,代码同名,2026-06-19 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Thermo Fisher Scientific Inc.
+Gate,股票永续,TMUS_USDT,TMUS,TMUS,US,股票或ETF,代码同名,2026-06-24 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：T-Mobile US, Inc."
+Gate,股票永续,TM_USDT,TM,TM,US,股票或ETF,代码同名,2026-07-22 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Toyota Motor Corporation
+Gate,股票永续,TONGGUAN_USDT,TONGGUAN,301217.SZ,CN,股票或ETF,已核对,2026-08-19 14:46,Gate launch_time，北京时间,trading,Gate 币种名称写明 Tongguan Copper Foil 301217.SZ，非美上市，不进美股主排名
+Gate,股票永续,TQQQX_USDT,TQQQX,TQQQ,US,股票或ETF,已核对,2025-10-25 21:57,Gate launch_time，北京时间,trading,名称 TQQQ xStock，对应 TQQQ
+Gate,股票永续,TRAHK_USDT,TRAHK,2800.HK,HK,股票或ETF,已核对,2026-05-12 14:00,Gate launch_time，北京时间,trading,盈富基金 2800.HK，香港上市 ETF。不进美股主排名
+Gate,股票永续,TSEM_USDT,TSEM,TSEM,US,股票或ETF,代码同名,2026-07-01 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Tower Semiconductor Ltd.
+Gate,股票永续,TSLA_USDT,TSLA,TSLA,US,股票或ETF,代码同名,2026-09-03 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Tesla, Inc."
+Gate,股票永续,TSLL_USDT,TSLL,TSLL,US,股票或ETF,代码同名,2026-07-23 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Direxion Daily TSLA Bull 2X Shares
+Gate,股票永续,TSMC_USDT,TSMC,2330.TW,TW,股票或ETF,已核对,2026-12-18 17:00,Gate launch_time，北京时间,trading,台积电台股 2330.TW，和美股 ADR TSM 分开；Gate 合约没有币种名称。不进美股主排名
+Gate,股票永续,TSM_USDT,TSM,TSM,US,股票或ETF,代码同名,2026-03-03 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：TSMC
+Gate,股票永续,TTMI_USDT,TTMI,TTMI,US,股票或ETF,代码同名,2026-10-27 17:00,Gate launch_time，北京时间,trading,"Gate 币种名称：TTM Technologies, Inc."
+Gate,股票永续,TTWO_USDT,TTWO,TTWO,US,股票或ETF,代码同名,2026-07-06 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Take-Two Interactive Software, Inc."
+Gate,股票永续,TUNGSTEN_USDT,TUNGSTEN,000657.SZ,CN,股票或ETF,已核对,2026-08-07 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 China Tungsten and Hightech Materials 000657.SZ，非美上市，不进美股主排名
+Gate,股票永续,TWASX_USDT,TWASX,3711.TW,TW,股票或ETF,已核对,2026-11-05 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称写明 ASE Technology Holding Co., Ltd. 3711.TW，非美上市，不进美股主排名"
+Gate,股票永续,TWDELTA_USDT,TWDELTA,2308.TW,TW,股票或ETF,已核对,2026-11-05 14:00,Gate launch_time，北京时间,trading,"Gate 币种名称写明 Delta Electronics, Inc. 2308.TW，非美上市，不进美股主排名"
+Gate,股票永续,TWLO_USDT,TWLO,TWLO,US,股票或ETF,代码同名,2026-06-16 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Twilio Inc.
+Gate,股票永续,TWST_USDT,TWST,TWST,US,股票或ETF,代码同名,2026-09-29 20:00,Gate launch_time，北京时间,trading,Gate 币种名称：Twist Bioscience Corporation
+Gate,股票永续,TWUMC_USDT,TWUMC,2303.TW,TW,股票或ETF,已核对,2026-11-05 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 United Microelectronics Corporation (UMC) 2303.TW，非美上市，不进美股主排名
+Gate,股票永续,TXN_USDT,TXN,TXN,US,股票或ETF,代码同名,2026-06-18 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Texas Instruments Incorporated
+Gate,股票永续,TZA_USDT,TZA,TZA,US,股票或ETF,代码同名,2026-07-22 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Direxion Daily Small Cap Bear 3X Shares
+Gate,股票永续,UBER_USDT,UBER,UBER,US,股票或ETF,代码同名,2026-05-13 20:16,Gate launch_time，北京时间,trading,Gate 币种名称：Uber
+Gate,股票永续,UBTECH_USDT,UBTECH,UBTECH,HK,股票或ETF,已核对,2026-12-08 17:00,Gate launch_time，北京时间,trading,港股 9880.HK，Gate 合约没有币种名称；Bitget 映射把 UBTECH 标为 HK。不进美股主排名
+Gate,股票永续,UMC_USDT,UMC,UMC,US,股票或ETF,代码同名,2026-10-13 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：United Microelectronics Corporation
+Gate,股票永续,UNH_USDT,UNH,UNH,US,股票或ETF,代码同名,2026-01-29 19:00,Gate launch_time，北京时间,trading,Gate 币种名称：UnitedHealth Group Inc
+Gate,股票永续,UNIS_USDT,UNIS,000938.SZ,CN,股票或ETF,已核对,2026-08-06 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Unigroup Inc 000938.SZ，非美上市，不进美股主排名
+Gate,股票永续,UNITREE_USDT,UNITREE,688836.SH,CN,股票或ETF,已核对,2026-08-04 18:02,Gate launch_time，北京时间,trading,Gate 币种名称写明 UNITREE 688836.SH，非美上市，不进美股主排名
+Gate,股票永续,URNM_USDT,URNM,URNM,US,股票或ETF,代码同名,2026-06-04 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Sprott Uranium Miners ETF
+Gate,股票永续,USAR_USDT,USAR,USAR,US,股票或ETF,代码同名,2026-05-04 16:34,Gate launch_time，北京时间,trading,Gate 币种名称：USA Rare Earth
+Gate,股票永续,USDEX_USDT,USDEX,USDE,US,股票或ETF,已核对,2026-10-13 12:00,Gate launch_time，北京时间,trading,Gate 名称 StablecoinX，对应 NASDAQ:USDE；Bybit 也曾把 USDEX 核对为 USDE
+Gate,股票永续,UVXY_USDT,UVXY,UVXY,US,股票或ETF,代码同名,2026-06-12 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：ProShares Ultra VIX Short-Term Futures ETF
+Gate,股票永续,VALE_USDT,VALE,VALE,US,股票或ETF,代码同名,2026-09-10 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：Vale S.A.
+Gate,股票永续,VCX_USDT,VCX,VCX,US,股票或ETF,代码同名,2026-03-26 01:31,Gate launch_time，北京时间,trading,Gate 币种名称：Fundrise Innovation Fund
+Gate,股票永续,VICR_USDT,VICR,VICR,US,股票或ETF,代码同名,2026-10-19 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：Vicor Corporation
+Gate,股票永续,VIST_USDT,VIST,VIST,US,股票或ETF,代码同名,2026-10-19 18:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Vista Energy, S.A.B. De C.V."
+Gate,股票永续,VKTX_USDT,VKTX,VKTX,US,股票或ETF,代码同名,2026-10-13 12:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Viking Therapeutics, Inc."
+Gate,股票永续,VLO_USDT,VLO,VLO,US,股票或ETF,代码同名,2026-10-21 17:00,Gate launch_time，北京时间,trading,Gate 币种名称：Valero Energy Corporation
+Gate,股票永续,VOO_USDT,VOO,VOO,US,股票或ETF,代码同名,2026-06-16 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Vanguard S&P 500 ETF
+Gate,股票永续,VRTX_USDT,VRTX,VRTX,US,股票或ETF,代码同名,2026-08-13 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Vertex Pharmaceuticals Incorporated
+Gate,股票永续,VRT_USDT,VRT,VRT,US,股票或ETF,代码同名,2026-04-27 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：Vertiv Holdings Co.
+Gate,股票永续,VST_USDT,VST,VST,US,股票或ETF,代码同名,2026-08-12 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Vistra Corp.
+Gate,股票永续,VZ_USDT,VZ,VZ,US,股票或ETF,代码同名,2026-06-22 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Verizon Communications Inc.
+Gate,股票永续,V_USDT,V,V,US,股票或ETF,代码同名,2026-04-27 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：Visa
+Gate,股票永续,WANGSU_USDT,WANGSU,300017.SZ,CN,股票或ETF,已核对,2026-08-19 14:46,Gate launch_time，北京时间,trading,Gate 币种名称写明 Wangsu Science & Technology 300017.SZ，非美上市，不进美股主排名
+Gate,股票永续,WDC_USDT,WDC,WDC,US,股票或ETF,代码同名,2026-04-24 13:00,Gate launch_time，北京时间,trading,Gate 币种名称：Western Digital Corporation
+Gate,股票永续,WEN_USDT,WEN,WEN,US,股票或ETF,代码同名,2026-07-06 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：The Wendy's Company
+Gate,股票永续,WFC_USDT,WFC,WFC,US,股票或ETF,代码同名,2026-06-23 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Wells Fargo & Company
+Gate,股票永续,WINBOND_USDT,WINBOND,2344.TW,TW,股票或ETF,已核对,2026-11-05 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Winbond Electronics Corporation 2344.TW，非美上市，不进美股主排名
+Gate,股票永续,WMT_USDT,WMT,WMT,US,股票或ETF,代码同名,2026-03-03 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：Walmart Inc.
+Gate,股票永续,WUXIAPPTEC_USDT,WUXIAPPTEC,603259.SH,CN,股票或ETF,已核对,2026-08-06 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 WuXi AppTec 603259.SH，非美上市，不进美股主排名
+Gate,股票永续,WUXIBIO_USDT,WUXIBIO,2269.HK,HK,股票或ETF,已核对,2026-11-05 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 WuXi Biologics (Cayman) Inc. 02269.HK，非美上市，不进美股主排名
+Gate,股票永续,XBI_USDT,XBI,XBI,US,股票或ETF,代码同名,2026-07-14 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：SPDR S&P Biotech ETF
+Gate,股票永续,XIAOMIHKD_USDT,XIAOMIHKD,1810.HK,HK,股票或ETF,已核对,2026-07-21 16:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 XIAOMI 01810.HK，非美上市，不进美股主排名；代码带 HKD，仍是同一港股标的，合约报价为 USDT
+Gate,股票永续,XIAOMI_USDT,XIAOMI,1810.HK,HK,股票或ETF,已核对,2026-04-13 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 XIAOMI 01810.HK，非美上市，不进美股主排名
+Gate,股票永续,XIECHUANG_USDT,XIECHUANG,300857.SZ,CN,股票或ETF,已核对,2026-08-19 14:47,Gate launch_time，北京时间,trading,Gate 币种名称写明 Xiechuang Data Technology 300857.SZ，非美上市，不进美股主排名
+Gate,股票永续,XLE_USDT,XLE,XLE,US,股票或ETF,代码同名,2026-06-04 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Energy Select Sector SPDR ETF
+Gate,股票永续,XLF_USDT,XLF,XLF,US,股票或ETF,代码同名,2026-06-17 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Financial Select Sector SPDR Fund
+Gate,股票永续,XLK_USDT,XLK,XLK,US,股票或ETF,代码同名,2026-06-17 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Technology Select Sector SPDR Fund
+Gate,股票永续,XLU_USDT,XLU,XLU,US,股票或ETF,代码同名,2026-07-02 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：Utilities Select Sector SPDR Fund
+Gate,股票永续,XLV_USDT,XLV,XLV,US,股票或ETF,代码同名,2026-07-28 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：Health Care Select Sector SPDR Fund
+Gate,股票永续,XOM_USDT,XOM,XOM,US,股票或ETF,代码同名,2026-04-27 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：Exxon Mobil Corporation
+Gate,股票永续,XP_USDT,XP,XP,US,股票或ETF,代码同名,2026-11-05 14:00,Gate launch_time，北京时间,trading,Gate 币种名称：XP Inc.
+Gate,股票永续,XUNCE_USDT,XUNCE,3317.HK,HK,股票或ETF,已核对,2026-04-13 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 XUNCE 03317.HK，非美上市，不进美股主排名
+Gate,股票永续,YAGEO_USDT,YAGEO,2327.TW,TW,股票或ETF,已核对,2026-11-05 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 YAGEO Corporation 2327.TW，非美上市，不进美股主排名
+Gate,股票永续,YANGTZE_USDT,YANGTZE,600900.SH,CN,股票或ETF,已核对,2026-08-18 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 China Yangtze Power 600900.SH，非美上市，不进美股主排名
+Gate,股票永续,YINN_USDT,YINN,YINN,US,股票或ETF,代码同名,2026-12-02 17:00,Gate launch_time，北京时间,trading,Gate 合约接口没有 underlying 字段，现货币种列表没有名称；TradingView 美股名单有同名代码，按代码同名
+Gate,股票永续,YJTECH_USDT,YJTECH,688498.SH,CN,股票或ETF,已核对,2026-08-06 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Yuanjie Technology 688498.SH，非美上市，不进美股主排名
+Gate,股票永续,YOFC_USDT,YOFC,6869.HK,HK,股票或ETF,已核对,2026-08-03 15:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 Yangtze Optical Fibre and Cable Joint Stock Limited Company 06869.HK，非美上市，不进美股主排名
+Gate,股票永续,YONGDING_USDT,YONGDING,600105.SH,CN,股票或ETF,已核对,2026-08-19 14:47,Gate launch_time，北京时间,trading,Gate 币种名称写明 Yongding 600105.SH，非美上市，不进美股主排名
+Gate,股票永续,YPF_USDT,YPF,YPF,US,股票或ETF,代码同名,2026-10-19 18:00,Gate launch_time，北京时间,trading,Gate 币种名称：YPF Sociedad Anónima
+Gate,股票永续,ZCSH_USDT,ZCSH,ZCSH,US,股票或ETF,代码同名,2026-10-13 12:00,Gate launch_time，北京时间,trading,Gate 币种名称：Grayscale Zcash Trust
+Gate,股票永续,ZHIPUHKD_USDT,ZHIPUHKD,2513.HK,HK,股票或ETF,已核对,2026-07-21 16:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 ZhiPu 02513.HK，非美上市，不进美股主排名；代码带 HKD，仍是同一港股标的，合约报价为 USDT
+Gate,股票永续,ZHIPU_USDT,ZHIPU,2513.HK,HK,股票或ETF,已核对,2026-04-13 14:00,Gate launch_time，北京时间,trading,Gate 币种名称写明 ZhiPu 02513.HK，非美上市，不进美股主排名
+Gate,股票永续,ZHONGJI_USDT,ZHONGJI,3308.HK,HK,股票或ETF,已核对,2026-08-14 10:00,Gate launch_time，北京时间,trading,"Gate 币种名称写明 Zhongji Innolight Co., Ltd. 03308.HK，非美上市，不进美股主排名"
+Gate,股票永续,ZIJINMINING_USDT,ZIJINMINING,2899.HK,HK,股票或ETF,已核对,2026-08-03 15:00,Gate launch_time，北京时间,trading,"Gate 币种名称写明 Zijin Mining Group Co., Ltd. 02899.HK，非美上市，不进美股主排名"
+Gate,股票永续,ZM_USDT,ZM,ZM,US,股票或ETF,代码同名,2026-06-10 17:00,Gate launch_time，北京时间,trading,"Gate 币种名称：Zoom Video Communications, Inc."
+Gate,股票永续,ZS_USDT,ZS,ZS,US,股票或ETF,代码同名,2026-09-03 16:00,Gate launch_time，北京时间,trading,Gate 币种名称：Zscaler
+Gate,股票永续,ZTT_USDT,ZTT,600522.SH,CN,股票或ETF,已核对,2026-08-07 13:30,Gate launch_time，北京时间,trading,Gate 币种名称写明 Jiangsu Zhongtian Technology 600522.SH，非美上市，不进美股主排名
+Gate,现货gStocks,AAPLG_USDT,AAPLG,AAPL,US,股票或ETF,已核对,2026-07-08 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Apple
+Gate,现货Ondo,AAPLON_USDT,AAPLON,AAPL,US,股票或ETF,已核对,2025-09-03 18:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Apple Ondo Tokenized
+Gate,现货xStocks,AAPLX_USDT,AAPLX,AAPL,US,股票或ETF,已核对,2025-07-02 16:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Apple xStock
+Gate,现货gStocks,ABBVG_USDT,ABBVG,ABBV,US,股票或ETF,已核对,2026-07-09 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：AbbVie
+Gate,现货xStocks,ABBVX_USDT,ABBVX,ABBV,US,股票或ETF,已核对,2025-07-29 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：AbbVie xStock
+Gate,现货Ondo,ABTON_USDT,ABTON,ABT,US,股票或ETF,已核对,2025-09-03 18:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Abbott Ondo Tokenized
+Gate,现货xStocks,ABTX_USDT,ABTX,ABT,US,股票或ETF,已核对,2025-08-02 17:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Abbott xStock
+Gate,现货Ondo,ACNON_USDT,ACNON,ACN,US,股票或ETF,已核对,2025-09-03 18:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Accenture Ondo Tokenized
+Gate,现货xStocks,ACNX_USDT,ACNX,ACN,US,股票或ETF,已核对,2025-07-31 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Accenture xStock
+Gate,现货Ondo,AGGON_USDT,AGGON,AGG,US,股票或ETF,已核对,2025-12-09 14:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：iShares Core US Aggregate Bond ETF Ondo Tokenized
+Gate,现货gStocks,AMATG_USDT,AMATG,AMAT,US,股票或ETF,已核对,2026-07-09 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Applied Materials
+Gate,现货gStocks,AMDG_USDT,AMDG,AMD,US,股票或ETF,已核对,2026-07-02 20:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Advanced Micro Devices
+Gate,现货Ondo,AMDON_USDT,AMDON,AMD,US,股票或ETF,已核对,2025-12-09 16:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：AMD Ondo Tokenized
+Gate,现货gStocks,AMZNG_USDT,AMZNG,AMZN,US,股票或ETF,已核对,2026-07-30 14:00,Gate 现货 buy_start，北京时间,tradable,"gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Amazon.com, Inc."
+Gate,现货Ondo,AMZNON_USDT,AMZNON,AMZN,US,股票或ETF,已核对,2025-09-03 18:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Amazon Ondo Tokenized
+Gate,现货xStocks,AMZNX_USDT,AMZNX,AMZN,US,股票或ETF,已核对,2025-07-05 13:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Amazon xStock
+Gate,现货gStocks,ANTG_USDT,ANTG,ANT,US,股票或ETF,已核对,2026-11-19 23:30,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Anthropic；Anthropic，NASDAQ:ANT 已上市，算美股
+Gate,现货Ondo,ANTON_USDT,ANTON,ANT,US,股票或ETF,已核对,2026-11-20 02:00,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Anthropic (Ondo Tokenized)；Anthropic，NASDAQ:ANT 已上市，算美股
+Gate,现货xStocks,ANTX_USDT,ANTX,ANT,US,股票或ETF,已核对,2026-11-20 03:40,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Anthropic xStock；Anthropic，NASDAQ:ANT 已上市，算美股
+Gate,现货gStocks,ARMG_USDT,ARMG,ARM,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Arm Holdings plc
+Gate,现货gStocks,AVGOG_USDT,AVGOG,AVGO,US,股票或ETF,已核对,2026-07-08 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Broadcom
+Gate,现货Ondo,AVGOON_USDT,AVGOON,AVGO,US,股票或ETF,已核对,2025-09-03 18:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Broadcom Ondo Tokenized
+Gate,现货xStocks,AVGOX_USDT,AVGOX,AVGO,US,股票或ETF,已核对,2025-08-01 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Broadcom xStock
+Gate,现货gStocks,AXTIG_USDT,AXTIG,AXTI,US,股票或ETF,已核对,2026-07-23 14:00,Gate 现货 buy_start，北京时间,tradable,"gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：AXT, Inc."
+Gate,现货xStocks,AZNX_USDT,AZNX,AZN,US,股票或ETF,已核对,2026-10-12 21:30,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：AstraZeneca xStock
+Gate,现货Ondo,BABAON_USDT,BABAON,BABA,US,股票或ETF,已核对,2025-09-03 19:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Alibaba Ondo Tokenized
+Gate,现货gStocks,BACG_USDT,BACG,BAC,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Bank of America Corporation
+Gate,现货gStocks,BEG_USDT,BEG,BE,US,股票或ETF,已核对,2026-07-30 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Bloom Energy
+Gate,现货Ondo,BLKDIGON_USDT,BLKDIGON,,非股票,非股票,排除,2026-09-28 20:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；名称是组合产品（Ondo Diversified Growth Powered by BlackRock），不是单一股票，排除
+Gate,现货Ondo,BLKGRWON_USDT,BLKGRWON,,非股票,非股票,排除,2026-09-28 20:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；名称是组合产品（Ondo High Growth Powered by BlackRock），不是单一股票，排除
+Gate,现货Ondo,BLKHION_USDT,BLKHION,,非股票,非股票,排除,2026-09-28 20:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；名称是组合产品（Ondo High Income Powered by BlackRock），不是单一股票，排除
+Gate,现货Ondo,BRAINON_USDT,BRAINON,,非股票,非股票,排除,2026-09-28 20:00,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；名称是组合产品（Ondo AI Leaders Portfolio），不是单一股票，排除
+Gate,现货gStocks,BRKBG_USDT,BRKBG,BRK.B,US,股票或ETF,已核对,2026-07-08 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Berkshire Hathaway Inc. Class B；gStocks 代码 BRKBG，名称 Berkshire Hathaway Inc. Class B，对应 BRK.B
+Gate,现货Ondo,BTGOON_USDT,BTGOON,BTGO,US,股票或ETF,已核对,2026-01-26 22:00,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：BitGo Holdings Ondo Tokenized
+Gate,现货gStocks,CATG_USDT,CATG,CAT,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Caterpillar Inc.
+Gate,现货gStocks,CBRSG_USDT,CBRSG,CBRS,US,股票或ETF,已核对,2026-07-09 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Cerebras Systems
+Gate,现货xStocks,CMCSAX_USDT,CMCSAX,CMCSA,US,股票或ETF,已核对,2025-07-29 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Comcast xStock
+Gate,现货gStocks,COING_USDT,COING,COIN,US,股票或ETF,已核对,2026-07-09 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Coinbase Global
+Gate,现货Ondo,COINON_USDT,COINON,COIN,US,股票或ETF,已核对,2025-09-03 19:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Coinbase Ondo Tokenized
+Gate,现货xStocks,COINX_USDT,COINX,COIN,US,股票或ETF,已核对,2025-07-02 16:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Coinbase xStock
+Gate,现货gStocks,COSTG_USDT,COSTG,COST,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Costco Wholesale Corporation
+Gate,现货gStocks,CRCLG_USDT,CRCLG,CRCL,US,股票或ETF,已核对,2026-07-02 20:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Circle
+Gate,现货Ondo,CRCLON_USDT,CRCLON,CRCL,US,股票或ETF,已核对,2025-09-03 19:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Circle Internet Group Ondo Tokenized
+Gate,现货xStocks,CRCLX_USDT,CRCLX,CRCL,US,股票或ETF,已核对,2025-07-02 16:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Circle xStock
+Gate,现货xStocks,CRWDX_USDT,CRWDX,CRWD,US,股票或ETF,已核对,2026-10-12 21:30,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：CrowdStrike xStock
+Gate,现货gStocks,CRWVG_USDT,CRWVG,CRWV,US,股票或ETF,已核对,2026-07-23 14:00,Gate 现货 buy_start，北京时间,tradable,"gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：CoreWeave, Inc."
+Gate,现货gStocks,CSCOG_USDT,CSCOG,CSCO,US,股票或ETF,已核对,2026-07-09 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Cisco Systems
+Gate,现货Ondo,CSCOON_USDT,CSCOON,CSCO,US,股票或ETF,已核对,2025-09-03 19:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Cisco Systems Ondo Tokenized
+Gate,现货xStocks,CSCOX_USDT,CSCOX,CSCO,US,股票或ETF,已核对,2025-07-28 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Cisco xStock
+Gate,现货gStocks,CVXG_USDT,CVXG,CVX,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Chevron Corporation
+Gate,现货Ondo,CVXON_USDT,CVXON,CVX,US,股票或ETF,已核对,2025-12-09 16:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Chevron Ondo Tokenized
+Gate,现货gStocks,DELLG_USDT,DELLG,DELL,US,股票或ETF,已核对,2026-07-30 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Dell Technologies
+Gate,现货xStocks,DFDVX_USDT,DFDVX,DFDV,US,股票或ETF,已核对,2025-07-05 14:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：DFDV xStock；名称 DFDV xStock，对应 NASDAQ:DFDV
+Gate,现货xStocks,DHRX_USDT,DHRX,DHR,US,股票或ETF,已核对,2025-08-01 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Danaher xStock
+Gate,现货gStocks,DRAMG_USDT,DRAMG,DRAM,US,股票或ETF,已核对,2026-07-09 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Roundhill Memory ETF
+Gate,现货gStocks,EWYG_USDT,EWYG,EWY,US,股票或ETF,已核对,2026-07-02 20:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：iShares MSCI South Korea ETF
+Gate,现货gStocks,FLNCG_USDT,FLNCG,FLNC,US,股票或ETF,已核对,2026-07-30 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Fluence Energy
+Gate,现货gStocks,GEG_USDT,GEG,GE,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：General Electric Company
+Gate,现货xStocks,GLDX_USDT,GLDX,GLD,US,股票或ETF,已核对,2025-07-28 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Gold xStock；名称 Gold xStock，价格接近 AMEX:GLD
+Gate,现货gStocks,GLWG_USDT,GLWG,GLW,US,股票或ETF,已核对,2026-07-09 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Corning Incorporated
+Gate,现货gStocks,GOOGLG_USDT,GOOGLG,GOOGL,US,股票或ETF,已核对,2026-07-08 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Google
+Gate,现货Ondo,GOOGLON_USDT,GOOGLON,GOOGL,US,股票或ETF,已核对,2025-09-03 19:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Alphabet Class A Ondo Tokenized
+Gate,现货xStocks,GOOGLX_USDT,GOOGLX,GOOGL,US,股票或ETF,已核对,2025-07-02 19:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Alphabet xStock
+Gate,现货gStocks,GSG_USDT,GSG,GS,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,"gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：The Goldman Sachs Group, Inc."
+Gate,现货gStocks,HDG_USDT,HDG,HD,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,"gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：The Home Depot, Inc."
+Gate,现货xStocks,HDX_USDT,HDX,HD,US,股票或ETF,已核对,2025-07-30 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Home Depot xStock
+Gate,现货xStocks,HONX_USDT,HONX,HON,US,股票或ETF,已核对,2026-07-03 21:30,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Honeywell xStock
+Gate,现货gStocks,HOODG_USDT,HOODG,HOOD,US,股票或ETF,已核对,2026-07-30 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Robinhood Markets
+Gate,现货Ondo,HOODON_USDT,HOODON,HOOD,US,股票或ETF,已核对,2025-09-03 20:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Robinhood Markets Ondo Tokenized
+Gate,现货xStocks,HOODX_USDT,HOODX,HOOD,US,股票或ETF,已核对,2025-07-02 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Robinhood xStock
+Gate,现货gStocks,HSBCG_USDT,HSBCG,HSBC,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：HSBC Holdings plc
+Gate,现货Ondo,IAUON_USDT,IAUON,IAU,US,股票或ETF,已核对,2025-12-09 14:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：iShares Gold Trust Ondo Tokenized
+Gate,现货gStocks,IBMG_USDT,IBMG,IBM,US,股票或ETF,已核对,2026-07-30 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：International Business Machines Corporation
+Gate,现货Ondo,IEFAON_USDT,IEFAON,IEFA,US,股票或ETF,已核对,2025-12-09 15:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：iShares Core MSCI EAFE ETF Ondo Tokenized
+Gate,现货gStocks,INTCG_USDT,INTCG,INTC,US,股票或ETF,已核对,2026-07-02 20:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Intel
+Gate,现货gStocks,INTWG_USDT,INTWG,INTW,US,股票或ETF,已核对,2026-07-23 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：2x Long INTC Daily ETF
+Gate,现货gStocks,IVVG_USDT,IVVG,IVV,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：iShares Core S&P 500 ETF
+Gate,现货gStocks,JNJG_USDT,JNJG,JNJ,US,股票或ETF,已核对,2026-07-09 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Johnson & Johnson
+Gate,现货gStocks,JPMG_USDT,JPMG,JPM,US,股票或ETF,已核对,2026-07-08 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：JPMorgan
+Gate,现货Ondo,JPMON_USDT,JPMON,JPM,US,股票或ETF,已核对,2025-12-09 16:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：JPMorgan Chase Ondo Tokenized
+Gate,现货gStocks,KOG_USDT,KOG,KO,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：The Coca-Cola Company
+Gate,现货Ondo,KOON_USDT,KOON,KO,US,股票或ETF,已核对,2025-12-09 15:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Coca-Cola Ondo Tokenized
+Gate,现货gStocks,KORUG_USDT,KORUG,KORU,US,股票或ETF,已核对,2026-07-23 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Daily MSCI South Korea Bull 3X Shares
+Gate,现货xStocks,KOX_USDT,KOX,KO,US,股票或ETF,已核对,2025-07-31 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Coca-Cola xStock
+Gate,现货gStocks,LITEG_USDT,LITEG,LITE,US,股票或ETF,已核对,2026-07-02 20:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Lumentum Holdings
+Gate,现货gStocks,LLYG_USDT,LLYG,LLY,US,股票或ETF,已核对,2026-07-08 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Eli Lilly
+Gate,现货Ondo,LLYON_USDT,LLYON,LLY,US,股票或ETF,已核对,2025-09-03 20:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Eli Lilly Ondo Tokenized
+Gate,现货xStocks,LLYX_USDT,LLYX,LLY,US,股票或ETF,已核对,2025-07-28 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Eli Lilly xStock
+Gate,现货Ondo,LMTON_USDT,LMTON,LMT,US,股票或ETF,已核对,2025-12-09 15:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Lockheed Ondo Tokenized
+Gate,现货gStocks,LRCXG_USDT,LRCXG,LRCX,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Lam Research Corporation
+Gate,现货Ondo,MAG7XON_USDT,MAG7XON,,非股票,非股票,排除,2026-09-28 20:00,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；名称是组合产品（Ondo Magnificent 7 and Crypto Portfolio），不是单一股票，排除
+Gate,现货Ondo,MAON_USDT,MAON,MA,US,股票或ETF,已核对,2025-09-03 20:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Mastercard Ondo Tokenized
+Gate,现货xStocks,MAX_USDT,MAX,MA,US,股票或ETF,已核对,2025-08-01 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Mastercard xStock
+Gate,现货Ondo,MCDON_USDT,MCDON,MCD,US,股票或ETF,已核对,2025-09-03 20:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：McDonald's Ondo Tokenized
+Gate,现货xStocks,MCDX_USDT,MCDX,MCD,US,股票或ETF,已核对,2025-07-07 22:30,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：McDonald's xStock
+Gate,现货gStocks,METAG_USDT,METAG,META,US,股票或ETF,已核对,2026-07-02 20:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Meta
+Gate,现货Ondo,METAON_USDT,METAON,META,US,股票或ETF,已核对,2025-09-03 20:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Meta Platforms Ondo Tokenized
+Gate,现货xStocks,METAX_USDT,METAX,META,US,股票或ETF,已核对,2025-07-02 18:30,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Meta xStock
+Gate,现货gStocks,MINIMAXG_USDT,MINIMAXG,0100.HK,HK,股票或ETF,已核对,2026-07-30 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：MiniMax Group；港股，不进美股主排名
+Gate,现货gStocks,MRVLG_USDT,MRVLG,MRVL,US,股票或ETF,已核对,2026-07-08 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Marvell Technology
+Gate,现货gStocks,MSFTG_USDT,MSFTG,MSFT,US,股票或ETF,已核对,2026-07-02 20:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Microsoft
+Gate,现货Ondo,MSFTON_USDT,MSFTON,MSFT,US,股票或ETF,已核对,2025-09-03 21:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Microsoft Ondo Tokenized
+Gate,现货gStocks,MSTRG_USDT,MSTRG,MSTR,US,股票或ETF,已核对,2026-07-02 20:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：MicroStrategy Incorporated
+Gate,现货Ondo,MSTRON_USDT,MSTRON,MSTR,US,股票或ETF,已核对,2025-09-03 21:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：MicroStrategy Ondo Tokenized
+Gate,现货xStocks,MSTRX_USDT,MSTRX,MSTR,US,股票或ETF,已核对,2025-07-05 11:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：MicroStrategy xStock
+Gate,现货gStocks,MUG_USDT,MUG,MU,US,股票或ETF,已核对,2026-07-02 20:00,Gate 现货 buy_start，北京时间,tradable,"gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Micron Technology,"
+Gate,现货gStocks,MUUG_USDT,MUUG,MUU,US,股票或ETF,已核对,2026-07-23 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Daily MU Bull 2X Shares
+Gate,现货gStocks,MVLLG_USDT,MVLLG,MVLL,US,股票或ETF,已核对,2026-07-23 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：2x Long MRVL Daily ETF
+Gate,现货gStocks,NBISG_USDT,NBISG,NBIS,US,股票或ETF,已核对,2026-07-09 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Nebius Group
+Gate,现货gStocks,NFLXG_USDT,NFLXG,NFLX,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,"gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Netflix, Inc."
+Gate,现货Ondo,NFLXON_USDT,NFLXON,NFLX,US,股票或ETF,已核对,2026-10-12 21:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Netflix Ondo Tokenized
+Gate,现货xStocks,NFLXX_USDT,NFLXX,NFLX,US,股票或ETF,已核对,2026-10-12 21:30,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Netflix xStock
+Gate,现货gStocks,NVDAG_USDT,NVDAG,NVDA,US,股票或ETF,已核对,2026-07-02 20:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：NVIDIA
+Gate,现货Ondo,NVDAON_USDT,NVDAON,NVDA,US,股票或ETF,已核对,2025-09-03 21:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：NVIDIA Ondo Tokenized
+Gate,现货xStocks,NVDAX_USDT,NVDAX,NVDA,US,股票或ETF,已核对,2025-07-02 16:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：NVIDIA xStock
+Gate,现货Ondo,ONDO_USDT,ONDO,,非股票,非股票,排除,2024-01-18 20:00,Gate 现货 buy_start，北京时间,tradable,ONDO_USDT 是 Ondo 币本身，category 只有 ondo-stocks，不是代币化股票，不计入
+Gate,现货gStocks,ORCLG_USDT,ORCLG,ORCL,US,股票或ETF,已核对,2026-07-09 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Oracle Corporation
+Gate,现货Ondo,PEPON_USDT,PEPON,PEP,US,股票或ETF,已核对,2025-09-03 21:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：PepsiCo Ondo Tokenized
+Gate,现货xStocks,PEPX_USDT,PEPX,PEP,US,股票或ETF,已核对,2025-07-29 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：PepsiCo xStock
+Gate,现货gStocks,PGG_USDT,PGG,PG,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：The Procter & Gamble Company
+Gate,现货Ondo,PGON_USDT,PGON,PG,US,股票或ETF,已核对,2025-12-09 15:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Procter & Gamble Ondo Tokenized
+Gate,现货xStocks,PGX_USDT,PGX,PG,US,股票或ETF,已核对,2025-07-30 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Procter & Gamble xStock
+Gate,现货gStocks,PLTRG_USDT,PLTRG,PLTR,US,股票或ETF,已核对,2026-07-02 20:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Palantir Technologies
+Gate,现货Ondo,PLTRON_USDT,PLTRON,PLTR,US,股票或ETF,已核对,2025-09-03 22:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Palantir Technologies Ondo Tokenized
+Gate,现货xStocks,PMX_USDT,PMX,PM,US,股票或ETF,已核对,2025-08-01 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Philip Morris xStock
+Gate,现货gStocks,QCOMG_USDT,QCOMG,QCOM,US,股票或ETF,已核对,2026-07-09 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Qualcomm
+Gate,现货gStocks,QNTG_USDT,QNTG,QNT,US,股票或ETF,已核对,2026-07-23 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Quantinuum Inc.
+Gate,现货gStocks,QQQG_USDT,QQQG,QQQ,US,股票或ETF,已核对,2026-07-02 20:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：NASDAQ 100 Index ETF
+Gate,现货Ondo,QQQON_USDT,QQQON,QQQ,US,股票或ETF,已核对,2025-09-03 22:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Invesco QQQ Ondo Tokenized
+Gate,现货xStocks,QQQX_USDT,QQQX,QQQ,US,股票或ETF,已核对,2025-07-05 12:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Nasdaq xStock
+Gate,现货gStocks,SAMSUNGG_USDT,SAMSUNGG,005930.KS,KR,股票或ETF,已核对,2026-07-08 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Samsung Electronics；gStocks，对应韩股三星电子 005930.KS。不进美股主排名
+Gate,现货Ondo,SBETON_USDT,SBETON,SBET,US,股票或ETF,已核对,2025-09-03 22:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：SharpLink Gaming Ondo Tokenized
+Gate,现货Ondo,SBUXON_USDT,SBUXON,SBUX,US,股票或ETF,已核对,2025-12-09 16:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Starbucks Ondo Tokenized
+Gate,现货gStocks,SKHYG_USDT,SKHYG,SKHY,US,股票或ETF,已核对,2026-07-11 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：SK Hynix Inc.
+Gate,现货gStocks,SKHYNIXG_USDT,SKHYNIXG,000660.KS,KR,股票或ETF,已核对,2026-07-08 16:00,Gate 现货 buy_start，北京时间,tradable,"gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：SK Hynix, Inc.；gStocks，对应韩股 SK 海力士 000660.KS，不是美股 ADR SKHY。不进美股主排名"
+Gate,现货Ondo,SKHYON_USDT,SKHYON,SKHY,US,股票或ETF,已核对,2026-07-22 16:00,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：SK Hynix Ondo Tokenized
+Gate,现货Ondo,SLVON_USDT,SLVON,SLV,US,股票或ETF,已核对,2025-12-09 14:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：iShares Silver Trust Ondo Tokenized
+Gate,现货gStocks,SMHG_USDT,SMHG,SMH,US,股票或ETF,已核对,2026-07-30 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：VanEck Semiconductor ETF
+Gate,现货gStocks,SNDKG_USDT,SNDKG,SNDK,US,股票或ETF,已核对,2026-11-20 22:30,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：SanDisk
+Gate,现货gStocks,SNXXG_USDT,SNXXG,SNXX,US,股票或ETF,已核对,2026-12-08 22:30,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：2X Long SNDK Daily ETF
+Gate,现货gStocks,SOXLG_USDT,SOXLG,SOXL,US,股票或ETF,已核对,2026-07-09 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Direxion Daily Semiconductor Bull 3X ETF
+Gate,现货gStocks,SOXSG_USDT,SOXSG,SOXS,US,股票或ETF,已核对,2026-07-30 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Direxion Daily Semiconductor Bear 3X Shares
+Gate,现货gStocks,SPCXG_USDT,SPCXG,SPCX,US,股票或ETF,已核对,2026-07-02 20:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：SpaceX
+Gate,现货Ondo,SPCXON_USDT,SPCXON,SPCX,US,股票或ETF,已核对,2026-06-13 14:00,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：SpaceX Ondo Tokenized
+Gate,现货xStocks,SPCXX_USDT,SPCXX,SPCX,US,股票或ETF,已核对,2026-06-13 10:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：SpaceX
+Gate,现货gStocks,SPYG_USDT,SPYG,SPY,US,股票或ETF,已核对,2026-07-09 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：SPDR S&P 500 ETF Trust
+Gate,现货Ondo,SPYON_USDT,SPYON,SPY,US,股票或ETF,已核对,2025-09-03 22:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：SPDR S&P 500 ETF Ondo Tokenized
+Gate,现货xStocks,SPYX_USDT,SPYX,SPY,US,股票或ETF,已核对,2025-07-05 10:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：SP500 xStock
+Gate,现货gStocks,TENCENTG_USDT,TENCENTG,0700.HK,HK,股票或ETF,已核对,2026-07-30 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Tencent Holdings；gStocks，对应港股腾讯 0700.HK。不进美股主排名
+Gate,现货Ondo,TLTON_USDT,TLTON,TLT,US,股票或ETF,已核对,2025-12-09 14:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：iShares 20+ Year Treasury Bond ETF Ondo Tokenized
+Gate,现货gStocks,TQQQG_USDT,TQQQG,TQQQ,US,股票或ETF,已核对,2026-07-23 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：ProShares UltraPro QQQ
+Gate,现货xStocks,TQQQX_USDT,TQQQX,TQQQ,US,股票或ETF,已核对,2026-10-12 21:30,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：TQQQ xStock；名称 TQQQ xStock，对应 TQQQ
+Gate,现货gStocks,TSLAG_USDT,TSLAG,TSLA,US,股票或ETF,已核对,2026-07-02 20:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Tesla
+Gate,现货Ondo,TSLAON_USDT,TSLAON,TSLA,US,股票或ETF,已核对,2025-09-03 22:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：Tesla Ondo Tokenized
+Gate,现货xStocks,TSLAX_USDT,TSLAX,TSLA,US,股票或ETF,已核对,2025-07-02 18:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Tesla xStock
+Gate,现货gStocks,UNHG_USDT,UNHG,UNH,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：UnitedHealth Group Incorporated
+Gate,现货Ondo,UNHON_USDT,UNHON,UNH,US,股票或ETF,已核对,2025-09-03 22:30,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；Gate 名称：UnitedHealth Ondo Tokenized
+Gate,现货xStocks,UNHX_USDT,UNHX,UNH,US,股票或ETF,已核对,2025-07-30 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：UnitedHealth xStock
+Gate,现货gStocks,VG_USDT,VG,V,US,股票或ETF,已核对,2026-07-08 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Visa；gStocks 代码 VG，名称 Visa，对应 V
+Gate,现货gStocks,VOOG_USDT,VOOG,VOO,US,股票或ETF,已核对,2026-07-15 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Vanguard S&P 500 ETF
+Gate,现货xStocks,VTIX_USDT,VTIX,VTI,US,股票或ETF,已核对,2025-07-29 22:00,Gate 现货 buy_start，北京时间,tradable,xStocks；Gate 名称：Vanguard xStock；名称 Vanguard xStock，价格接近 AMEX:VTI；NASDAQ:VTIX 是另一家公司 Virtuix，不能按代码同名
+Gate,现货gStocks,WDCG_USDT,WDCG,WDC,US,股票或ETF,已核对,2026-07-09 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Western Digital
+Gate,现货gStocks,WMTG_USDT,WMTG,WMT,US,股票或ETF,已核对,2026-07-08 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Walmart
+Gate,现货gStocks,XOMG_USDT,XOMG,XOM,US,股票或ETF,已核对,2026-07-09 16:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Exxon Mobil
+Gate,现货Ondo,YLD5ON_USDT,YLD5ON,,非股票,非股票,排除,2026-09-28 20:00,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；名称是组合产品（Ondo 5 Targeted Income TR Portfolio），不是单一股票，排除
+Gate,现货Ondo,YLD8ON_USDT,YLD8ON,,非股票,非股票,排除,2026-09-28 20:00,Gate 现货 buy_start，北京时间,tradable,Ondo 代币化股票；名称是组合产品（Ondo 8 Targeted Income TR Portfolio），不是单一股票，排除
+Gate,现货gStocks,ZHIPUG_USDT,ZHIPUG,2513.HK,HK,股票或ETF,已核对,2026-07-30 14:00,Gate 现货 buy_start，北京时间,tradable,gStocks，Gate 自己的代币化股票，口径上应计入；当前后端尚未接入 gStocks；Gate 名称：Zhipu AI；港股，不进美股主排名

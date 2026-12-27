@@ -41,5 +41,100 @@
  },
  "items": [],
  "events": [],
- "voices": []
+ "voices": [
+  {
+   "side": "crypto",
+   "author": "Coingecko",
+   "handle": "@coingecko",
+   "time": "12-26 13:51",
+   "excerpt": "Equity perps have traded over $4.23T in 2026, over 36x the $115.39B in tokenized equity spot volume.",
+   "replies": 48,
+   "reposts": 27,
+   "likes": 154,
+   "tickers": [],
+   "url": "https://x.com/coingecko/status/2136701385013969087"
+  },
+  {
+   "side": "crypto",
+   "author": "Coingecko",
+   "handle": "@coingecko",
+   "time": "12-27 13:52",
+   "excerpt": "Tokenized equities spot volume hit a record $27.83B in November, driven partly by $NVDA trading.",
+   "replies": 19,
+   "reposts": 3,
+   "likes": 43,
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://x.com/coingecko/status/2137064035472277688"
+  },
+  {
+   "side": "crypto",
+   "author": "Wu Blockchain",
+   "handle": "@WuBlockchain",
+   "time": "12-23 00:00",
+   "excerpt": "ETFs and leveraged funds generated $362.7 billion, led by SOXL at $212.3 billion. Contracts referencing unlisted companies reached $7.21 billion, primarily Anthropic and OpenAI.",
+   "replies": 21,
+   "reposts": 4,
+   "likes": 37,
+   "tickers": [
+    "SOXL",
+    "NVDA"
+   ],
+   "url": "https://x.com/WuBlockchain/status/2135405222591922647"
+  },
+  {
+   "side": "crypto",
+   "author": "Capy Research",
+   "handle": "@Capy_Research",
+   "time": "12-25 15:36",
+   "excerpt": "Who prices stocks on Christmas Day? US stock exchanges are closed today, but traders can still open positions on equity perps.",
+   "replies": 33,
+   "reposts": 4,
+   "likes": 39,
+   "tickers": [],
+   "url": "https://x.com/Capy_Research/status/2136365335741898903"
+  },
+  {
+   "side": "crypto",
+   "author": "Don |",
+   "handle": "@DonCrypto_",
+   "time": "12-26 00:25",
+   "excerpt": "as more crypto traders explore TradFi perps, there's one detail I think many are overlooking — dividend settlement",
+   "replies": 29,
+   "reposts": 6,
+   "likes": 243,
+   "tickers": [
+    "SOXL",
+    "SOXS",
+    "SQQQ",
+    "NVD"
+   ],
+   "url": "https://x.com/DonCrypto_/status/2136498681893556505"
+  },
+  {
+   "side": "crypto",
+   "author": "Wu Blockchain",
+   "handle": "@WuBlockchain",
+   "time": "12-20 23:23",
+   "excerpt": "Grayscale: Regulated U.S. Institutions Expected to Trade Hyperliquid Perps and Tokenized Stocks in 2027",
+   "replies": 24,
+   "reposts": 17,
+   "likes": 111,
+   "tickers": [],
+   "url": "https://x.com/WuBlockchain/status/2134671083148357802"
+  },
+  {
+   "side": "crypto",
+   "author": "BeInCrypto",
+   "handle": "@beincrypto",
+   "time": "12-22 02:10",
+   "excerpt": "Wall Street is pushing back on stock perps. 33 US companies have objected to OKXICE listing tokenized versions of their shares.",
+   "replies": 2,
+   "reposts": 0,
+   "likes": 5,
+   "tickers": [],
+   "url": "https://x.com/beincrypto/status/2135075465534541900"
+  }
+ ]
 }

@@ -151,61 +151,97 @@
  "voices": [
   {
    "side": "crypto",
-   "author": "示例账号 · 合约交易员",
-   "handle": "@sample_trader",
-   "time": "13:47",
-   "excerpt": "币圈美股榜第一是 SOXL 不是 NVDA，第二是 ANT。华尔街在看英伟达，币圈在交易英伟达的影子，和 Anthropic。",
-   "replies": 96,
-   "reposts": 213,
-   "likes": 1284,
-   "tickers": [
-    "SOXL",
-    "ANT"
-   ],
-   "url": null
+   "author": "Coingecko",
+   "handle": "@coingecko",
+   "time": "12-26 13:51",
+   "excerpt": "Equity perps have traded over $4.23T in 2026, over 36x the $115.39B in tokenized equity spot volume.",
+   "replies": 48,
+   "reposts": 27,
+   "likes": 154,
+   "tickers": [],
+   "url": "https://x.com/coingecko/status/2136701385013969087"
   },
   {
    "side": "crypto",
-   "author": "示例账号 · 链上研究员",
-   "handle": "@sample_research",
-   "time": "12:18",
-   "excerpt": "ANT 多头账户不到一半，资金费却还是正的，多头在给空头付钱。空的人多还收钱，这个组合通常意味着有人在对面接。",
-   "replies": 41,
-   "reposts": 87,
-   "likes": 562,
+   "author": "Coingecko",
+   "handle": "@coingecko",
+   "time": "12-27 13:52",
+   "excerpt": "Tokenized equities spot volume hit a record $27.83B in November, driven partly by $NVDA trading.",
+   "replies": 19,
+   "reposts": 3,
+   "likes": 43,
    "tickers": [
-    "ANT"
+    "NVDA"
    ],
-   "url": null
+   "url": "https://x.com/coingecko/status/2137064035472277688"
   },
   {
-   "side": "tradfi",
-   "author": "示例账号 · 美股分析师",
-   "handle": "@sample_analyst",
-   "time": "14:05",
-   "excerpt": "英伟达仍是美股成交额的绝对核心，圣诞前夜提前收市前，资金还是围着 AI 链打转，杠杆 ETF 只是放大器。",
-   "replies": 58,
-   "reposts": 121,
-   "likes": 843,
+   "side": "crypto",
+   "author": "Wu Blockchain",
+   "handle": "@WuBlockchain",
+   "time": "12-23 00:00",
+   "excerpt": "ETFs and leveraged funds generated $362.7 billion, led by SOXL at $212.3 billion. Contracts referencing unlisted companies reached $7.21 billion, primarily Anthropic and OpenAI.",
+   "replies": 21,
+   "reposts": 4,
+   "likes": 37,
    "tickers": [
-    "NVDA",
-    "QQQ"
+    "SOXL",
+    "NVDA"
    ],
-   "url": null
+   "url": "https://x.com/WuBlockchain/status/2135405222591922647"
   },
   {
-   "side": "tradfi",
-   "author": "示例账号 · 宏观策略师",
-   "handle": "@sample_macro",
-   "time": "11:36",
-   "excerpt": "提前收市加圣诞假期，美股要连休三天半。假期里定价权暂时交给币圈，周一开盘大概率先补一波跳空。",
+   "side": "crypto",
+   "author": "Capy Research",
+   "handle": "@Capy_Research",
+   "time": "12-25 15:36",
+   "excerpt": "Who prices stocks on Christmas Day? US stock exchanges are closed today, but traders can still open positions on equity perps.",
    "replies": 33,
-   "reposts": 74,
-   "likes": 419,
+   "reposts": 4,
+   "likes": 39,
+   "tickers": [],
+   "url": "https://x.com/Capy_Research/status/2136365335741898903"
+  },
+  {
+   "side": "crypto",
+   "author": "Don |",
+   "handle": "@DonCrypto_",
+   "time": "12-26 00:25",
+   "excerpt": "as more crypto traders explore TradFi perps, there's one detail I think many are overlooking — dividend settlement",
+   "replies": 29,
+   "reposts": 6,
+   "likes": 243,
    "tickers": [
-    "SPY"
+    "SOXL",
+    "SOXS",
+    "SQQQ",
+    "NVD"
    ],
-   "url": null
+   "url": "https://x.com/DonCrypto_/status/2136498681893556505"
+  },
+  {
+   "side": "crypto",
+   "author": "Wu Blockchain",
+   "handle": "@WuBlockchain",
+   "time": "12-20 23:23",
+   "excerpt": "Grayscale: Regulated U.S. Institutions Expected to Trade Hyperliquid Perps and Tokenized Stocks in 2027",
+   "replies": 24,
+   "reposts": 17,
+   "likes": 111,
+   "tickers": [],
+   "url": "https://x.com/WuBlockchain/status/2134671083148357802"
+  },
+  {
+   "side": "crypto",
+   "author": "BeInCrypto",
+   "handle": "@beincrypto",
+   "time": "12-22 02:10",
+   "excerpt": "Wall Street is pushing back on stock perps. 33 US companies have objected to OKXICE listing tokenized versions of their shares.",
+   "replies": 2,
+   "reposts": 0,
+   "likes": 5,
+   "tickers": [],
+   "url": "https://x.com/beincrypto/status/2135075465534541900"
   }
  ]
 }
