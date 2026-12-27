@@ -2,18 +2,18 @@
  "rank": 4,
  "ticker": "MSTR",
  "name": "Strategy Inc Class A",
- "total_yi": 0.8835,
- "contract_yi": 0.8506,
- "tokenized_yi": 0.0329,
+ "total_yi": 0.8646,
+ "contract_yi": 0.8324,
+ "tokenized_yi": 0.0322,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6996,
-  "short_share": 0.3004
+  "long_share": 0.6989,
+  "short_share": 0.3011
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 7.72,
+ "share_pct": 7.61,
  "market_cap_yi": 278.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 22.58,
@@ -48,16 +48,16 @@
   null,
   null,
   1.57,
-  0.88
+  0.86
  ],
  "by_venue_yi": {
-  "Binance": 0.68,
-  "OKX": 0.11,
-  "Bitget": 0.06,
+  "Binance": 0.67,
+  "OKX": 0.1,
+  "Bitget": 0.05,
   "trade.xyz": 0.01,
   "Gate": 0.03
  },
- "generated_at": "2026-12-27 17:02 +08:00",
+ "generated_at": "2026-12-27 18:26 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -79,27 +79,27 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0003590793445106,
+   "rate_raw": 0.0001846909767733,
    "interval_hours": 8,
-   "rate_8h": 0.0003590793445106
+   "rate_8h": 0.0001846909767733
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000148,
+   "rate_raw": 5e-06,
    "interval_hours": 8.0,
-   "rate_8h": 0.000148
+   "rate_8h": 5e-06
   },
   {
    "venue": "Gate",
-   "rate_raw": 1.73e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 1.73e-05
+   "rate_8h": 0.0
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": -2.0498e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": -1.63984e-05
   }
  ],
  "turnover_history_yi": [
@@ -467,6 +467,6 @@
   null,
   null,
   1.57,
-  0.88
+  0.86
  ]
 }

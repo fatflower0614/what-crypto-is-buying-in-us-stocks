@@ -2,18 +2,18 @@
  "rank": 35,
  "ticker": "MUU",
  "name": "Direxion Daily MU Bull 2X ETF",
- "total_yi": 0.0341,
- "contract_yi": 0.0336,
- "tokenized_yi": 0.0005,
+ "total_yi": 0.0366,
+ "contract_yi": 0.0362,
+ "tokenized_yi": 0.0004,
  "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6035,
-  "short_share": 0.3965
+  "long_share": 0.6081,
+  "short_share": 0.3919
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.3,
+ "share_pct": 0.32,
  "market_cap_yi": 17.9,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 2.37,
@@ -48,7 +48,7 @@
   null,
   null,
   0.05,
-  0.03
+  0.04
  ],
  "by_venue_yi": {
   "Binance": 0.02,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 17:02 +08:00",
+ "generated_at": "2026-12-27 18:26 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -85,15 +85,15 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 4.3217e-06,
+   "rate_raw": 7.67942e-05,
    "interval_hours": 1,
-   "rate_8h": 3.45736e-05
+   "rate_8h": 0.0006143536
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": 2.47e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 2.47e-05
   },
   {
    "venue": "Bitget",
@@ -467,6 +467,6 @@
   null,
   null,
   0.05,
-  0.03
+  0.04
  ]
 }

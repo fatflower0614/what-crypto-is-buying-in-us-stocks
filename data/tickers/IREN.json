@@ -2,8 +2,8 @@
  "rank": 43,
  "ticker": "IREN",
  "name": "IREN Limited",
- "total_yi": 0.0189,
- "contract_yi": 0.0179,
+ "total_yi": 0.0191,
+ "contract_yi": 0.018,
  "tokenized_yi": 0.0011,
  "rank_change_24h": -5,
  "long_short_accounts": {
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 17:02 +08:00",
+ "generated_at": "2026-12-27 18:26 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -79,9 +79,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -1.1279e-06,
+   "rate_raw": 1.33817e-05,
    "interval_hours": 1,
-   "rate_8h": -9.0232e-06
+   "rate_8h": 0.0001070536
   },
   {
    "venue": "Bitget",

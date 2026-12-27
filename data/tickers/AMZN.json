@@ -1,11 +1,11 @@
 {
- "rank": 30,
+ "rank": 31,
  "ticker": "AMZN",
  "name": "Amazon.com, Inc.",
- "total_yi": 0.0509,
- "contract_yi": 0.0502,
+ "total_yi": 0.0449,
+ "contract_yi": 0.0442,
  "tokenized_yi": 0.0007,
- "rank_change_24h": -5,
+ "rank_change_24h": -6,
  "long_short_accounts": {
   "venue": "Binance",
   "long_share": 0.4071,
@@ -13,7 +13,7 @@
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.44,
+ "share_pct": 0.4,
  "market_cap_yi": 29650.7,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 38.25,
@@ -48,7 +48,7 @@
   null,
   null,
   0.1,
-  0.05
+  0.04
  ],
  "by_venue_yi": {
   "Binance": 0.03,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.01,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 17:02 +08:00",
+ "generated_at": "2026-12-27 18:26 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -467,6 +467,6 @@
   null,
   null,
   0.1,
-  0.05
+  0.04
  ]
 }

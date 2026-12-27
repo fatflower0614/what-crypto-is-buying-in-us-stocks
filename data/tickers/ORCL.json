@@ -1,19 +1,19 @@
 {
- "rank": 41,
+ "rank": 42,
  "ticker": "ORCL",
  "name": "Oracle Corporation",
- "total_yi": 0.0203,
- "contract_yi": 0.0198,
- "tokenized_yi": 0.0005,
- "rank_change_24h": 0,
+ "total_yi": 0.0193,
+ "contract_yi": 0.0189,
+ "tokenized_yi": 0.0004,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6496,
-  "short_share": 0.3504
+  "long_share": 0.6481,
+  "short_share": 0.3519
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.18,
+ "share_pct": 0.17,
  "market_cap_yi": 3768.6,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 11.07,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 17:02 +08:00",
+ "generated_at": "2026-12-27 18:26 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

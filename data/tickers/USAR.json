@@ -2,18 +2,18 @@
  "rank": 37,
  "ticker": "USAR",
  "name": "USA Rare Earth, Inc. Class A",
- "total_yi": 0.025,
- "contract_yi": 0.0241,
- "tokenized_yi": 0.0009,
+ "total_yi": 0.0261,
+ "contract_yi": 0.0249,
+ "tokenized_yi": 0.0012,
  "rank_change_24h": -5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5713,
-  "short_share": 0.4287
+  "long_share": 0.5714,
+  "short_share": 0.4286
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.22,
+ "share_pct": 0.23,
  "market_cap_yi": 26.2,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 3.24,
@@ -48,7 +48,7 @@
   null,
   null,
   0.06,
-  0.02
+  0.03
  ],
  "by_venue_yi": {
   "Binance": 0.02,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 17:02 +08:00",
+ "generated_at": "2026-12-27 18:26 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -85,9 +85,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -3.70383e-05,
+   "rate_raw": -4.73606e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0002963064
+   "rate_8h": -0.0003788848
   },
   {
    "venue": "Gate",
@@ -467,6 +467,6 @@
   null,
   null,
   0.06,
-  0.02
+  0.03
  ]
 }

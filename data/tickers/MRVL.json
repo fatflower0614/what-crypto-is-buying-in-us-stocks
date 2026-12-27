@@ -1,19 +1,19 @@
 {
- "rank": 34,
+ "rank": 33,
  "ticker": "MRVL",
  "name": "Marvell Technology, Inc.",
- "total_yi": 0.0376,
- "contract_yi": 0.0356,
- "tokenized_yi": 0.002,
- "rank_change_24h": -1,
+ "total_yi": 0.0391,
+ "contract_yi": 0.0367,
+ "tokenized_yi": 0.0024,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6379,
-  "short_share": 0.3621
+  "long_share": 0.6393,
+  "short_share": 0.3607
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.33,
+ "share_pct": 0.34,
  "market_cap_yi": 1410.5,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 12.02,
@@ -57,7 +57,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 17:02 +08:00",
+ "generated_at": "2026-12-27 18:26 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
