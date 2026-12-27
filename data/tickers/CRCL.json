@@ -1,24 +1,27 @@
 {
- "rank": 10,
+ "rank": 9,
  "ticker": "CRCL",
  "name": "Circle Internet Group, Inc. Class A",
- "total_yi": 0.3235,
- "contract_yi": 0.2912,
- "tokenized_yi": 0.0322,
- "rank_change_24h": 1,
+ "total_yi": 0.3583,
+ "contract_yi": 0.321,
+ "tokenized_yi": 0.0372,
+ "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7765,
-  "short_share": 0.2235
+  "long_share": 0.7744,
+  "short_share": 0.2256
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.79,
+ "share_pct": 2.91,
  "market_cap_yi": 122.9,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 3.08,
  "tradfi_sample": false,
  "etf_leverage": null,
+ "change_24h_pct": 0.33,
+ "change_venue": "Binance",
+ "sector": "加密概念",
  "turnover_30d_yi": [
   null,
   null,
@@ -49,16 +52,16 @@
   null,
   null,
   0.47,
-  0.32
+  0.36
  ],
  "by_venue_yi": {
-  "Binance": 0.21,
-  "OKX": 0.03,
-  "Bitget": 0.04,
+  "Binance": 0.23,
+  "OKX": 0.04,
+  "Bitget": 0.05,
   "trade.xyz": 0.02,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 21:27 +08:00",
+ "generated_at": "2026-12-27 22:13 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -91,9 +94,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 1.63883860367e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 1.63883860367e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
@@ -105,9 +108,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 1.12847e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 9.02776e-05,
    "max_leverage": 10
   }
  ],
@@ -119,6 +122,17 @@
   "Gate": 50
  },
  "news": [
+  {
+   "kicker": "个股 · CRCL",
+   "headline": "Coinbase’s Christmas Hack “Could Be Costly.” Circle Has 31% of USDC Riding on Coinbase",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 17:57",
+   "tickers": [
+    "CRCL"
+   ],
+   "url": "https://www.tikr.com/blog/coinbases-christmas-hack-could-be-costly-circle-has-31-of-usdc-riding-on-coinbase?ref=yahoofinance&tlnk=yf-261227-3pq8pvqg&.tsrc=rss"
+  },
   {
    "kicker": "个股 · CRCL",
    "headline": "Coinbase, Circle and Block compared amid crypto equity rebound",
@@ -140,17 +154,6 @@
     "CRCL"
    ],
    "url": "https://thewolfden.substack.com/p/circle-is-betting-300-million-on?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · CRCL",
-   "headline": "Circle Soars 15% in a Week, Coinbase Up 13%: “The Market Has Lost the Plot,” Says Circle’s CEO",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-24 11:23",
-   "tickers": [
-    "CRCL"
-   ],
-   "url": "https://www.tikr.com/blog/circle-soars-15-in-a-week-coinbase-up-13-the-market-has-lost-the-plot-says-circles-ceo?ref=yahoofinance&tlnk=yf-261224-q9pj53pf&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -518,6 +521,6 @@
   null,
   null,
   0.47,
-  0.32
+  0.36
  ]
 }

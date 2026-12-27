@@ -2,23 +2,26 @@
  "rank": 2,
  "ticker": "SOXL",
  "name": "Direxion Daily Semiconductor Bull 3X ETF",
- "total_yi": 1.3681,
- "contract_yi": 1.3363,
- "tokenized_yi": 0.0318,
+ "total_yi": 1.5628,
+ "contract_yi": 1.5107,
+ "tokenized_yi": 0.0521,
  "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7456,
-  "short_share": 0.2544
+  "long_share": 0.745,
+  "short_share": 0.255
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 11.82,
+ "share_pct": 12.69,
  "market_cap_yi": 158.1,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 44.39,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
+ "change_24h_pct": 1.08,
+ "change_venue": "Binance",
+ "sector": "杠杆 ETF",
  "turnover_30d_yi": [
   null,
   null,
@@ -49,16 +52,16 @@
   null,
   null,
   2.49,
-  1.37
+  1.56
  ],
  "by_venue_yi": {
-  "Binance": 0.67,
-  "OKX": 0.35,
-  "Bitget": 0.21,
-  "trade.xyz": 0.06,
-  "Gate": 0.08
+  "Binance": 0.77,
+  "OKX": 0.39,
+  "Bitget": 0.25,
+  "trade.xyz": 0.07,
+  "Gate": 0.09
  },
- "generated_at": "2026-12-27 21:27 +08:00",
+ "generated_at": "2026-12-27 22:13 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -84,9 +87,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 6.18688342126e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 6.18688342126e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
@@ -105,9 +108,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 2.56832e-05,
+   "rate_raw": 6.21037e-05,
    "interval_hours": 1,
-   "rate_8h": 0.0002054656,
+   "rate_8h": 0.0004968296,
    "max_leverage": 10
   }
  ],
@@ -518,6 +521,6 @@
   null,
   null,
   2.49,
-  1.37
+  1.56
  ]
 }

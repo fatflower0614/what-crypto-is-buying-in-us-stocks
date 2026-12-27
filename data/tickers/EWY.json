@@ -1,24 +1,27 @@
 {
- "rank": 8,
+ "rank": 11,
  "ticker": "EWY",
  "name": "iShares MSCI South Korea ETF",
- "total_yi": 0.4623,
- "contract_yi": 0.4605,
+ "total_yi": 0.2986,
+ "contract_yi": 0.2969,
  "tokenized_yi": 0.0018,
- "rank_change_24h": 10,
+ "rank_change_24h": 7,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5312,
-  "short_share": 0.4688
+  "long_share": 0.5256,
+  "short_share": 0.4744
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 3.99,
+ "share_pct": 2.43,
  "market_cap_yi": 188.8,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 7.29,
  "tradfi_sample": false,
  "etf_leverage": null,
+ "change_24h_pct": 0.21,
+ "change_venue": "Binance",
+ "sector": "韩国与亚太",
  "turnover_30d_yi": [
   null,
   null,
@@ -49,16 +52,16 @@
   null,
   null,
   0.2,
-  0.46
+  0.3
  ],
  "by_venue_yi": {
-  "Binance": 0.36,
-  "OKX": 0.03,
-  "Bitget": 0.01,
+  "Binance": 0.21,
+  "OKX": 0.02,
+  "Bitget": 0.0,
   "trade.xyz": 0.05,
   "Gate": 0.02
  },
- "generated_at": "2026-12-27 21:27 +08:00",
+ "generated_at": "2026-12-27 22:13 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -84,9 +87,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 5.1088e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 4.08704e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 20
   },
   {
@@ -118,41 +121,7 @@
   "trade.xyz": 20,
   "Gate": 100
  },
- "news": [
-  {
-   "kicker": "个股 · EWY",
-   "headline": "EWY Is a Bet on South Korea. $129,525 of Every $300,000 Sits in Two Chipmakers",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "11-26 07:03",
-   "tickers": [
-    "EWY"
-   ],
-   "url": "https://247wallst.com/investing/etf/2026/11/25/ewy-is-a-bet-on-south-korea-129525-of-every-300000-sits-in-two-chipmakers/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · EWY",
-   "headline": "EWY Jun 2027 274.900 put (EWY270617P00274900) stock price, news, quote and history",
-   "dek": "",
-   "source": "Yahoo Finance Australia",
-   "time": "12-27 16:29",
-   "tickers": [
-    "EWY"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4cGNyN1MwMl80T1JxcWVjTk9lQjY0VzA5N3F2WndXZTQyYVpjZUdJODlwdG1rQjFfM1BZSVpRZ2lYYjdPQnBxVU9SaXBMMmxiSFQxRkw5U2xLV0FoRU1qTGpQYmQ?oc=5"
-  },
-  {
-   "kicker": "个股 · EWY",
-   "headline": "EWY: Here's A Way To Get Exposure To Korean AI (NYSEARCA:EWY)",
-   "dek": "",
-   "source": "Seeking Alpha",
-   "time": "12-24 00:06",
-   "tickers": [
-    "EWY"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ2p2bHYyT0VYM0xuM0pVZ3h1RGc1YUJaTHRDOHAzR0R3UFh1c2dPa1p1Uk9ZNlltNXdOcGc3blp4R1hMNnhta0pJZWZXVjc2MUF0emJDaGdyY3JqdFBFQzlCRUFVVzNzaEJ4NWRsaEoteDNtLVYzT3RnRHNEcV8zcFdGcnR3S2Q2empyWTRB?oc=5"
-  }
- ],
+ "news": [],
  "turnover_history_yi": [
   null,
   null,
@@ -518,6 +487,6 @@
   null,
   null,
   0.2,
-  0.46
+  0.3
  ]
 }

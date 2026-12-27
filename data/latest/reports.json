@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 21:27 +08:00",
+ "generated_at": "2026-12-27 22:13 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -20,8 +20,8 @@
   {
    "type": "日报",
    "date": "2026-12-27",
-   "headline": "ANT 估值超十一家巨头，币圈美股前二由它与 SOXL 包揽，SPY 遭冷落",
-   "dek": "据 TrendSpider 对比，ANT 市值 2.1 万亿美元，超甲骨文、英特尔、奈飞等十一家公司合计；币圈美股前十名占全部币圈美股总成交的 70.6%，其中前二 ANT 与 SOXL 合计占 24.9%。反差在于：SPY 在传统美股成交居首，在币圈却只排第十六位。",
+   "headline": "NVDA 回购加码、ANT 估值碾压，AI 链领跑币圈美股总成交",
+   "dek": "据 Beth Kindig 发文，NVDA 新增 150.0 十亿美元回购，授权总额达 227.0 十亿美元；TrendSpider 称 ANT 市值超多家巨头合计。币圈美股前十占全部币圈美股总成交的 70.3%，其中 ANT 与 SOXL 为币圈美股成交前二，两边都热，而传统美股成交第一的 SPY 未进币圈前十。",
    "tickers": [
     "ANT",
     "SOXL",

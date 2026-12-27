@@ -1,24 +1,27 @@
 {
- "rank": 11,
+ "rank": 10,
  "ticker": "SOXS",
  "name": "Direxion Daily Semiconductor Bear 3X ETF",
- "total_yi": 0.2771,
- "contract_yi": 0.2679,
- "tokenized_yi": 0.0092,
- "rank_change_24h": -1,
+ "total_yi": 0.3019,
+ "contract_yi": 0.2922,
+ "tokenized_yi": 0.0097,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6065,
-  "short_share": 0.3935
+  "long_share": 0.6013,
+  "short_share": 0.3987
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.39,
+ "share_pct": 2.45,
  "market_cap_yi": 13.0,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 18.5,
  "tradfi_sample": false,
  "etf_leverage": "3x空",
+ "change_24h_pct": -1.03,
+ "change_venue": "Binance",
+ "sector": "杠杆 ETF",
  "turnover_30d_yi": [
   null,
   null,
@@ -49,16 +52,16 @@
   null,
   null,
   0.55,
-  0.28
+  0.3
  ],
  "by_venue_yi": {
-  "Binance": 0.16,
+  "Binance": 0.18,
   "OKX": 0.05,
-  "Bitget": 0.05,
+  "Bitget": 0.06,
   "trade.xyz": 0.01,
   "Gate": 0.01
  },
- "generated_at": "2026-12-27 21:27 +08:00",
+ "generated_at": "2026-12-27 22:13 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -105,9 +108,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -2.17874e-05,
+   "rate_raw": -5.62596e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0001742992,
+   "rate_8h": -0.0004500768,
    "max_leverage": 10
   }
  ],
@@ -118,7 +121,41 @@
   "trade.xyz": 10,
   "Gate": 100
  },
- "news": [],
+ "news": [
+  {
+   "kicker": "个股 · SOXS",
+   "headline": "Nasdaq, Dow, S&P 500 Futures Gain As Jensen Huang’s Return To Nvidia Sparks $3T Market Rally: SOXS, IBRX, HPE, TSM In Focus",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "11-24 10:13",
+   "tickers": [
+    "SOXS"
+   ],
+   "url": "https://stocktwits.com/news-articles/markets/equity/stock-market-today-nasdaq-dow-futures-rise-jensen-huang-returns-nvidia/cNbrsSNR9jM?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SOXS",
+   "headline": "SOXS Jumps 11% as Micron Slides on Fears of Fiercer Chinese Memory Chip Competition",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "07-16 00:33",
+   "tickers": [
+    "SOXS"
+   ],
+   "url": "https://247wallst.com/investing/etf/2026/07/15/soxs-jumps-11-as-micron-slides-on-fears-of-fiercer-chinese-memory-chip-competition/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SOXS",
+   "headline": "Why the SOXS Semiconductor Bear ETF Is Surging as Chip Stocks Sell Off",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "07-20 00:31",
+   "tickers": [
+    "SOXS"
+   ],
+   "url": "https://247wallst.com/investing/2026/07/19/why-the-soxs-semiconductor-bear-etf-is-surging-as-chip-stocks-sell-off/?.tsrc=rss"
+  }
+ ],
  "turnover_history_yi": [
   null,
   null,
@@ -484,6 +521,6 @@
   null,
   null,
   0.55,
-  0.28
+  0.3
  ]
 }

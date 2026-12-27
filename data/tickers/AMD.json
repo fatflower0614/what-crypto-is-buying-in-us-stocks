@@ -2,23 +2,26 @@
  "rank": 28,
  "ticker": "AMD",
  "name": "Advanced Micro Devices, Inc.",
- "total_yi": 0.0535,
- "contract_yi": 0.0523,
- "tokenized_yi": 0.0012,
+ "total_yi": 0.0588,
+ "contract_yi": 0.0573,
+ "tokenized_yi": 0.0015,
  "rank_change_24h": -7,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5508,
-  "short_share": 0.4492
+  "long_share": 0.5472,
+  "short_share": 0.4528
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.46,
+ "share_pct": 0.48,
  "market_cap_yi": 7890.5,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 44.03,
  "tradfi_sample": false,
  "etf_leverage": null,
+ "change_24h_pct": 0.29,
+ "change_venue": "Binance",
+ "sector": "半导体与存储",
  "turnover_30d_yi": [
   null,
   null,
@@ -49,16 +52,16 @@
   null,
   null,
   0.14,
-  0.05
+  0.06
  ],
  "by_venue_yi": {
-  "Binance": 0.04,
+  "Binance": 0.05,
   "OKX": 0.0,
   "Bitget": 0.0,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 21:27 +08:00",
+ "generated_at": "2026-12-27 22:13 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -83,6 +86,13 @@
    "max_leverage": 25
   },
   {
+   "venue": "Bitget",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 20
+  },
+  {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
@@ -95,13 +105,6 @@
    "interval_hours": 1,
    "rate_8h": 5e-05,
    "max_leverage": 10
-  },
-  {
-   "venue": "Bitget",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 20
   },
   {
    "venue": "Gate",
@@ -484,6 +487,6 @@
   null,
   null,
   0.14,
-  0.05
+  0.06
  ]
 }

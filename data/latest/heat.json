@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 21:27 +08:00",
+ "generated_at": "2026-12-27 22:13 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -38,13 +38,13 @@
   {
    "rank": 4,
    "ticker": "AMD",
-   "mentions": 8,
+   "mentions": 9,
    "rank_change_24h": 0
   },
   {
    "rank": 5,
    "ticker": "QQQ",
-   "mentions": 8,
+   "mentions": 9,
    "rank_change_24h": 3
   },
   {
@@ -69,7 +69,7 @@
    "rank": 9,
    "ticker": "BJ",
    "mentions": 5,
-   "rank_change_24h": 218
+   "rank_change_24h": 216
   },
   {
    "rank": 10,
@@ -149,19 +149,19 @@
  "volume_compare": [
   {
    "ticker": "ANT",
-   "crypto_yi": 1.52,
+   "crypto_yi": 1.63,
    "tradfi_yi_usd": 163.37,
    "sample": false
   },
   {
    "ticker": "SOXL",
-   "crypto_yi": 1.37,
+   "crypto_yi": 1.56,
    "tradfi_yi_usd": 44.39,
    "sample": false
   },
   {
    "ticker": "NVDA",
-   "crypto_yi": 1.36,
+   "crypto_yi": 1.49,
    "tradfi_yi_usd": 165.69,
    "sample": false
   }

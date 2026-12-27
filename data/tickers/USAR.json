@@ -1,24 +1,27 @@
 {
- "rank": 36,
+ "rank": 37,
  "ticker": "USAR",
  "name": "USA Rare Earth, Inc. Class A",
- "total_yi": 0.0274,
- "contract_yi": 0.0262,
+ "total_yi": 0.0285,
+ "contract_yi": 0.0273,
  "tokenized_yi": 0.0012,
- "rank_change_24h": -4,
+ "rank_change_24h": -5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5805,
-  "short_share": 0.4195
+  "long_share": 0.5807,
+  "short_share": 0.4193
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.24,
+ "share_pct": 0.23,
  "market_cap_yi": 26.2,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 3.24,
  "tradfi_sample": false,
  "etf_leverage": null,
+ "change_24h_pct": -0.39,
+ "change_venue": "Binance",
+ "sector": "大盘与稀缺",
  "turnover_30d_yi": [
   null,
   null,
@@ -58,7 +61,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 21:27 +08:00",
+ "generated_at": "2026-12-27 22:13 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -91,9 +94,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 0.0001209282,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.0009674256,
    "max_leverage": 10
   },
   {

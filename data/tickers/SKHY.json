@@ -2,23 +2,26 @@
  "rank": 14,
  "ticker": "SKHY",
  "name": "SKHY",
- "total_yi": 0.2068,
- "contract_yi": 0.2021,
- "tokenized_yi": 0.0047,
+ "total_yi": 0.2254,
+ "contract_yi": 0.2197,
+ "tokenized_yi": 0.0056,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6435,
-  "short_share": 0.3565
+  "long_share": 0.6431,
+  "short_share": 0.3569
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.79,
+ "share_pct": 1.83,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
+ "change_24h_pct": 0.35,
+ "change_venue": "Binance",
+ "sector": "半导体与存储",
  "turnover_30d_yi": [
   null,
   null,
@@ -49,16 +52,16 @@
   null,
   null,
   0.27,
-  0.21
+  0.23
  ],
  "by_venue_yi": {
-  "Binance": 0.1,
+  "Binance": 0.11,
   "OKX": 0.03,
   "Bitget": 0.03,
   "trade.xyz": 0.01,
   "Gate": 0.04
  },
- "generated_at": "2026-12-27 21:27 +08:00",
+ "generated_at": "2026-12-27 22:13 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -90,13 +93,6 @@
    "max_leverage": 100
   },
   {
-   "venue": "Bitget",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 100
-  },
-  {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
@@ -104,10 +100,17 @@
    "max_leverage": 50
   },
   {
+   "venue": "Bitget",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 100
+  },
+  {
    "venue": "trade.xyz",
-   "rate_raw": 8.246e-07,
+   "rate_raw": 8.2823e-06,
    "interval_hours": 1,
-   "rate_8h": 6.5968e-06,
+   "rate_8h": 6.62584e-05,
    "max_leverage": 10
   }
  ],
@@ -484,6 +487,6 @@
   null,
   null,
   0.27,
-  0.21
+  0.23
  ]
 }

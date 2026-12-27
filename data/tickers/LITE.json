@@ -2,14 +2,14 @@
  "rank": 41,
  "ticker": "LITE",
  "name": "Lumentum Holdings, Inc.",
- "total_yi": 0.0197,
- "contract_yi": 0.0195,
+ "total_yi": 0.0215,
+ "contract_yi": 0.0213,
  "tokenized_yi": 0.0002,
  "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6024,
-  "short_share": 0.3976
+  "long_share": 0.5976,
+  "short_share": 0.4024
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -19,6 +19,9 @@
  "tradfi_turnover_yi_usd": 10.62,
  "tradfi_sample": false,
  "etf_leverage": null,
+ "change_24h_pct": 0.28,
+ "change_venue": "Binance",
+ "sector": "半导体与存储",
  "turnover_30d_yi": [
   null,
   null,
@@ -58,7 +61,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 21:27 +08:00",
+ "generated_at": "2026-12-27 22:13 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

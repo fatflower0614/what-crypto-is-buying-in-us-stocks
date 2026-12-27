@@ -2,14 +2,14 @@
  "rank": 43,
  "ticker": "ORCL",
  "name": "Oracle Corporation",
- "total_yi": 0.0186,
- "contract_yi": 0.0181,
- "tokenized_yi": 0.0004,
+ "total_yi": 0.0194,
+ "contract_yi": 0.019,
+ "tokenized_yi": 0.0005,
  "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6466,
-  "short_share": 0.3534
+  "long_share": 0.645,
+  "short_share": 0.355
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -19,6 +19,9 @@
  "tradfi_turnover_yi_usd": 11.07,
  "tradfi_sample": false,
  "etf_leverage": null,
+ "change_24h_pct": 0.12,
+ "change_venue": "Binance",
+ "sector": "AI 与大模型",
  "turnover_30d_yi": [
   null,
   null,
@@ -58,7 +61,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 21:27 +08:00",
+ "generated_at": "2026-12-27 22:13 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -97,18 +100,18 @@
    "max_leverage": 10
   },
   {
-   "venue": "OKX",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
-   "rate_8h": 0.0,
-   "max_leverage": 20
-  },
-  {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 50
+  },
+  {
+   "venue": "OKX",
+   "rate_raw": 0.0,
+   "interval_hours": 8,
+   "rate_8h": 0.0,
+   "max_leverage": 20
   }
  ],
  "max_leverage_by_venue": {

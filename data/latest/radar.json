@@ -1,0 +1,1310 @@
+{
+ "generated_at": "2026-12-27 22:13 +08:00",
+ "sample": false,
+ "source_status": {
+  "binance_perp": "ok",
+  "binance_bstocks": "ok",
+  "okx": "ok",
+  "bitget": "ok",
+  "gate": "ok",
+  "tradexyz": "ok",
+  "tradingview": "ok",
+  "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
+  "headline": "llm:deepseek-v4-flash-0731",
+  "okx_strip": "ok"
+ },
+ "heatmap": [
+  {
+   "ticker": "ANT",
+   "name": "Anthropic, PBC Class A",
+   "sector": "AI 与大模型",
+   "total_yi": 1.6261,
+   "share_pct": 13.21,
+   "change_24h_pct": -0.26,
+   "change_venue": "Binance",
+   "rank_change_24h": 1,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": {
+    "title": "As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns",
+    "url": "https://www.ibtimes.com/anthropic-openai-data-center-community-engagement-jobs-3811311?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "kind": "news",
+    "time": "12-27 21:59"
+   }
+  },
+  {
+   "ticker": "SOXL",
+   "name": "Direxion Daily Semiconductor Bull 3X ETF",
+   "sector": "杠杆 ETF",
+   "total_yi": 1.5628,
+   "share_pct": 12.69,
+   "change_24h_pct": 1.08,
+   "change_venue": "Binance",
+   "rank_change_24h": -1,
+   "etf_leverage": "3x多",
+   "top_venue": "Binance",
+   "event": {
+    "title": "Kash Patel’s Disclosure Shows a Big SOXL Buy the Day Trump Said “Great Time to Buy”",
+    "url": "https://247wallst.com/investing/2026/12/10/kash-patels-disclosure-shows-a-big-soxl-buy-the-day-trump-said-great-time-to-buy/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "kind": "news",
+    "time": "12-10 20:07"
+   }
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corporation",
+   "sector": "半导体与存储",
+   "total_yi": 1.492,
+   "share_pct": 12.12,
+   "change_24h_pct": 0.67,
+   "change_venue": "Binance",
+   "rank_change_24h": 0,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": {
+    "title": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
+    "url": "https://www.fool.com/investing/2026/12/27/a-25-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "kind": "news",
+    "time": "12-27 20:41"
+   }
+  },
+  {
+   "ticker": "MSTR",
+   "name": "Strategy Inc Class A",
+   "sector": "加密概念",
+   "total_yi": 0.9995,
+   "share_pct": 8.12,
+   "change_24h_pct": 0.93,
+   "change_venue": "Binance",
+   "rank_change_24h": 0,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": {
+    "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque",
+    "url": "https://247wallst.com/investing/2026/12/25/strategy-is-bleeding-with-bitcoin-while-bears-scream-collapse-i-cant-stop-buying-the-torque/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "kind": "news",
+    "time": "12-25 23:13"
+   }
+  },
+  {
+   "ticker": "KORU",
+   "name": "Direxion Daily MSCI South Korea Bull 3X ETF",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.7336,
+   "share_pct": 5.96,
+   "change_24h_pct": 0.54,
+   "change_venue": "Binance",
+   "rank_change_24h": 3,
+   "etf_leverage": "3x多",
+   "top_venue": "Binance",
+   "event": {
+    "title": "KORU: Why South Korea Stocks Could Stabilize In 2027 (Rating Upgrade) (NYSEARCA:KORU)",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ29EMXJZMS1YMm5neEhVZU5iZnYwSElsLUFNSTRXbEMzMlQ2MXh5UC1LMFo5VnpZOU1UXzUweGhac2d2RFVqTmJSNUkxTks5cEtackdRblB0UU5yTGtZMU1DLUtnTkhwQ3l2eE56bW9wTk1ZZkljcTV1MFJ0eUc3MjRoZ2gxSktieC1EcW9NR3pUSFB6ZjJiZkVRRDc0dlh5elE?oc=5",
+    "source": "Seeking Alpha",
+    "kind": "news",
+    "time": "12-22 04:23"
+   }
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology, Inc.",
+   "sector": "半导体与存储",
+   "total_yi": 0.6563,
+   "share_pct": 5.33,
+   "change_24h_pct": 0.19,
+   "change_venue": "Binance",
+   "rank_change_24h": 1,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": {
+    "title": "A US Chip Blockade Invites China’s “Chokehold on Rare Earths.” Micron’s $3 Billion Supply-Chain Plan Looks Like Smart Insurance",
+    "url": "https://www.tikr.com/blog/a-us-chip-blockade-invites-chinas-chokehold-on-rare-earths-microns-3-billion-supply-chain-plan-looks-like-smart-insurance?ref=yahoofinance&tlnk=yf-261227-xx878p3x&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "kind": "news",
+    "time": "12-27 19:25"
+   }
+  },
+  {
+   "ticker": "SNDK",
+   "name": "Sandisk Corporation",
+   "sector": "半导体与存储",
+   "total_yi": 0.5679,
+   "share_pct": 4.61,
+   "change_24h_pct": 0.09,
+   "change_venue": "Binance",
+   "rank_change_24h": -2,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": {
+    "title": "Sandisk Is Up 154.2% in 2026 but 70% Below Its High. $88.9 Billion of Contracts Must Hold",
+    "url": "https://www.tikr.com/blog/sandisk-is-up-154-2-in-2026-but-70-below-its-high-88-9-billion-of-contracts-must-hold?ref=yahoofinance&tlnk=yf-261226-jhxgh3mc&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "kind": "news",
+    "time": "12-27 01:50"
+   }
+  },
+  {
+   "ticker": "SPCX",
+   "name": "Space Exploration Technologies Corp",
+   "sector": "大盘与稀缺",
+   "total_yi": 0.3621,
+   "share_pct": 2.94,
+   "change_24h_pct": 0.21,
+   "change_venue": "Binance",
+   "rank_change_24h": 1,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": {
+    "title": "Musk: “Truth Is the First Casualty in War.” A Bill to Pause SpaceX’s Federal Funds Is the Bigger Risk",
+    "url": "https://www.tikr.com/blog/musk-truth-is-the-first-casualty-in-war-a-bill-to-pause-spacexs-federal-funds-is-the-bigger-risk?ref=yahoofinance&tlnk=yf-261227-849729p7&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "kind": "news",
+    "time": "12-27 21:07"
+   }
+  },
+  {
+   "ticker": "CRCL",
+   "name": "Circle Internet Group, Inc. Class A",
+   "sector": "加密概念",
+   "total_yi": 0.3583,
+   "share_pct": 2.91,
+   "change_24h_pct": 0.33,
+   "change_venue": "Binance",
+   "rank_change_24h": 2,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": {
+    "title": "Coinbase’s Christmas Hack “Could Be Costly.” Circle Has 31% of USDC Riding on Coinbase",
+    "url": "https://www.tikr.com/blog/coinbases-christmas-hack-could-be-costly-circle-has-31-of-usdc-riding-on-coinbase?ref=yahoofinance&tlnk=yf-261227-3pq8pvqg&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "kind": "news",
+    "time": "12-27 17:57"
+   }
+  },
+  {
+   "ticker": "SOXS",
+   "name": "Direxion Daily Semiconductor Bear 3X ETF",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.3019,
+   "share_pct": 2.45,
+   "change_24h_pct": -1.03,
+   "change_venue": "Binance",
+   "rank_change_24h": 0,
+   "etf_leverage": "3x空",
+   "top_venue": "Binance",
+   "event": {
+    "title": "as more crypto traders explore TradFi perps, there's one detail I think many are overlooking — dividend settlement",
+    "url": "https://x.com/DonCrypto_/status/2136498681893556505",
+    "source": "Don |",
+    "kind": "voice",
+    "time": "12-26 00:25"
+   }
+  },
+  {
+   "ticker": "EWY",
+   "name": "iShares MSCI South Korea ETF",
+   "sector": "韩国与亚太",
+   "total_yi": 0.2986,
+   "share_pct": 2.43,
+   "change_24h_pct": 0.21,
+   "change_venue": "Binance",
+   "rank_change_24h": 7,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "QQQ",
+   "name": "Invesco QQQ Trust Series I",
+   "sector": "大盘与稀缺",
+   "total_yi": 0.2922,
+   "share_pct": 2.37,
+   "change_24h_pct": 0.13,
+   "change_venue": "Binance",
+   "rank_change_24h": 0,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet Inc. Class A",
+   "sector": "科技蓝筹",
+   "total_yi": 0.2501,
+   "share_pct": 2.03,
+   "change_24h_pct": 0.29,
+   "change_venue": "Binance",
+   "rank_change_24h": 1,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "SKHY",
+   "name": "SKHY",
+   "sector": "半导体与存储",
+   "total_yi": 0.2254,
+   "share_pct": 1.83,
+   "change_24h_pct": 0.35,
+   "change_venue": "Binance",
+   "rank_change_24h": 1,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "COIN",
+   "name": "Coinbase Global, Inc. Class A",
+   "sector": "加密概念",
+   "total_yi": 0.2085,
+   "share_pct": 1.69,
+   "change_24h_pct": 0.88,
+   "change_venue": "Binance",
+   "rank_change_24h": -9,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": {
+    "title": "The S&P 500's best & worst stocks of 2026 with 4 trading days left: Best: Moderna +751%, Sandisk +195%, Dell +194%... Worst: Coinbase -55%.",
+    "url": "https://x.com/wallstengine/status/2137144399595450392",
+    "source": "Wall St Engine",
+    "kind": "voice",
+    "time": "12-27 19:11"
+   }
+  },
+  {
+   "ticker": "SPY",
+   "name": "State Street SPDR S&P 500 ETF",
+   "sector": "大盘与稀缺",
+   "total_yi": 0.1493,
+   "share_pct": 1.21,
+   "change_24h_pct": 0.02,
+   "change_venue": "Binance",
+   "rank_change_24h": -3,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": {
+    "title": "US M2 money supply jumped +$91 billion in November to a record $23.62 trillion (+6.2% YoY), marking its 5th consecutive month of accelerating growth.",
+    "url": "https://x.com/KobeissiLetter/status/2136958941519052909",
+    "source": "The Kobeissi Letter",
+    "kind": "voice",
+    "time": "12-27 06:54"
+   }
+  },
+  {
+   "ticker": "SNXX",
+   "name": "SNXX",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.1156,
+   "share_pct": 0.94,
+   "change_24h_pct": 0.07,
+   "change_venue": "Binance",
+   "rank_change_24h": 2,
+   "etf_leverage": "2x多",
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "sector": "科技蓝筹",
+   "total_yi": 0.1098,
+   "share_pct": 0.89,
+   "change_24h_pct": 0.06,
+   "change_venue": "Binance",
+   "rank_change_24h": 5,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": {
+    "title": "After adding $150B to its share repurchase plan, Nvidia $NVDA has $227B in repurchases authorized before end of FY28 — nearly double Apple's $AAPL record five-q",
+    "url": "https://x.com/Beth_Kindig/status/2136945722750840917",
+    "source": "Beth Kindig",
+    "kind": "voice",
+    "time": "12-27 06:02"
+   }
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "sector": "科技蓝筹",
+   "total_yi": 0.1075,
+   "share_pct": 0.87,
+   "change_24h_pct": -0.04,
+   "change_venue": "Binance",
+   "rank_change_24h": -3,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms Inc Class A",
+   "sector": "科技蓝筹",
+   "total_yi": 0.107,
+   "share_pct": 0.87,
+   "change_24h_pct": -0.07,
+   "change_venue": "Binance",
+   "rank_change_24h": -3,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "INTC",
+   "name": "Intel Corporation",
+   "sector": "半导体与存储",
+   "total_yi": 0.1021,
+   "share_pct": 0.83,
+   "change_24h_pct": 0.39,
+   "change_venue": "Binance",
+   "rank_change_24h": 5,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "BMNR",
+   "name": "BitMine Immersion Technologies Inc",
+   "sector": "加密概念",
+   "total_yi": 0.0911,
+   "share_pct": 0.74,
+   "change_24h_pct": 0.44,
+   "change_venue": "Binance",
+   "rank_change_24h": 2,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "TQQQ",
+   "name": "ProShares UltraPro QQQ",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.0881,
+   "share_pct": 0.72,
+   "change_24h_pct": 0.26,
+   "change_venue": "Binance",
+   "rank_change_24h": -3,
+   "etf_leverage": "3x多",
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "NVD",
+   "name": "NVD",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.0765,
+   "share_pct": 0.62,
+   "change_24h_pct": -0.04,
+   "change_venue": "Binance",
+   "rank_change_24h": 5,
+   "etf_leverage": "2x空",
+   "top_venue": "Binance",
+   "event": {
+    "title": "as more crypto traders explore TradFi perps, there's one detail I think many are overlooking — dividend settlement",
+    "url": "https://x.com/DonCrypto_/status/2136498681893556505",
+    "source": "Don |",
+    "kind": "voice",
+    "time": "12-26 00:25"
+   }
+  },
+  {
+   "ticker": "MSTU",
+   "name": "MSTU",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.0715,
+   "share_pct": 0.58,
+   "change_24h_pct": 1.85,
+   "change_venue": "Binance",
+   "rank_change_24h": -3,
+   "etf_leverage": "2x多",
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "NBIS",
+   "name": "Nebius Group N.V. Class A",
+   "sector": "AI 与大模型",
+   "total_yi": 0.0711,
+   "share_pct": 0.58,
+   "change_24h_pct": 0.46,
+   "change_venue": "Binance",
+   "rank_change_24h": 5,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "HOOD",
+   "name": "Robinhood Markets, Inc. Class A",
+   "sector": "加密概念",
+   "total_yi": 0.0643,
+   "share_pct": 0.52,
+   "change_24h_pct": 0.38,
+   "change_venue": "Binance",
+   "rank_change_24h": 0,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "sector": "半导体与存储",
+   "total_yi": 0.0588,
+   "share_pct": 0.48,
+   "change_24h_pct": 0.29,
+   "change_venue": "Binance",
+   "rank_change_24h": -7,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "DRAM",
+   "name": "DRAM",
+   "sector": "半导体与存储",
+   "total_yi": 0.0577,
+   "share_pct": 0.47,
+   "change_24h_pct": 0.27,
+   "change_venue": "Binance",
+   "rank_change_24h": -1,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "sector": "半导体与存储",
+   "total_yi": 0.0505,
+   "share_pct": 0.41,
+   "change_24h_pct": 0.43,
+   "change_venue": "Binance",
+   "rank_change_24h": 5,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "MUU",
+   "name": "Direxion Daily MU Bull 2X ETF",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.0496,
+   "share_pct": 0.4,
+   "change_24h_pct": 0.45,
+   "change_venue": "Binance",
+   "rank_change_24h": 3,
+   "etf_leverage": "2x多",
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon.com, Inc.",
+   "sector": "科技蓝筹",
+   "total_yi": 0.0492,
+   "share_pct": 0.4,
+   "change_24h_pct": 0.29,
+   "change_venue": "Binance",
+   "rank_change_24h": -7,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "MRVL",
+   "name": "Marvell Technology, Inc.",
+   "sector": "半导体与存储",
+   "total_yi": 0.048,
+   "share_pct": 0.39,
+   "change_24h_pct": 0.21,
+   "change_venue": "Binance",
+   "rank_change_24h": 0,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "NVDL",
+   "name": "GraniteShares 2x Long NVDA Daily ETF",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.0399,
+   "share_pct": 0.32,
+   "change_24h_pct": 1.47,
+   "change_venue": "Binance",
+   "rank_change_24h": 3,
+   "etf_leverage": "2x多",
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft Corporation",
+   "sector": "科技蓝筹",
+   "total_yi": 0.0305,
+   "share_pct": 0.25,
+   "change_24h_pct": 0.04,
+   "change_venue": "Binance",
+   "rank_change_24h": 8,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "CRWV",
+   "name": "CoreWeave, Inc. Class A",
+   "sector": "AI 与大模型",
+   "total_yi": 0.03,
+   "share_pct": 0.24,
+   "change_24h_pct": 0.34,
+   "change_venue": "Binance",
+   "rank_change_24h": 4,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "USAR",
+   "name": "USA Rare Earth, Inc. Class A",
+   "sector": "大盘与稀缺",
+   "total_yi": 0.0285,
+   "share_pct": 0.23,
+   "change_24h_pct": -0.39,
+   "change_venue": "Binance",
+   "rank_change_24h": -5,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "TSM",
+   "name": "TSM",
+   "sector": "半导体与存储",
+   "total_yi": 0.0274,
+   "share_pct": 0.22,
+   "change_24h_pct": 0.09,
+   "change_venue": "Binance",
+   "rank_change_24h": 4,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "IREN",
+   "name": "IREN Limited",
+   "sector": "加密概念",
+   "total_yi": 0.0255,
+   "share_pct": 0.21,
+   "change_24h_pct": 0.36,
+   "change_venue": "Binance",
+   "rank_change_24h": -1,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  },
+  {
+   "ticker": "EIDO",
+   "name": "iShares MSCI Indonesia ETF",
+   "sector": "韩国与亚太",
+   "total_yi": 0.0231,
+   "share_pct": 0.19,
+   "change_24h_pct": -0.5,
+   "change_venue": "Binance",
+   "rank_change_24h": 25,
+   "etf_leverage": null,
+   "top_venue": "Binance",
+   "event": null
+  }
+ ],
+ "movers": [
+  {
+   "ticker": "MSTU",
+   "name": "MSTU",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.0715,
+   "change_24h_pct": 1.85,
+   "rank": 25,
+   "rank_change_24h": -3,
+   "etf_leverage": "2x多",
+   "reason_tag": "24h 涨跌幅前列",
+   "events": []
+  },
+  {
+   "ticker": "NVDL",
+   "name": "GraniteShares 2x Long NVDA Daily ETF",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.0399,
+   "change_24h_pct": 1.47,
+   "rank": 34,
+   "rank_change_24h": 3,
+   "etf_leverage": "2x多",
+   "reason_tag": "24h 涨跌幅前列",
+   "events": []
+  },
+  {
+   "ticker": "SOXL",
+   "name": "Direxion Daily Semiconductor Bull 3X ETF",
+   "sector": "杠杆 ETF",
+   "total_yi": 1.5628,
+   "change_24h_pct": 1.08,
+   "rank": 2,
+   "rank_change_24h": -1,
+   "etf_leverage": "3x多",
+   "reason_tag": "24h 涨跌幅前列",
+   "events": [
+    {
+     "title": "Kash Patel’s Disclosure Shows a Big SOXL Buy the Day Trump Said “Great Time to Buy”",
+     "url": "https://247wallst.com/investing/2026/12/10/kash-patels-disclosure-shows-a-big-soxl-buy-the-day-trump-said-great-time-to-buy/?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "kind": "news",
+     "time": "12-10 20:07"
+    },
+    {
+     "title": "ETFs and leveraged funds generated $362.7 billion, led by SOXL at $212.3 billion. Contracts referencing unlisted companies reached $7.21 billion, primarily Anth",
+     "url": "https://x.com/WuBlockchain/status/2135405222591922647",
+     "source": "Wu Blockchain",
+     "kind": "voice",
+     "time": "12-23 00:00"
+    }
+   ]
+  },
+  {
+   "ticker": "SOXS",
+   "name": "Direxion Daily Semiconductor Bear 3X ETF",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.3019,
+   "change_24h_pct": -1.03,
+   "rank": 10,
+   "rank_change_24h": 0,
+   "etf_leverage": "3x空",
+   "reason_tag": "24h 涨跌幅前列",
+   "events": [
+    {
+     "title": "as more crypto traders explore TradFi perps, there's one detail I think many are overlooking — dividend settlement",
+     "url": "https://x.com/DonCrypto_/status/2136498681893556505",
+     "source": "Don |",
+     "kind": "voice",
+     "time": "12-26 00:25"
+    }
+   ]
+  },
+  {
+   "ticker": "SKDD",
+   "name": "GraniteShares 2x Short SK Hynix Daily ETF",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.0168,
+   "change_24h_pct": -1.01,
+   "rank": 46,
+   "rank_change_24h": 3,
+   "etf_leverage": "2x空",
+   "reason_tag": "24h 涨跌幅前列",
+   "events": []
+  },
+  {
+   "ticker": "MSTR",
+   "name": "Strategy Inc Class A",
+   "sector": "加密概念",
+   "total_yi": 0.9995,
+   "change_24h_pct": 0.93,
+   "rank": 4,
+   "rank_change_24h": 0,
+   "etf_leverage": null,
+   "reason_tag": "24h 涨跌幅前列",
+   "events": [
+    {
+     "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque",
+     "url": "https://247wallst.com/investing/2026/12/25/strategy-is-bleeding-with-bitcoin-while-bears-scream-collapse-i-cant-stop-buying-the-torque/?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "kind": "news",
+     "time": "12-25 23:13"
+    },
+    {
+     "title": "Strategy Inc. (MSTR) Stock Gets a Festive Lift. Here’s What’s Happening",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-inc-mstr-stock-gets-113128463.html?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "kind": "news",
+     "time": "12-25 19:31"
+    }
+   ]
+  },
+  {
+   "ticker": "EIDO",
+   "name": "iShares MSCI Indonesia ETF",
+   "sector": "韩国与亚太",
+   "total_yi": 0.0231,
+   "change_24h_pct": -0.5,
+   "rank": 40,
+   "rank_change_24h": 25,
+   "etf_leverage": null,
+   "reason_tag": "排名跃升",
+   "events": []
+  },
+  {
+   "ticker": "CBRS",
+   "name": "Cerebras Systems, Inc. Class A",
+   "sector": "大盘与稀缺",
+   "total_yi": 0.0149,
+   "change_24h_pct": 0.46,
+   "rank": 49,
+   "rank_change_24h": -19,
+   "etf_leverage": null,
+   "reason_tag": "排名跃升",
+   "events": []
+  },
+  {
+   "ticker": "JNJ",
+   "name": "Johnson & Johnson",
+   "sector": "大盘与稀缺",
+   "total_yi": 0.0146,
+   "change_24h_pct": -0.08,
+   "rank": 50,
+   "rank_change_24h": 17,
+   "etf_leverage": null,
+   "reason_tag": "排名跃升",
+   "events": []
+  },
+  {
+   "ticker": "ANT",
+   "name": "Anthropic, PBC Class A",
+   "sector": "AI 与大模型",
+   "total_yi": 1.6261,
+   "change_24h_pct": -0.26,
+   "rank": 1,
+   "rank_change_24h": 1,
+   "etf_leverage": null,
+   "reason_tag": "成交领跑",
+   "events": [
+    {
+     "title": "As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns",
+     "url": "https://www.ibtimes.com/anthropic-openai-data-center-community-engagement-jobs-3811311?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "kind": "news",
+     "time": "12-27 21:59"
+    },
+    {
+     "title": "Barclays Sees Anthropic’s Growth Slowing. That’s Bad News for Broadcom, Which Backstops Its Racks",
+     "url": "https://www.tikr.com/blog/barclays-sees-anthropics-growth-slowing-thats-bad-news-for-broadcom-which-backstops-its-racks?ref=yahoofinance&tlnk=yf-261227-jrwrpx4h&.tsrc=rss",
+     "source": "Yahoo Finance",
+     "kind": "news",
+     "time": "12-27 20:20"
+    }
+   ]
+  }
+ ],
+ "movers_rule": "前50名内：先取 |24h涨跌幅| 最大的至多6只；再取 |排名变化| 至少5名且最大的至多3只；不足10只时，用有真实新闻或X观点、成交额最高的票补齐。",
+ "macro_events": [
+  {
+   "date": "12-29",
+   "weekday": "周二",
+   "time": "00:30 北京时间",
+   "title": "美国 2-Year 国债拍卖",
+   "detail": "发行规模 690 亿美元",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "12-29",
+   "weekday": "周二",
+   "time": "02:00 北京时间",
+   "title": "美国 5-Year 国债拍卖",
+   "detail": "发行规模 700 亿美元",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "12-30",
+   "weekday": "周三",
+   "time": "02:00 北京时间",
+   "title": "美国 7-Year 国债拍卖",
+   "detail": "发行规模 440 亿美元",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "12-31",
+   "weekday": "周四",
+   "time": "03:00 北京时间",
+   "title": "FOMC 会议纪要",
+   "detail": "Federal Reserve 发布",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "12-31",
+   "weekday": "周四",
+   "time": "21:30 北京时间",
+   "title": "美国初请失业金",
+   "detail": "DOL 发布；前值 181K",
+   "tickers": [],
+   "today": false
+  }
+ ],
+ "gaps": [
+  {
+   "rank": 12,
+   "ticker": "QQQ",
+   "name": "Invesco QQQ Trust Series I",
+   "sector": "大盘与稀缺",
+   "total_yi": 0.2922,
+   "change_24h_pct": 0.13,
+   "etf_leverage": null,
+   "venues": {
+    "Binance": {
+     "listed": true,
+     "turnover_yi": 0.1828,
+     "venue_ok": true
+    },
+    "OKX": {
+     "listed": true,
+     "turnover_yi": 0.0366,
+     "venue_ok": true
+    },
+    "Bitget": {
+     "listed": true,
+     "turnover_yi": 0.0252,
+     "venue_ok": true
+    },
+    "trade.xyz": {
+     "listed": false,
+     "turnover_yi": 0.0,
+     "venue_ok": true
+    },
+    "Gate": {
+     "listed": true,
+     "turnover_yi": 0.0476,
+     "venue_ok": true
+    }
+   },
+   "listed_count": 4,
+   "missing_venues": [
+    "trade.xyz"
+   ]
+  },
+  {
+   "rank": 16,
+   "ticker": "SPY",
+   "name": "State Street SPDR S&P 500 ETF",
+   "sector": "大盘与稀缺",
+   "total_yi": 0.1493,
+   "change_24h_pct": 0.02,
+   "etf_leverage": null,
+   "venues": {
+    "Binance": {
+     "listed": true,
+     "turnover_yi": 0.1033,
+     "venue_ok": true
+    },
+    "OKX": {
+     "listed": true,
+     "turnover_yi": 0.0167,
+     "venue_ok": true
+    },
+    "Bitget": {
+     "listed": true,
+     "turnover_yi": 0.0104,
+     "venue_ok": true
+    },
+    "trade.xyz": {
+     "listed": false,
+     "turnover_yi": 0.0,
+     "venue_ok": true
+    },
+    "Gate": {
+     "listed": true,
+     "turnover_yi": 0.0189,
+     "venue_ok": true
+    }
+   },
+   "listed_count": 4,
+   "missing_venues": [
+    "trade.xyz"
+   ]
+  },
+  {
+   "rank": 24,
+   "ticker": "NVD",
+   "name": "NVD",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.0765,
+   "change_24h_pct": -0.04,
+   "etf_leverage": "2x空",
+   "venues": {
+    "Binance": {
+     "listed": true,
+     "turnover_yi": 0.0387,
+     "venue_ok": true
+    },
+    "OKX": {
+     "listed": true,
+     "turnover_yi": 0.0192,
+     "venue_ok": true
+    },
+    "Bitget": {
+     "listed": true,
+     "turnover_yi": 0.0161,
+     "venue_ok": true
+    },
+    "trade.xyz": {
+     "listed": false,
+     "turnover_yi": 0.0,
+     "venue_ok": true
+    },
+    "Gate": {
+     "listed": true,
+     "turnover_yi": 0.0026,
+     "venue_ok": true
+    }
+   },
+   "listed_count": 4,
+   "missing_venues": [
+    "trade.xyz"
+   ]
+  },
+  {
+   "rank": 25,
+   "ticker": "MSTU",
+   "name": "MSTU",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.0715,
+   "change_24h_pct": 1.85,
+   "etf_leverage": "2x多",
+   "venues": {
+    "Binance": {
+     "listed": true,
+     "turnover_yi": 0.0378,
+     "venue_ok": true
+    },
+    "OKX": {
+     "listed": true,
+     "turnover_yi": 0.0078,
+     "venue_ok": true
+    },
+    "Bitget": {
+     "listed": true,
+     "turnover_yi": 0.0258,
+     "venue_ok": true
+    },
+    "trade.xyz": {
+     "listed": false,
+     "turnover_yi": 0.0,
+     "venue_ok": true
+    },
+    "Gate": {
+     "listed": true,
+     "turnover_yi": 0.0001,
+     "venue_ok": true
+    }
+   },
+   "listed_count": 4,
+   "missing_venues": [
+    "trade.xyz"
+   ]
+  },
+  {
+   "rank": 34,
+   "ticker": "NVDL",
+   "name": "GraniteShares 2x Long NVDA Daily ETF",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.0399,
+   "change_24h_pct": 1.47,
+   "etf_leverage": "2x多",
+   "venues": {
+    "Binance": {
+     "listed": true,
+     "turnover_yi": 0.0283,
+     "venue_ok": true
+    },
+    "OKX": {
+     "listed": true,
+     "turnover_yi": 0.0048,
+     "venue_ok": true
+    },
+    "Bitget": {
+     "listed": true,
+     "turnover_yi": 0.0066,
+     "venue_ok": true
+    },
+    "trade.xyz": {
+     "listed": false,
+     "turnover_yi": 0.0,
+     "venue_ok": true
+    },
+    "Gate": {
+     "listed": true,
+     "turnover_yi": 0.0001,
+     "venue_ok": true
+    }
+   },
+   "listed_count": 4,
+   "missing_venues": [
+    "trade.xyz"
+   ]
+  },
+  {
+   "rank": 40,
+   "ticker": "EIDO",
+   "name": "iShares MSCI Indonesia ETF",
+   "sector": "韩国与亚太",
+   "total_yi": 0.0231,
+   "change_24h_pct": -0.5,
+   "etf_leverage": null,
+   "venues": {
+    "Binance": {
+     "listed": true,
+     "turnover_yi": 0.0212,
+     "venue_ok": true
+    },
+    "OKX": {
+     "listed": true,
+     "turnover_yi": 0.0005,
+     "venue_ok": true
+    },
+    "Bitget": {
+     "listed": true,
+     "turnover_yi": 0.0013,
+     "venue_ok": true
+    },
+    "trade.xyz": {
+     "listed": false,
+     "turnover_yi": 0.0,
+     "venue_ok": true
+    },
+    "Gate": {
+     "listed": true,
+     "turnover_yi": 0.0,
+     "venue_ok": true
+    }
+   },
+   "listed_count": 4,
+   "missing_venues": [
+    "trade.xyz"
+   ]
+  },
+  {
+   "rank": 44,
+   "ticker": "SQQQ",
+   "name": "ProShares UltraPro Short QQQ",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.0181,
+   "change_24h_pct": -0.39,
+   "etf_leverage": "3x空",
+   "venues": {
+    "Binance": {
+     "listed": true,
+     "turnover_yi": 0.012,
+     "venue_ok": true
+    },
+    "OKX": {
+     "listed": true,
+     "turnover_yi": 0.002,
+     "venue_ok": true
+    },
+    "Bitget": {
+     "listed": true,
+     "turnover_yi": 0.0034,
+     "venue_ok": true
+    },
+    "trade.xyz": {
+     "listed": false,
+     "turnover_yi": 0.0,
+     "venue_ok": true
+    },
+    "Gate": {
+     "listed": true,
+     "turnover_yi": 0.0008,
+     "venue_ok": true
+    }
+   },
+   "listed_count": 4,
+   "missing_venues": [
+    "trade.xyz"
+   ]
+  },
+  {
+   "rank": 46,
+   "ticker": "SKDD",
+   "name": "GraniteShares 2x Short SK Hynix Daily ETF",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.0168,
+   "change_24h_pct": -1.01,
+   "etf_leverage": "2x空",
+   "venues": {
+    "Binance": {
+     "listed": true,
+     "turnover_yi": 0.0104,
+     "venue_ok": true
+    },
+    "OKX": {
+     "listed": true,
+     "turnover_yi": 0.0019,
+     "venue_ok": true
+    },
+    "Bitget": {
+     "listed": true,
+     "turnover_yi": 0.0043,
+     "venue_ok": true
+    },
+    "trade.xyz": {
+     "listed": false,
+     "turnover_yi": 0.0,
+     "venue_ok": true
+    },
+    "Gate": {
+     "listed": true,
+     "turnover_yi": 0.0002,
+     "venue_ok": true
+    }
+   },
+   "listed_count": 4,
+   "missing_venues": [
+    "trade.xyz"
+   ]
+  },
+  {
+   "rank": 48,
+   "ticker": "INTW",
+   "name": "INTW",
+   "sector": "杠杆 ETF",
+   "total_yi": 0.0162,
+   "change_24h_pct": 0.76,
+   "etf_leverage": "2x多",
+   "venues": {
+    "Binance": {
+     "listed": true,
+     "turnover_yi": 0.0133,
+     "venue_ok": true
+    },
+    "OKX": {
+     "listed": true,
+     "turnover_yi": 0.0009,
+     "venue_ok": true
+    },
+    "Bitget": {
+     "listed": true,
+     "turnover_yi": 0.0014,
+     "venue_ok": true
+    },
+    "trade.xyz": {
+     "listed": false,
+     "turnover_yi": 0.0,
+     "venue_ok": true
+    },
+    "Gate": {
+     "listed": true,
+     "turnover_yi": 0.0007,
+     "venue_ok": true
+    }
+   },
+   "listed_count": 4,
+   "missing_venues": [
+    "trade.xyz"
+   ]
+  },
+  {
+   "rank": 50,
+   "ticker": "JNJ",
+   "name": "Johnson & Johnson",
+   "sector": "大盘与稀缺",
+   "total_yi": 0.0146,
+   "change_24h_pct": -0.08,
+   "etf_leverage": null,
+   "venues": {
+    "Binance": {
+     "listed": true,
+     "turnover_yi": 0.0143,
+     "venue_ok": true
+    },
+    "OKX": {
+     "listed": true,
+     "turnover_yi": 0.0001,
+     "venue_ok": true
+    },
+    "Bitget": {
+     "listed": true,
+     "turnover_yi": 0.0002,
+     "venue_ok": true
+    },
+    "trade.xyz": {
+     "listed": false,
+     "turnover_yi": 0.0,
+     "venue_ok": true
+    },
+    "Gate": {
+     "listed": true,
+     "turnover_yi": 0.0,
+     "venue_ok": true
+    }
+   },
+   "listed_count": 4,
+   "missing_venues": [
+    "trade.xyz"
+   ]
+  }
+ ],
+ "tradfi_hot_gaps": [
+  {
+   "ticker": "AGI",
+   "tradfi_rank": null,
+   "wsb_rank": 3,
+   "wsb_mentions": 12,
+   "crypto_yi": 0.0,
+   "crypto_rank": 1225,
+   "listed_venues": [
+    "Bitget"
+   ]
+  },
+  {
+   "ticker": "EU",
+   "tradfi_rank": null,
+   "wsb_rank": 8,
+   "wsb_mentions": 6,
+   "crypto_yi": 0.0,
+   "crypto_rank": 3002,
+   "listed_venues": [
+    "Bitget"
+   ]
+  },
+  {
+   "ticker": "BJ",
+   "tradfi_rank": null,
+   "wsb_rank": 9,
+   "wsb_mentions": 5,
+   "crypto_yi": 0.0,
+   "crypto_rank": 1249,
+   "listed_venues": [
+    "Bitget"
+   ]
+  },
+  {
+   "ticker": "GOOG",
+   "tradfi_rank": null,
+   "wsb_rank": 10,
+   "wsb_mentions": 4,
+   "crypto_yi": 0.0,
+   "crypto_rank": 3071,
+   "listed_venues": [
+    "Bitget"
+   ]
+  }
+ ],
+ "sectors": [
+  "AI 与大模型",
+  "半导体与存储",
+  "杠杆 ETF",
+  "加密概念",
+  "韩国与亚太",
+  "科技蓝筹",
+  "大盘与稀缺",
+  "其他"
+ ],
+ "notes": {
+  "change_24h_pct": "取该标的成交额最大、且有有效24h涨跌幅的交易所合约行情；单位为百分比。",
+  "listed": "listed=true 表示该所本次抓到了这只美股的合约或代币化现货；listed=true 且 turnover_yi=0 表示已上架但24h零成交。venue_ok=false 表示该所本次抓取失败，不能据此判断未上架。"
+ }
+}

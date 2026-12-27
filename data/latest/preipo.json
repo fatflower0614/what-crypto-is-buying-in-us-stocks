@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 21:27 +08:00",
+ "generated_at": "2026-12-27 22:13 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -20,7 +20,7 @@
   {
    "company": "OpenAI",
    "code": "OPENAI",
-   "turnover_usd": 2005644.69,
+   "turnover_usd": 2079014.69,
    "turnover_yi": 0.02,
    "venues": [
     "Binance",
@@ -34,7 +34,7 @@
   {
    "company": "Anduril",
    "code": "ANDURIL",
-   "turnover_usd": 1154776.07,
+   "turnover_usd": 1156547.89,
    "turnover_yi": 0.01,
    "venues": [
     "Gate",
@@ -45,7 +45,7 @@
   {
    "company": "Kalshi",
    "code": "KALSHI",
-   "turnover_usd": 776540.95,
+   "turnover_usd": 795760.11,
    "turnover_yi": 0.01,
    "venues": [
     "Gate",
@@ -56,7 +56,7 @@
   {
    "company": "Stripe",
    "code": "STRIPE",
-   "turnover_usd": 376256.57,
+   "turnover_usd": 381818.51,
    "turnover_yi": 0.0,
    "venues": [
     "trade.xyz"
@@ -66,7 +66,7 @@
   {
    "company": "Moonshot AI",
    "code": "MOONSHOT",
-   "turnover_usd": 84892.76,
+   "turnover_usd": 54763.25,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -79,7 +79,7 @@
   {
    "company": "DeepSeek",
    "code": "DEEPSEEK",
-   "turnover_usd": 39724.0,
+   "turnover_usd": 41141.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -89,7 +89,7 @@
   {
    "company": "Neuralink",
    "code": "NEURALINK",
-   "turnover_usd": 33881.0,
+   "turnover_usd": 34009.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -99,7 +99,7 @@
   {
    "company": "Oura",
    "code": "OURA",
-   "turnover_usd": 18885.38,
+   "turnover_usd": 18920.21,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -112,7 +112,7 @@
   {
    "company": "Polymarket",
    "code": "POLYMARKET",
-   "turnover_usd": 4477.66,
+   "turnover_usd": 4750.66,
    "turnover_yi": 0.0,
    "venues": [
     "Bitget",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 21:27 +08:00",
+ "generated_at": "2026-12-27 22:13 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -16,65 +16,65 @@
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
- "headline_answer": "币圈美股成交额前二是 ANT 和 SOXL，主线是 ANT 市值超十一家巨头；而 SPY 在传统美股居首，在币圈仅排第十六位。",
- "total_yi": 11.58,
+ "headline_answer": "币圈美股今日买最多的是 ANT 和 SOXL，主线是 NVDA 回购加码与 ANT 估值热议；传统美股成交第一的 SPY 却不在币圈前十。",
+ "total_yi": 12.31,
  "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，USD1 不计；含 rToken/bStocks/Gate gStocks/xStocks 与 Ondo/X 前缀代币化现货",
- "top10_share_pct": 70.6,
+ "top10_share_pct": 70.3,
  "ticker_count": 3145,
  "compare_mode": "stocks_side_by_side",
  "ticker_strip": [
   {
    "symbol": "BTC",
    "label": "BTC 永续",
-   "turnover_yi": 133.1,
+   "turnover_yi": 144.9,
    "kind": "crypto"
   },
   {
    "symbol": "ETH",
    "label": "ETH 永续",
-   "turnover_yi": 84.0,
+   "turnover_yi": 99.5,
    "kind": "crypto"
   },
   {
    "symbol": "HYPE",
    "label": "HYPE 永续",
-   "turnover_yi": 3.3,
+   "turnover_yi": 3.4,
    "kind": "crypto"
   },
   {
    "symbol": "ANT",
    "label": "ANT",
-   "turnover_yi": 1.52,
+   "turnover_yi": 1.63,
    "kind": "stock"
   },
   {
    "symbol": "SOXL",
    "label": "SOXL",
-   "turnover_yi": 1.37,
+   "turnover_yi": 1.56,
    "kind": "stock"
   },
   {
    "symbol": "NVDA",
    "label": "NVDA",
-   "turnover_yi": 1.36,
+   "turnover_yi": 1.49,
    "kind": "stock"
   },
   {
    "symbol": "MSTR",
    "label": "MSTR",
-   "turnover_yi": 0.91,
+   "turnover_yi": 1.0,
    "kind": "stock"
   },
   {
    "symbol": "KORU",
    "label": "KORU",
-   "turnover_yi": 0.8,
+   "turnover_yi": 0.73,
    "kind": "stock"
   },
   {
    "symbol": "MU",
    "label": "MU",
-   "turnover_yi": 0.6,
+   "turnover_yi": 0.66,
    "kind": "stock"
   },
   {
@@ -90,7 +90,7 @@
    "kind": "commodity"
   }
  ],
- "leveraged_etf_yi": 2.97,
- "leveraged_etf_share_pct": 25.7,
+ "leveraged_etf_yi": 3.15,
+ "leveraged_etf_share_pct": 25.6,
  "leveraged_etf_count": 39
 }

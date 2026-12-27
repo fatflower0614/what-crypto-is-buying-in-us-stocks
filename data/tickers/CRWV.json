@@ -1,15 +1,15 @@
 {
- "rank": 37,
+ "rank": 36,
  "ticker": "CRWV",
  "name": "CoreWeave, Inc. Class A",
- "total_yi": 0.0273,
- "contract_yi": 0.0266,
+ "total_yi": 0.03,
+ "contract_yi": 0.0293,
  "tokenized_yi": 0.0007,
- "rank_change_24h": 3,
+ "rank_change_24h": 4,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5051,
-  "short_share": 0.4949
+  "long_share": 0.509,
+  "short_share": 0.491
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -19,6 +19,9 @@
  "tradfi_turnover_yi_usd": 15.44,
  "tradfi_sample": false,
  "etf_leverage": null,
+ "change_24h_pct": 0.34,
+ "change_venue": "Binance",
+ "sector": "AI 与大模型",
  "turnover_30d_yi": [
   null,
   null,
@@ -58,7 +61,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-27 21:27 +08:00",
+ "generated_at": "2026-12-27 22:13 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -84,9 +87,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.40172e-05,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 0.0001121376,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   },
   {
