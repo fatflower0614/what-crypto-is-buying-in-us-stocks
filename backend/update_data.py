@@ -899,7 +899,7 @@ def validate_llm_output(out, facts):
     allowed_tickers = allowed_headline_tickers(facts)
     text = " ".join((out["answer"], out["headline"], out["dek"]))
     mentioned = set(re.findall(r"\b[A-Z]{2,6}\b", text))
-    if not mentioned <= allowed_tickers | {"USDT", "USD", "WSB"}:
+    if not mentioned <= allowed_tickers | {"USDT", "USD", "WSB", "AI", "ETF", "IPO", "FOMC", "CPI", "PPI", "PCE", "GDP", "NYSE", "FED"}:
         raise ValueError(f"LLM mentioned unknown tickers {mentioned - allowed_tickers}")
     fact_numbers = set(allowed_headline_numbers(facts))
     for n in re.findall(r"\d+(?:\.\d+)?", text):
@@ -927,30 +927,29 @@ def llm_headline(facts):
     allowed_numbers = allowed_headline_numbers(facts)
     llm_facts = {k: v for k, v in facts.items() if k != "time"}
     prompt = (
-        "你是财经数据站编辑。材料 JSON 里有三份榜：top 是币圈美股成交前十，"
-        "tradfi_top 是传统美股成交额前十，wsb_top 是散户论坛提及榜；"
-        "contrast 是后端算好的对照：both_hot 两边都热、"
-        "tradfi_hot_crypto_cold 美股热但没进币圈前十、"
-        "crypto_hot_tradfi_cold 币圈热但美股排名靠后或不在榜。\n"
-        "写法：点出具体股票代码，优先写两边反差，例如「美股那边在炒 X，"
-        "但币圈根本不感兴趣、都在买 Y」。反差只能用 contrast 名单支撑："
-        "说某只币圈不感兴趣，它必须在 tradfi_hot_crypto_cold 里；说某只"
-        "币圈独热，它必须在 crypto_hot_tradfi_cold 里；两边都热只能说 "
-        "both_hot 里的。没有反差材料时老实报币圈前几名，不要硬编反差。\n"
-        "资讯材料 news 里有新闻条目 items、今日大事 events、大佬帖子 "
-        "voices（side 分币圈/传统金融，含作者和原文摘录）。相关时可以把"
-        "一条资讯或帖子的观点织进头条或导语，必须注明出处，如「据 X 上"
-        "某作者…」「消息面上…」；只能转述材料里写了的，材料外事件、"
-        "原因、预测一律不许编。资讯里的数字只有在允许数字清单里才许引用，"
-        "且只能放在资讯语境里，不要安到成交数据上。\n"
-        "代码规则（硬性）：只能出现材料里出现过的股票代码，不许提材料外"
-        "的公司或代码；除代码和 USDT 外不要写英文单词。\n"
-        "数字规则（硬性）：全文出现的每个数字（含百分比、名次、提及次数）"
-        "必须原样来自这份允许数字清单："
-        f"{allowed_numbers}。清单外的任何数字都不许出现，"
-        "包括你自己算出来的合计/占比/只数、日期时间、24 小时这类说法"
-        "（要表达就用汉字，如「前十」「一天」）。不许四舍五入成清单外的值，"
-        "不许把 1.3 亿写成 13 或 130。宁可少写数字，也不要多写。\n"
+        "你是财经数据站主编，要给首页写像真人财经头条一样的主标题、导语和今日答案。\n"
+        "材料 JSON 说明：top 是币圈美股成交前十，tradfi_top 是传统美股成交额前十，"
+        "wsb_top 是散户论坛提及榜；contrast 是对照名单（both_hot 两边都热、"
+        "tradfi_hot_crypto_cold 美股热但没进币圈前十、crypto_hot_tradfi_cold 币圈独热）；"
+        "news 里有今日大事 events、个股新闻 items、大佬帖子 voices（含作者和原文摘录）。\n"
+        "核心写法（必须遵守）：\n"
+        "1. headline（主标题，18 到 34 个汉字）：必须把「今日/近期 1 条最关键的大事或催化」"
+        "（从 events/items/voices 里挑，例如美股休市、FOMC 纪要、国债拍卖、重磅回购或估值热议）"
+        "与「币圈资金最明显的去向或与传统美股的反差」扣在一起写。严禁报菜名式罗列一长串股票代码，"
+        "headline 里最多出现 2 到 3 个股票代码。\n"
+        "2. dek（导语，50 到 95 个汉字）：用具体成交额或占比展开主标题，织入 1 到 2 条真实新闻、"
+        "大事或大佬观点并注明出处（如「据 X 上某作者…」「消息面上…」），再点出最鲜明的反差"
+        "（说某只币圈冷它必须在 tradfi_hot_crypto_cold，说币圈独热必须在 crypto_hot_tradfi_cold，"
+        "说两边都热必须在 both_hot）。同样不要堆超过 4 个股票代码。\n"
+        "3. answer（一句话回答「今天币圈美股在买啥」，30 到 75 个汉字）：先点出成交前二和主线事件，"
+        "再补一句与传统美股的差异。\n"
+        "4. 只能转述材料里明确写了的事件和观点，材料外的事件、因果臆测、价格预测一律不许编。\n"
+        "代码规则（硬性）：全大写英文只许用材料里出现过的股票代码，以及 USDT、USD、WSB、AI、ETF、IPO、"
+        "FOMC、CPI、PPI、PCE、GDP、NYSE、FED；不要出现材料外的公司代码或其他全大写英文缩写。\n"
+        "数字规则（硬性）：全文出现的每个阿拉伯数字（含百分比、名次）必须原样来自这份允许数字清单："
+        f"{allowed_numbers}。清单外的任何阿拉伯数字都不许出现，包括你自己算出来的合计/只数、"
+        "日期时间、24 小时这类说法（要表达就用汉字，如「前十」「前二」「一天」「下周」）。"
+        "不许四舍五入成清单外的值，不许把 1.3 亿写成 13 或 130。宁可少写数字，也不要多写。\n"
         "只输出 JSON: {\"answer\":...,\"headline\":...,\"dek\":...}\n"
         + json.dumps(llm_facts, ensure_ascii=False))
     r = SESSION.post(base + "/chat/completions", timeout=120,
