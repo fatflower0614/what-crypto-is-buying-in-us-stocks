@@ -905,8 +905,8 @@ def validate_llm_output(out, facts):
     for n in re.findall(r"\d+(?:\.\d+)?", text):
         if not any(abs(float(n) - fn) <= 0.6 for fn in fact_numbers):
             raise ValueError(f"LLM number {n} not in facts")
-    if len(out["headline"]) > 60 or len(out["answer"]) > 120:
-        raise ValueError("LLM output too long")
+    if len(out["headline"]) > 80 or len(out["answer"]) > 260:
+        raise ValueError(f"LLM output too long (headline={len(out['headline'])}, answer={len(out['answer'])})")
     return out
 
 
