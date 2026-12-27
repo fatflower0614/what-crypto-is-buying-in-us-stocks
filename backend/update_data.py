@@ -380,16 +380,39 @@ def fetch_gate(mapping):
         records.append(rec("Gate", base, usd, "contract", sym,
                            fnum(t.get("funding_rate")), interval_h, cls))
     # Spot tokenized stocks: xStocks (base_name "... xStock", symbol
-    # <TICKER>X_USDT) and Ondo tokenized (<TICKER>ON_USDT). quote_volume
-    # is USDT (NVDAX 20,284 USDT at $140.92). Tiny volume (~0.006亿
-    # combined) but same caliber as other venues' tokenized spot.
+    # <TICKER>X_USDT), Ondo tokenized (<TICKER>ON_USDT) and gStocks
+    # (<TICKER>G_USDT). quote_volume is USDT (NVDAX 20,284 USDT at
+    # $140.92). Tiny volume but same caliber as other venues' tokenized
+    # spot.
+    # gStocks identity comes from /spot/currencies, never from stripping
+    # a trailing G off the base (that would corrupt e.g. GSG->GS only by
+    # luck and VG->V is not derivable by rule): category contains
+    # "gstocks" and tokenized_security_info.underlying is the real
+    # ticker. Verified live 2026-12-27: 79 gStocks currencies, 72
+    # classify as US stock (~$556k combined quote_volume; excluded:
+    # TENCENT/SAMSUNG/SKHYNIX/HSBC/ZHIPU/MINIMAX non-US, BRKB unmapped).
+    # Worked example: NVDAG_USDT base_volume 1029.7 x last 141.11
+    # ~= quote_volume 144,972 USDT, so quote_volume is USDT turnover.
+    currencies = get_json("https://api.gateio.ws/api/v4/spot/currencies")
+    g_underlying = {
+        c["currency"]: (c.get("tokenized_security_info") or {}).get("underlying")
+        for c in currencies
+        if "gstocks" in (c.get("category") or [])}
     pairs = get_json("https://api.gateio.ws/api/v4/spot/currency_pairs")
     spot = {t["currency_pair"]: t for t in get_json(
         "https://api.gateio.ws/api/v4/spot/tickers")}
     for pair in pairs:
+        # Aggregate pairs (e.g. PG_USDT with trade_bases
+        # ["PGG", "PGON", "PGX"]) roll up their component tokenized
+        # pairs; counting both would double-count, so skip aggregates
+        # and count only the components.
+        if pair.get("trade_bases"):
+            continue
         name = (pair.get("base_name") or "").lower()
         base = pair.get("base") or ""
-        if "xstock" in name and base.endswith("X"):
+        if base in g_underlying and g_underlying[base]:
+            ticker = g_underlying[base]
+        elif "xstock" in name and base.endswith("X"):
             ticker = base[:-1]
         elif "tokenized" in name and base.endswith("ON"):
             ticker = base[:-2]
@@ -657,14 +680,14 @@ VENUE_PROFILE = {
     "OKX": ("永续合约 + X 前缀代币化股票", "第二大，代币化现货跟进快"),
     "Bitget": ("RWA 永续 + rToken 代币化股票", "rToken 标的最全"),
     "trade.xyz": ("HIP-3 永续（Hyperliquid 生态）", "链上永续，单独列"),
-    "Gate": ("美股永续 + xStocks/Ondo 代币化股票", "美股永续标的齐，量还在长"),
+    "Gate": ("美股永续 + gStocks/xStocks/Ondo 代币化股票", "美股永续标的齐，量还在长"),
 }
 VENUE_INTRO = {
     "Binance": "美股永续 + bStocks 代币化现货，量最大的一家。",
     "OKX": "美股永续 + X 前缀代币化现货。",
     "Bitget": "RWA 永续 + rToken 现货，rToken 只算平台成交。",
     "trade.xyz": "Hyperliquid 上的 HIP-3 市场，单独列。",
-    "Gate": "美股永续 + xStocks/Ondo 代币化现货。Bybit 把美国 IP 全拦了，连公开行情都不给看——行吧，我们换 Gate 了。",
+    "Gate": "美股永续 + gStocks/xStocks/Ondo 代币化现货。Bybit 把美国 IP 全拦了，连公开行情都不给看——行吧，我们换 Gate 了。",
 }
 
 
@@ -854,7 +877,7 @@ def main():
     write_json(latest / "overview.json", {**base,
         "headline_answer": answer, "total_yi": yi(total_usd, 2),
         "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，"
-                      "USD1 不计；含 rToken/bStocks/Gate xStocks 与 Ondo/X 前缀代币化现货",
+                      "USD1 不计；含 rToken/bStocks/Gate gStocks/xStocks 与 Ondo/X 前缀代币化现货",
         "top10_share_pct": facts["top10_share_pct"],
         "ticker_count": len(ranked), "compare_mode": "stocks_side_by_side",
         "ticker_strip": strip})

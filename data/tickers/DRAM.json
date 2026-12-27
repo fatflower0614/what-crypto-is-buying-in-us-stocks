@@ -1,19 +1,19 @@
 {
- "rank": 28,
+ "rank": 30,
  "ticker": "DRAM",
  "name": "DRAM",
- "total_yi": 0.084,
- "contract_yi": 0.083,
+ "total_yi": 0.0458,
+ "contract_yi": 0.0448,
  "tokenized_yi": 0.001,
- "rank_change_24h": null,
+ "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5809,
-  "short_share": 0.4191
+  "long_share": 0.5802,
+  "short_share": 0.4198
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.49,
+ "share_pct": 0.42,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
@@ -47,17 +47,17 @@
   null,
   null,
   null,
-  null,
-  0.08
+  0.08,
+  0.05
  ],
  "by_venue_yi": {
-  "Binance": 0.05,
+  "Binance": 0.03,
   "OKX": 0.0,
-  "Bitget": 0.01,
-  "trade.xyz": 0.02,
+  "Bitget": 0.0,
+  "trade.xyz": 0.01,
   "Gate": 0.0
  },
- "generated_at": "2026-12-26 21:45 +08:00",
+ "generated_at": "2026-12-27 14:52 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -79,9 +79,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 2.27064e-05,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 0.0001816512
+   "rate_8h": 5e-05
   },
   {
    "venue": "Bitget",
@@ -466,7 +466,7 @@
   null,
   null,
   null,
-  null,
-  0.08
+  0.08,
+  0.05
  ]
 }

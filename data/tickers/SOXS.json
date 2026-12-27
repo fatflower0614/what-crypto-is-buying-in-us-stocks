@@ -1,19 +1,19 @@
 {
- "rank": 10,
+ "rank": 11,
  "ticker": "SOXS",
  "name": "Direxion Daily Semiconductor Bear 3X ETF",
- "total_yi": 0.5466,
- "contract_yi": 0.5317,
- "tokenized_yi": 0.0149,
- "rank_change_24h": null,
+ "total_yi": 0.2826,
+ "contract_yi": 0.2724,
+ "tokenized_yi": 0.0102,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6166,
-  "short_share": 0.3834
+  "long_share": 0.6113,
+  "short_share": 0.3887
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 3.21,
+ "share_pct": 2.6,
  "market_cap_yi": 13.0,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 18.5,
@@ -47,17 +47,17 @@
   null,
   null,
   null,
-  null,
-  0.55
+  0.55,
+  0.28
  ],
  "by_venue_yi": {
-  "Binance": 0.32,
-  "OKX": 0.09,
-  "Bitget": 0.09,
-  "trade.xyz": 0.02,
-  "Gate": 0.02
+  "Binance": 0.14,
+  "OKX": 0.07,
+  "Bitget": 0.06,
+  "trade.xyz": 0.01,
+  "Gate": 0.01
  },
- "generated_at": "2026-12-26 21:45 +08:00",
+ "generated_at": "2026-12-27 14:52 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -97,9 +97,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": -7.5093e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05
+   "rate_8h": -6.00744e-05
   }
  ],
  "turnover_history_yi": [
@@ -466,7 +466,7 @@
   null,
   null,
   null,
-  null,
-  0.55
+  0.55,
+  0.28
  ]
 }

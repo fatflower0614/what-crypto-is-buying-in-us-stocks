@@ -1,19 +1,19 @@
 {
- "rank": 1,
+ "rank": 3,
  "ticker": "SOXL",
  "name": "Direxion Daily Semiconductor Bull 3X ETF",
- "total_yi": 2.4852,
- "contract_yi": 2.4183,
- "tokenized_yi": 0.0669,
- "rank_change_24h": null,
+ "total_yi": 1.2173,
+ "contract_yi": 1.1982,
+ "tokenized_yi": 0.0191,
+ "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7455,
-  "short_share": 0.2545
+  "long_share": 0.7431,
+  "short_share": 0.2569
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 14.59,
+ "share_pct": 11.19,
  "market_cap_yi": 158.1,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 44.39,
@@ -47,17 +47,17 @@
   null,
   null,
   null,
-  null,
-  2.49
+  2.49,
+  1.22
  ],
  "by_venue_yi": {
-  "Binance": 1.15,
-  "OKX": 0.67,
-  "Bitget": 0.39,
-  "trade.xyz": 0.07,
-  "Gate": 0.2
+  "Binance": 0.57,
+  "OKX": 0.34,
+  "Bitget": 0.2,
+  "trade.xyz": 0.04,
+  "Gate": 0.07
  },
- "generated_at": "2026-12-26 21:45 +08:00",
+ "generated_at": "2026-12-27 14:52 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -466,7 +466,7 @@
   null,
   null,
   null,
-  null,
-  2.49
+  2.49,
+  1.22
  ]
 }
