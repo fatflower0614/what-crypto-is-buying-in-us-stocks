@@ -321,6 +321,52 @@
    "side": "tradfi",
    "author": "Wall St Engine",
    "handle": "@wallstengine",
+   "time": "12-28 02:06",
+   "excerpt": "$NVDA expects its sales to grow about 75% next fiscal year. That'd be about $740B & make Nvidia the 3rd biggest US company by sales behind only Amazon & Walmart.",
+   "replies": 51,
+   "reposts": 87,
+   "likes": 932,
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://x.com/wallstengine/status/2137248805078839459"
+  },
+  {
+   "side": "tradfi",
+   "author": "Beth Kindig",
+   "handle": "@Beth_Kindig",
+   "time": "12-28 01:16",
+   "excerpt": "Nvidia $NVDA has generated more free cash flow over the last twelve months than Micron $MU, AMD $AMD, Broadcom $AVGO and Intel $INTC combined.",
+   "replies": 37,
+   "reposts": 36,
+   "likes": 335,
+   "tickers": [
+    "NVDA",
+    "MU",
+    "AMD",
+    "AVGO",
+    "INTC"
+   ],
+   "url": "https://x.com/Beth_Kindig/status/2137236242420932696"
+  },
+  {
+   "side": "tradfi",
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "time": "12-27 20:21",
+   "excerpt": "$MU - SK Hynix has begun mass production of 8-layer, 32GB HBM4E memory chips ahead of its 2027 schedule, intensifying competition with Samsung and Micron; Micron says its entire 2027 HBM supply is already sold out.",
+   "replies": 103,
+   "reposts": 51,
+   "likes": 556,
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://x.com/DeItaone/status/2137161877754949873"
+  },
+  {
+   "side": "tradfi",
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
    "time": "12-27 19:11",
    "excerpt": "The S&P 500's best & worst stocks of 2026 with 4 trading days left: Best: Moderna +751%, Sandisk +195%, Dell +194%... Worst: Coinbase -55%.",
    "replies": 11,
@@ -361,45 +407,32 @@
    "url": "https://x.com/unusual_whales/status/2136960498675462594"
   },
   {
-   "side": "tradfi",
-   "author": "The Kobeissi Letter",
-   "handle": "@KobeissiLetter",
-   "time": "12-27 06:54",
-   "excerpt": "US M2 money supply jumped +$91 billion in November to a record $23.62 trillion (+6.2% YoY), marking its 5th consecutive month of accelerating growth.",
-   "replies": 188,
-   "reposts": 310,
-   "likes": 2231,
+   "side": "crypto",
+   "author": "Branxi",
+   "handle": "@OG_Branxi",
+   "time": "12-28 00:52",
+   "excerpt": "Perp DEX in 2027: Hyperliquid's share of perp DEX OI rose from 46% to 57% driven by HIP-3 markets, and RWA perps could overtake crypto in OI on Hyperliquid and Variational. Entropy's OI is 82% concentrated in Anthropic.",
+   "replies": 13,
+   "reposts": 0,
+   "likes": 61,
    "tickers": [
-    "SPY"
+    "ANT"
    ],
-   "url": "https://x.com/KobeissiLetter/status/2136958941519052909"
-  },
-  {
-   "side": "tradfi",
-   "author": "Beth Kindig",
-   "handle": "@Beth_Kindig",
-   "time": "12-27 06:02",
-   "excerpt": "After adding $150B to its share repurchase plan, Nvidia $NVDA has $227B in repurchases authorized before end of FY28 — nearly double Apple's $AAPL record five-quarter pace.",
-   "replies": 45,
-   "reposts": 53,
-   "likes": 672,
-   "tickers": [
-    "NVDA",
-    "AAPL"
-   ],
-   "url": "https://x.com/Beth_Kindig/status/2136945722750840917"
+   "url": "https://x.com/OG_Branxi/status/2137230261414989892"
   },
   {
    "side": "crypto",
-   "author": "Coingecko",
-   "handle": "@coingecko",
-   "time": "12-26 13:51",
-   "excerpt": "Equity perps have traded over $4.23T in 2026, over 36x the $115.39B in tokenized equity spot volume.",
-   "replies": 48,
-   "reposts": 27,
-   "likes": 154,
-   "tickers": [],
-   "url": "https://x.com/coingecko/status/2136701385013969087"
+   "author": "0xVexter",
+   "handle": "@Vexter",
+   "time": "12-27 19:28",
+   "excerpt": "@tradexyz and @entropyIO are going head to head on 25 active stock and pre-IPO perps on Hyperliquid: Entropy runs 4x lower base funding (1.4% vs 5.5% APR) on 20/25 pairs, while xyz: holds 21.5x more OI on Anthropic and io: leads OpenAI (16.6x).",
+   "replies": 14,
+   "reposts": 2,
+   "likes": 63,
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://x.com/Vexter/status/2137148587783905605"
   },
   {
    "side": "crypto",
@@ -417,30 +450,15 @@
   },
   {
    "side": "crypto",
-   "author": "Wu Blockchain",
-   "handle": "@WuBlockchain",
-   "time": "12-23 00:00",
-   "excerpt": "ETFs and leveraged funds generated $362.7 billion, led by SOXL at $212.3 billion. Contracts referencing unlisted companies reached $7.21 billion, primarily Anthropic and OpenAI.",
-   "replies": 21,
-   "reposts": 4,
-   "likes": 37,
-   "tickers": [
-    "SOXL",
-    "NVDA"
-   ],
-   "url": "https://x.com/WuBlockchain/status/2135405222591922647"
-  },
-  {
-   "side": "crypto",
-   "author": "Capy Research",
-   "handle": "@Capy_Research",
-   "time": "12-25 15:36",
-   "excerpt": "Who prices stocks on Christmas Day? US stock exchanges are closed today, but traders can still open positions on equity perps.",
-   "replies": 33,
-   "reposts": 4,
-   "likes": 39,
+   "author": "Coingecko",
+   "handle": "@coingecko",
+   "time": "12-26 13:51",
+   "excerpt": "Equity perps have traded over $4.23T in 2026, over 36x the $115.39B in tokenized equity spot volume.",
+   "replies": 48,
+   "reposts": 27,
+   "likes": 154,
    "tickers": [],
-   "url": "https://x.com/Capy_Research/status/2136365335741898903"
+   "url": "https://x.com/coingecko/status/2136701385013969087"
   },
   {
    "side": "crypto",
@@ -461,27 +479,15 @@
   },
   {
    "side": "crypto",
-   "author": "Wu Blockchain",
-   "handle": "@WuBlockchain",
-   "time": "12-20 23:23",
-   "excerpt": "Grayscale: Regulated U.S. Institutions Expected to Trade Hyperliquid Perps and Tokenized Stocks in 2027",
-   "replies": 24,
-   "reposts": 17,
-   "likes": 111,
+   "author": "Capy Research",
+   "handle": "@Capy_Research",
+   "time": "12-25 15:36",
+   "excerpt": "Who prices stocks on Christmas Day? US stock exchanges are closed today, but traders can still open positions on equity perps.",
+   "replies": 33,
+   "reposts": 4,
+   "likes": 39,
    "tickers": [],
-   "url": "https://x.com/WuBlockchain/status/2134671083148357802"
-  },
-  {
-   "side": "crypto",
-   "author": "PolarisAspire",
-   "handle": "@PolarisAspire",
-   "time": "12-18 18:52",
-   "excerpt": "用实际数据实测 Backpack 所内美股分红与链上美股代币分红派发，以及分红派息时美股合约的处理机制：两边都能拿到分红，目前实测都按 30% 扣税。",
-   "replies": 4,
-   "reposts": 2,
-   "likes": 15,
-   "tickers": [],
-   "url": "https://x.com/PolarisAspire/status/2133878108587454738"
+   "url": "https://x.com/Capy_Research/status/2136365335741898903"
   }
  ]
 }
