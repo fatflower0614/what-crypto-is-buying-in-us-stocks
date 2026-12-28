@@ -12,6 +12,7 @@
 (function(){var q=new URLSearchParams(location.search).get("palette");
 document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})();</script>
 <link rel="stylesheet" href="style.css">
+<style>@media(max-width:760px){.masthead-in{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:10px;row-gap:6px}.nav{flex-wrap:wrap;gap:4px 16px;flex-basis:100%;order:3}.nav a{white-space:nowrap}}</style>
 </head>
 <body>
 
@@ -21,6 +22,7 @@ document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})(
     <nav class="nav" aria-label="主导航">
       <a href="index.html" aria-current="page" class="nav-on">首页</a>
       <a href="stocks.html">全部股票</a>
+      <a href="radar.html">热股雷达</a>
       <a href="preipo.html">pre-IPO</a>
       <a href="data.html">数据与口径</a>
       <a href="reports.html">报告</a>
