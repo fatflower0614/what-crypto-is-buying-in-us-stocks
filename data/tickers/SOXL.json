@@ -2,24 +2,24 @@
  "rank": 1,
  "ticker": "SOXL",
  "name": "Direxion Daily Semiconductor Bull 3X ETF",
- "total_yi": 2.9001,
- "contract_yi": 2.8107,
- "tokenized_yi": 0.0894,
+ "total_yi": 11.168,
+ "contract_yi": 10.8757,
+ "tokenized_yi": 0.2924,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7332,
-  "short_share": 0.2668
+  "long_share": 0.7802,
+  "short_share": 0.2198
  },
- "funding_8h_pct": 0.0184,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 16.44,
+ "share_pct": 20.43,
  "market_cap_yi": 158.1,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 44.39,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
- "change_24h_pct": 2.9,
+ "change_24h_pct": -4.52,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   2.49,
   1.56,
-  2.9
+  11.17
  ],
  "by_venue_yi": {
-  "Binance": 1.45,
-  "OKX": 0.68,
-  "Bitget": 0.46,
-  "trade.xyz": 0.14,
-  "Gate": 0.18
+  "Binance": 5.62,
+  "OKX": 2.49,
+  "Bitget": 1.8,
+  "trade.xyz": 0.55,
+  "Gate": 0.72
  },
- "generated_at": "2026-12-28 06:24 +08:00",
+ "generated_at": "2026-12-28 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,37 +80,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00018363,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.00018363,
+   "rate_8h": 0.0,
    "max_leverage": 11
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0003534708894989,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0003534708894989,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000494,
+   "rate_raw": -0.001261,
    "interval_hours": 8.0,
-   "rate_8h": 0.000494,
+   "rate_8h": -0.001261,
    "max_leverage": 100
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0005286,
+   "rate_raw": 0.0,
    "interval_hours": 1.0,
-   "rate_8h": 0.0042288,
+   "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 0.0002455149,
+   "rate_raw": -5.98372e-05,
    "interval_hours": 1,
-   "rate_8h": 0.0019641192,
+   "rate_8h": -0.0004786976,
    "max_leverage": 10
   }
  ],
@@ -521,6 +521,6 @@
   null,
   2.49,
   1.56,
-  2.9
+  11.17
  ]
 }

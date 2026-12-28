@@ -1,25 +1,25 @@
 {
- "rank": 49,
+ "rank": 41,
  "ticker": "SKDD",
  "name": "GraniteShares 2x Short SK Hynix Daily ETF",
- "total_yi": 0.0218,
- "contract_yi": 0.0211,
- "tokenized_yi": 0.0007,
- "rank_change_24h": -3,
+ "total_yi": 0.1056,
+ "contract_yi": 0.1019,
+ "tokenized_yi": 0.0037,
+ "rank_change_24h": 5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.587,
-  "short_share": 0.413
+  "long_share": 0.5846,
+  "short_share": 0.4154
  },
- "funding_8h_pct": -0.0133,
+ "funding_8h_pct": -0.0917,
  "funding_venue": "Binance",
- "share_pct": 0.12,
+ "share_pct": 0.19,
  "market_cap_yi": 0.1,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 0.07,
  "tradfi_sample": false,
  "etf_leverage": "2x空",
- "change_24h_pct": -2.54,
+ "change_24h_pct": 6.02,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   0.02,
   0.02,
-  0.02
+  0.11
  ],
  "by_venue_yi": {
-  "Binance": 0.01,
-  "OKX": 0.0,
-  "Bitget": 0.01,
+  "Binance": 0.07,
+  "OKX": 0.01,
+  "Bitget": 0.02,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-28 06:24 +08:00",
+ "generated_at": "2026-12-28 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,30 +80,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.0001326,
+   "rate_raw": -0.00091663,
    "interval_hours": 8,
-   "rate_8h": -0.0001326,
+   "rate_8h": -0.00091663,
    "max_leverage": 7
   },
   {
    "venue": "Bitget",
-   "rate_raw": -0.00025,
+   "rate_raw": 0.001404,
    "interval_hours": 8.0,
-   "rate_8h": -0.00025,
+   "rate_8h": 0.001404,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": -5.46249896051e-05,
+   "rate_raw": -0.000765417945942,
    "interval_hours": 8,
-   "rate_8h": -5.46249896051e-05,
+   "rate_8h": -0.000765417945942,
    "max_leverage": 20
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": -1.39e-05,
    "interval_hours": 1.0,
-   "rate_8h": 0.0,
+   "rate_8h": -0.0001112,
    "max_leverage": 25
   }
  ],
@@ -479,6 +479,6 @@
   null,
   0.02,
   0.02,
-  0.02
+  0.11
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28 06:24 +08:00",
+ "generated_at": "2026-12-28 14:51 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -18,85 +18,107 @@
  },
  "lead": {
   "kicker": "头条 · 数据解读",
-  "headline": "今日美债拍卖连发，SOXL与NVDA领衔币圈美股总成交",
-  "dek": "消息面上，美国2年期、5年期、7年期国债拍卖今日登场，发行规模分别为690亿、700亿和440亿美元；全部币圈美股成交中，前十合计占比70.8%，SOXL与NVDA两只合计占29.8%。对比传统美股，SPY成交居首却未进币圈前十。",
+  "headline": "美债三场拍卖登场，币圈美股前十由ANT、NVDA与SOXL领跑",
+  "dek": "币圈美股前十成交额占全部币圈美股总成交额的73.1%，其中SOXL与ANT两只合计占总成交额的31.4%。消息面上，美国两年期、五年期、七年期国债拍卖登场；Wall St Engine称NVDA下一财年销售或增约75%。反差方面，SPY居传统美股成交额第一，却没进币圈前十。",
   "byline": "数据编辑部",
-  "time": "06:25",
+  "time": "14:51",
   "tickers": [
    {
     "ticker": "SOXL",
-    "turnover_yi": 2.9
-   },
-   {
-    "ticker": "NVDA",
-    "turnover_yi": 2.37
+    "turnover_yi": 11.17
    },
    {
     "ticker": "ANT",
-    "turnover_yi": 1.73
+    "turnover_yi": 6.02
+   },
+   {
+    "ticker": "NVDA",
+    "turnover_yi": 5.26
    }
   ],
   "stat": {
-   "value": "29.8%",
-   "label": "SOXL + NVDA 占全市场成交"
+   "value": "31.4%",
+   "label": "SOXL + ANT 占全市场成交"
   },
   "url": null
  },
  "items": [
   {
-   "kicker": "个股 · SPCX",
-   "headline": "Prediction: When SpaceX Retires the Falcon 9, It Will Create a Bonanza for Boeing",
+   "kicker": "个股 · SNDK",
+   "headline": "Sandisk (SNDK) Stock Fair Value Edges Lower As Analysts Cut Multiples On 2028 Demand Questions",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 05:35",
+   "time": "12-28 14:06",
    "tickers": [
-    "SPCX"
+    "SNDK"
    ],
-   "url": "https://www.fool.com/investing/2026/12/27/prediction-when-spacex-retires-the-falcon-9-it-will-create-a-bonanza-for-boeing/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SPCX",
-   "headline": "Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64%",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 04:55",
-   "tickers": [
-    "SPCX"
-   ],
-   "url": "https://247wallst.com/investing/2026/12/27/billionaire-carl-icahn-slashed-his-stake-in-a-company-with-a-20-billion-spacex-deal-by-64/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · ANT",
-   "headline": "Forget Anthropic: SpaceX Has $1.25 Billion a Month Riding on Its Slowdown",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 04:37",
-   "tickers": [
-    "ANT"
-   ],
-   "url": "https://www.tikr.com/blog/forget-anthropic-spacex-has-1-25-billion-a-month-riding-on-its-slowdown?ref=yahoofinance&tlnk=yf-261227-hgwq4gww&.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-stock-fair-value-060614295.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "Prediction: $5,000 Invested in Nvidia Will Be Worth This Much by 2030",
+   "headline": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 04:35",
+   "time": "12-28 13:10",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.fool.com/investing/2026/12/27/prediction-usd5-000-invested-in-nvidia-will-be-worth-this-much-by-2030/?.tsrc=rss"
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-re-rating-coming-world-trade-securities-sees-chip-recovery-in-2027-as-earnings-backlog-signal-expansion-despite-stock-correction/cNdM9gwRa9G?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 13:02",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://stocktwits.com/news-articles/markets/equity/usar-mp-uuuu-stocks-nvidia-micron-sandisk-broadcom-retail-trump-china-export-bill/cNdM9EuRaB6?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MSTR",
+   "headline": "Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 12:41",
+   "tickers": [
+    "MSTR"
+   ],
+   "url": "https://stocktwits.com/news-articles/markets/equity/asst-mstr-ibit-short-interest-december-jumps-bitcoin-rally/cNdMJZaRaBz?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SKHY",
+   "headline": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 10:05",
+   "tickers": [
+    "SKHY"
+   ],
+   "url": "https://stocktwits.com/news-articles/markets/equity/skhy-stock-in-focus-south-korean-giant-starts-mass-production-of-new-memory-chip-ahead-of-schedule/cNdM3iSRaBu?.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Anthropic’s Growth Is Set to Slow to About 14%, per Barclays. Cipher Digital Has a $9.1 Billion Problem",
+   "headline": "Five Weeks After Its IPO, Anthropic Still Has No Investment-Grade Credit Rating. That’s a Problem as AI Debt Markets Cool",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 04:20",
+   "time": "12-28 08:20",
    "tickers": [
     "ANT"
    ],
-   "url": "https://www.tikr.com/blog/anthropics-growth-is-set-to-slow-to-about-14-per-barclays-cipher-digital-has-a-9-1-billion-problem?ref=yahoofinance&tlnk=yf-261227-f7f375q4&.tsrc=rss"
+   "url": "https://www.tikr.com/blog/five-weeks-after-its-ipo-anthropic-still-has-no-investment-grade-credit-rating-thats-a-problem-as-ai-debt-markets-cool?ref=yahoofinance&tlnk=yf-261227-8h8j445v&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Anthropic Stock Gets a New Claude Story to Watch",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 05:51",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://www.barchart.com/story/news/9448096/anthropic-stock-gets-a-new-claude-story-to-watch?.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
@@ -108,17 +130,6 @@
     "MU"
    ],
    "url": "https://www.tikr.com/blog/sk-hynix-has-begun-mass-production-of-hbm4e-before-samsungs-reported-march-start-so-where-does-that-leave-micron?ref=yahoofinance&tlnk=yf-261227-746q6px5&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · NVDA",
-   "headline": "Jensen Huang Maps Nvidia's 2027 Vision With Space Computing Amid 'Personal Failings' in Holiday Memo, Backs 'Open' and Safe AI",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 03:30",
-   "tickers": [
-    "NVDA"
-   ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-maps-nvidias-2027-193005271.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
@@ -143,15 +154,15 @@
    "url": "https://247wallst.com/investing/2026/12/27/sandisk-could-become-one-of-the-biggest-winners-of-the-next-storage-boom/?.tsrc=rss"
   },
   {
-   "kicker": "个股 · SNDK",
-   "headline": "Sandisk Is Up 154.2% in 2026 but 70% Below Its High. $88.9 Billion of Contracts Must Hold",
+   "kicker": "个股 · SKHY",
+   "headline": "SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 01:50",
+   "time": "12-27 20:07",
    "tickers": [
-    "SNDK"
+    "SKHY"
    ],
-   "url": "https://www.tikr.com/blog/sandisk-is-up-154-2-in-2026-but-70-below-its-high-88-9-billion-of-contracts-must-hold?ref=yahoofinance&tlnk=yf-261226-jhxgh3mc&.tsrc=rss"
+   "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-nasdaqgs-skhy-unveils-120730896.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · MSTR",
@@ -174,17 +185,6 @@
     "QQQ"
    ],
    "url": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MSTR",
-   "headline": "Strategy Inc. (MSTR) Stock Gets a Festive Lift. Here’s What’s Happening",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-25 19:31",
-   "tickers": [
-    "MSTR"
-   ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-inc-mstr-stock-gets-113128463.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · QQQ",

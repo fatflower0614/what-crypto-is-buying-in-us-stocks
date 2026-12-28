@@ -1,25 +1,25 @@
 {
- "rank": 23,
+ "rank": 24,
  "ticker": "AAPL",
  "name": "Apple Inc.",
- "total_yi": 0.1092,
- "contract_yi": 0.093,
- "tokenized_yi": 0.0162,
- "rank_change_24h": -5,
+ "total_yi": 0.2907,
+ "contract_yi": 0.273,
+ "tokenized_yi": 0.0177,
+ "rank_change_24h": -6,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.456,
-  "short_share": 0.544
+  "long_share": 0.4448,
+  "short_share": 0.5552
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.62,
+ "share_pct": 0.53,
  "market_cap_yi": 50233.4,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 44.69,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.07,
+ "change_24h_pct": 0.81,
  "change_venue": "Binance",
  "sector": "科技蓝筹",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   0.12,
   0.11,
-  0.11
+  0.29
  ],
  "by_venue_yi": {
-  "Binance": 0.06,
-  "OKX": 0.01,
+  "Binance": 0.16,
+  "OKX": 0.02,
   "Bitget": 0.02,
-  "trade.xyz": 0.02,
-  "Gate": 0.01
+  "trade.xyz": 0.06,
+  "Gate": 0.03
  },
- "generated_at": "2026-12-28 06:24 +08:00",
+ "generated_at": "2026-12-28 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,17 +87,10 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": -6.4983e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": -5.19864e-05,
    "max_leverage": 20
-  },
-  {
-   "venue": "Bitget",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 100
   },
   {
    "venue": "Gate",
@@ -112,6 +105,13 @@
    "interval_hours": 8,
    "rate_8h": 0.0,
    "max_leverage": 20
+  },
+  {
+   "venue": "Bitget",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 100
   }
  ],
  "max_leverage_by_venue": {
@@ -487,6 +487,6 @@
   null,
   0.12,
   0.11,
-  0.11
+  0.29
  ]
 }

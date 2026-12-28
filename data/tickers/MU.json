@@ -1,25 +1,25 @@
 {
- "rank": 5,
+ "rank": 6,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 0.9515,
- "contract_yi": 0.9304,
- "tokenized_yi": 0.0211,
- "rank_change_24h": 1,
+ "total_yi": 2.8611,
+ "contract_yi": 2.7824,
+ "tokenized_yi": 0.0788,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6748,
-  "short_share": 0.3252
+  "long_share": 0.6741,
+  "short_share": 0.3259
  },
- "funding_8h_pct": 0.0086,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 5.39,
+ "share_pct": 5.23,
  "market_cap_yi": 8595.1,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 118.6,
+ "tradfi_turnover_yi_usd": 3.48,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 1.24,
+ "change_24h_pct": -2.02,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   0.75,
   0.66,
-  0.95
+  2.86
  ],
  "by_venue_yi": {
-  "Binance": 0.51,
-  "OKX": 0.13,
-  "Bitget": 0.07,
-  "trade.xyz": 0.05,
-  "Gate": 0.19
+  "Binance": 1.61,
+  "OKX": 0.32,
+  "Bitget": 0.21,
+  "trade.xyz": 0.22,
+  "Gate": 0.5
  },
- "generated_at": "2026-12-28 06:24 +08:00",
+ "generated_at": "2026-12-28 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,38 +80,38 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 8.592e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 8.592e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 4.25e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 4.25e-05,
+   "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001526549570513,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0001526549570513,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
-   "venue": "Bitget",
-   "rate_raw": 5e-06,
-   "interval_hours": 8.0,
-   "rate_8h": 5e-06,
-   "max_leverage": 100
+   "venue": "trade.xyz",
+   "rate_raw": 6.25e-06,
+   "interval_hours": 1,
+   "rate_8h": 5e-05,
+   "max_leverage": 10
   },
   {
-   "venue": "trade.xyz",
-   "rate_raw": 0.0001714047,
-   "interval_hours": 1,
-   "rate_8h": 0.0013712376,
-   "max_leverage": 10
+   "venue": "Bitget",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 100
   }
  ],
  "max_leverage_by_venue": {
@@ -521,6 +521,6 @@
   null,
   0.75,
   0.66,
-  0.95
+  2.86
  ]
 }

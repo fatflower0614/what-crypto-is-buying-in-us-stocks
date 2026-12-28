@@ -1,25 +1,25 @@
 {
- "rank": 13,
+ "rank": 9,
  "ticker": "SKHY",
  "name": "SKHY",
- "total_yi": 0.3642,
- "contract_yi": 0.3562,
- "tokenized_yi": 0.008,
- "rank_change_24h": 1,
+ "total_yi": 1.8618,
+ "contract_yi": 1.8257,
+ "tokenized_yi": 0.0361,
+ "rank_change_24h": 5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6332,
-  "short_share": 0.3668
+  "long_share": 0.6456,
+  "short_share": 0.3544
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.06,
+ "share_pct": 3.41,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 1.62,
+ "change_24h_pct": -2.51,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   0.27,
   0.23,
-  0.36
+  1.86
  ],
  "by_venue_yi": {
-  "Binance": 0.19,
-  "OKX": 0.04,
-  "Bitget": 0.04,
-  "trade.xyz": 0.03,
-  "Gate": 0.07
+  "Binance": 1.04,
+  "OKX": 0.15,
+  "Bitget": 0.22,
+  "trade.xyz": 0.2,
+  "Gate": 0.26
  },
- "generated_at": "2026-12-28 06:24 +08:00",
+ "generated_at": "2026-12-28 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -100,18 +100,18 @@
    "max_leverage": 100
   },
   {
-   "venue": "OKX",
-   "rate_raw": 0.0003848582757641,
-   "interval_hours": 8,
-   "rate_8h": 0.0003848582757641,
-   "max_leverage": 50
+   "venue": "trade.xyz",
+   "rate_raw": 6.25e-06,
+   "interval_hours": 1,
+   "rate_8h": 5e-05,
+   "max_leverage": 10
   },
   {
-   "venue": "trade.xyz",
-   "rate_raw": 0.0001236341,
-   "interval_hours": 1,
-   "rate_8h": 0.0009890728,
-   "max_leverage": 10
+   "venue": "OKX",
+   "rate_raw": 0.0,
+   "interval_hours": 8,
+   "rate_8h": 0.0,
+   "max_leverage": 50
   }
  ],
  "max_leverage_by_venue": {
@@ -121,7 +121,41 @@
   "trade.xyz": 10,
   "Gate": 100
  },
- "news": [],
+ "news": [
+  {
+   "kicker": "个股 · SKHY",
+   "headline": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 10:05",
+   "tickers": [
+    "SKHY"
+   ],
+   "url": "https://stocktwits.com/news-articles/markets/equity/skhy-stock-in-focus-south-korean-giant-starts-mass-production-of-new-memory-chip-ahead-of-schedule/cNdM3iSRaBu?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SKHY",
+   "headline": "SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-27 20:07",
+   "tickers": [
+    "SKHY"
+   ],
+   "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-nasdaqgs-skhy-unveils-120730896.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SKHY",
+   "headline": "SK hynix Inc. (SKHY) Stock Price, News, Quote & History",
+   "dek": "",
+   "source": "Yahoo! Finance Canada",
+   "time": "12-25 02:00",
+   "tickers": [
+    "SKHY"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10NTZYYzV3dG5kN2Jrd2g0WlNvUVFUTGFPQ1NFYmo5R0dfeTdQaXJpMjItakRhUTRPVmZVbUp2MDVnSk9WWnFzXzVNN05qUG1jMFE?oc=5"
+  }
+ ],
  "turnover_history_yi": [
   null,
   null,
@@ -487,6 +521,6 @@
   null,
   0.27,
   0.23,
-  0.36
+  1.86
  ]
 }

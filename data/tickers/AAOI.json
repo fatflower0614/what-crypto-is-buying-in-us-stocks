@@ -1,25 +1,25 @@
 {
- "rank": 44,
+ "rank": 42,
  "ticker": "AAOI",
  "name": "Applied Optoelectronics, Inc.",
- "total_yi": 0.0296,
- "contract_yi": 0.0275,
- "tokenized_yi": 0.0021,
- "rank_change_24h": 3,
+ "total_yi": 0.1033,
+ "contract_yi": 0.0998,
+ "tokenized_yi": 0.0035,
+ "rank_change_24h": 5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6824,
-  "short_share": 0.3176
+  "long_share": 0.6882,
+  "short_share": 0.3118
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.17,
+ "share_pct": 0.19,
  "market_cap_yi": 30.8,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 1.37,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 1.4,
+ "change_24h_pct": -2.99,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   0.02,
   0.02,
-  0.03
+  0.1
  ],
  "by_venue_yi": {
-  "Binance": 0.02,
-  "OKX": 0.0,
-  "Bitget": 0.0,
-  "trade.xyz": 0.0,
-  "Gate": 0.0
+  "Binance": 0.06,
+  "OKX": 0.01,
+  "Bitget": 0.01,
+  "trade.xyz": 0.01,
+  "Gate": 0.01
  },
- "generated_at": "2026-12-28 06:24 +08:00",
+ "generated_at": "2026-12-28 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -86,23 +86,9 @@
    "max_leverage": 20
   },
   {
-   "venue": "trade.xyz",
-   "rate_raw": 0.0001195793,
-   "interval_hours": 1,
-   "rate_8h": 0.0009566344,
-   "max_leverage": 10
-  },
-  {
    "venue": "OKX",
-   "rate_raw": 0.0003954429368307,
-   "interval_hours": 8,
-   "rate_8h": 0.0003954429368307,
-   "max_leverage": 20
-  },
-  {
-   "venue": "Bitget",
    "rate_raw": 0.0,
-   "interval_hours": 8.0,
+   "interval_hours": 8,
    "rate_8h": 0.0,
    "max_leverage": 20
   },
@@ -112,6 +98,20 @@
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 50
+  },
+  {
+   "venue": "trade.xyz",
+   "rate_raw": 2.02391e-05,
+   "interval_hours": 1,
+   "rate_8h": 0.0001619128,
+   "max_leverage": 10
+  },
+  {
+   "venue": "Bitget",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 20
   }
  ],
  "max_leverage_by_venue": {
@@ -487,6 +487,6 @@
   null,
   0.02,
   0.02,
-  0.03
+  0.1
  ]
 }

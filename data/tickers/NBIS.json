@@ -2,24 +2,24 @@
  "rank": 22,
  "ticker": "NBIS",
  "name": "Nebius Group N.V. Class A",
- "total_yi": 0.128,
- "contract_yi": 0.1203,
- "tokenized_yi": 0.0076,
+ "total_yi": 0.3429,
+ "contract_yi": 0.3248,
+ "tokenized_yi": 0.018,
  "rank_change_24h": 4,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6146,
-  "short_share": 0.3854
+  "long_share": 0.6194,
+  "short_share": 0.3806
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0256,
  "funding_venue": "Binance",
- "share_pct": 0.73,
+ "share_pct": 0.63,
  "market_cap_yi": 278.8,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 6.8,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 1.54,
+ "change_24h_pct": -3.83,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   0.07,
   0.07,
-  0.13
+  0.34
  ],
  "by_venue_yi": {
-  "Binance": 0.07,
-  "OKX": 0.0,
-  "Bitget": 0.03,
-  "trade.xyz": 0.02,
-  "Gate": 0.01
+  "Binance": 0.21,
+  "OKX": 0.01,
+  "Bitget": 0.05,
+  "trade.xyz": 0.04,
+  "Gate": 0.03
  },
- "generated_at": "2026-12-28 06:24 +08:00",
+ "generated_at": "2026-12-28 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,24 +80,24 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 0.00025581,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.00025581,
    "max_leverage": 25
   },
   {
-   "venue": "Bitget",
-   "rate_raw": 0.000141,
-   "interval_hours": 8.0,
-   "rate_8h": 0.000141,
-   "max_leverage": 100
+   "venue": "trade.xyz",
+   "rate_raw": 6.25e-06,
+   "interval_hours": 1,
+   "rate_8h": 5e-05,
+   "max_leverage": 10
   },
   {
-   "venue": "trade.xyz",
-   "rate_raw": 0.0001512146,
-   "interval_hours": 1,
-   "rate_8h": 0.0012097168,
-   "max_leverage": 10
+   "venue": "Bitget",
+   "rate_raw": 5.3e-05,
+   "interval_hours": 8.0,
+   "rate_8h": 5.3e-05,
+   "max_leverage": 100
   },
   {
    "venue": "Gate",
@@ -108,9 +108,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 9.36293877316e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 9.36293877316e-05,
+   "rate_8h": 0.0,
    "max_leverage": 20
   }
  ],
@@ -487,6 +487,6 @@
   null,
   0.07,
   0.07,
-  0.13
+  0.34
  ]
 }

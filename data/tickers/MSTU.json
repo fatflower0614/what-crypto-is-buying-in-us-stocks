@@ -1,25 +1,25 @@
 {
- "rank": 27,
+ "rank": 35,
  "ticker": "MSTU",
  "name": "MSTU",
- "total_yi": 0.0899,
- "contract_yi": 0.0896,
- "tokenized_yi": 0.0002,
- "rank_change_24h": -2,
+ "total_yi": 0.1531,
+ "contract_yi": 0.1505,
+ "tokenized_yi": 0.0026,
+ "rank_change_24h": -10,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.604,
-  "short_share": 0.396
+  "long_share": 0.6414,
+  "short_share": 0.3586
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.51,
+ "share_pct": 0.28,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x多",
- "change_24h_pct": 1.65,
+ "change_24h_pct": -8.83,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   0.13,
   0.07,
-  0.09
+  0.15
  ],
  "by_venue_yi": {
-  "Binance": 0.05,
+  "Binance": 0.1,
   "OKX": 0.01,
-  "Bitget": 0.03,
+  "Bitget": 0.04,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-28 06:24 +08:00",
+ "generated_at": "2026-12-28 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,16 +87,16 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": -0.000325,
+   "rate_raw": -0.002837,
    "interval_hours": 8.0,
-   "rate_8h": -0.000325,
+   "rate_8h": -0.002837,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.000430924879016,
+   "rate_raw": -0.0001342234557821,
    "interval_hours": 8,
-   "rate_8h": -0.000430924879016,
+   "rate_8h": -0.0001342234557821,
    "max_leverage": 10
   },
   {
@@ -479,6 +479,6 @@
   null,
   0.13,
   0.07,
-  0.09
+  0.15
  ]
 }

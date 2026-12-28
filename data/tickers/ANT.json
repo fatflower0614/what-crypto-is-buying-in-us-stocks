@@ -1,25 +1,25 @@
 {
- "rank": 3,
+ "rank": 2,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 1.7295,
- "contract_yi": 1.7132,
- "tokenized_yi": 0.0163,
- "rank_change_24h": -2,
+ "total_yi": 6.0167,
+ "contract_yi": 5.9572,
+ "tokenized_yi": 0.0596,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.1489,
-  "short_share": 0.8511
+  "long_share": 0.1502,
+  "short_share": 0.8498
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": -0.0249,
  "funding_venue": "Binance",
- "share_pct": 9.8,
+ "share_pct": 11.01,
  "market_cap_yi": 20992.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 163.37,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.04,
+ "change_24h_pct": -1.59,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   null,
   1.93,
   1.63,
-  1.73
+  6.02
  ],
  "by_venue_yi": {
-  "Binance": 0.87,
-  "OKX": 0.42,
-  "Bitget": 0.13,
-  "trade.xyz": 0.24,
-  "Gate": 0.08
+  "Binance": 3.33,
+  "OKX": 1.12,
+  "Bitget": 0.45,
+  "trade.xyz": 0.83,
+  "Gate": 0.28
  },
- "generated_at": "2026-12-28 06:24 +08:00",
+ "generated_at": "2026-12-28 14:51 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,30 +80,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": -0.00024861,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -0.00024861,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": -0.0003831701075723,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -0.0003831701075723,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": -3.68059e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": -0.0002944472,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": -0.00026,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": -0.00026,
    "max_leverage": 100
   },
   {
@@ -124,6 +124,28 @@
  "news": [
   {
    "kicker": "个股 · ANT",
+   "headline": "Five Weeks After Its IPO, Anthropic Still Has No Investment-Grade Credit Rating. That’s a Problem as AI Debt Markets Cool",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 08:20",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://www.tikr.com/blog/five-weeks-after-its-ipo-anthropic-still-has-no-investment-grade-credit-rating-thats-a-problem-as-ai-debt-markets-cool?ref=yahoofinance&tlnk=yf-261227-8h8j445v&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Anthropic Stock Gets a New Claude Story to Watch",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 05:51",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://www.barchart.com/story/news/9448096/anthropic-stock-gets-a-new-claude-story-to-watch?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
    "headline": "Forget Anthropic: SpaceX Has $1.25 Billion a Month Riding on Its Slowdown",
    "dek": "",
    "source": "Yahoo Finance",
@@ -132,28 +154,6 @@
     "ANT"
    ],
    "url": "https://www.tikr.com/blog/forget-anthropic-spacex-has-1-25-billion-a-month-riding-on-its-slowdown?ref=yahoofinance&tlnk=yf-261227-hgwq4gww&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · ANT",
-   "headline": "Anthropic’s Growth Is Set to Slow to About 14%, per Barclays. Cipher Digital Has a $9.1 Billion Problem",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 04:20",
-   "tickers": [
-    "ANT"
-   ],
-   "url": "https://www.tikr.com/blog/anthropics-growth-is-set-to-slow-to-about-14-per-barclays-cipher-digital-has-a-9-1-billion-problem?ref=yahoofinance&tlnk=yf-261227-f7f375q4&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · ANT",
-   "headline": "Is Anthropic Stock a Buy Before 2027?",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 03:27",
-   "tickers": [
-    "ANT"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/27/is-anthropic-stock-a-buy-before-2027/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -521,6 +521,6 @@
   null,
   1.93,
   1.63,
-  1.73
+  6.02
  ]
 }
