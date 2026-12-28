@@ -1,25 +1,25 @@
 {
- "rank": 9,
+ "rank": 10,
  "ticker": "SKHY",
  "name": "SKHY",
- "total_yi": 1.8618,
- "contract_yi": 1.8257,
- "tokenized_yi": 0.0361,
- "rank_change_24h": 5,
+ "total_yi": 4.0566,
+ "contract_yi": 3.9731,
+ "tokenized_yi": 0.0834,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6456,
-  "short_share": 0.3544
+  "long_share": 0.6484,
+  "short_share": 0.3516
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 3.41,
+ "share_pct": 2.63,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.51,
+ "change_24h_pct": -2.96,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -49,19 +49,19 @@
   null,
   null,
   null,
-  null,
   0.27,
   0.23,
-  1.86
+  1.86,
+  4.06
  ],
  "by_venue_yi": {
-  "Binance": 1.04,
-  "OKX": 0.15,
-  "Bitget": 0.22,
-  "trade.xyz": 0.2,
-  "Gate": 0.26
+  "Binance": 2.36,
+  "OKX": 0.28,
+  "Bitget": 0.53,
+  "trade.xyz": 0.41,
+  "Gate": 0.48
  },
- "generated_at": "2026-12-28 14:51 +08:00",
+ "generated_at": "2026-12-29 04:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -86,13 +86,6 @@
    "max_leverage": 50
   },
   {
-   "venue": "Gate",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 100
-  },
-  {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
@@ -100,10 +93,17 @@
    "max_leverage": 100
   },
   {
+   "venue": "Gate",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 100
+  },
+  {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": -6.8808e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": -5.50464e-05,
    "max_leverage": 10
   },
   {
@@ -135,25 +135,25 @@
   },
   {
    "kicker": "个股 · SKHY",
-   "headline": "SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund",
+   "headline": "US Strike On Cuba Weighs On Stocks — NVDA, SMCI, MSFT, SKHY In Focus",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 20:07",
+   "time": "12-28 19:19",
    "tickers": [
     "SKHY"
    ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-nasdaqgs-skhy-unveils-120730896.html?.tsrc=rss"
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTBmWWhfWFRpcjRhaEJCV1lrRU1DZTlxU0tDUVBIOVIwUUJMbW14RmJHQ0ZUd1B0T0gxRG1idzNuU2J1bVE0bFUzZzNWb2ZaM3k2cHo2UjZTcHhRczFlWFpMYXdaR1lWcFJNdHQ0cU9VNHFZeW1sR0xFWjdETzJzSGNOb3c4UXVjRVlyMU13NVVMNE1jdWQ3LQ?oc=5"
   },
   {
    "kicker": "个股 · SKHY",
-   "headline": "SK hynix Inc. (SKHY) Stock Price, News, Quote & History",
+   "headline": "What's Going On With SK hynix Stock Monday? - SK hynix (NASDAQ:SKHY)",
    "dek": "",
-   "source": "Yahoo! Finance Canada",
-   "time": "12-25 02:00",
+   "source": "Benzinga",
+   "time": "12-28 19:35",
    "tickers": [
     "SKHY"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10NTZYYzV3dG5kN2Jrd2g0WlNvUVFUTGFPQ1NFYmo5R0dfeTdQaXJpMjItakRhUTRPVmZVbUp2MDVnSk9WWnFzXzVNN05qUG1jMFE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOejRnNXF4enM1S1pWT1lHS1AxRVByMTlHR29WRjFaelkzZEdwZ0dzeENpRFJPdlVMRnUxN1pGRVRaeF9zOFJGNzZIYnE5WkduV05rZzE3enk2NnNiQnVJaDJwVWljbVlxeWhJdVBiWlZDbVZpbVhEOEdra2pEcTJzbTNQYmdWWmk1bkVFQjk4anotNGFMcklmcFdvYjNPdGF1M2Zlc3VBZFhpUWRTOEltRmVpd1p5cjBBdmFFZmEzVmZ0VkNtQ1E?oc=5"
   }
  ],
  "turnover_history_yi": [
@@ -518,9 +518,9 @@
   null,
   null,
   null,
-  null,
   0.27,
   0.23,
-  1.86
+  1.86,
+  4.06
  ]
 }

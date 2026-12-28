@@ -1,25 +1,25 @@
 {
- "rank": 31,
+ "rank": 26,
  "ticker": "MUU",
  "name": "Direxion Daily MU Bull 2X ETF",
- "total_yi": 0.214,
- "contract_yi": 0.2112,
- "tokenized_yi": 0.0028,
- "rank_change_24h": 0,
+ "total_yi": 0.8416,
+ "contract_yi": 0.8326,
+ "tokenized_yi": 0.0089,
+ "rank_change_24h": 5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5907,
-  "short_share": 0.4093
+  "long_share": 0.6391,
+  "short_share": 0.3609
  },
- "funding_8h_pct": -0.0327,
+ "funding_8h_pct": -0.2018,
  "funding_venue": "Binance",
- "share_pct": 0.39,
+ "share_pct": 0.54,
  "market_cap_yi": 17.9,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 2.37,
+ "tradfi_turnover_yi_usd": 2.48,
  "tradfi_sample": false,
  "etf_leverage": "2x多",
- "change_24h_pct": -4.04,
+ "change_24h_pct": -3.81,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -49,19 +49,19 @@
   null,
   null,
   null,
-  null,
   0.05,
   0.05,
-  0.21
+  0.21,
+  0.84
  ],
  "by_venue_yi": {
-  "Binance": 0.15,
-  "OKX": 0.01,
-  "Bitget": 0.02,
-  "trade.xyz": 0.01,
-  "Gate": 0.03
+  "Binance": 0.64,
+  "OKX": 0.07,
+  "Bitget": 0.07,
+  "trade.xyz": 0.02,
+  "Gate": 0.05
  },
- "generated_at": "2026-12-28 14:51 +08:00",
+ "generated_at": "2026-12-29 04:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,17 +80,17 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.00032693,
+   "rate_raw": -0.00201817,
    "interval_hours": 8,
-   "rate_8h": -0.00032693,
+   "rate_8h": -0.00201817,
    "max_leverage": 25
   },
   {
-   "venue": "Gate",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 50
+   "venue": "OKX",
+   "rate_raw": -0.0021000890487845,
+   "interval_hours": 8,
+   "rate_8h": -0.0021000890487845,
+   "max_leverage": 20
   },
   {
    "venue": "Bitget",
@@ -100,17 +100,17 @@
    "max_leverage": 20
   },
   {
-   "venue": "OKX",
-   "rate_raw": -0.0004359872833298,
-   "interval_hours": 8,
-   "rate_8h": -0.0004359872833298,
-   "max_leverage": 20
+   "venue": "Gate",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -9.55017e-05,
+   "rate_raw": -0.0002637534,
    "interval_hours": 1,
-   "rate_8h": -0.0007640136,
+   "rate_8h": -0.0021100272,
    "max_leverage": 10
   }
  ],
@@ -484,9 +484,9 @@
   null,
   null,
   null,
-  null,
   0.05,
   0.05,
-  0.21
+  0.21,
+  0.84
  ]
 }

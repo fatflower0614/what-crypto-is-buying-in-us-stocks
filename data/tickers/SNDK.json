@@ -1,25 +1,25 @@
 {
- "rank": 4,
+ "rank": 3,
  "ticker": "SNDK",
  "name": "Sandisk Corporation",
- "total_yi": 3.4222,
- "contract_yi": 3.3563,
- "tokenized_yi": 0.0659,
- "rank_change_24h": 3,
+ "total_yi": 15.7811,
+ "contract_yi": 15.5583,
+ "tokenized_yi": 0.2228,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7907,
-  "short_share": 0.2093
+  "long_share": 0.7373,
+  "short_share": 0.2627
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 6.26,
+ "share_pct": 10.22,
  "market_cap_yi": 995.6,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 45.05,
+ "tradfi_turnover_yi_usd": 53.87,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -3.65,
+ "change_24h_pct": -0.54,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -49,19 +49,19 @@
   null,
   null,
   null,
-  null,
   0.89,
   0.57,
-  3.42
+  3.42,
+  15.78
  ],
  "by_venue_yi": {
-  "Binance": 2.05,
-  "OKX": 0.93,
-  "Bitget": 0.16,
-  "trade.xyz": 0.13,
-  "Gate": 0.15
+  "Binance": 9.09,
+  "OKX": 4.7,
+  "Bitget": 0.58,
+  "trade.xyz": 0.7,
+  "Gate": 0.71
  },
- "generated_at": "2026-12-28 14:51 +08:00",
+ "generated_at": "2026-12-29 04:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,17 +87,10 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 1.65886688388e-05,
-   "interval_hours": 8,
-   "rate_8h": 1.65886688388e-05,
-   "max_leverage": 75
-  },
-  {
-   "venue": "Gate",
    "rate_raw": 0.0,
-   "interval_hours": 8.0,
+   "interval_hours": 8,
    "rate_8h": 0.0,
-   "max_leverage": 100
+   "max_leverage": 75
   },
   {
    "venue": "trade.xyz",
@@ -105,6 +98,13 @@
    "interval_hours": 1,
    "rate_8h": 5e-05,
    "max_leverage": 10
+  },
+  {
+   "venue": "Gate",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 100
   },
   {
    "venue": "Bitget",
@@ -124,36 +124,36 @@
  "news": [
   {
    "kicker": "个股 · SNDK",
-   "headline": "Sandisk (SNDK) Stock Fair Value Edges Lower As Analysts Cut Multiples On 2028 Demand Questions",
+   "headline": "Why Sandisk Stock Dropped on Monday",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 14:06",
+   "time": "12-29 00:58",
    "tickers": [
     "SNDK"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-stock-fair-value-060614295.html?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/28/why-sandisk-stock-dropped-on-monday/?.tsrc=rss"
   },
   {
    "kicker": "个股 · SNDK",
-   "headline": "SanDisk Could Become One of the Biggest Winners of the Next Storage Boom",
+   "headline": "SanDisk Is Down 11% in a Week as Memory Stocks Slide but Still Up 190% This Year. What Will It Take to Get SNDK Stock Back to $95?",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 01:33",
+   "time": "12-29 00:49",
    "tickers": [
     "SNDK"
    ],
-   "url": "https://247wallst.com/investing/2026/12/27/sandisk-could-become-one-of-the-biggest-winners-of-the-next-storage-boom/?.tsrc=rss"
+   "url": "https://247wallst.com/investing/2026/12/28/sandisk-is-down-11-in-a-week-as-memory-stocks-slide-but-still-up-190-this-year-what-will-it-take-to-get-sndk-stock-back-to-95/?.tsrc=rss"
   },
   {
    "kicker": "个股 · SNDK",
-   "headline": "Sandisk Is Up 154.2% in 2026 but 70% Below Its High. $88.9 Billion of Contracts Must Hold",
+   "headline": "Sandisk Falls 2% as Trump Lets Chip Export Bill Become Law, Calling It a National Security Danger",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-27 01:50",
+   "time": "12-29 00:20",
    "tickers": [
     "SNDK"
    ],
-   "url": "https://www.tikr.com/blog/sandisk-is-up-154-2-in-2026-but-70-below-its-high-88-9-billion-of-contracts-must-hold?ref=yahoofinance&tlnk=yf-261226-jhxgh3mc&.tsrc=rss"
+   "url": "https://www.tikr.com/blog/sandisk-falls-2-as-trump-lets-chip-export-bill-become-law-calling-it-a-national-security-danger?ref=yahoofinance&tlnk=yf-261228-9f3qwjgm&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -518,9 +518,9 @@
   null,
   null,
   null,
-  null,
   0.89,
   0.57,
-  3.42
+  3.42,
+  15.78
  ]
 }

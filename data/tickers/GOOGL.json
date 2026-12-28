@@ -1,25 +1,25 @@
 {
- "rank": 18,
+ "rank": 16,
  "ticker": "GOOGL",
  "name": "Alphabet Inc. Class A",
- "total_yi": 0.5858,
- "contract_yi": 0.5536,
- "tokenized_yi": 0.0322,
- "rank_change_24h": -5,
+ "total_yi": 1.3402,
+ "contract_yi": 1.2677,
+ "tokenized_yi": 0.0726,
+ "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8091,
-  "short_share": 0.1909
+  "long_share": 0.8258,
+  "short_share": 0.1742
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0078,
  "funding_venue": "Binance",
- "share_pct": 1.07,
+ "share_pct": 0.87,
  "market_cap_yi": 35597.3,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 38.8,
+ "tradfi_turnover_yi_usd": 30.82,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.03,
+ "change_24h_pct": -0.22,
  "change_venue": "Binance",
  "sector": "科技蓝筹",
  "turnover_30d_yi": [
@@ -49,19 +49,19 @@
   null,
   null,
   null,
-  null,
   0.28,
   0.25,
-  0.59
+  0.59,
+  1.34
  ],
  "by_venue_yi": {
-  "Binance": 0.34,
-  "OKX": 0.03,
-  "Bitget": 0.03,
-  "trade.xyz": 0.14,
-  "Gate": 0.04
+  "Binance": 0.83,
+  "OKX": 0.13,
+  "Bitget": 0.06,
+  "trade.xyz": 0.24,
+  "Gate": 0.07
  },
- "generated_at": "2026-12-28 14:51 +08:00",
+ "generated_at": "2026-12-29 04:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,24 +80,17 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 7.842e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 7.842e-05,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 1.58886e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.0001271088,
    "max_leverage": 20
-  },
-  {
-   "venue": "Gate",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 100
   },
   {
    "venue": "OKX",
@@ -107,10 +100,17 @@
    "max_leverage": 50
   },
   {
-   "venue": "Bitget",
-   "rate_raw": 3.8e-05,
+   "venue": "Gate",
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 3.8e-05,
+   "rate_8h": 0.0,
+   "max_leverage": 100
+  },
+  {
+   "venue": "Bitget",
+   "rate_raw": 0.000172,
+   "interval_hours": 8.0,
+   "rate_8h": 0.000172,
    "max_leverage": 100
   }
  ],
@@ -484,9 +484,9 @@
   null,
   null,
   null,
-  null,
   0.28,
   0.25,
-  0.59
+  0.59,
+  1.34
  ]
 }

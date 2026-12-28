@@ -1,25 +1,25 @@
 {
- "rank": 3,
+ "rank": 4,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 5.2565,
- "contract_yi": 5.1075,
- "tokenized_yi": 0.149,
- "rank_change_24h": 0,
+ "total_yi": 11.8292,
+ "contract_yi": 11.4083,
+ "tokenized_yi": 0.4208,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7536,
-  "short_share": 0.2464
+  "long_share": 0.7423,
+  "short_share": 0.2577
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0087,
  "funding_venue": "Binance",
- "share_pct": 9.62,
+ "share_pct": 7.66,
  "market_cap_yi": 34039.2,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 165.69,
+ "tradfi_turnover_yi_usd": 140.33,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.75,
+ "change_24h_pct": 0.01,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -49,19 +49,19 @@
   null,
   null,
   null,
-  null,
   1.68,
   1.49,
-  5.26
+  5.26,
+  11.83
  ],
  "by_venue_yi": {
-  "Binance": 3.21,
-  "OKX": 0.91,
-  "Bitget": 0.33,
-  "trade.xyz": 0.64,
-  "Gate": 0.17
+  "Binance": 7.44,
+  "OKX": 1.97,
+  "Bitget": 0.86,
+  "trade.xyz": 1.15,
+  "Gate": 0.41
  },
- "generated_at": "2026-12-28 14:51 +08:00",
+ "generated_at": "2026-12-29 04:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,37 +80,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 8.679e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 8.679e-05,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 1.28087701431e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 1.28087701431e-05,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 8.4908e-06,
+   "rate_raw": 1.9295e-05,
    "interval_hours": 1,
-   "rate_8h": 6.79264e-05,
+   "rate_8h": 0.00015436,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": 2.9e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 2.9e-05,
    "max_leverage": 100
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": 4.89e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 4.89e-05,
    "max_leverage": 100
   }
  ],
@@ -124,36 +124,36 @@
  "news": [
   {
    "kicker": "个股 · NVDA",
-   "headline": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
+   "headline": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 13:10",
+   "time": "12-29 03:33",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-re-rating-coming-world-trade-securities-sees-chip-recovery-in-2027-as-earnings-backlog-signal-expansion-despite-stock-correction/cNdM9gwRa9G?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-underweight-stance-detracts-193317022.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
+   "headline": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 13:02",
+   "time": "12-29 03:00",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/usar-mp-uuuu-stocks-nvidia-micron-sandisk-broadcom-retail-trump-china-export-bill/cNdM9EuRaB6?.tsrc=rss"
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64462382/nvidia-megaspeed-singapore-server-charges?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
+   "headline": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 09:52",
+   "time": "12-29 02:50",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/trump-wont-sign-china-chip-export-bill-usar-mp-uuuu-nvda-intc-amd-stocks/cNdMdcIRaBM?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/musk-ais-intelligence-density-potential-is-vastly-greater-that-makes-spacexs-reported-250-billion-nvidia-order-go-further?ref=yahoofinance&tlnk=yf-261228-79p8xjrp&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -518,9 +518,9 @@
   null,
   null,
   null,
-  null,
   1.68,
   1.49,
-  5.26
+  5.26,
+  11.83
  ]
 }

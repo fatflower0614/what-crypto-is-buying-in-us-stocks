@@ -1,23 +1,27 @@
 {
- "rank": 45,
+ "rank": 33,
  "ticker": "GPRO",
  "name": "GPRO",
- "total_yi": 0.0257,
- "contract_yi": 0.0254,
- "tokenized_yi": 0.0003,
- "rank_change_24h": null,
+ "total_yi": 0.4522,
+ "contract_yi": 0.4422,
+ "tokenized_yi": 0.01,
+ "rank_change_24h": 22,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.3295,
-  "short_share": 0.6705
+  "long_share": 0.3745,
+  "short_share": 0.6255
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": -0.0251,
  "funding_venue": "Binance",
- "share_pct": 0.15,
+ "share_pct": 0.29,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
+ "etf_leverage": null,
+ "change_24h_pct": 34.62,
+ "change_venue": "Binance",
+ "sector": "其他",
  "turnover_30d_yi": [
   null,
   null,
@@ -45,19 +49,19 @@
   null,
   null,
   null,
-  null,
-  null,
-  null,
-  0.03
+  0.03,
+  0.01,
+  0.06,
+  0.45
  ],
  "by_venue_yi": {
-  "Binance": 0.02,
-  "OKX": 0.01,
-  "Bitget": 0.0,
+  "Binance": 0.29,
+  "OKX": 0.15,
+  "Bitget": 0.01,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-26 21:45 +08:00",
+ "generated_at": "2026-12-29 04:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -67,35 +71,49 @@
   "tradexyz": "ok",
   "tradingview": "ok",
   "apewisdom": "ok",
-  "headline": "template",
+  "binance_leverage": "ok:www.binance.com",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": -0.00025134,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": -0.00025134,
+   "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": -0.0006136124673485,
    "interval_hours": 8,
-   "rate_8h": 0.0
+   "rate_8h": -0.0006136124673485,
+   "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": -1e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": -1e-05,
+   "max_leverage": 20
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0
+   "rate_8h": 0.0,
+   "max_leverage": 25
   }
  ],
+ "max_leverage_by_venue": {
+  "Binance": 20,
+  "OKX": 20,
+  "Bitget": 20,
+  "Gate": 25
+ },
+ "news": [],
  "turnover_history_yi": [
   null,
   null,
@@ -458,9 +476,9 @@
   null,
   null,
   null,
-  null,
-  null,
-  null,
-  0.03
+  0.03,
+  0.01,
+  0.06,
+  0.45
  ]
 }

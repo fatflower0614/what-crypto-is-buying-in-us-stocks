@@ -1,25 +1,25 @@
 {
- "rank": 21,
+ "rank": 24,
  "ticker": "AMD",
  "name": "Advanced Micro Devices, Inc.",
- "total_yi": 0.3561,
- "contract_yi": 0.3461,
- "tokenized_yi": 0.01,
- "rank_change_24h": 7,
+ "total_yi": 0.9154,
+ "contract_yi": 0.8905,
+ "tokenized_yi": 0.0249,
+ "rank_change_24h": -3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5561,
-  "short_share": 0.4439
+  "long_share": 0.5446,
+  "short_share": 0.4554
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.65,
+ "share_pct": 0.59,
  "market_cap_yi": 7890.5,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 44.03,
+ "tradfi_turnover_yi_usd": 46.2,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.53,
+ "change_24h_pct": -0.23,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -49,19 +49,19 @@
   null,
   null,
   null,
-  null,
   0.14,
   0.06,
-  0.36
+  0.36,
+  0.92
  ],
  "by_venue_yi": {
-  "Binance": 0.25,
-  "OKX": 0.02,
-  "Bitget": 0.03,
-  "trade.xyz": 0.04,
-  "Gate": 0.02
+  "Binance": 0.67,
+  "OKX": 0.06,
+  "Bitget": 0.07,
+  "trade.xyz": 0.07,
+  "Gate": 0.04
  },
- "generated_at": "2026-12-28 14:51 +08:00",
+ "generated_at": "2026-12-29 04:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -484,9 +484,9 @@
   null,
   null,
   null,
-  null,
   0.14,
   0.06,
-  0.36
+  0.36,
+  0.92
  ]
 }

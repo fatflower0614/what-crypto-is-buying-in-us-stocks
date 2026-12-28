@@ -2,24 +2,24 @@
  "rank": 1,
  "ticker": "SOXL",
  "name": "Direxion Daily Semiconductor Bull 3X ETF",
- "total_yi": 11.168,
- "contract_yi": 10.8757,
- "tokenized_yi": 0.2924,
- "rank_change_24h": 1,
+ "total_yi": 32.2464,
+ "contract_yi": 31.5664,
+ "tokenized_yi": 0.68,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7802,
-  "short_share": 0.2198
+  "long_share": 0.7222,
+  "short_share": 0.2778
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": -0.0105,
  "funding_venue": "Binance",
- "share_pct": 20.43,
+ "share_pct": 20.88,
  "market_cap_yi": 158.1,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 44.39,
+ "tradfi_turnover_yi_usd": 52.33,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
- "change_24h_pct": -4.52,
+ "change_24h_pct": 0.81,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -49,19 +49,19 @@
   null,
   null,
   null,
-  null,
   2.49,
   1.56,
-  11.17
+  11.17,
+  32.25
  ],
  "by_venue_yi": {
-  "Binance": 5.62,
-  "OKX": 2.49,
-  "Bitget": 1.8,
-  "trade.xyz": 0.55,
-  "Gate": 0.72
+  "Binance": 15.48,
+  "OKX": 7.87,
+  "Bitget": 5.18,
+  "trade.xyz": 1.39,
+  "Gate": 2.33
  },
- "generated_at": "2026-12-28 14:51 +08:00",
+ "generated_at": "2026-12-29 04:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,37 +80,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": -0.0001054,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -0.0001054,
    "max_leverage": 11
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": -0.0002085644880248,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -0.0002085644880248,
    "max_leverage": 50
   },
   {
    "venue": "Bitget",
-   "rate_raw": -0.001261,
+   "rate_raw": -0.000435,
    "interval_hours": 8.0,
-   "rate_8h": -0.001261,
+   "rate_8h": -0.000435,
    "max_leverage": 100
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": -0.0002045,
    "interval_hours": 1.0,
-   "rate_8h": 0.0,
+   "rate_8h": -0.001636,
    "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -5.98372e-05,
+   "rate_raw": -0.0001719399,
    "interval_hours": 1,
-   "rate_8h": -0.0004786976,
+   "rate_8h": -0.0013755192,
    "max_leverage": 10
   }
  ],
@@ -122,6 +122,17 @@
   "Gate": 100
  },
  "news": [
+  {
+   "kicker": "个股 · SOXL",
+   "headline": "SOXL Has Crashed 90% Twice Since 2021. Can Selling Long-Dated Puts Still Work?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 20:00",
+   "tickers": [
+    "SOXL"
+   ],
+   "url": "https://www.barchart.com/story/news/9451463/soxl-has-crashed-90-twice-since-2021-can-selling-long-dated-puts-still-work?.tsrc=rss"
+  },
   {
    "kicker": "个股 · SOXL",
    "headline": "Kash Patel’s Disclosure Shows a Big SOXL Buy the Day Trump Said “Great Time to Buy”",
@@ -143,17 +154,6 @@
     "SOXL"
    ],
    "url": "https://247wallst.com/investing/2026/11/20/soxl-crashes-32-in-its-third-worst-day-ever-and-is-down-90-from-its-june-record-the-chip-index-it-tracks-is-down-43/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SOXL",
-   "headline": "Dow, S&P 500, Nasdaq Futures Edge Lower Amid Tech Selloff Ahead Of Key Inflation Data: DELL, AMBA, SOXL, MSTR In Focus",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "11-25 11:20",
-   "tickers": [
-    "SOXL"
-   ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-edge-lower-amid-tech-selloff-ahead-of-key-inflation-data-dell-amba-soxl-mstr-in-focus/cNbHbLoR9lJ?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -518,9 +518,9 @@
   null,
   null,
   null,
-  null,
   2.49,
   1.56,
-  11.17
+  11.17,
+  32.25
  ]
 }

@@ -1,25 +1,25 @@
 {
- "rank": 5,
+ "rank": 7,
  "ticker": "KORU",
  "name": "Direxion Daily MSCI South Korea Bull 3X ETF",
- "total_yi": 3.0099,
- "contract_yi": 2.96,
- "tokenized_yi": 0.0499,
- "rank_change_24h": 0,
+ "total_yi": 5.7633,
+ "contract_yi": 5.5846,
+ "tokenized_yi": 0.1787,
+ "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8071,
-  "short_share": 0.1929
+  "long_share": 0.8381,
+  "short_share": 0.1619
  },
- "funding_8h_pct": -0.0664,
+ "funding_8h_pct": -0.2898,
  "funding_venue": "Binance",
- "share_pct": 5.51,
+ "share_pct": 3.73,
  "market_cap_yi": 8.6,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 1.82,
+ "tradfi_turnover_yi_usd": 2.47,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
- "change_24h_pct": -5.51,
+ "change_24h_pct": -6.83,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -49,19 +49,19 @@
   null,
   null,
   null,
-  null,
   0.62,
   0.73,
-  3.01
+  3.01,
+  5.76
  ],
  "by_venue_yi": {
-  "Binance": 1.76,
-  "OKX": 0.36,
-  "Bitget": 0.48,
-  "trade.xyz": 0.33,
-  "Gate": 0.09
+  "Binance": 3.39,
+  "OKX": 0.62,
+  "Bitget": 1.01,
+  "trade.xyz": 0.62,
+  "Gate": 0.12
  },
- "generated_at": "2026-12-28 14:51 +08:00",
+ "generated_at": "2026-12-29 04:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,44 +80,44 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.00066438,
+   "rate_raw": -0.0028985,
    "interval_hours": 8,
-   "rate_8h": -0.00066438,
+   "rate_8h": -0.0028985,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": -0.000526,
+   "rate_raw": 0.000197,
    "interval_hours": 8.0,
-   "rate_8h": -0.000526,
-   "max_leverage": 100
-  },
-  {
-   "venue": "OKX",
-   "rate_raw": -0.00064049706182,
-   "interval_hours": 8,
-   "rate_8h": -0.00064049706182,
+   "rate_8h": 0.000197,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -0.0010293178,
+   "rate_raw": -0.002225525,
    "interval_hours": 1,
-   "rate_8h": -0.0082345424,
+   "rate_8h": -0.0178042,
    "max_leverage": 10
   },
   {
+   "venue": "OKX",
+   "rate_raw": -0.0029720881826772,
+   "interval_hours": 8,
+   "rate_8h": -0.0029720881826772,
+   "max_leverage": 20
+  },
+  {
    "venue": "Gate",
-   "rate_raw": -0.0006293,
+   "rate_raw": -0.002877,
    "interval_hours": 1.0,
-   "rate_8h": -0.0050344,
+   "rate_8h": -0.023016,
    "max_leverage": 100
   }
  ],
  "max_leverage_by_venue": {
   "Binance": 10,
   "OKX": 20,
-  "Bitget": 100,
+  "Bitget": 20,
   "trade.xyz": 10,
   "Gate": 100
  },
@@ -135,6 +135,17 @@
   },
   {
    "kicker": "个股 · KORU",
+   "headline": "Koru Medical Systems Stock Price Forecast. Should You Buy KRMD?",
+   "dek": "",
+   "source": "StockInvest.us",
+   "time": "12-25 06:27",
+   "tickers": [
+    "KORU"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zeG1pTWVPSkI5ejdOd0JxYXZYQ3JtOVdBOElKb2pwTlA1OHphZ3NnN0xOUTVsbjBPdlV5LUxzcERwRzVlNVhURg?oc=5"
+  },
+  {
+   "kicker": "个股 · KORU",
    "headline": "KORU: Why South Korea Stocks Could Stabilize In 2027 (Rating Upgrade) (NYSEARCA:KORU)",
    "dek": "",
    "source": "Seeking Alpha",
@@ -143,17 +154,6 @@
     "KORU"
    ],
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ29EMXJZMS1YMm5neEhVZU5iZnYwSElsLUFNSTRXbEMzMlQ2MXh5UC1LMFo5VnpZOU1UXzUweGhac2d2RFVqTmJSNUkxTks5cEtackdRblB0UU5yTGtZMU1DLUtnTkhwQ3l2eE56bW9wTk1ZZkljcTV1MFJ0eUc3MjRoZ2gxSktieC1EcW9NR3pUSFB6ZjJiZkVRRDc0dlh5elE?oc=5"
-  },
-  {
-   "kicker": "个股 · KORU",
-   "headline": "Is It Time to Cozy up to KORU Again?",
-   "dek": "",
-   "source": "ETF Database",
-   "time": "08-27 15:00",
-   "tickers": [
-    "KORU"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QZkkzOXpLSl9KNTRhdE41bGZnNERTLVU5Z2NpOUhkZWNkWkpqcWJSbVdTUTZneGNiaWc1aWpNZjNCT21aejFkQnFaZEpvN081OEJPaUFsWTNpVFEzVXdXVFQ0eUs2NVJUMkx1Q2UtQTZ0QQ?oc=5"
   }
  ],
  "turnover_history_yi": [
@@ -518,9 +518,9 @@
   null,
   null,
   null,
-  null,
   0.62,
   0.73,
-  3.01
+  3.01,
+  5.76
  ]
 }

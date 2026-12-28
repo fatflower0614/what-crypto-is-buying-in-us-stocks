@@ -1,25 +1,25 @@
 {
- "rank": 41,
+ "rank": 50,
  "ticker": "SKDD",
  "name": "GraniteShares 2x Short SK Hynix Daily ETF",
- "total_yi": 0.1056,
- "contract_yi": 0.1019,
- "tokenized_yi": 0.0037,
- "rank_change_24h": 5,
+ "total_yi": 0.2291,
+ "contract_yi": 0.2203,
+ "tokenized_yi": 0.0088,
+ "rank_change_24h": -9,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5846,
-  "short_share": 0.4154
+  "long_share": 0.5928,
+  "short_share": 0.4072
  },
- "funding_8h_pct": -0.0917,
+ "funding_8h_pct": -0.1291,
  "funding_venue": "Binance",
- "share_pct": 0.19,
+ "share_pct": 0.15,
  "market_cap_yi": 0.1,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 0.07,
+ "tradfi_turnover_yi_usd": 0.22,
  "tradfi_sample": false,
  "etf_leverage": "2x空",
- "change_24h_pct": 6.02,
+ "change_24h_pct": 5.89,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -49,19 +49,19 @@
   null,
   null,
   null,
-  null,
   0.02,
   0.02,
-  0.11
+  0.11,
+  0.23
  ],
  "by_venue_yi": {
-  "Binance": 0.07,
-  "OKX": 0.01,
-  "Bitget": 0.02,
+  "Binance": 0.17,
+  "OKX": 0.03,
+  "Bitget": 0.03,
   "trade.xyz": 0.0,
-  "Gate": 0.0
+  "Gate": 0.01
  },
- "generated_at": "2026-12-28 14:51 +08:00",
+ "generated_at": "2026-12-29 04:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,37 +80,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.00091663,
+   "rate_raw": -0.00129082,
    "interval_hours": 8,
-   "rate_8h": -0.00091663,
+   "rate_8h": -0.00129082,
    "max_leverage": 7
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.001404,
+   "rate_raw": -0.002344,
    "interval_hours": 8.0,
-   "rate_8h": 0.001404,
-   "max_leverage": 20
+   "rate_8h": -0.002344,
+   "max_leverage": 5
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.000765417945942,
+   "rate_raw": -0.0011323182170122,
    "interval_hours": 8,
-   "rate_8h": -0.000765417945942,
-   "max_leverage": 20
+   "rate_8h": -0.0011323182170122,
+   "max_leverage": 10
   },
   {
    "venue": "Gate",
-   "rate_raw": -1.39e-05,
+   "rate_raw": -7.95e-05,
    "interval_hours": 1.0,
-   "rate_8h": -0.0001112,
+   "rate_8h": -0.000636,
    "max_leverage": 25
   }
  ],
  "max_leverage_by_venue": {
   "Binance": 7,
-  "OKX": 20,
-  "Bitget": 20,
+  "OKX": 10,
+  "Bitget": 5,
   "Gate": 25
  },
  "news": [],
@@ -476,9 +476,9 @@
   null,
   null,
   null,
-  null,
   0.02,
   0.02,
-  0.11
+  0.11,
+  0.23
  ]
 }

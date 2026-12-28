@@ -1,22 +1,22 @@
 {
- "rank": 11,
+ "rank": 9,
  "ticker": "SPCX",
  "name": "Space Exploration Technologies Corp",
- "total_yi": 1.2771,
- "contract_yi": 1.2426,
- "tokenized_yi": 0.0345,
- "rank_change_24h": -3,
+ "total_yi": 4.1992,
+ "contract_yi": 4.0752,
+ "tokenized_yi": 0.124,
+ "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6132,
-  "short_share": 0.3868
+  "long_share": 0.5767,
+  "short_share": 0.4233
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.34,
+ "share_pct": 2.72,
  "market_cap_yi": 21071.0,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 68.8,
+ "tradfi_turnover_yi_usd": 66.66,
  "tradfi_sample": false,
  "etf_leverage": null,
  "change_24h_pct": -0.72,
@@ -49,19 +49,19 @@
   null,
   null,
   null,
-  null,
   0.59,
   0.36,
-  1.28
+  1.28,
+  4.2
  ],
  "by_venue_yi": {
-  "Binance": 0.73,
-  "OKX": 0.18,
-  "Bitget": 0.07,
-  "trade.xyz": 0.19,
-  "Gate": 0.11
+  "Binance": 2.54,
+  "OKX": 0.57,
+  "Bitget": 0.24,
+  "trade.xyz": 0.51,
+  "Gate": 0.35
  },
- "generated_at": "2026-12-28 14:51 +08:00",
+ "generated_at": "2026-12-29 04:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -86,18 +86,18 @@
    "max_leverage": 75
   },
   {
-   "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
-   "interval_hours": 1,
-   "rate_8h": 5e-05,
-   "max_leverage": 20
-  },
-  {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
    "rate_8h": 0.0,
    "max_leverage": 75
+  },
+  {
+   "venue": "trade.xyz",
+   "rate_raw": 1.19713e-05,
+   "interval_hours": 1,
+   "rate_8h": 9.57704e-05,
+   "max_leverage": 20
   },
   {
    "venue": "Gate",
@@ -121,7 +121,41 @@
   "trade.xyz": 20,
   "Gate": 100
  },
- "news": [],
+ "news": [
+  {
+   "kicker": "个股 · SPCX",
+   "headline": "‘Starship Will Enable Radical Breakthroughs in Understanding the Universe,’ Says Elon Musk. SpaceX Stock Has Surged 22% in a Month",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 01:51",
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://247wallst.com/investing/2026/12/28/starship-will-enable-radical-breakthroughs-in-understanding-the-universe-says-elon-musk-spacex-stock-has-surged-22-in-a-month/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SPCX",
+   "headline": "Is SpaceX (SPCX) Following Meta's 2013 Breakout Script?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 01:35",
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-following-metas-2013-173500592.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SPCX",
+   "headline": "SpaceX Chip Buildout to Drive Nvidia's 2027 Upside, Wedbush Says",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 00:53",
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://finance.yahoo.com/technology/articles/spacex-chip-buildout-drive-nvidia-165324525.html?.tsrc=rss"
+  }
+ ],
  "turnover_history_yi": [
   null,
   null,
@@ -484,9 +518,9 @@
   null,
   null,
   null,
-  null,
   0.59,
   0.36,
-  1.28
+  1.28,
+  4.2
  ]
 }

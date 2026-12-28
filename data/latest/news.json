@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28 14:51 +08:00",
+ "generated_at": "2026-12-29 04:07 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -18,74 +18,162 @@
  },
  "lead": {
   "kicker": "头条 · 数据解读",
-  "headline": "美债三场拍卖登场，币圈美股前十由ANT、NVDA与SOXL领跑",
-  "dek": "币圈美股前十成交额占全部币圈美股总成交额的73.1%，其中SOXL与ANT两只合计占总成交额的31.4%。消息面上，美国两年期、五年期、七年期国债拍卖登场；Wall St Engine称NVDA下一财年销售或增约75%。反差方面，SPY居传统美股成交额第一，却没进币圈前十。",
+  "headline": "今日 FOMC 纪要落地，币圈美股成交榜前二由 AI 双雄 SOXL、ANT 包揽",
+  "dek": "币圈美股总成交中，前十合计占 75.9%，前二 SOXL、ANT 合计占 36.1%。消息面上，FOMC 纪要发布，据 Wall St Engine，NVDA 预计下财年销售增长 75.0%。反差在于，SPY 在传统美股成交居首，却未进币圈前十。",
   "byline": "数据编辑部",
-  "time": "14:51",
+  "time": "04:08",
   "tickers": [
    {
     "ticker": "SOXL",
-    "turnover_yi": 11.17
+    "turnover_yi": 32.25
    },
    {
     "ticker": "ANT",
-    "turnover_yi": 6.02
+    "turnover_yi": 23.48
    },
    {
-    "ticker": "NVDA",
-    "turnover_yi": 5.26
+    "ticker": "SNDK",
+    "turnover_yi": 15.78
    }
   ],
   "stat": {
-   "value": "31.4%",
+   "value": "36.1%",
    "label": "SOXL + ANT 占全市场成交"
   },
   "url": null
  },
  "items": [
   {
-   "kicker": "个股 · SNDK",
-   "headline": "Sandisk (SNDK) Stock Fair Value Edges Lower As Analysts Cut Multiples On 2028 Demand Questions",
+   "kicker": "个股 · NVDA",
+   "headline": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 14:06",
+   "time": "12-29 03:33",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-underweight-stance-detracts-193317022.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "Micron Stock Looks Incredibly Cheap Heading Into 2027. Here's What Investors Might Be Missing.",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 03:22",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/28/micron-stock-looks-incredibly-cheap-heading-into-2027-here-s-what-investors-might-be-missing/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 03:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64462382/nvidia-megaspeed-singapore-server-charges?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Who will matter in 2027 and why Anthropic and OpenAI may not make the list",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 02:25",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://finance.yahoo.com/video/who-will-matter-in-2027-and-why-anthropic-and-openai-may-not-make-the-list-182553148.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SPCX",
+   "headline": "‘Starship Will Enable Radical Breakthroughs in Understanding the Universe,’ Says Elon Musk. SpaceX Stock Has Surged 22% in a Month",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 01:51",
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://247wallst.com/investing/2026/12/28/starship-will-enable-radical-breakthroughs-in-understanding-the-universe-says-elon-musk-spacex-stock-has-surged-22-in-a-month/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SPCX",
+   "headline": "Is SpaceX (SPCX) Following Meta's 2013 Breakout Script?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 01:35",
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-following-metas-2013-173500592.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 01:18",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "Why Sandisk Stock Dropped on Monday",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 00:58",
    "tickers": [
     "SNDK"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-stock-fair-value-060614295.html?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/28/why-sandisk-stock-dropped-on-monday/?.tsrc=rss"
   },
   {
-   "kicker": "个股 · NVDA",
-   "headline": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
+   "kicker": "个股 · SNDK",
+   "headline": "SanDisk Is Down 11% in a Week as Memory Stocks Slide but Still Up 190% This Year. What Will It Take to Get SNDK Stock Back to $95?",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 13:10",
+   "time": "12-29 00:49",
    "tickers": [
-    "NVDA"
+    "SNDK"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-re-rating-coming-world-trade-securities-sees-chip-recovery-in-2027-as-earnings-backlog-signal-expansion-despite-stock-correction/cNdM9gwRa9G?.tsrc=rss"
+   "url": "https://247wallst.com/investing/2026/12/28/sandisk-is-down-11-in-a-week-as-memory-stocks-slide-but-still-up-190-this-year-what-will-it-take-to-get-sndk-stock-back-to-95/?.tsrc=rss"
   },
   {
-   "kicker": "个股 · NVDA",
-   "headline": "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
+   "kicker": "个股 · MU",
+   "headline": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 13:02",
+   "time": "12-29 00:05",
    "tickers": [
-    "NVDA"
+    "MU"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/usar-mp-uuuu-stocks-nvidia-micron-sandisk-broadcom-retail-trump-china-export-bill/cNdM9EuRaB6?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html?.tsrc=rss"
   },
   {
-   "kicker": "个股 · MSTR",
-   "headline": "Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade",
+   "kicker": "个股 · SOXL",
+   "headline": "SOXL Has Crashed 90% Twice Since 2021. Can Selling Long-Dated Puts Still Work?",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 12:41",
+   "time": "12-28 20:00",
    "tickers": [
-    "MSTR"
+    "SOXL"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/asst-mstr-ibit-short-interest-december-jumps-bitcoin-rally/cNdMJZaRaBz?.tsrc=rss"
+   "url": "https://www.barchart.com/story/news/9451463/soxl-has-crashed-90-twice-since-2021-can-selling-long-dated-puts-still-work?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SKHY",
+   "headline": "US Strike On Cuba Weighs On Stocks — NVDA, SMCI, MSFT, SKHY In Focus",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 19:19",
+   "tickers": [
+    "SKHY"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTBmWWhfWFRpcjRhaEJCV1lrRU1DZTlxU0tDUVBIOVIwUUJMbW14RmJHQ0ZUd1B0T0gxRG1idzNuU2J1bVE0bFUzZzNWb2ZaM3k2cHo2UjZTcHhRczFlWFpMYXdaR1lWcFJNdHQ0cU9VNHFZeW1sR0xFWjdETzJzSGNOb3c4UXVjRVlyMU13NVVMNE1jdWQ3LQ?oc=5"
   },
   {
    "kicker": "个股 · SKHY",
@@ -99,83 +187,6 @@
    "url": "https://stocktwits.com/news-articles/markets/equity/skhy-stock-in-focus-south-korean-giant-starts-mass-production-of-new-memory-chip-ahead-of-schedule/cNdM3iSRaBu?.tsrc=rss"
   },
   {
-   "kicker": "个股 · ANT",
-   "headline": "Five Weeks After Its IPO, Anthropic Still Has No Investment-Grade Credit Rating. That’s a Problem as AI Debt Markets Cool",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 08:20",
-   "tickers": [
-    "ANT"
-   ],
-   "url": "https://www.tikr.com/blog/five-weeks-after-its-ipo-anthropic-still-has-no-investment-grade-credit-rating-thats-a-problem-as-ai-debt-markets-cool?ref=yahoofinance&tlnk=yf-261227-8h8j445v&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · ANT",
-   "headline": "Anthropic Stock Gets a New Claude Story to Watch",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 05:51",
-   "tickers": [
-    "ANT"
-   ],
-   "url": "https://www.barchart.com/story/news/9448096/anthropic-stock-gets-a-new-claude-story-to-watch?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MU",
-   "headline": "SK Hynix Has Begun Mass Production of HBM4E, Before Samsung’s Reported March Start. So Where Does That Leave Micron?",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 03:37",
-   "tickers": [
-    "MU"
-   ],
-   "url": "https://www.tikr.com/blog/sk-hynix-has-begun-mass-production-of-hbm4e-before-samsungs-reported-march-start-so-where-does-that-leave-micron?ref=yahoofinance&tlnk=yf-261227-746q6px5&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MU",
-   "headline": "Where Will Micron Stock Be in 5 Years?",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 02:23",
-   "tickers": [
-    "MU"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/27/where-will-micron-stock-be-in-5-years/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SNDK",
-   "headline": "SanDisk Could Become One of the Biggest Winners of the Next Storage Boom",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 01:33",
-   "tickers": [
-    "SNDK"
-   ],
-   "url": "https://247wallst.com/investing/2026/12/27/sandisk-could-become-one-of-the-biggest-winners-of-the-next-storage-boom/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SKHY",
-   "headline": "SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-27 20:07",
-   "tickers": [
-    "SKHY"
-   ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-nasdaqgs-skhy-unveils-120730896.html?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MSTR",
-   "headline": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-25 23:13",
-   "tickers": [
-    "MSTR"
-   ],
-   "url": "https://247wallst.com/investing/2026/12/25/strategy-is-bleeding-with-bitcoin-while-bears-scream-collapse-i-cant-stop-buying-the-torque/?.tsrc=rss"
-  },
-  {
    "kicker": "个股 · QQQ",
    "headline": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
    "dek": "",
@@ -187,6 +198,17 @@
    "url": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/?.tsrc=rss"
   },
   {
+   "kicker": "个股 · KORU",
+   "headline": "Koru Medical Systems Stock Price Forecast. Should You Buy KRMD?",
+   "dek": "",
+   "source": "StockInvest.us",
+   "time": "12-25 06:27",
+   "tickers": [
+    "KORU"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zeG1pTWVPSkI5ejdOd0JxYXZYQ3JtOVdBOElKb2pwTlA1OHphZ3NnN0xOUTVsbjBPdlV5LUxzcERwRzVlNVhURg?oc=5"
+  },
+  {
    "kicker": "个股 · QQQ",
    "headline": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?",
    "dek": "",
@@ -196,49 +218,9 @@
     "QQQ"
    ],
    "url": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · KORU",
-   "headline": "KORU: Why South Korea Stocks Could Stabilize In 2027 (Rating Upgrade) (NYSEARCA:KORU)",
-   "dek": "",
-   "source": "Seeking Alpha",
-   "time": "12-22 04:23",
-   "tickers": [
-    "KORU"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ29EMXJZMS1YMm5neEhVZU5iZnYwSElsLUFNSTRXbEMzMlQ2MXh5UC1LMFo5VnpZOU1UXzUweGhac2d2RFVqTmJSNUkxTks5cEtackdRblB0UU5yTGtZMU1DLUtnTkhwQ3l2eE56bW9wTk1ZZkljcTV1MFJ0eUc3MjRoZ2gxSktieC1EcW9NR3pUSFB6ZjJiZkVRRDc0dlh5elE?oc=5"
-  },
-  {
-   "kicker": "个股 · SOXL",
-   "headline": "Kash Patel’s Disclosure Shows a Big SOXL Buy the Day Trump Said “Great Time to Buy”",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-10 20:07",
-   "tickers": [
-    "SOXL"
-   ],
-   "url": "https://247wallst.com/investing/2026/12/10/kash-patels-disclosure-shows-a-big-soxl-buy-the-day-trump-said-great-time-to-buy/?.tsrc=rss"
   }
  ],
  "events": [
-  {
-   "date": "12-29",
-   "weekday": "周二",
-   "time": "00:30 北京时间",
-   "title": "美国 2-Year 国债拍卖",
-   "detail": "发行规模 690 亿美元",
-   "tickers": [],
-   "today": false
-  },
-  {
-   "date": "12-29",
-   "weekday": "周二",
-   "time": "02:00 北京时间",
-   "title": "美国 5-Year 国债拍卖",
-   "detail": "发行规模 700 亿美元",
-   "tickers": [],
-   "today": false
-  },
   {
    "date": "12-30",
    "weekday": "周三",

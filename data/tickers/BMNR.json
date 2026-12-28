@@ -1,25 +1,25 @@
 {
- "rank": 33,
+ "rank": 36,
  "ticker": "BMNR",
  "name": "BitMine Immersion Technologies Inc",
- "total_yi": 0.1725,
- "contract_yi": 0.1603,
- "tokenized_yi": 0.0123,
- "rank_change_24h": -11,
+ "total_yi": 0.3404,
+ "contract_yi": 0.3221,
+ "tokenized_yi": 0.0183,
+ "rank_change_24h": -3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5579,
-  "short_share": 0.4421
+  "long_share": 0.5374,
+  "short_share": 0.4626
  },
- "funding_8h_pct": 0.0712,
+ "funding_8h_pct": 0.0097,
  "funding_venue": "Binance",
- "share_pct": 0.32,
+ "share_pct": 0.22,
  "market_cap_yi": 85.8,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 4.36,
+ "tradfi_turnover_yi_usd": 2.35,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -3.42,
+ "change_24h_pct": -3.44,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -49,19 +49,19 @@
   null,
   null,
   null,
-  null,
   0.1,
   0.09,
-  0.17
+  0.17,
+  0.34
  ],
  "by_venue_yi": {
-  "Binance": 0.11,
-  "OKX": 0.02,
+  "Binance": 0.26,
+  "OKX": 0.03,
   "Bitget": 0.04,
-  "trade.xyz": 0.0,
-  "Gate": 0.0
+  "trade.xyz": 0.01,
+  "Gate": 0.01
  },
- "generated_at": "2026-12-28 14:51 +08:00",
+ "generated_at": "2026-12-29 04:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,24 +80,31 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0007115,
+   "rate_raw": 9.698e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0007115,
+   "rate_8h": 9.698e-05,
    "max_leverage": 25
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000514,
+   "rate_raw": 1e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.000514,
+   "rate_8h": 1e-05,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0003599123545497,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0003599123545497,
+   "rate_8h": 0.0,
    "max_leverage": 20
+  },
+  {
+   "venue": "trade.xyz",
+   "rate_raw": 6.5867e-05,
+   "interval_hours": 1,
+   "rate_8h": 0.000526936,
+   "max_leverage": 10
   },
   {
    "venue": "Gate",
@@ -105,13 +112,6 @@
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 50
-  },
-  {
-   "venue": "trade.xyz",
-   "rate_raw": 2.24163e-05,
-   "interval_hours": 1,
-   "rate_8h": 0.0001793304,
-   "max_leverage": 10
   }
  ],
  "max_leverage_by_venue": {
@@ -484,9 +484,9 @@
   null,
   null,
   null,
-  null,
   0.1,
   0.09,
-  0.17
+  0.17,
+  0.34
  ]
 }

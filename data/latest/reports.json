@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28 14:51 +08:00",
+ "generated_at": "2026-12-29 04:07 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -17,6 +17,17 @@
   "okx_strip": "ok"
  },
  "items": [
+  {
+   "type": "日报",
+   "date": "2026-12-29",
+   "headline": "今日 FOMC 纪要落地，币圈美股成交榜前二由 AI 双雄 SOXL、ANT 包揽",
+   "dek": "币圈美股总成交中，前十合计占 75.9%，前二 SOXL、ANT 合计占 36.1%。消息面上，FOMC 纪要发布，据 Wall St Engine，NVDA 预计下财年销售增长 75.0%。反差在于，SPY 在传统美股成交居首，却未进币圈前十。",
+   "tickers": [
+    "SOXL",
+    "ANT",
+    "SNDK"
+   ]
+  },
   {
    "type": "日报",
    "date": "2026-12-28",
