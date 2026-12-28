@@ -1,5 +1,6 @@
 /* 热股雷达：读 data/latest/radar.json。
-   热力图面积 = total_yi（24h 成交额，亿 USDT），颜色 = change_24h_pct（美股习惯绿涨红跌，null 灰）。
+   热力图面积 ≈ total_yi（24h 成交额，亿 USDT；小方块有最小布局面积保可读），
+   颜色 = change_24h_pct（美股习惯绿涨红跌，null 灰）。
    事件只用数据文件里的真实新闻/X 观点；没有 event 就明说没有，不编原因。 */
 "use strict";
 
@@ -91,31 +92,69 @@ function renderHeatmap() {
     if (!bySector.has(h.sector)) bySector.set(h.sector, []);
     bySector.get(h.sector).push(h);
   }
+  /* 小方块给最小布局面积（约占前 40 总额的 0.95%），否则成交额小的会被压成窄条、
+     代码和涨跌被 overflow 裁掉。面积因此是近似值，页面注里已明说；真实成交额
+     仍在方块 title 和右侧详情卡里，不改数据。 */
+  const totalHeat = radar.heatmap.reduce((s, h) => s + (h.total_yi || 0), 0);
+  const minLayout = totalHeat * 0.0095;
+  const layoutValue = (h) => Math.max(h.total_yi || 0, minLayout, 0.001);
   const sectors = [...bySector.entries()]
-    .map(([name, items]) => ({ key: name, name, items, value: items.reduce((s, i) => s + i.total_yi, 0) }))
+    .map(([name, items]) => ({
+      key: name, name, items,
+      value: items.reduce((s, i) => s + i.total_yi, 0),
+      layout: items.reduce((s, i) => s + layoutValue(i), 0),
+    }))
     .sort((a, b) => b.value - a.value);
-  const sectorRects = squarify(sectors, 0, 0, W, H);
+  const sectorRects = squarify(
+    sectors.map(s => ({ ...s, value: s.layout })), 0, 0, W, H);
+  /* 文字按方块实际宽度缩字号，保证代码/涨跌/杠杆整行放得下、不被裁。
+     units 估算等宽字宽：ASCII 约 0.62em，汉字 1em，空格 0.35em。 */
+  const units = (text) => [...text].reduce(
+    (a, c) => a + (c.charCodeAt(0) > 255 ? 1 : c === " " ? 0.35 : 0.62), 0);
+  const fitSize = (text, desired, innerW) =>
+    Math.round(Math.min(desired, innerW / units(text)) * 10) / 10;
   let html = "";
   for (const s of sectors) {
     const r = sectorRects.get(s.key);
     if (!r) continue;
-    const labelH = r.h > 70 && r.w > 90 ? 19 : 0;
+    /* 板块名始终留一行：像「韩国与亚太」这种只有一两只的板块也不能藏标题，
+       否则看起来会像归到隔壁板块。板块窄时先省成交额，只保板块名。 */
+    const labelH = 19;
     const tiles = squarify(
-      s.items.map(h => ({ key: h.ticker, h, value: Math.max(h.total_yi, 0.001) })),
-      0, labelH, r.w, r.h - labelH);
+      s.items.map(h => ({ key: h.ticker, h, value: layoutValue(h) })),
+      0, labelH, r.w, Math.max(r.h - labelH, 1));
     html += `<div class="sector-box" style="left:${r.x}px;top:${r.y}px;width:${r.w}px;height:${r.h}px">`;
-    if (labelH) html += `<div class="sector-label">${esc(s.name)}<span>${fmt(s.value)} 亿</span></div>`;
+    html += `<div class="sector-label${r.w < 150 ? " sm" : ""}">${esc(s.name)}${r.w >= 135 ? `<span>${fmt(s.value)} 亿</span>` : ""}</div>`;
     for (const h of s.items) {
       const t = tiles.get(h.ticker);
       if (!t) continue;
       const big = t.w > 86 && t.h > 58, mid = t.w > 52 && t.h > 34;
-      const tkSize = big ? 21 : mid ? 15 : 11.5;
-      html += `<button type="button" class="tile${selected === h.ticker ? " sel" : ""}" data-tk="${esc(h.ticker)}"
+      const small = t.w < 64 || t.h < 52;
+      const innerW = Math.max(t.w - (small ? 8 : 12), 12);
+      const lev = h.etf_leverage || "";
+      /* 宽方块杠杆跟代码同行，窄方块单独一行；两种都始终显示，不再按尺寸藏。 */
+      const levInline = !!lev && t.w >= 78;
+      const chg = chgText(h.change_24h_pct);
+      let tkSize = fitSize(levInline ? `${h.ticker} ${lev}` : h.ticker,
+        big ? 21 : mid ? 15 : 12.5, innerW);
+      let chgSize = fitSize(chg, big ? 14 : 11.5, innerW);
+      let levSize = lev ? fitSize(lev, 10, innerW - 8) : 0;
+      /* 高度不够三行时整体等比缩一点，避免最后一行被裁。 */
+      const linesH = tkSize * 1.1 + chgSize * 1.15 +
+        (lev && !levInline ? levSize * 1.3 + 2 : 0) + (big ? 13 : 0);
+      if (linesH > t.h - 6) {
+        const k = Math.max((t.h - 6) / linesH, 0.7);
+        tkSize = Math.round(tkSize * k * 10) / 10;
+        chgSize = Math.round(chgSize * k * 10) / 10;
+        levSize = Math.round(levSize * k * 10) / 10;
+      }
+      html += `<button type="button" class="tile${small ? " sm" : ""}${selected === h.ticker ? " sel" : ""}" data-tk="${esc(h.ticker)}"
         style="left:${t.x}px;top:${t.y}px;width:${t.w}px;height:${t.h}px;background:${tileColor(h.change_24h_pct)}"
-        title="${esc(h.ticker)} ${chgText(h.change_24h_pct)} · 成交 ${fmt(h.total_yi)} 亿">
+        title="${esc(h.ticker)} ${chg} · 成交 ${fmt(h.total_yi)} 亿">
         ${h.event ? `<span class="evdot" aria-label="有真实关联事件"></span>` : ""}
-        <span class="tk" style="font-size:${tkSize}px">${esc(h.ticker)}${h.etf_leverage && mid ? ` <span class="lev">${esc(h.etf_leverage)}</span>` : ""}</span>
-        ${t.h > 30 ? `<span class="chg" style="font-size:${big ? 14 : 11.5}px">${chgText(h.change_24h_pct)}</span>` : ""}
+        <span class="tk" style="font-size:${tkSize}px">${esc(h.ticker)}${levInline ? ` <span class="lev" style="font-size:${levSize}px">${esc(lev)}</span>` : ""}</span>
+        <span class="chg" style="font-size:${chgSize}px">${chg}</span>
+        ${lev && !levInline ? `<span class="lev block" style="font-size:${levSize}px">${esc(lev)}</span>` : ""}
         ${big ? `<span class="vol" style="font-size:11.5px">${fmt(h.total_yi)} 亿</span>` : ""}
       </button>`;
     }
