@@ -2,24 +2,24 @@
  "rank": 2,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 21.5596,
- "contract_yi": 21.3307,
- "tokenized_yi": 0.2289,
+ "total_yi": 18.4529,
+ "contract_yi": 18.2357,
+ "tokenized_yi": 0.2172,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.1586,
-  "short_share": 0.8414
+  "long_share": 0.1582,
+  "short_share": 0.8418
  },
- "funding_8h_pct": -0.0065,
+ "funding_8h_pct": -0.0357,
  "funding_venue": "Binance",
- "share_pct": 14.32,
+ "share_pct": 13.83,
  "market_cap_yi": 20992.3,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 148.31,
+ "tradfi_turnover_yi_usd": 148.32,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.03,
+ "change_24h_pct": 1.8,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.93,
   1.63,
   6.02,
-  21.56
+  18.45
  ],
  "by_venue_yi": {
-  "Binance": 12.45,
-  "OKX": 4.23,
-  "Bitget": 1.74,
-  "trade.xyz": 2.32,
-  "Gate": 0.83
+  "Binance": 10.78,
+  "OKX": 3.62,
+  "Bitget": 1.35,
+  "trade.xyz": 1.97,
+  "Gate": 0.73
  },
- "generated_at": "2026-12-29 13:17 +08:00",
+ "generated_at": "2026-12-29 17:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -6.545e-05,
+   "rate_raw": -0.00035695,
    "interval_hours": 8,
-   "rate_8h": -6.545e-05,
+   "rate_8h": -0.00035695,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": -0.0004386266183442,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -0.0004386266183442,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": -1.10021e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": -8.80168e-05,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": -0.000279,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": -0.000279,
    "max_leverage": 100
   },
   {
@@ -125,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · ANT",
-   "headline": "2027年谁将举足轻重？为何Anthropic和OpenAI可能不在其中",
+   "headline": "2027年谁将举足轻重？为何Anthropic和OpenAI可能榜上无名",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-29 02:25",
@@ -136,14 +136,14 @@
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Anthropic和英伟达飙升，但OpenAI增长停滞，AI风险警告增多",
+   "headline": "Ross Gerber称AI需要有“道德基础”的人——“不是埃隆·马斯克”，并警告不要只依赖Anthropic的Dario Amodei",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 01:18",
+   "time": "12-29 12:30",
    "tickers": [
     "ANT"
    ],
-   "url": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html?.tsrc=rss"
+   "url": "https://finance.yahoo.com/technology/ai/articles/ross-gerber-says-ai-needs-043004326.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
@@ -522,6 +522,6 @@
   1.93,
   1.63,
   6.02,
-  21.56
+  18.45
  ]
 }

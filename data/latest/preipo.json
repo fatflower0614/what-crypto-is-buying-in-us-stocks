@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 13:17 +08:00",
+ "generated_at": "2026-12-29 17:41 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -21,8 +21,8 @@
   {
    "company": "OpenAI",
    "code": "OPENAI",
-   "turnover_usd": 30898264.72,
-   "turnover_yi": 0.31,
+   "turnover_usd": 21556564.61,
+   "turnover_yi": 0.22,
    "venues": [
     "Binance",
     "Bitget",
@@ -35,7 +35,7 @@
   {
    "company": "Anduril",
    "code": "ANDURIL",
-   "turnover_usd": 271176.07,
+   "turnover_usd": 195326.92,
    "turnover_yi": 0.0,
    "venues": [
     "Gate",
@@ -46,7 +46,7 @@
   {
    "company": "Kalshi",
    "code": "KALSHI",
-   "turnover_usd": 144026.46,
+   "turnover_usd": 133266.03,
    "turnover_yi": 0.0,
    "venues": [
     "Gate",
@@ -57,7 +57,7 @@
   {
    "company": "Moonshot AI",
    "code": "MOONSHOT",
-   "turnover_usd": 121608.98,
+   "turnover_usd": 84045.61,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -70,7 +70,7 @@
   {
    "company": "DeepSeek",
    "code": "DEEPSEEK",
-   "turnover_usd": 92244.0,
+   "turnover_usd": 48892.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -78,19 +78,9 @@
    "note": "深度求索，中国开源大模型研究公司"
   },
   {
-   "company": "Stripe",
-   "code": "STRIPE",
-   "turnover_usd": 58700.38,
-   "turnover_yi": 0.0,
-   "venues": [
-    "trade.xyz"
-   ],
-   "note": "全球头部在线支付与商户结算基础设施"
-  },
-  {
    "company": "Neuralink",
    "code": "NEURALINK",
-   "turnover_usd": 47292.0,
+   "turnover_usd": 47736.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -98,9 +88,19 @@
    "note": "马斯克旗下植入式脑机接口公司"
   },
   {
+   "company": "Stripe",
+   "code": "STRIPE",
+   "turnover_usd": 41862.62,
+   "turnover_yi": 0.0,
+   "venues": [
+    "trade.xyz"
+   ],
+   "note": "全球头部在线支付与商户结算基础设施"
+  },
+  {
    "company": "Polymarket",
    "code": "POLYMARKET",
-   "turnover_usd": 29196.97,
+   "turnover_usd": 26564.53,
    "turnover_yi": 0.0,
    "venues": [
     "Bitget",
@@ -111,7 +111,7 @@
   {
    "company": "Oura",
    "code": "OURA",
-   "turnover_usd": 26192.7,
+   "turnover_usd": 25459.56,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",

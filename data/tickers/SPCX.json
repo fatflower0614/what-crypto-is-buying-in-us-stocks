@@ -2,24 +2,24 @@
  "rank": 10,
  "ticker": "SPCX",
  "name": "Space Exploration Technologies Corp",
- "total_yi": 3.7692,
- "contract_yi": 3.6512,
- "tokenized_yi": 0.118,
+ "total_yi": 3.3599,
+ "contract_yi": 3.264,
+ "tokenized_yi": 0.0959,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5759,
-  "short_share": 0.4241
+  "long_share": 0.5737,
+  "short_share": 0.4263
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.5,
- "market_cap_yi": 21071.0,
+ "share_pct": 2.52,
+ "market_cap_yi": 20978.7,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 96.98,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 1.2,
+ "change_24h_pct": 1.51,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.59,
   0.36,
   1.28,
-  3.77
+  3.36
  ],
  "by_venue_yi": {
-  "Binance": 2.27,
-  "OKX": 0.51,
-  "Bitget": 0.22,
-  "trade.xyz": 0.44,
-  "Gate": 0.32
+  "Binance": 2.05,
+  "OKX": 0.44,
+  "Bitget": 0.18,
+  "trade.xyz": 0.4,
+  "Gate": 0.29
  },
- "generated_at": "2026-12-29 13:17 +08:00",
+ "generated_at": "2026-12-29 17:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -95,9 +95,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 9.0691e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 7.25528e-05,
    "max_leverage": 20
   },
   {
@@ -125,7 +125,18 @@
  "news": [
   {
    "kicker": "个股 · SPCX",
-   "headline": "SpaceX发现星链限制背后令人不安的细节",
+   "headline": "预测：2027年SpaceX股票将跑赢标普500指数。原因如下",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 13:20",
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/29/prediction-spacex-stock-will-beat-the-s-and-p-500-in-2027-here-s-why/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SPCX",
+   "headline": "SpaceX发现其Starlink限制背后令人不安的细节",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-29 10:37",
@@ -136,7 +147,7 @@
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "马斯克：超级智能2027年将“超过几乎所有（或许全部）人类”，SpaceX的芯片账单有赖于此",
+   "headline": "马斯克：2027年超级智能“将超过几乎所有（也许所有）人类”。SpaceX的芯片账单取决于此",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-29 08:50",
@@ -144,17 +155,6 @@
     "SPCX"
    ],
    "url": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it?ref=yahoofinance&tlnk=yf-261228-hjpx87wq&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SPCX",
-   "headline": "马斯克：循环Grok模型让SpaceX“轻松设定努力水平”，从而更容易为其更高服务成本收费",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-29 08:39",
-   "tickers": [
-    "SPCX"
-   ],
-   "url": "https://www.tikr.com/blog/musk-looped-grok-models-let-spacex-set-effort-levels-easily-that-makes-their-higher-serving-cost-easier-to-charge-for?ref=yahoofinance&tlnk=yf-261228-652rc9m8&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   0.59,
   0.36,
   1.28,
-  3.77
+  3.36
  ]
 }

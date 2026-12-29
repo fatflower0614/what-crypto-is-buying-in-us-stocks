@@ -1,25 +1,25 @@
 {
- "rank": 47,
+ "rank": 44,
  "ticker": "SKDD",
  "name": "GraniteShares 2x Short SK Hynix Daily ETF",
- "total_yi": 0.2469,
- "contract_yi": 0.2398,
- "tokenized_yi": 0.0071,
- "rank_change_24h": -6,
+ "total_yi": 0.2333,
+ "contract_yi": 0.2261,
+ "tokenized_yi": 0.0072,
+ "rank_change_24h": -3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5577,
-  "short_share": 0.4423
+  "long_share": 0.568,
+  "short_share": 0.432
  },
- "funding_8h_pct": -0.6648,
+ "funding_8h_pct": -0.169,
  "funding_venue": "Binance",
- "share_pct": 0.16,
+ "share_pct": 0.17,
  "market_cap_yi": 0.1,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 0.25,
  "tradfi_sample": false,
  "etf_leverage": "2x空",
- "change_24h_pct": -2.7,
+ "change_24h_pct": -3.44,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.02,
   0.02,
   0.11,
-  0.25
+  0.23
  ],
  "by_venue_yi": {
-  "Binance": 0.17,
+  "Binance": 0.16,
   "OKX": 0.04,
   "Bitget": 0.02,
   "trade.xyz": 0.0,
   "Gate": 0.01
  },
- "generated_at": "2026-12-29 13:17 +08:00",
+ "generated_at": "2026-12-29 17:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,16 +81,16 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.00664761,
+   "rate_raw": -0.00168957,
    "interval_hours": 8,
-   "rate_8h": -0.00664761,
+   "rate_8h": -0.00168957,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0003312088543466,
+   "rate_raw": -0.0024618682219598,
    "interval_hours": 8,
-   "rate_8h": -0.0003312088543466,
+   "rate_8h": -0.0024618682219598,
    "max_leverage": 10
   },
   {
@@ -480,6 +480,6 @@
   0.02,
   0.02,
   0.11,
-  0.25
+  0.23
  ]
 }

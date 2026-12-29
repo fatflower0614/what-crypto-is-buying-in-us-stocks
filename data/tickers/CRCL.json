@@ -1,25 +1,25 @@
 {
- "rank": 19,
+ "rank": 18,
  "ticker": "CRCL",
  "name": "Circle Internet Group, Inc. Class A",
- "total_yi": 1.222,
- "contract_yi": 1.1419,
- "tokenized_yi": 0.0801,
- "rank_change_24h": -3,
+ "total_yi": 1.0503,
+ "contract_yi": 0.984,
+ "tokenized_yi": 0.0664,
+ "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7725,
-  "short_share": 0.2275
+  "long_share": 0.7744,
+  "short_share": 0.2256
  },
- "funding_8h_pct": 0.0068,
+ "funding_8h_pct": 0.007,
  "funding_venue": "Binance",
- "share_pct": 0.81,
+ "share_pct": 0.79,
  "market_cap_yi": 122.9,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 3.34,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.99,
+ "change_24h_pct": 0.96,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.47,
   0.36,
   0.7,
-  1.22
+  1.05
  ],
  "by_venue_yi": {
-  "Binance": 0.71,
-  "OKX": 0.14,
-  "Bitget": 0.09,
-  "trade.xyz": 0.19,
-  "Gate": 0.08
+  "Binance": 0.6,
+  "OKX": 0.12,
+  "Bitget": 0.08,
+  "trade.xyz": 0.18,
+  "Gate": 0.07
  },
- "generated_at": "2026-12-29 13:17 +08:00",
+ "generated_at": "2026-12-29 17:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 6.826e-05,
+   "rate_raw": 7.035e-05,
    "interval_hours": 8,
-   "rate_8h": 6.826e-05,
+   "rate_8h": 7.035e-05,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 2.09712e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.0001677696,
    "max_leverage": 10
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001221468067739,
+   "rate_raw": 5.17581442836e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0001221468067739,
+   "rate_8h": 5.17581442836e-05,
    "max_leverage": 50
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000139,
+   "rate_raw": 0.000148,
    "interval_hours": 8.0,
-   "rate_8h": 0.000139,
+   "rate_8h": 0.000148,
    "max_leverage": 50
   },
   {
@@ -488,6 +488,6 @@
   0.47,
   0.36,
   0.7,
-  1.22
+  1.05
  ]
 }

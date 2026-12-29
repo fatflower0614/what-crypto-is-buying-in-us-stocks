@@ -1,25 +1,25 @@
 {
- "rank": 23,
+ "rank": 24,
  "ticker": "TSLA",
  "name": "Tesla, Inc.",
- "total_yi": 0.9152,
- "contract_yi": 0.8601,
- "tokenized_yi": 0.0551,
- "rank_change_24h": 0,
+ "total_yi": 0.7812,
+ "contract_yi": 0.7291,
+ "tokenized_yi": 0.0521,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6941,
-  "short_share": 0.3059
+  "long_share": 0.6981,
+  "short_share": 0.3019
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.61,
+ "share_pct": 0.59,
  "market_cap_yi": 15554.9,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 84.74,
+ "tradfi_turnover_yi_usd": 84.75,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.41,
+ "change_24h_pct": 0.13,
  "change_venue": "Binance",
  "sector": "科技蓝筹",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.24,
   0.11,
   0.33,
-  0.92
+  0.78
  ],
  "by_venue_yi": {
-  "Binance": 0.5,
-  "OKX": 0.12,
-  "Bitget": 0.08,
-  "trade.xyz": 0.12,
-  "Gate": 0.1
+  "Binance": 0.43,
+  "OKX": 0.11,
+  "Bitget": 0.07,
+  "trade.xyz": 0.1,
+  "Gate": 0.07
  },
- "generated_at": "2026-12-29 13:17 +08:00",
+ "generated_at": "2026-12-29 17:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -95,16 +95,16 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": -5.0281e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": -4.02248e-05,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 6e-06,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 6e-06,
+   "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
@@ -488,6 +488,6 @@
   0.24,
   0.11,
   0.33,
-  0.92
+  0.78
  ]
 }

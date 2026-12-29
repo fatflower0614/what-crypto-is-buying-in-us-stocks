@@ -2,24 +2,24 @@
  "rank": 9,
  "ticker": "QQQ",
  "name": "Invesco QQQ Trust Series I",
- "total_yi": 3.8741,
- "contract_yi": 3.4736,
- "tokenized_yi": 0.4005,
+ "total_yi": 3.4124,
+ "contract_yi": 3.0198,
+ "tokenized_yi": 0.3926,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5592,
-  "short_share": 0.4408
+  "long_share": 0.5574,
+  "short_share": 0.4426
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.57,
- "market_cap_yi": 4760.8,
+ "share_pct": 2.56,
+ "market_cap_yi": 4718.4,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 191.91,
+ "tradfi_turnover_yi_usd": 191.92,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.71,
+ "change_24h_pct": 0.65,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.47,
   0.29,
   1.86,
-  3.87
+  3.41
  ],
  "by_venue_yi": {
-  "Binance": 2.36,
-  "OKX": 0.42,
-  "Bitget": 0.63,
+  "Binance": 1.99,
+  "OKX": 0.35,
+  "Bitget": 0.64,
   "trade.xyz": 0.0,
-  "Gate": 0.46
+  "Gate": 0.43
  },
- "generated_at": "2026-12-29 13:17 +08:00",
+ "generated_at": "2026-12-29 17:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -117,7 +117,7 @@
  "news": [
   {
    "kicker": "个股 · QQQ",
-   "headline": "Invesco QQQ五年展望：1万美元投资能变成多少？",
+   "headline": "景顺QQQ五年展望：1万美元投入可能变成多少",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-25 22:36",
@@ -128,7 +128,7 @@
   },
   {
    "kicker": "个股 · QQQ",
-   "headline": "仅靠纳斯达克100基金QQQ，你能退休吗？",
+   "headline": "仅靠纳斯达克100基金QQQ能退休吗",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-25 00:50",
@@ -139,14 +139,14 @@
   },
   {
    "kicker": "个股 · QQQ",
-   "headline": "QQQ 2026年12月560看跌期权（QQQ261230P00560000）股价、新闻、报价与历史",
+   "headline": "QQA：在震荡的纳斯达克市场提供10.7%收益率，但不是QQQ的替代品",
    "dek": "",
-   "source": "Yahoo! Finance Canada",
-   "time": "12-29 08:37",
+   "source": "Seeking Alpha",
+   "time": "12-29 16:19",
    "tickers": [
     "QQQ"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBORnk0U19tenZsLUhLU0I2bEdseDNOYno5cXdlQXIxQUhLUFVNcTdmcmxRTWYtWkZvUEhmUW9BZzdPTHdGWElxR3VHV3BNYTZmY1pEQWoyajZQWTduMmQ4UE5ORGo?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZVloaEViSm5SWTFCYzRqMjQ0djFTZzBQVUlzbkN6U3ZXMldqZ29YbW9waG9wV2oxYUpFV1VSeFNZLURzQVl2VFRXbE83NnJUWlh1Zlo1LS1aRlpkQ0IwdzJFeGNabFVVUHJpMEVwdVowcTVFcDlMekR6SDFDV0VxSXctNWRCa0lPR2hVcDJzU3FxUmZMTU1RcHFHaEhSNFBzZndmQUFRSXBqZzJJNnVhSw?oc=5"
   }
  ],
  "turnover_history_yi": [
@@ -514,6 +514,6 @@
   0.47,
   0.29,
   1.86,
-  3.87
+  3.41
  ]
 }

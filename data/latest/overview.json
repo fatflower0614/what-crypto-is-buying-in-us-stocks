@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 13:17 +08:00",
+ "generated_at": "2026-12-29 17:41 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -17,65 +17,65 @@
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
- "headline_answer": "今日币圈美股成交集中在 SOXL 与 ANT，合计占全部币圈美股总成交 35.8%；消息面上美国打击古巴、芯片出口管制受关注，而传统美股领跑的 SPY 未进币圈前十。",
- "total_yi": 150.59,
+ "headline_answer": "币圈美股今日买前二 SOXL、ANT；消息面关注古巴遭打击、涉华AI芯片法案将成法律。传统美股成交首位 SPY 未进币圈前十，冷热分化。",
+ "total_yi": 133.46,
  "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，USD1 不计；含 rToken/bStocks/Gate gStocks/xStocks 与 Ondo/X 前缀代币化现货",
- "top10_share_pct": 76.2,
- "ticker_count": 3144,
+ "top10_share_pct": 76.1,
+ "ticker_count": 3143,
  "compare_mode": "stocks_side_by_side",
  "ticker_strip": [
   {
    "symbol": "BTC",
    "label": "BTC 永续",
-   "turnover_yi": 220.6,
+   "turnover_yi": 198.7,
    "kind": "crypto"
   },
   {
    "symbol": "ETH",
    "label": "ETH 永续",
-   "turnover_yi": 149.6,
+   "turnover_yi": 138.0,
    "kind": "crypto"
   },
   {
    "symbol": "HYPE",
    "label": "HYPE 永续",
-   "turnover_yi": 5.8,
+   "turnover_yi": 5.1,
    "kind": "crypto"
   },
   {
    "symbol": "SOXL",
    "label": "SOXL",
-   "turnover_yi": 32.42,
+   "turnover_yi": 28.18,
    "kind": "stock"
   },
   {
    "symbol": "ANT",
    "label": "ANT",
-   "turnover_yi": 21.56,
+   "turnover_yi": 18.45,
    "kind": "stock"
   },
   {
    "symbol": "SNDK",
    "label": "SNDK",
-   "turnover_yi": 16.24,
+   "turnover_yi": 14.78,
    "kind": "stock"
   },
   {
    "symbol": "NVDA",
    "label": "NVDA",
-   "turnover_yi": 10.12,
+   "turnover_yi": 8.42,
    "kind": "stock"
   },
   {
    "symbol": "MU",
    "label": "MU",
-   "turnover_yi": 8.63,
+   "turnover_yi": 7.9,
    "kind": "stock"
   },
   {
    "symbol": "SOXS",
    "label": "SOXS",
-   "turnover_yi": 7.18,
+   "turnover_yi": 6.57,
    "kind": "stock"
   },
   {
@@ -87,11 +87,11 @@
   {
    "symbol": "WTI",
    "label": "石油",
-   "turnover_yi": 4.3,
+   "turnover_yi": 3.3,
    "kind": "commodity"
   }
  ],
- "leveraged_etf_yi": 54.97,
- "leveraged_etf_share_pct": 36.5,
+ "leveraged_etf_yi": 48.98,
+ "leveraged_etf_share_pct": 36.7,
  "leveraged_etf_count": 59
 }

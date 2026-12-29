@@ -1,25 +1,25 @@
 {
- "rank": 32,
+ "rank": 30,
  "ticker": "GPRO",
  "name": "GPRO",
- "total_yi": 0.5233,
- "contract_yi": 0.5063,
- "tokenized_yi": 0.0169,
- "rank_change_24h": 23,
+ "total_yi": 0.5142,
+ "contract_yi": 0.4971,
+ "tokenized_yi": 0.0172,
+ "rank_change_24h": 25,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.3732,
-  "short_share": 0.6268
+  "long_share": 0.377,
+  "short_share": 0.623
  },
- "funding_8h_pct": -0.2813,
+ "funding_8h_pct": -0.1908,
  "funding_venue": "Binance",
- "share_pct": 0.35,
+ "share_pct": 0.39,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 14.39,
+ "change_24h_pct": 19.32,
  "change_venue": "Binance",
  "sector": "其他",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.03,
   0.01,
   0.06,
-  0.52
+  0.51
  ],
  "by_venue_yi": {
-  "Binance": 0.34,
+  "Binance": 0.33,
   "OKX": 0.16,
   "Bitget": 0.02,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-29 13:17 +08:00",
+ "generated_at": "2026-12-29 17:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.00281313,
+   "rate_raw": -0.00190813,
    "interval_hours": 8,
-   "rate_8h": -0.00281313,
+   "rate_8h": -0.00190813,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0028006824757025,
+   "rate_raw": -0.0023041072119835,
    "interval_hours": 8,
-   "rate_8h": -0.0028006824757025,
+   "rate_8h": -0.0023041072119835,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": -0.000337,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": -0.000337,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "Gate",
-   "rate_raw": -0.0001934,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": -0.0001934,
+   "rate_8h": 0.0,
    "max_leverage": 25
   }
  ],
@@ -480,6 +480,6 @@
   0.03,
   0.01,
   0.06,
-  0.52
+  0.51
  ]
 }

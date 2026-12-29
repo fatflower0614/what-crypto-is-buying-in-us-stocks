@@ -1,25 +1,25 @@
 {
- "rank": 39,
+ "rank": 38,
  "ticker": "AAOI",
  "name": "Applied Optoelectronics, Inc.",
- "total_yi": 0.303,
- "contract_yi": 0.2969,
- "tokenized_yi": 0.0061,
- "rank_change_24h": 3,
+ "total_yi": 0.2832,
+ "contract_yi": 0.277,
+ "tokenized_yi": 0.0062,
+ "rank_change_24h": 4,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6758,
-  "short_share": 0.3242
+  "long_share": 0.6661,
+  "short_share": 0.3339
  },
- "funding_8h_pct": 0.029,
+ "funding_8h_pct": 0.014,
  "funding_venue": "Binance",
- "share_pct": 0.2,
- "market_cap_yi": 30.8,
+ "share_pct": 0.21,
+ "market_cap_yi": 30.4,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 2.18,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 4.16,
+ "change_24h_pct": 4.15,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.02,
   0.02,
   0.1,
-  0.3
+  0.28
  ],
  "by_venue_yi": {
-  "Binance": 0.18,
-  "OKX": 0.06,
-  "Bitget": 0.02,
-  "trade.xyz": 0.02,
+  "Binance": 0.17,
+  "OKX": 0.05,
+  "Bitget": 0.01,
+  "trade.xyz": 0.03,
   "Gate": 0.02
  },
- "generated_at": "2026-12-29 13:17 +08:00",
+ "generated_at": "2026-12-29 17:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,16 +81,16 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0002899,
+   "rate_raw": 0.00014007,
    "interval_hours": 8,
-   "rate_8h": 0.0002899,
+   "rate_8h": 0.00014007,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001160040103616,
+   "rate_raw": 3.0466797665e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0001160040103616,
+   "rate_8h": 3.0466797665e-05,
    "max_leverage": 20
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000273,
+   "rate_raw": 0.000185,
    "interval_hours": 8.0,
-   "rate_8h": 0.000273,
+   "rate_8h": 0.000185,
    "max_leverage": 20
   }
  ],
@@ -488,6 +488,6 @@
   0.02,
   0.02,
   0.1,
-  0.3
+  0.28
  ]
 }
