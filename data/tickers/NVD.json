@@ -1,25 +1,25 @@
 {
- "rank": 30,
+ "rank": 32,
  "ticker": "NVD",
  "name": "NVD",
- "total_yi": 0.4271,
- "contract_yi": 0.2661,
- "tokenized_yi": 0.161,
- "rank_change_24h": 15,
+ "total_yi": 0.3343,
+ "contract_yi": 0.2307,
+ "tokenized_yi": 0.1037,
+ "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Bitget",
-  "long_share": 0.5395,
-  "short_share": 0.4605
+  "long_share": 0.5384,
+  "short_share": 0.4616
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0818,
  "funding_venue": "Binance",
- "share_pct": 0.37,
+ "share_pct": 0.28,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x空",
- "change_24h_pct": -14.74,
+ "change_24h_pct": -10.58,
  "change_venue": "Bitget",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -48,20 +48,20 @@
   null,
   null,
   null,
-  null,
   0.08,
   0.08,
   0.09,
-  0.43
+  0.43,
+  0.33
  ],
  "by_venue_yi": {
-  "Binance": 0.16,
+  "Binance": 0.15,
   "OKX": 0.04,
-  "Bitget": 0.22,
+  "Bitget": 0.15,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-29 23:09 +08:00",
+ "generated_at": "2026-12-30 05:52 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,29 +75,29 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 0.00081816,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.00081816,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": -0.000717,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": -0.000717,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0003017515249825,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0003017515249825,
    "max_leverage": 10
   },
   {
@@ -476,10 +476,10 @@
   null,
   null,
   null,
-  null,
   0.08,
   0.08,
   0.09,
-  0.43
+  0.43,
+  0.33
  ]
 }

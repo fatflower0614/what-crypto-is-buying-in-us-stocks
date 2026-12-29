@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 23:09 +08:00",
+ "generated_at": "2026-12-30 05:52 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -14,10 +14,21 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "items": [
+  {
+   "type": "日报",
+   "date": "2026-12-30",
+   "headline": "美国打击古巴、特朗普不签署涉华AI芯片法案将使其自动成为法律，币圈资金集中SOXL和ANT",
+   "dek": "今日币圈美股总成交118.7亿 USDT；其中前十占75.1%，前二SOXL与ANT合计占37.9%。据路透社，特朗普不会签署涉华AI芯片法案，但将让其自动成为法律；另据Beth Kindig，英伟达与美光经营收入远超苹果。反差在于SOXL未入传统美股前十，而ANT两边都热。",
+   "tickers": [
+    "SOXL",
+    "ANT",
+    "SNDK"
+   ]
+  },
   {
    "type": "日报",
    "date": "2026-12-29",

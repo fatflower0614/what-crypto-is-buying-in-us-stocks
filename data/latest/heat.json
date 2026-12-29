@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 23:09 +08:00",
+ "generated_at": "2026-12-30 05:52 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -14,135 +14,135 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "wsb_mentions": [
   {
    "rank": 1,
    "ticker": "SPY",
-   "mentions": 203,
-   "rank_change_24h": 1
-  },
-  {
-   "rank": 2,
-   "ticker": "NVDA",
-   "mentions": 139,
-   "rank_change_24h": -1
-  },
-  {
-   "rank": 3,
-   "ticker": "XRX",
-   "mentions": 68,
-   "rank_change_24h": 109
-  },
-  {
-   "rank": 4,
-   "ticker": "MU",
-   "mentions": 64,
+   "mentions": 266,
    "rank_change_24h": 0
   },
   {
+   "rank": 2,
+   "ticker": "MU",
+   "mentions": 177,
+   "rank_change_24h": 1
+  },
+  {
+   "rank": 3,
+   "ticker": "NVDA",
+   "mentions": 124,
+   "rank_change_24h": -1
+  },
+  {
+   "rank": 4,
+   "ticker": "XRX",
+   "mentions": 61,
+   "rank_change_24h": 17
+  },
+  {
    "rank": 5,
-   "ticker": "QQQ",
-   "mentions": 37,
-   "rank_change_24h": -2
+   "ticker": "GOOGL",
+   "mentions": 60,
+   "rank_change_24h": 24
   },
   {
    "rank": 6,
-   "ticker": "AMZN",
-   "mentions": 27,
-   "rank_change_24h": 26
+   "ticker": "QQQ",
+   "mentions": 51,
+   "rank_change_24h": -2
   },
   {
    "rank": 7,
-   "ticker": "AMD",
-   "mentions": 26,
-   "rank_change_24h": 7
+   "ticker": "GOOG",
+   "mentions": 50,
+   "rank_change_24h": 0
   },
   {
    "rank": 8,
-   "ticker": "GOOGL",
-   "mentions": 24,
-   "rank_change_24h": 14
+   "ticker": "SPCX",
+   "mentions": 36,
+   "rank_change_24h": 6
   },
   {
    "rank": 9,
-   "ticker": "GOOG",
-   "mentions": 20,
-   "rank_change_24h": -3
+   "ticker": "PLTR",
+   "mentions": 24,
+   "rank_change_24h": 50
   },
   {
    "rank": 10,
-   "ticker": "DTE",
+   "ticker": "AMD",
    "mentions": 19,
-   "rank_change_24h": -2
+   "rank_change_24h": 6
   }
  ],
  "tradfi_turnover": [
   {
    "rank": 1,
-   "ticker": "NVDA",
-   "turnover_yi_usd": 35.0,
+   "ticker": "SPY",
+   "turnover_yi_usd": 237.9,
    "rank_change_24h": null
   },
   {
    "rank": 2,
    "ticker": "MU",
-   "turnover_yi_usd": 32.2,
+   "turnover_yi_usd": 202.36,
    "rank_change_24h": null
   },
   {
    "rank": 3,
-   "ticker": "ANT",
-   "turnover_yi_usd": 23.72,
+   "ticker": "NVDA",
+   "turnover_yi_usd": 188.33,
    "rank_change_24h": null
   },
   {
    "rank": 4,
-   "ticker": "QQQ",
-   "turnover_yi_usd": 18.91,
+   "ticker": "ANT",
+   "turnover_yi_usd": 166.21,
    "rank_change_24h": null
   },
   {
    "rank": 5,
-   "ticker": "SOXL",
-   "turnover_yi_usd": 17.58,
+   "ticker": "QQQ",
+   "turnover_yi_usd": 159.63,
    "rank_change_24h": null
   },
   {
    "rank": 6,
-   "ticker": "SPY",
-   "turnover_yi_usd": 17.46,
+   "ticker": "SPCX",
+   "turnover_yi_usd": 129.29,
    "rank_change_24h": null
   },
   {
    "rank": 7,
-   "ticker": "SNDK",
-   "turnover_yi_usd": 13.11,
+   "ticker": "AAPL",
+   "turnover_yi_usd": 70.56,
    "rank_change_24h": null
   },
   {
    "rank": 8,
-   "ticker": "SPCX",
-   "turnover_yi_usd": 12.65,
+   "ticker": "GOOGL",
+   "turnover_yi_usd": 63.55,
    "rank_change_24h": null
   },
   {
    "rank": 9,
-   "ticker": "TSLA",
-   "turnover_yi_usd": 12.01,
+   "ticker": "SNDK",
+   "turnover_yi_usd": 59.98,
    "rank_change_24h": null
   },
   {
    "rank": 10,
-   "ticker": "VOO",
-   "turnover_yi_usd": 9.09,
+   "ticker": "TSLA",
+   "turnover_yi_usd": 58.95,
    "rank_change_24h": null
   }
  ],
  "tradfi_total_volume": {
-  "turnover_yi_usd": 618.1,
+  "turnover_yi_usd": 5781.0,
   "sample": false,
   "source": "TradingView scanner",
   "note": "美股全市场单日成交额：NASDAQ/NYSE/AMEX、股价≥5 美元、股票+基金，按成交额（股数×股价）汇总；与币圈 24h 滚动成交额时段口径不同，USDT 与 USD 按 1:1 对照。"
@@ -150,20 +150,20 @@
  "volume_compare": [
   {
    "ticker": "SOXL",
-   "crypto_yi": 26.58,
-   "tradfi_yi_usd": 17.58,
+   "crypto_yi": 26.25,
+   "tradfi_yi_usd": 49.06,
    "sample": false
   },
   {
    "ticker": "ANT",
-   "crypto_yi": 13.57,
-   "tradfi_yi_usd": 23.72,
+   "crypto_yi": 18.76,
+   "tradfi_yi_usd": 166.21,
    "sample": false
   },
   {
    "ticker": "SNDK",
-   "crypto_yi": 12.44,
-   "tradfi_yi_usd": 13.11,
+   "crypto_yi": 9.47,
+   "tradfi_yi_usd": 59.98,
    "sample": false
   }
  ]

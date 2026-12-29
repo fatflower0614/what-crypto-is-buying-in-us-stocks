@@ -1,25 +1,25 @@
 {
- "rank": 29,
+ "rank": 30,
  "ticker": "MRVL",
  "name": "Marvell Technology, Inc.",
- "total_yi": 0.433,
- "contract_yi": 0.4242,
- "tokenized_yi": 0.0088,
- "rank_change_24h": -2,
+ "total_yi": 0.4083,
+ "contract_yi": 0.3996,
+ "tokenized_yi": 0.0086,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6344,
-  "short_share": 0.3656
+  "long_share": 0.6227,
+  "short_share": 0.3773
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.38,
+ "share_pct": 0.34,
  "market_cap_yi": 1421.9,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 2.62,
+ "tradfi_turnover_yi_usd": 18.29,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.79,
+ "change_24h_pct": -1.42,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -48,20 +48,20 @@
   null,
   null,
   null,
-  null,
   0.05,
   0.05,
   0.25,
-  0.43
+  0.43,
+  0.41
  ],
  "by_venue_yi": {
-  "Binance": 0.29,
+  "Binance": 0.27,
   "OKX": 0.03,
   "Bitget": 0.04,
   "trade.xyz": 0.02,
   "Gate": 0.05
  },
- "generated_at": "2026-12-29 23:09 +08:00",
+ "generated_at": "2026-12-30 05:52 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,7 +75,7 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -102,9 +102,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 7.320846522e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 7.320846522e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
@@ -484,10 +484,10 @@
   null,
   null,
   null,
-  null,
   0.05,
   0.05,
   0.25,
-  0.43
+  0.43,
+  0.41
  ]
 }

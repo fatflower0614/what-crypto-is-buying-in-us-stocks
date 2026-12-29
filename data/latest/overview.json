@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 23:09 +08:00",
+ "generated_at": "2026-12-30 05:52 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -14,11 +14,11 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
- "headline_answer": "美股因古巴袭击收跌，芯片法案受关注。美股那边成交最热的名单里有 SPY，币圈却没跟，币圈成交最多的是 SOXL、ANT、SNDK，前十只合计占了全市场约 75%。",
- "total_yi": 114.01,
+ "headline_answer": "币圈美股今日买最多的是SOXL和ANT，主线事件为美国打击古巴、涉华AI芯片法案将自动成为法律；与传统美股比，SOXL是币圈独热，ANT两边都热。",
+ "total_yi": 118.7,
  "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，USD1 不计；含 rToken/bStocks/Gate gStocks/xStocks 与 Ondo/X 前缀代币化现货",
  "top10_share_pct": 75.1,
  "ticker_count": 3143,
@@ -27,71 +27,71 @@
   {
    "symbol": "BTC",
    "label": "BTC 永续",
-   "turnover_yi": 185.4,
+   "turnover_yi": 201.9,
    "kind": "crypto"
   },
   {
    "symbol": "ETH",
    "label": "ETH 永续",
-   "turnover_yi": 133.6,
+   "turnover_yi": 147.3,
    "kind": "crypto"
   },
   {
    "symbol": "HYPE",
    "label": "HYPE 永续",
-   "turnover_yi": 5.3,
+   "turnover_yi": 11.4,
    "kind": "crypto"
   },
   {
    "symbol": "SOXL",
    "label": "SOXL",
-   "turnover_yi": 26.58,
+   "turnover_yi": 26.25,
    "kind": "stock"
   },
   {
    "symbol": "ANT",
    "label": "ANT",
-   "turnover_yi": 13.57,
+   "turnover_yi": 18.76,
    "kind": "stock"
   },
   {
    "symbol": "SNDK",
    "label": "SNDK",
-   "turnover_yi": 12.44,
-   "kind": "stock"
-  },
-  {
-   "symbol": "NVDA",
-   "label": "NVDA",
-   "turnover_yi": 7.08,
+   "turnover_yi": 9.47,
    "kind": "stock"
   },
   {
    "symbol": "MU",
    "label": "MU",
-   "turnover_yi": 5.99,
+   "turnover_yi": 7.35,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NVDA",
+   "label": "NVDA",
+   "turnover_yi": 6.05,
    "kind": "stock"
   },
   {
    "symbol": "SOXS",
    "label": "SOXS",
-   "turnover_yi": 5.93,
+   "turnover_yi": 5.74,
    "kind": "stock"
   },
   {
    "symbol": "XAU",
    "label": "黄金",
-   "turnover_yi": 15.9,
+   "turnover_yi": 19.7,
    "kind": "commodity"
   },
   {
    "symbol": "WTI",
    "label": "石油",
-   "turnover_yi": 3.1,
+   "turnover_yi": 3.0,
    "kind": "commodity"
   }
  ],
- "leveraged_etf_yi": 44.63,
- "leveraged_etf_share_pct": 39.1,
- "leveraged_etf_count": 59
+ "leveraged_etf_yi": 42.98,
+ "leveraged_etf_share_pct": 36.2,
+ "leveraged_etf_count": 60
 }

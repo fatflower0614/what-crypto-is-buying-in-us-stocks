@@ -1,25 +1,25 @@
 {
- "rank": 10,
+ "rank": 8,
  "ticker": "SPCX",
  "name": "Space Exploration Technologies Corp",
- "total_yi": 2.4281,
- "contract_yi": 2.3634,
- "tokenized_yi": 0.0646,
- "rank_change_24h": 1,
+ "total_yi": 4.3607,
+ "contract_yi": 4.2649,
+ "tokenized_yi": 0.0958,
+ "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5795,
-  "short_share": 0.4205
+  "long_share": 0.585,
+  "short_share": 0.415
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.13,
+ "share_pct": 3.67,
  "market_cap_yi": 20978.7,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 12.65,
+ "tradfi_turnover_yi_usd": 129.29,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 1.0,
+ "change_24h_pct": 0.19,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -48,20 +48,20 @@
   null,
   null,
   null,
-  null,
   0.59,
   0.36,
   1.28,
-  2.43
+  2.43,
+  4.36
  ],
  "by_venue_yi": {
-  "Binance": 1.44,
-  "OKX": 0.31,
-  "Bitget": 0.15,
-  "trade.xyz": 0.29,
-  "Gate": 0.24
+  "Binance": 2.59,
+  "OKX": 0.73,
+  "Bitget": 0.2,
+  "trade.xyz": 0.48,
+  "Gate": 0.36
  },
- "generated_at": "2026-12-29 23:09 +08:00",
+ "generated_at": "2026-12-30 05:52 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,7 +75,7 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
@@ -95,9 +95,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 6.3141e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 5.05128e-05,
    "max_leverage": 20
   },
   {
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · SPCX",
-   "headline": "马斯克称SpaceX以与其他所有人相同的价格购买英伟达芯片",
+   "headline": "杰富瑞：SpaceX 2027年或新增10吉瓦AI算力",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 20:36",
+   "time": "12-30 04:44",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html?.tsrc=rss"
+   "url": "https://finance.yahoo.com/technology/ai/articles/jefferies-says-spacex-could-add-204425099.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "吉姆·克莱默旗下信托本周买入SpaceX，称“仓位虽小但可建仓”；星舰首次完整捕获后该股一个月涨15%",
+   "headline": "马斯克：Grok 4.8“只是在SpaceX、特斯拉和可信合作伙伴内部进行Beta测试。”Anthropic得到更多一点时间",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 22:51",
+   "time": "12-30 04:33",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://247wallst.com/investing/2026/12/29/jim-cramers-trust-bought-spacex-this-week-calling-it-small-but-to-build-the-stock-has-gained-15-in-a-month-after-starships-first-full-catch/?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/musk-grok-4-8-is-just-beta-testing-within-spacex-tesla-and-trusted-partners-anthropic-gets-a-little-more-time?ref=yahoofinance&tlnk=yf-261229-wghg6v27&.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "ARK首席未来学家：特斯拉和SpaceX可能在3至6个月内“回到谈判桌”",
+   "headline": "SpaceX寻求FCC批准建设绕月605颗卫星的“Lunarlink”网络",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 22:12",
+   "time": "12-30 04:17",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/tesla-spacex-will-likely-come-back-to-the-table-within-3-to-6-months-says-ark-s-chief-futurist/cNdwH6NRaOA?.tsrc=rss"
+   "url": "https://www.cryptoprowl.com/releases/spacex-seeks-fcc-approval-for-605-satellite-lunarlink-network-around-the-moon-8563?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -518,10 +518,10 @@
   null,
   null,
   null,
-  null,
   0.59,
   0.36,
   1.28,
-  2.43
+  2.43,
+  4.36
  ]
 }

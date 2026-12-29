@@ -1,25 +1,25 @@
 {
- "rank": 46,
+ "rank": 49,
  "ticker": "AMZN",
  "name": "Amazon.com, Inc.",
- "total_yi": 0.1919,
- "contract_yi": 0.1745,
- "tokenized_yi": 0.0174,
- "rank_change_24h": -9,
+ "total_yi": 0.1932,
+ "contract_yi": 0.176,
+ "tokenized_yi": 0.0172,
+ "rank_change_24h": -3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.3922,
-  "short_share": 0.6078
+  "long_share": 0.3861,
+  "short_share": 0.6139
  },
- "funding_8h_pct": 0.001,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.17,
+ "share_pct": 0.16,
  "market_cap_yi": 29632.3,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 5.46,
+ "tradfi_turnover_yi_usd": 50.14,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.09,
+ "change_24h_pct": -0.01,
  "change_venue": "Binance",
  "sector": "科技蓝筹",
  "turnover_30d_yi": [
@@ -48,10 +48,10 @@
   null,
   null,
   null,
-  null,
   0.1,
   0.05,
   0.13,
+  0.19,
   0.19
  ],
  "by_venue_yi": {
@@ -61,7 +61,7 @@
   "trade.xyz": 0.04,
   "Gate": 0.02
  },
- "generated_at": "2026-12-29 23:09 +08:00",
+ "generated_at": "2026-12-30 05:52 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,15 +75,15 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 1.02e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 1.02e-05,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
@@ -95,9 +95,9 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 2e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 2e-05,
+   "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "Gate",
-   "rate_raw": 7.99e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 7.99e-05,
+   "rate_8h": 0.0,
    "max_leverage": 100
   }
  ],
@@ -484,10 +484,10 @@
   null,
   null,
   null,
-  null,
   0.1,
   0.05,
   0.13,
+  0.19,
   0.19
  ]
 }

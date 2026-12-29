@@ -1,25 +1,25 @@
 {
- "rank": 4,
+ "rank": 5,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 7.0792,
- "contract_yi": 6.7773,
- "tokenized_yi": 0.3019,
+ "total_yi": 6.0527,
+ "contract_yi": 5.7678,
+ "tokenized_yi": 0.2849,
  "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7245,
-  "short_share": 0.2755
+  "long_share": 0.7242,
+  "short_share": 0.2758
  },
- "funding_8h_pct": 0.0043,
+ "funding_8h_pct": 0.0096,
  "funding_venue": "Binance",
- "share_pct": 6.21,
+ "share_pct": 5.1,
  "market_cap_yi": 34044.0,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 35.0,
+ "tradfi_turnover_yi_usd": 188.33,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 1.37,
+ "change_24h_pct": -1.04,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -48,20 +48,20 @@
   null,
   null,
   null,
-  null,
   1.68,
   1.49,
   5.26,
-  7.08
+  7.08,
+  6.05
  ],
  "by_venue_yi": {
-  "Binance": 4.44,
-  "OKX": 1.35,
-  "Bitget": 0.53,
-  "trade.xyz": 0.49,
+  "Binance": 3.72,
+  "OKX": 1.12,
+  "Bitget": 0.48,
+  "trade.xyz": 0.47,
   "Gate": 0.27
  },
- "generated_at": "2026-12-29 23:09 +08:00",
+ "generated_at": "2026-12-30 05:52 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,36 +75,36 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 4.336e-05,
+   "rate_raw": 9.612e-05,
    "interval_hours": 8,
-   "rate_8h": 4.336e-05,
+   "rate_8h": 9.612e-05,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 3.69514053837e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 3.69514053837e-05,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.18204e-05,
+   "rate_raw": 1.42172e-05,
    "interval_hours": 1,
-   "rate_8h": 9.45632e-05,
+   "rate_8h": 0.0001137376,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.00011,
+   "rate_raw": 0.000137,
    "interval_hours": 8.0,
-   "rate_8h": 0.00011,
+   "rate_8h": 0.000137,
    "max_leverage": 100
   },
   {
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · NVDA",
-   "headline": "黄仁勋巨额英伟达股票赠礼揭示更大内幕",
+   "headline": "迈克尔·伯里警告英伟达，其担保额达118B美元",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 22:51",
+   "time": "12-30 05:33",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-massive-nvidia-stock-145124818.html?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-nvidia-guarantees-213304110.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "马斯克反驳其获英伟达特殊待遇的报道",
+   "headline": "英伟达面临芯片竞争加剧，客户权衡谷歌与AMD - 路透",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 22:29",
+   "time": "12-30 05:30",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.proactiveinvestors.com/companies/news/1104124/musk-pushes-back-on-report-of-special-treatment-from-nvidia-1104124.html?.tsrc=rss"
+   "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "NVDA：黄仁勋大手笔赠送933,000股英伟达股票",
+   "headline": "Gene Munster：黄仁勋明年离职“被摆上台面”，连英伟达多头也接受交接",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 22:27",
+   "time": "12-30 05:07",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-jensen-huang-gifts-massive-142753597.html?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/jensen-huang-leaving-is-on-the-table-next-year-per-gene-munster-even-an-nvidia-bull-allows-a-handoff?ref=yahoofinance&tlnk=yf-261229-365mg7rc&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -518,10 +518,10 @@
   null,
   null,
   null,
-  null,
   1.68,
   1.49,
   5.26,
-  7.08
+  7.08,
+  6.05
  ]
 }

@@ -1,25 +1,25 @@
 {
- "rank": 41,
+ "rank": 42,
  "ticker": "TSM",
  "name": "TSM",
- "total_yi": 0.2341,
- "contract_yi": 0.2299,
- "tokenized_yi": 0.0041,
- "rank_change_24h": -12,
+ "total_yi": 0.242,
+ "contract_yi": 0.2375,
+ "tokenized_yi": 0.0045,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7384,
-  "short_share": 0.2616
+  "long_share": 0.7392,
+  "short_share": 0.2608
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0137,
  "funding_venue": "Binance",
- "share_pct": 0.21,
+ "share_pct": 0.2,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.68,
+ "change_24h_pct": -1.38,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -48,20 +48,20 @@
   null,
   null,
   null,
-  null,
   0.03,
   0.03,
   0.24,
-  0.23
+  0.23,
+  0.24
  ],
  "by_venue_yi": {
   "Binance": 0.14,
   "OKX": 0.02,
   "Bitget": 0.02,
   "trade.xyz": 0.03,
-  "Gate": 0.02
+  "Gate": 0.03
  },
- "generated_at": "2026-12-29 23:09 +08:00",
+ "generated_at": "2026-12-30 05:52 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,43 +75,43 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0001371,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0001371,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 3.36003e-05,
+   "rate_raw": 1.36056e-05,
    "interval_hours": 1,
-   "rate_8h": 0.0002688024,
+   "rate_8h": 0.0001088448,
    "max_leverage": 10
   },
   {
    "venue": "Gate",
-   "rate_raw": 8.46e-05,
+   "rate_raw": 0.0002196,
    "interval_hours": 8.0,
-   "rate_8h": 8.46e-05,
+   "rate_8h": 0.0002196,
    "max_leverage": 100
   },
   {
-   "venue": "Bitget",
-   "rate_raw": 7.1e-05,
-   "interval_hours": 8.0,
-   "rate_8h": 7.1e-05,
+   "venue": "OKX",
+   "rate_raw": 0.0001806858010916,
+   "interval_hours": 8,
+   "rate_8h": 0.0001806858010916,
    "max_leverage": 20
   },
   {
-   "venue": "OKX",
-   "rate_raw": 0.0002196413737179,
-   "interval_hours": 8,
-   "rate_8h": 0.0002196413737179,
+   "venue": "Bitget",
+   "rate_raw": 0.000115,
+   "interval_hours": 8.0,
+   "rate_8h": 0.000115,
    "max_leverage": 20
   }
  ],
@@ -484,10 +484,10 @@
   null,
   null,
   null,
-  null,
   0.03,
   0.03,
   0.24,
-  0.23
+  0.23,
+  0.24
  ]
 }

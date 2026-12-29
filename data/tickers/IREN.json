@@ -1,25 +1,25 @@
 {
- "rank": 27,
+ "rank": 28,
  "ticker": "IREN",
  "name": "IREN Limited",
- "total_yi": 0.5395,
- "contract_yi": 0.5266,
- "tokenized_yi": 0.0128,
- "rank_change_24h": 7,
+ "total_yi": 0.4739,
+ "contract_yi": 0.465,
+ "tokenized_yi": 0.0089,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6368,
-  "short_share": 0.3632
+  "long_share": 0.6347,
+  "short_share": 0.3653
  },
- "funding_8h_pct": 0.0143,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.47,
+ "share_pct": 0.4,
  "market_cap_yi": 59.3,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 2.88,
+ "tradfi_turnover_yi_usd": 9.16,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 4.42,
+ "change_24h_pct": 1.29,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -48,20 +48,20 @@
   null,
   null,
   null,
-  null,
   0.04,
   0.03,
   0.16,
-  0.54
+  0.54,
+  0.47
  ],
  "by_venue_yi": {
-  "Binance": 0.31,
+  "Binance": 0.27,
   "OKX": 0.02,
   "Bitget": 0.02,
-  "trade.xyz": 0.17,
+  "trade.xyz": 0.14,
   "Gate": 0.03
  },
- "generated_at": "2026-12-29 23:09 +08:00",
+ "generated_at": "2026-12-30 05:52 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,22 +75,22 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00014321,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.00014321,
+   "rate_8h": 0.0,
    "max_leverage": 25
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 2.24664e-05,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 0.0001797312,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   },
   {
@@ -102,16 +102,16 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001254654455402,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0001254654455402,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 1.6e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 1.6e-05,
+   "rate_8h": 0.0,
    "max_leverage": 20
   }
  ],
@@ -484,10 +484,10 @@
   null,
   null,
   null,
-  null,
   0.04,
   0.03,
   0.16,
-  0.54
+  0.54,
+  0.47
  ]
 }

@@ -1,25 +1,25 @@
 {
- "rank": 17,
+ "rank": 18,
  "ticker": "INTC",
  "name": "Intel Corporation",
- "total_yi": 1.0055,
- "contract_yi": 0.9625,
- "tokenized_yi": 0.043,
- "rank_change_24h": 2,
+ "total_yi": 0.8751,
+ "contract_yi": 0.8375,
+ "tokenized_yi": 0.0376,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.755,
-  "short_share": 0.245
+  "long_share": 0.7552,
+  "short_share": 0.2448
  },
- "funding_8h_pct": 0.0084,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.88,
+ "share_pct": 0.74,
  "market_cap_yi": 3106.1,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 5.11,
+ "tradfi_turnover_yi_usd": 33.64,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 1.92,
+ "change_24h_pct": -1.49,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -48,20 +48,20 @@
   null,
   null,
   null,
-  null,
   0.09,
   0.1,
   0.48,
-  1.01
+  1.01,
+  0.88
  ],
  "by_venue_yi": {
-  "Binance": 0.66,
-  "OKX": 0.1,
-  "Bitget": 0.07,
-  "trade.xyz": 0.1,
+  "Binance": 0.58,
+  "OKX": 0.08,
+  "Bitget": 0.06,
+  "trade.xyz": 0.08,
   "Gate": 0.07
  },
- "generated_at": "2026-12-29 23:09 +08:00",
+ "generated_at": "2026-12-30 05:52 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,16 +75,23 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "template",
+  "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 8.383e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 8.383e-05,
+   "rate_8h": 0.0,
    "max_leverage": 25
+  },
+  {
+   "venue": "OKX",
+   "rate_raw": 0.0,
+   "interval_hours": 8,
+   "rate_8h": 0.0,
+   "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
@@ -92,13 +99,6 @@
    "interval_hours": 1,
    "rate_8h": 5e-05,
    "max_leverage": 10
-  },
-  {
-   "venue": "OKX",
-   "rate_raw": 1.16827597191e-05,
-   "interval_hours": 8,
-   "rate_8h": 1.16827597191e-05,
-   "max_leverage": 20
   },
   {
    "venue": "Gate",
@@ -109,9 +109,9 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000114,
+   "rate_raw": 3.2e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.000114,
+   "rate_8h": 3.2e-05,
    "max_leverage": 50
   }
  ],
@@ -484,10 +484,10 @@
   null,
   null,
   null,
-  null,
   0.09,
   0.1,
   0.48,
-  1.01
+  1.01,
+  0.88
  ]
 }
