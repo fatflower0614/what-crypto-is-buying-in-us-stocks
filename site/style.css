@@ -708,6 +708,12 @@ html[data-palette="p2"] .page-hero .news-kicker{color:var(--c-teal)}
 .vol-tabs button{font:inherit;font-size:13px;padding:4px 14px;border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;border-radius:999px}
 .vol-tabs button.on{background:#2456a6;border-color:#2456a6;color:#fff;font-weight:700}
 
+/* 成交额单位：数字后只写「亿」，单位统一放在区块最上方、右对齐单独一行。
+   独立成行就不会在窄屏被标题挤到下一行左侧，看起来始终属于下面这块内容。 */
+.unit-note{text-align:right;font-size:12px;color:var(--ink-3);letter-spacing:.04em;margin:0 0 8px}
+.vol-compare .unit-note{margin-bottom:6px}
+.toolbar + .unit-note{margin-top:10px}
+
 /* ===== 成交量对照带（01 区顶部）：币圈总量 vs 美股全市场 ===== */
 .vol-compare{border:1px solid var(--line);background:#fdfcf8;padding:18px 20px 14px;margin-bottom:22px}
 .vc-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}

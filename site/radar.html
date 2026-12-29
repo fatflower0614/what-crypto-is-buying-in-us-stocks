@@ -19,7 +19,7 @@ document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})(
 .radar-hero h1 .hot{color:#b4232a}
 .radar-dek{margin-top:8px;color:var(--ink-2);font-size:15px;max-width:760px}
 .radar-dek b{color:var(--ink)}
-.radar-stats{display:flex;flex-wrap:wrap;gap:10px 26px;margin:14px 0 4px;font-size:13px;color:var(--ink-2)}
+.radar-stats{display:flex;flex-wrap:wrap;gap:10px 26px;margin:6px 0 4px;font-size:13px;color:var(--ink-2)}
 .radar-stats b{font-family:var(--mono);font-size:17px;color:var(--ink)}
 .radar-stats .up{color:#147a4d}.radar-stats .down{color:#b4232a}
 .sec-head{display:flex;align-items:baseline;gap:14px;margin:30px 0 6px;border-bottom:2px solid var(--ink,#1a2436);padding-bottom:6px;flex-wrap:wrap}
@@ -137,11 +137,13 @@ table.matrix{border-collapse:collapse;width:100%;min-width:760px;font-size:13.5p
   <section class="radar-hero">
     <h1>热股<span class="hot">雷达</span>：币圈今天在炒什么，一图看完</h1>
     <p class="radar-dek">方块越大，<b>24 小时成交额</b>越高；越绿涨得越多，越红跌得越多。带<b>黄点</b>的股票有真实新闻或 X 观点关联，点开看它为什么动。</p>
+    <p class="unit-note">单位：美元</p>
     <div class="radar-stats" id="radar-stats"></div>
   </section>
 
   <section aria-label="热股热力图">
     <div class="sec-head"><span class="no">01</span><h2>热股热力图</h2><span class="note">成交额前 40 · 按板块分区 · 面积 ≈ 24h 成交额（小方块设最小面积，文字才读得清）· 颜色 = 24h 涨跌</span></div>
+    <p class="unit-note">单位：美元</p>
     <div class="legend" aria-hidden="true">
       <span>跌</span>
       <span class="sw" style="background:#a81f26"></span><span class="sw" style="background:#c94a42"></span><span class="sw" style="background:#8d99a8"></span><span class="sw" style="background:#3d9e6e"></span><span class="sw" style="background:#0e7a45"></span>
@@ -156,6 +158,7 @@ table.matrix{border-collapse:collapse;width:100%;min-width:760px;font-size:13.5p
 
   <section aria-label="今日异动与事件">
     <div class="sec-head"><span class="no">02</span><h2>今日异动 × 事件</h2><span class="note" id="movers-rule"></span></div>
+    <p class="unit-note">单位：美元</p>
     <div class="movers-grid">
       <div class="mover-list" id="mover-list"></div>
       <aside class="macro"><h3>接下来有什么大事</h3><ul id="macro-list"></ul></aside>
@@ -164,6 +167,7 @@ table.matrix{border-collapse:collapse;width:100%;min-width:760px;font-size:13.5p
 
   <section aria-label="上币缺口矩阵">
     <div class="sec-head"><span class="no">03</span><h2>缺口热股：谁家没上这只</h2><span class="note">前 50 热股中至少一家未上架或零成交的股票</span></div>
+    <p class="unit-note">单位：美元</p>
     <div class="gap-filters" id="gap-filters" role="group" aria-label="按缺哪家所筛选"></div>
     <div class="matrix-scroll"><table class="matrix" id="gap-matrix"></table></div>
     <div class="sec-head" style="margin-top:24px"><h2 style="font-size:19px">美股 / WSB 很热，币圈没量</h2><span class="note">传统热度前列，但币圈 24h 成交不足 0.05 亿</span></div>

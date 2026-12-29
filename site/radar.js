@@ -1,5 +1,5 @@
 /* 热股雷达：读 data/latest/radar.json。
-   热力图面积 ≈ total_yi（24h 成交额，亿 USDT；小方块有最小布局面积保可读），
+   热力图面积 ≈ total_yi（24h 成交额，亿，单位美元；小方块有最小布局面积保可读），
    颜色 = change_24h_pct（美股习惯绿涨红跌，null 灰）。
    事件只用数据文件里的真实新闻/X 观点；没有 event 就明说没有，不编原因。 */
 "use strict";
@@ -188,7 +188,7 @@ function renderMovers() {
   $("macro-list").innerHTML = radar.macro_events.map(e => `
     <li><div class="when">${esc(e.date)} ${esc(e.weekday || "")} ${esc(e.time || "")}</div>
     <div>${esc(e.title)}${e.today ? "（今天）" : ""}</div>
-    ${e.detail ? `<div class="detail">${esc(e.detail)}</div>` : ""}</li>`).join("")
+    ${e.detail ? `<div class="detail">${esc(volUnitText(e.detail))}</div>` : ""}</li>`).join("")
     || `<li>接下来暂时没有排期大事。</li>`;
 }
 
@@ -242,7 +242,7 @@ async function init() {
   const total = heat.reduce((s, h) => s + h.total_yi, 0);
   const top = [...heat].sort((a, b) => (b.change_24h_pct ?? -99) - (a.change_24h_pct ?? -99))[0];
   $("radar-stats").innerHTML = `
-    <span>前 40 合计 <b>${fmt(total)} 亿</b> USDT</span>
+    <span>前 40 合计 <b>${fmt(total)} 亿</b></span>
     <span><b class="up">${up} 涨</b> / <b class="down">${down} 跌</b></span>
     <span>涨幅领跑 <b>${top ? esc(top.ticker) + " " + chgText(top.change_24h_pct) : "—"}</b></span>
     <span><b>${withEvent}</b> 只有真实新闻 / X 观点</span>

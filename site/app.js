@@ -4,20 +4,20 @@
 async function renderOverview(o){
   $("data-time").textContent = "数据时间：" + o.generated_at.replace(" +08:00","") + "（北京时间）";
   $("total-num").textContent = fmt(o.total_yi,1);
-  $("total-note").textContent = o.total_note + `。共 ${o.ticker_count} 个代码。`;
+  $("total-note").textContent = volUnitText(o.total_note) + `。共 ${o.ticker_count} 个代码。`;
   $("total-time").textContent = o.generated_at.replace(" +08:00","") + " 北京时间";
 }
 /* 第一屏头条：news.json 的 lead 置顶为全页最大标题，一句答案并入导语下；
    lead 缺失时退回用一句答案做标题，不留空白。 */
 function renderHero(overview, news){
   const ans = overview && overview.headline_answer;
-  if(ans) $("hero-answer").innerHTML = esc(ans).replace(/\b(SOXL|ANT|NVDA)\b/g, "<b>$1</b>");
+  if(ans) $("hero-answer").innerHTML = esc(volUnitText(ans)).replace(/\b(SOXL|ANT|NVDA)\b/g, "<b>$1</b>");
   else $("hero-answer").textContent = "数据缺失：当天答案暂时读不到。";
   const L = news && news.lead;
   if(L && L.headline){
     $("hero-lead-kicker").textContent = L.kicker || "头条";
-    $("hero-headline").textContent = L.headline;
-    $("hero-dek").textContent = L.dek || "";
+    $("hero-headline").textContent = volUnitText(L.headline);
+    $("hero-dek").textContent = volUnitText(L.dek || "");
     $("hero-byline").innerHTML = `${esc(L.byline || "")}<span class="dot">·</span>${esc(L.time || "")} 更新`;
     $("hero-chips").innerHTML = (L.tickers||[]).map(tickerChip).join("");
     $("hero-stat").innerHTML = L.stat
@@ -29,7 +29,7 @@ function renderHero(overview, news){
   } else if(ans){
     /* 退回：一句答案做标题 */
     $("hero-lead-kicker").textContent = "今日答案";
-    $("hero-headline").textContent = ans;
+    $("hero-headline").textContent = volUnitText(ans);
     $("hero-dek").textContent = "";
     $("hero-byline").textContent = "";
     $("hero-chips").innerHTML = "";
@@ -67,12 +67,13 @@ function renderVolumeCompare(overview, heat){
           <span class="vc-val">${fmt(it.crypto_yi)} 亿</span></div>
         <div class="vc-barline"><span class="vc-side vc-side-tradfi">美股</span>
           <div class="vc-track"><div class="vc-fill vc-fill-tradfi" style="width:${(it.tradfi_yi_usd/max*100).toFixed(1)}%"></div></div>
-          <span class="vc-val">${fmt(it.tradfi_yi_usd,1)} 亿美元</span></div>
+          <span class="vc-val">${fmt(it.tradfi_yi_usd,1)} 亿</span></div>
       </div>
       <span class="vc-ratio${ratio>=100?" vc-ratio-over":""}">币圈 ≈ 美股的 ${ratio>=100?Math.round(ratio):ratio.toFixed(1)}%</span>
     </div>`;
   }).join("");
   box.innerHTML = `
+    <p class="unit-note">单位：美元</p>
     <div class="vc-head">
       <h3 class="col-title">成交量对照 · 币圈 vs 美股全市场</h3>
       ${tv.sample ? '<span class="news-sample-stamp">美股一侧为示例值 · 接入 TradingView 后替换</span>' : ""}
@@ -80,7 +81,7 @@ function renderVolumeCompare(overview, heat){
     <div class="vc-stats">
       <div class="vc-stat vc-stat-crypto">
         <span class="vc-stat-label"><span class="col-tag tag-crypto">币圈美股</span>24h 成交额</span>
-        <span class="vc-stat-num">${fmt(cryptoYi,1)}<span class="vc-stat-unit">亿 USDT</span></span>
+        <span class="vc-stat-num">${fmt(cryptoYi,1)}<span class="vc-stat-unit">亿</span></span>
         <span class="vc-stat-note">${esc(coverageNote(overview))}</span>
       </div>
       <div class="vc-share">
@@ -89,7 +90,7 @@ function renderVolumeCompare(overview, heat){
       </div>
       <div class="vc-stat vc-stat-tradfi">
         <span class="vc-stat-label"><span class="col-tag tag-tradfi">传统金融</span>美股全市场单日成交额</span>
-        <span class="vc-stat-num">${Number(tradfiYi).toLocaleString()}<span class="vc-stat-unit">亿美元${tv.sample?"（示例）":""}</span></span>
+        <span class="vc-stat-num">${Number(tradfiYi).toLocaleString()}<span class="vc-stat-unit">亿${tv.sample?"（示例）":""}</span></span>
         <span class="vc-stat-note">TradingView 口径</span>
       </div>
     </div>
@@ -132,7 +133,7 @@ async function renderCompare(top10, heat){
     <td class="n">${it.mentions.toLocaleString()} 次</td><td class="n">${chgHtml(it.rank_change_24h)}</td><td>${mark(it.ticker)}</td></tr>`).join("");
   const tv = heat.tradfi_turnover.map(it => `
     <tr><td class="rank">${it.rank}</td><td class="tk"><a class="tk-link" href="${detailUrl(it.ticker)}">${logoHtml(it.ticker)}${esc(it.ticker)}</a></td>
-    <td class="n">${fmt(it.turnover_yi_usd,1)} 亿美元</td><td class="n">${chgHtml(it.rank_change_24h)}</td><td>${mark(it.ticker)}</td></tr>`).join("");
+    <td class="n">${fmt(it.turnover_yi_usd,1)} 亿</td><td class="n">${chgHtml(it.rank_change_24h)}</td><td>${mark(it.ticker)}</td></tr>`).join("");
   $("compare-tradfi").innerHTML = `
     <p class="sub-table-title">美股成交额榜</p>
     <table><thead><tr><th class="rank">#</th><th>代码</th><th class="n">成交额</th><th class="n">名次变化</th><th></th></tr></thead><tbody>${tv}</tbody></table>
@@ -184,7 +185,7 @@ async function renderTop10(top10){
         </div>
         <div class="t10-bar-note">合约 ${fmt(it.contract_yi)} 亿 · 代币化 ${fmt(it.tokenized_yi)} 亿</div>
       </div>
-      <div class="t10-total"><span class="v">${fmt(it.total_yi)}</span><span class="u"> 亿 USDT</span></div>
+      <div class="t10-total"><span class="v">${fmt(it.total_yi)}</span><span class="u"> 亿</span></div>
       <div class="t10-ls">${lsHtml}</div>
       ${f == null ? `<div class="funding">暂无</div>` : `<div class="funding ${f>=0?"pos":"neg"}">${f>=0?"+":""}${f.toFixed(4)}%<span class="u">8 小时</span></div>`}
       <div class="t10-spark">${sparkline(it.turnover_30d_yi)}</div>
@@ -272,7 +273,7 @@ async function renderNews(n){
       ${newsFigureHtml(it.image, "news-thumb")}
       <p class="news-kicker kicker-sm">${esc(it.kicker)}</p>
       <h4 class="news-headline">${it.url?`<a class="news-link" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.headline)}</a>`:esc(it.headline)}</h4>
-      ${it.dek?`<p class="news-dek">${esc(it.dek)}</p>`:""}
+      ${it.dek?`<p class="news-dek">${esc(volUnitText(it.dek))}</p>`:""}
       <div class="news-item-foot">
         ${newsMeta(it)}
         <span class="news-item-tks">${(it.tickers||[]).map(t=>logoHtml(t,"logo-sm")).join("")}</span>
@@ -284,7 +285,7 @@ async function renderNews(n){
       <div class="event-dateblock"><span class="event-day">${esc(d||ev.date)}</span><span class="event-month">${esc(m)}月<br>${esc(ev.weekday||"")}</span></div>
       <div class="event-body">
         <p class="event-title">${ev.today?'<span class="today-dot" aria-hidden="true"></span>':""}${esc(ev.title)}<span class="event-time">${esc(ev.time)}</span></p>
-        <p class="event-detail">${esc(ev.detail)}</p>
+        <p class="event-detail">${esc(volUnitText(ev.detail))}</p>
         ${(ev.tickers||[]).length?`<p class="event-tks">${ev.tickers.map(tickerChip).join("")}</p>`:""}
       </div>
     </div>`;
@@ -293,7 +294,7 @@ async function renderNews(n){
   const voiceCard = (x) => `
     <figure class="x-card">${x.url?`<a class="x-card-link" href="${esc(x.url)}" target="_blank" rel="noopener" aria-label="查看原帖"></a>`:""}
       <div class="x-quote" aria-hidden="true">“</div>
-      <blockquote class="x-excerpt">${esc(x.excerpt)}</blockquote>
+      <blockquote class="x-excerpt">${esc(volUnitText(x.excerpt))}</blockquote>
       <figcaption class="x-author">
         <span class="x-avatar" aria-hidden="true">${esc(String(x.author||"X").slice(0,1))}</span>
         <span class="x-who"><b>${esc(x.author)}</b><span class="x-handle">${esc(x.handle)} · ${esc(x.time)}</span></span>
