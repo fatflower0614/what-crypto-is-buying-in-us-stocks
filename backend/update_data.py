@@ -1158,6 +1158,117 @@ def fetch_macro_news():
     return feeds, errors
 
 
+MACRO_PREVIEW_RE = re.compile(
+    r"\b(?:week ahead|weekahead|preview|what to watch|investors eye|eyes on|"
+    r"looking ahead|ahead of|set to|due|expected)\b")
+MACRO_PLACE_ZH = {
+    "Cuba": "古巴", "Iran": "伊朗", "Israel": "以色列",
+    "Russia-Ukraine": "俄乌", "Taiwan": "台湾", "North Korea": "朝鲜",
+    "Venezuela": "委内瑞拉", "Middle East": "中东", "China": "中国",
+    "Greenland": "格陵兰", "other": "",
+}
+
+
+def macro_is_preview(title):
+    """Week-ahead / preview / scheduled-calendar wording."""
+    t = (title or "").lower().replace("’", "'")
+    return bool(MACRO_PREVIEW_RE.search(t))
+
+
+MACRO_SCENARIO_RE = re.compile(
+    r"\b(?:could|would it|what if|scenario|hypothetical|in the event)\b")
+
+
+def macro_is_scenario(title):
+    """Hypothetical framing, e.g. 'How a Chinese Attack on Taiwan Could Hit'."""
+    t = (title or "").lower().replace("’", "'")
+    return bool(MACRO_SCENARIO_RE.search(t))
+
+
+def macro_priority(title):
+    """0 = geopolitical or chip export-control story, 2 = other macro,
+    3 = Fed / preview / week-ahead story. Lower sorts first.
+    Hypothetical scenarios rank below stories about events that happened."""
+    topic = macro_news_topic(title) or ""
+    preview = macro_is_preview(title)
+    top = topic.startswith("geo:") or topic == "export-controls"
+    if top and not preview and not macro_is_scenario(title):
+        return 0
+    if top:
+        return 1
+    if preview or topic == "fed":
+        return 3
+    return 2
+
+
+def macro_zh_phrase(title):
+    """Short Chinese phrase that only restates what the English headline says."""
+    topic = macro_news_topic(title) or ""
+    t = (title or "").lower().replace("’", "'").replace("u.s.", "us")
+    if topic.startswith("geo:"):
+        place = MACRO_PLACE_ZH.get(topic.split(":", 1)[1], "")
+        if re.search(r"\b(?:attacks?|attacked)\b", t):
+            action = "袭击"
+        elif re.search(r"\b(?:strikes?|airstrikes?|air strikes?)\b", t):
+            action = "打击"
+        elif re.search(r"\b(?:invasion|invades?|invaded)\b", t):
+            action = "入侵"
+        elif re.search(r"\bsanctions?\b", t):
+            action = "制裁"
+        elif re.search(r"\bceasefire\b", t):
+            action = "停火"
+        elif re.search(r"\b(?:war|wars|conflict|missiles?|military|blockade)\b", t):
+            action = "冲突"
+        else:
+            action = "局势"
+        subject = f"{place}{action}" if place else f"地缘{action}"
+        if re.search(r"\b(?:ends? lower|fell|falls|fall|drop|drops|dropped|slump\w*|"
+                     r"selloff|sell-off|weighs? on|sinks?|slides?|tumbles?)\b", t):
+            return f"美股因{subject}收跌"
+        return f"{subject}受关注"
+    if topic == "export-controls":
+        if (re.search(r"\b(?:bill|legislation|act)\b", t)
+                and re.search(r"\b(?:chips?|semiconductors?)\b", t)
+                and not re.search(r"export", t)):
+            return "芯片法案受关注"
+        return "芯片出口管制受关注"
+    if topic == "trade":
+        return "贸易摩擦受关注"
+    if topic == "fed":
+        return "市场关注美联储纪要" if "minutes" in t else "美联储相关消息受关注"
+    if topic == "budget":
+        return "财政议题受关注"
+    if topic == "legislation":
+        return "立法消息受关注"
+    return "宏观消息受关注"
+
+
+def macro_focus_requirements(facts):
+    """Chinese terms the main headline must carry: one per geopolitical
+    place and one for chip export controls, when such stories are in the
+    headline material. Preview-style stories do not create requirements."""
+    news = facts.get("news") or {}
+    titles = [r.get("headline") for r in news.get("items") or []
+              if r.get("kicker") == "宏观"]
+    titles += [r.get("title") for r in news.get("events") or []
+               if str(r.get("detail") or "").startswith("宏观")]
+    reqs = []
+    for title in titles:
+        if not title or macro_is_preview(title) or macro_is_scenario(title):
+            continue
+        topic = macro_news_topic(title) or ""
+        if topic.startswith("geo:"):
+            place = MACRO_PLACE_ZH.get(topic.split(":", 1)[1], "")
+            req = ("geo", place or "地缘")
+        elif topic == "export-controls":
+            req = ("chips", "芯片")
+        else:
+            continue
+        if req not in reqs:
+            reqs.append(req)
+    return reqs
+
+
 def merge_macro_news(items, per_ticker, events, feeds, limit=4):
     """Reclassify fetched stock news, add macro stories, and prepend both."""
     collected = list(items)
@@ -1187,8 +1298,13 @@ def merge_macro_news(items, per_ticker, events, feeds, limit=4):
         topics.add(topic); titles.add(title)
         if url:
             urls.add(url)
-        if len(selected) >= limit:
-            break
+
+    # Geopolitical strikes and chip export controls outrank Fed previews,
+    # week-ahead pieces and other calendar-style macro stories. Stable sort
+    # keeps the earlier candidate order within the same priority. Sort
+    # before trimming so a lower-priority story cannot take a slot from them.
+    selected.sort(key=lambda it: macro_priority(it.get("headline")))
+    selected = selected[:limit]
 
     remaining = []
     for it in items:
@@ -1290,11 +1406,24 @@ def template_headline(facts):
     macro = [r for r in ((facts.get("news") or {}).get("items") or [])
              if r.get("kicker") == "宏观" and r.get("headline")]
     if macro:
-        # Fallback quotes fetched headlines verbatim; no generated event.
-        lead["headline"] = macro[0]["headline"]
+        # Fallback stays Chinese: restate the macro stories in Chinese
+        # instead of copying the English source headline.
+        macro = sorted(macro, key=lambda r: macro_priority(r["headline"]))
+        focus = [r for r in macro if macro_priority(r["headline"]) <= 1] or macro[:1]
+        phrases = []
+        for r in focus[:2]:
+            phrase = macro_zh_phrase(r["headline"])
+            if phrase not in phrases:
+                phrases.append(phrase)
+        head = "，".join(phrases)
+        if len(head) < 18:
+            head += f"，币圈美股成交居前的是 {top[0]['ticker']}、{top[1]['ticker']}"
+        lead["headline"] = head
         quoted = "；".join(
-            f"据 {r.get('source') or 'Google News'}：{r['headline']}" for r in macro[:2])
+            f"据 {r.get('source') or 'Google News'}，{macro_zh_phrase(r['headline'])}"
+            for r in focus[:2])
         lead["dek"] = quoted + "。" + dek
+        answer = "，".join(phrases) + "。" + answer
     return answer, lead
 
 
@@ -1360,6 +1489,25 @@ def validate_llm_output(out, facts):
             raise ValueError(f"LLM number {n} not in facts")
     if len(out["headline"]) > 80 or len(out["answer"]) > 260:
         raise ValueError(f"LLM output too long (headline={len(out['headline'])}, answer={len(out['answer'])})")
+    headline = out["headline"]
+    if not re.search(r"[\u4e00-\u9fff]", headline):
+        raise ValueError("macro headline is not Chinese")
+    missing = []
+    positions = []
+    for kind, term in macro_focus_requirements(facts):
+        if kind == "chips":
+            ok = "芯片" in headline and re.search(r"出口|管制|法案|限制|禁令", headline)
+        else:
+            ok = term in headline
+        if not ok:
+            missing.append(term if kind == "geo" else "芯片出口管制/芯片法案")
+        elif term in headline:
+            positions.append(headline.index(term))
+    if missing:
+        raise ValueError("macro headline omitted " + "、".join(missing))
+    fed_pos = [headline.index(w) for w in ("美联储", "纪要", "FOMC") if w in headline]
+    if positions and fed_pos and min(fed_pos) < min(positions):
+        raise ValueError("macro headline led with Fed preview instead of geopolitical or chip story")
     return out
 
 
@@ -1401,6 +1549,13 @@ def llm_headline(facts):
         "主标题写一条、导语补充另一条，或在主标题中并列两条。今日答案也要体现宏观事件。"
         "宏观新闻与币圈成交只能并列叙述，材料没有写明时，不得声称宏观事件导致了币圈资金流向。"
         "法案进展必须严格按原文表述，不得扩大或改写其状态。\n"
+        "宏观新闻的轻重：地缘打击、军事冲突、制裁，以及芯片出口管制、芯片法案，优先于"
+        "美联储纪要预告、Week Ahead、本周前瞻和常规日历。只要材料里有地缘或芯片出口管制新闻，"
+        "就不要把美联储预告或日历写成主标题。"
+        "如果材料里有古巴相关的袭击或打击，主标题必须出现「古巴」。"
+        "如果材料里有芯片出口管制或芯片法案，主标题必须出现「芯片出口管制」或「芯片法案」。"
+        "两条都在时，主标题两条都要写，并且写在美联储、纪要之前。"
+        "主标题、导语和今日答案都必须是中文，不要照抄英文原标题。\n"
         "4. 只能转述材料里明确写了的事件和观点，材料外的事件、因果臆测、价格预测一律不许编。\n"
         "5. 用语清晰：禁用「币股」这种生造简称，统一写「币圈美股」；写占比或份额时必须把分母写清楚，"
         "例如「前十只占全部币圈美股总成交的 70.2%，ANT 和 NVDA 两只合计占 24.3%」，不要只写「前十占比」「前二合计」。\n"
