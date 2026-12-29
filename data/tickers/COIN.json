@@ -2,24 +2,24 @@
  "rank": 28,
  "ticker": "COIN",
  "name": "Coinbase Global, Inc. Class A",
- "total_yi": 0.6467,
- "contract_yi": 0.6317,
- "tokenized_yi": 0.015,
+ "total_yi": 0.622,
+ "contract_yi": 0.6069,
+ "tokenized_yi": 0.0151,
  "rank_change_24h": -13,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6169,
-  "short_share": 0.3831
+  "long_share": 0.6079,
+  "short_share": 0.3921
  },
- "funding_8h_pct": 0.0296,
+ "funding_8h_pct": 0.0204,
  "funding_venue": "Binance",
- "share_pct": 0.42,
+ "share_pct": 0.41,
  "market_cap_yi": 269.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 6.61,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 1.04,
+ "change_24h_pct": 1.63,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.82,
   0.21,
   0.71,
-  0.65
+  0.62
  ],
  "by_venue_yi": {
-  "Binance": 0.33,
+  "Binance": 0.32,
   "OKX": 0.03,
   "Bitget": 0.07,
-  "trade.xyz": 0.18,
-  "Gate": 0.05
+  "trade.xyz": 0.16,
+  "Gate": 0.04
  },
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,43 +74,44 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00029642,
+   "rate_raw": 0.00020439,
    "interval_hours": 8,
-   "rate_8h": 0.00029642,
+   "rate_8h": 0.00020439,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 4.05488e-05,
+   "rate_raw": 8.6966e-06,
    "interval_hours": 1,
-   "rate_8h": 0.0003243904,
+   "rate_8h": 6.95728e-05,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.00021,
+   "rate_raw": 0.000206,
    "interval_hours": 8.0,
-   "rate_8h": 0.00021,
+   "rate_8h": 0.000206,
    "max_leverage": 20
   },
   {
    "venue": "Gate",
-   "rate_raw": 2.82e-05,
+   "rate_raw": 6.7e-05,
    "interval_hours": 8.0,
-   "rate_8h": 2.82e-05,
+   "rate_8h": 6.7e-05,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001281469335685,
+   "rate_raw": 7.07643315708e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0001281469335685,
+   "rate_8h": 7.07643315708e-05,
    "max_leverage": 20
   }
  ],
@@ -487,6 +488,6 @@
   0.82,
   0.21,
   0.71,
-  0.65
+  0.62
  ]
 }

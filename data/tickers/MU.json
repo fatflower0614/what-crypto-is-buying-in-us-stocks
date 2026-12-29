@@ -2,24 +2,24 @@
  "rank": 5,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 8.6577,
- "contract_yi": 8.4735,
- "tokenized_yi": 0.1842,
+ "total_yi": 8.6336,
+ "contract_yi": 8.4542,
+ "tokenized_yi": 0.1795,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6593,
-  "short_share": 0.3407
+  "long_share": 0.6556,
+  "short_share": 0.3444
  },
- "funding_8h_pct": 0.0097,
+ "funding_8h_pct": 0.001,
  "funding_venue": "Binance",
- "share_pct": 5.68,
+ "share_pct": 5.73,
  "market_cap_yi": 8595.1,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 181.6,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.54,
+ "change_24h_pct": 0.86,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.75,
   0.66,
   2.86,
-  8.66
+  8.63
  ],
  "by_venue_yi": {
-  "Binance": 5.59,
-  "OKX": 1.17,
-  "Bitget": 0.5,
+  "Binance": 5.61,
+  "OKX": 1.16,
+  "Bitget": 0.49,
   "trade.xyz": 0.64,
-  "Gate": 0.77
+  "Gate": 0.74
  },
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,43 +74,44 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 9.681e-05,
+   "rate_raw": 1.022e-05,
    "interval_hours": 8,
-   "rate_8h": 9.681e-05,
+   "rate_8h": 1.022e-05,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 3.01681774738e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 3.01681774738e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 2.5e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 2.5e-05,
+   "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 7.9091e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 6.32728e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000125,
+   "rate_raw": 5.8e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.000125,
+   "rate_8h": 5.8e-05,
    "max_leverage": 100
   }
  ],
@@ -124,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · MU",
-   "headline": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+   "headline": "镁光和SK海力士承压，苹果却受益？五角大楼将中国最大DRAM供应商移出军事黑名单",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-29 10:21",
@@ -135,7 +136,7 @@
   },
   {
    "kicker": "个股 · MU",
-   "headline": "Micron Stock Price Forecast — What Financial Analysts Expect in 2027",
+   "headline": "镁光股价预测——金融分析师对2027年的预期",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-29 06:29",
@@ -146,7 +147,7 @@
   },
   {
    "kicker": "个股 · MU",
-   "headline": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?",
+   "headline": "镁光今日下跌。这只人工智能（AI）股票2027年值得买入吗？",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-29 04:05",
@@ -521,6 +522,6 @@
   0.75,
   0.66,
   2.86,
-  8.66
+  8.63
  ]
 }

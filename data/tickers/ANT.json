@@ -2,24 +2,24 @@
  "rank": 2,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 21.915,
- "contract_yi": 21.6851,
- "tokenized_yi": 0.2299,
+ "total_yi": 21.5596,
+ "contract_yi": 21.3307,
+ "tokenized_yi": 0.2289,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.1582,
-  "short_share": 0.8418
+  "long_share": 0.1586,
+  "short_share": 0.8414
  },
- "funding_8h_pct": -0.0034,
+ "funding_8h_pct": -0.0065,
  "funding_venue": "Binance",
- "share_pct": 14.39,
+ "share_pct": 14.32,
  "market_cap_yi": 20992.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 148.31,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.18,
+ "change_24h_pct": -0.03,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.93,
   1.63,
   6.02,
-  21.91
+  21.56
  ],
  "by_venue_yi": {
-  "Binance": 12.66,
-  "OKX": 4.29,
-  "Bitget": 1.78,
-  "trade.xyz": 2.34,
-  "Gate": 0.85
+  "Binance": 12.45,
+  "OKX": 4.23,
+  "Bitget": 1.74,
+  "trade.xyz": 2.32,
+  "Gate": 0.83
  },
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,15 +74,16 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -3.432e-05,
+   "rate_raw": -6.545e-05,
    "interval_hours": 8,
-   "rate_8h": -3.432e-05,
+   "rate_8h": -6.545e-05,
    "max_leverage": 20
   },
   {
@@ -94,9 +95,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 5.1709e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 4.13672e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   },
   {
@@ -124,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · ANT",
-   "headline": "Who will matter in 2027 and why Anthropic and OpenAI may not make the list",
+   "headline": "2027年谁将举足轻重？为何Anthropic和OpenAI可能不在其中",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-29 02:25",
@@ -135,7 +136,7 @@
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
+   "headline": "Anthropic和英伟达飙升，但OpenAI增长停滞，AI风险警告增多",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-29 01:18",
@@ -146,7 +147,7 @@
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Barclays Sees Anthropic’s Revenue Growth Slowing to 14%",
+   "headline": "巴克莱预计Anthropic营收增速将放缓至14%",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-29 03:46",
@@ -521,6 +522,6 @@
   1.93,
   1.63,
   6.02,
-  21.91
+  21.56
  ]
 }

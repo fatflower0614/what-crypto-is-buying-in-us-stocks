@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -13,6 +13,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
@@ -20,8 +21,8 @@
   {
    "type": "日报",
    "date": "2026-12-29",
-   "headline": "瑞银预计Micron到2028年底或回购四成，币圈美股今日资金涌向SOXL与ANT",
-   "dek": "今日币圈美股总成交152.3亿美元，前十占全部币圈美股总成交的76.1%，SOXL与ANT两只合计占36.0%。据瑞银观点，Micron到2028年底或回购约四成股票；消息面上，五角大楼将中国最大内存供应商移出军事黑名单。传统美股成交第一的SPY在币圈只排第16，未入前十。",
+   "headline": "美国打击古巴与芯片出口管制，币圈美股资金聚焦SOXL和ANT",
+   "dek": "Yahoo Finance 报道美国打击古巴令股市承压，美联社报道美国新一轮芯片出口管制。今日币圈美股总成交约 150.6 亿 USDT，前十占全部币圈美股总成交的 76.2%，SOXL 与 ANT 合计占全部币圈美股总成交的 35.8%；SPY 在传统美股居首，却未进币圈前十。",
    "tickers": [
     "SOXL",
     "ANT",

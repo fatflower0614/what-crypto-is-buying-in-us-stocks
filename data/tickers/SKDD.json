@@ -1,17 +1,17 @@
 {
- "rank": 49,
+ "rank": 47,
  "ticker": "SKDD",
  "name": "GraniteShares 2x Short SK Hynix Daily ETF",
- "total_yi": 0.2382,
- "contract_yi": 0.2312,
- "tokenized_yi": 0.007,
- "rank_change_24h": -8,
+ "total_yi": 0.2469,
+ "contract_yi": 0.2398,
+ "tokenized_yi": 0.0071,
+ "rank_change_24h": -6,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5875,
-  "short_share": 0.4125
+  "long_share": 0.5577,
+  "short_share": 0.4423
  },
- "funding_8h_pct": -1.0116,
+ "funding_8h_pct": -0.6648,
  "funding_venue": "Binance",
  "share_pct": 0.16,
  "market_cap_yi": 0.1,
@@ -19,7 +19,7 @@
  "tradfi_turnover_yi_usd": 0.25,
  "tradfi_sample": false,
  "etf_leverage": "2x空",
- "change_24h_pct": -1.36,
+ "change_24h_pct": -2.7,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,7 +52,7 @@
   0.02,
   0.02,
   0.11,
-  0.24
+  0.25
  ],
  "by_venue_yi": {
   "Binance": 0.17,
@@ -61,7 +61,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.01
  },
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,29 +74,30 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.01011648,
+   "rate_raw": -0.00664761,
    "interval_hours": 8,
-   "rate_8h": -0.01011648,
+   "rate_8h": -0.00664761,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0005193369557952,
+   "rate_raw": -0.0003312088543466,
    "interval_hours": 8,
-   "rate_8h": -0.0005193369557952,
+   "rate_8h": -0.0003312088543466,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": -0.001296,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": -0.001296,
+   "rate_8h": 0.0,
    "max_leverage": 5
   },
   {
@@ -479,6 +480,6 @@
   0.02,
   0.02,
   0.11,
-  0.24
+  0.25
  ]
 }

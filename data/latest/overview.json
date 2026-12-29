@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -13,74 +13,75 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
- "headline_answer": "成交前二是SOXL和ANT：瑞银预计Micron到2028年底或回购四成，半导体与AI消息密集，ANT即Anthropic；传统美股成交第一的SPY在币圈只排第16，未进前十。",
- "total_yi": 152.33,
+ "headline_answer": "今日币圈美股成交集中在 SOXL 与 ANT，合计占全部币圈美股总成交 35.8%；消息面上美国打击古巴、芯片出口管制受关注，而传统美股领跑的 SPY 未进币圈前十。",
+ "total_yi": 150.59,
  "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，USD1 不计；含 rToken/bStocks/Gate gStocks/xStocks 与 Ondo/X 前缀代币化现货",
- "top10_share_pct": 76.1,
+ "top10_share_pct": 76.2,
  "ticker_count": 3144,
  "compare_mode": "stocks_side_by_side",
  "ticker_strip": [
   {
    "symbol": "BTC",
    "label": "BTC 永续",
-   "turnover_yi": 226.2,
+   "turnover_yi": 220.6,
    "kind": "crypto"
   },
   {
    "symbol": "ETH",
    "label": "ETH 永续",
-   "turnover_yi": 152.8,
+   "turnover_yi": 149.6,
    "kind": "crypto"
   },
   {
    "symbol": "HYPE",
    "label": "HYPE 永续",
-   "turnover_yi": 5.9,
+   "turnover_yi": 5.8,
    "kind": "crypto"
   },
   {
    "symbol": "SOXL",
    "label": "SOXL",
-   "turnover_yi": 32.95,
+   "turnover_yi": 32.42,
    "kind": "stock"
   },
   {
    "symbol": "ANT",
    "label": "ANT",
-   "turnover_yi": 21.91,
+   "turnover_yi": 21.56,
    "kind": "stock"
   },
   {
    "symbol": "SNDK",
    "label": "SNDK",
-   "turnover_yi": 16.32,
+   "turnover_yi": 16.24,
    "kind": "stock"
   },
   {
    "symbol": "NVDA",
    "label": "NVDA",
-   "turnover_yi": 10.23,
+   "turnover_yi": 10.12,
    "kind": "stock"
   },
   {
    "symbol": "MU",
    "label": "MU",
-   "turnover_yi": 8.66,
+   "turnover_yi": 8.63,
    "kind": "stock"
   },
   {
    "symbol": "SOXS",
    "label": "SOXS",
-   "turnover_yi": 7.22,
+   "turnover_yi": 7.18,
    "kind": "stock"
   },
   {
    "symbol": "XAU",
    "label": "黄金",
-   "turnover_yi": 15.3,
+   "turnover_yi": 14.2,
    "kind": "commodity"
   },
   {
@@ -90,7 +91,7 @@
    "kind": "commodity"
   }
  ],
- "leveraged_etf_yi": 55.64,
+ "leveraged_etf_yi": 54.97,
  "leveraged_etf_share_pct": 36.5,
  "leveraged_etf_count": 59
 }

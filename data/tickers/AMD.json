@@ -1,25 +1,25 @@
 {
- "rank": 21,
+ "rank": 20,
  "ticker": "AMD",
  "name": "Advanced Micro Devices, Inc.",
- "total_yi": 0.9908,
- "contract_yi": 0.9633,
- "tokenized_yi": 0.0275,
- "rank_change_24h": 0,
+ "total_yi": 0.9938,
+ "contract_yi": 0.967,
+ "tokenized_yi": 0.0268,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5447,
-  "short_share": 0.4553
+  "long_share": 0.5448,
+  "short_share": 0.4552
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.65,
+ "share_pct": 0.66,
  "market_cap_yi": 7890.5,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 71.62,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 3.0,
+ "change_24h_pct": 3.45,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -61,7 +61,7 @@
   "trade.xyz": 0.07,
   "Gate": 0.09
  },
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,6 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
@@ -101,9 +102,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 2.6232e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.000209856,
    "max_leverage": 10
   },
   {

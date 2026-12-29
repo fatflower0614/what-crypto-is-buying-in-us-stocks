@@ -2,14 +2,14 @@
  "rank": 13,
  "ticker": "EWY",
  "name": "iShares MSCI South Korea ETF",
- "total_yi": 1.8982,
- "contract_yi": 1.879,
- "tokenized_yi": 0.0192,
+ "total_yi": 1.875,
+ "contract_yi": 1.8551,
+ "tokenized_yi": 0.0199,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.502,
-  "short_share": 0.498
+  "long_share": 0.5027,
+  "short_share": 0.4973
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -19,7 +19,7 @@
  "tradfi_turnover_yi_usd": 11.23,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 1.66,
+ "change_24h_pct": 3.12,
  "change_venue": "Binance",
  "sector": "韩国与亚太",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.2,
   0.3,
   0.79,
-  1.9
+  1.88
  ],
  "by_venue_yi": {
   "Binance": 1.37,
   "OKX": 0.05,
   "Bitget": 0.08,
-  "trade.xyz": 0.34,
+  "trade.xyz": 0.32,
   "Gate": 0.05
  },
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,6 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
@@ -87,9 +88,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -1.77268e-05,
+   "rate_raw": 1.6692e-06,
    "interval_hours": 1,
-   "rate_8h": -0.0001418144,
+   "rate_8h": 1.33536e-05,
    "max_leverage": 20
   },
   {
@@ -108,9 +109,9 @@
   },
   {
    "venue": "Gate",
-   "rate_raw": 3.35e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 3.35e-05,
+   "rate_8h": 0.0,
    "max_leverage": 100
   }
  ],
@@ -487,6 +488,6 @@
   0.2,
   0.3,
   0.79,
-  1.9
+  1.88
  ]
 }

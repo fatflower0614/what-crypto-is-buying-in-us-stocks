@@ -2,24 +2,24 @@
  "rank": 4,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 10.2279,
- "contract_yi": 9.8014,
- "tokenized_yi": 0.4265,
+ "total_yi": 10.1228,
+ "contract_yi": 9.7014,
+ "tokenized_yi": 0.4213,
  "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.729,
-  "short_share": 0.271
+  "long_share": 0.7274,
+  "short_share": 0.2726
  },
- "funding_8h_pct": 0.0013,
+ "funding_8h_pct": 0.0002,
  "funding_venue": "Binance",
- "share_pct": 6.71,
+ "share_pct": 6.72,
  "market_cap_yi": 34039.2,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 201.24,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 2.06,
+ "change_24h_pct": 2.3,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.68,
   1.49,
   5.26,
-  10.23
+  10.12
  ],
  "by_venue_yi": {
-  "Binance": 6.52,
-  "OKX": 1.73,
+  "Binance": 6.43,
+  "OKX": 1.72,
   "Bitget": 0.84,
   "trade.xyz": 0.76,
-  "Gate": 0.38
+  "Gate": 0.37
  },
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,15 +74,16 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 1.297e-05,
+   "rate_raw": 1.58e-06,
    "interval_hours": 8,
-   "rate_8h": 1.297e-05,
+   "rate_8h": 1.58e-06,
    "max_leverage": 50
   },
   {
@@ -94,16 +95,16 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.6309e-05,
+   "rate_raw": 1.0104e-05,
    "interval_hours": 1,
-   "rate_8h": 0.000130472,
+   "rate_8h": 8.0832e-05,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 4.1e-05,
+   "rate_raw": 4.2e-05,
    "interval_hours": 8.0,
-   "rate_8h": 4.1e-05,
+   "rate_8h": 4.2e-05,
    "max_leverage": 100
   },
   {
@@ -124,7 +125,18 @@
  "news": [
   {
    "kicker": "个股 · NVDA",
-   "headline": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
+   "headline": "英伟达2026年跌逾20%，标普500涨8%。若各投1万美元，2030年各值多少？",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 11:50",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/28/nvidia-is-down-over-20-for-2026-the-s-and-p-500-is-up-8-here-s-what-usd10-000-in-each-could-be-worth-in-2030/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "为何英伟达和镁光股票的走势决定标普500的2027年命运",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-29 11:03",
@@ -135,7 +147,7 @@
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
+   "headline": "新加坡指控Megaspeed涉嫌走私英伟达芯片",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-29 10:45",
@@ -143,17 +155,6 @@
     "NVDA"
    ],
    "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-024539638.html?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · NVDA",
-   "headline": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-29 09:20",
-   "tickers": [
-    "NVDA"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -521,6 +522,6 @@
   1.68,
   1.49,
   5.26,
-  10.23
+  10.12
  ]
 }

@@ -2,14 +2,14 @@
  "rank": 31,
  "ticker": "MRVL",
  "name": "Marvell Technology, Inc.",
- "total_yi": 0.5665,
- "contract_yi": 0.5567,
- "tokenized_yi": 0.0099,
+ "total_yi": 0.5577,
+ "contract_yi": 0.5479,
+ "tokenized_yi": 0.0098,
  "rank_change_24h": -4,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6145,
-  "short_share": 0.3855
+  "long_share": 0.6167,
+  "short_share": 0.3833
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -19,7 +19,7 @@
  "tradfi_turnover_yi_usd": 17.07,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 4.25,
+ "change_24h_pct": 4.66,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.05,
   0.05,
   0.25,
-  0.57
+  0.56
  ],
  "by_venue_yi": {
-  "Binance": 0.39,
+  "Binance": 0.38,
   "OKX": 0.04,
   "Bitget": 0.04,
   "trade.xyz": 0.03,
   "Gate": 0.06
  },
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,6 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
@@ -94,9 +95,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 9.21387535898e-05,
+   "rate_raw": 1.7677693641e-05,
    "interval_hours": 8,
-   "rate_8h": 9.21387535898e-05,
+   "rate_8h": 1.7677693641e-05,
    "max_leverage": 50
   },
   {
@@ -108,9 +109,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.09703e-05,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 8.77624e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   }
  ],
@@ -487,6 +488,6 @@
   0.05,
   0.05,
   0.25,
-  0.57
+  0.56
  ]
 }

@@ -1,17 +1,17 @@
 {
- "rank": 19,
+ "rank": 18,
  "ticker": "INTC",
  "name": "Intel Corporation",
- "total_yi": 1.253,
- "contract_yi": 1.2062,
- "tokenized_yi": 0.0468,
- "rank_change_24h": 0,
+ "total_yi": 1.2386,
+ "contract_yi": 1.1929,
+ "tokenized_yi": 0.0456,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7531,
-  "short_share": 0.2469
+  "long_share": 0.7553,
+  "short_share": 0.2447
  },
- "funding_8h_pct": 0.0097,
+ "funding_8h_pct": 0.0052,
  "funding_venue": "Binance",
  "share_pct": 0.82,
  "market_cap_yi": 3033.3,
@@ -19,7 +19,7 @@
  "tradfi_turnover_yi_usd": 41.4,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 5.02,
+ "change_24h_pct": 5.17,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.09,
   0.1,
   0.48,
-  1.25
+  1.24
  ],
  "by_venue_yi": {
-  "Binance": 0.87,
+  "Binance": 0.85,
   "OKX": 0.11,
   "Bitget": 0.08,
   "trade.xyz": 0.12,
   "Gate": 0.08
  },
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,15 +74,16 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 9.725e-05,
+   "rate_raw": 5.249e-05,
    "interval_hours": 8,
-   "rate_8h": 9.725e-05,
+   "rate_8h": 5.249e-05,
    "max_leverage": 25
   },
   {
@@ -108,9 +109,9 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 8.2e-05,
+   "rate_raw": 6.7e-05,
    "interval_hours": 8.0,
-   "rate_8h": 8.2e-05,
+   "rate_8h": 6.7e-05,
    "max_leverage": 50
   }
  ],
@@ -487,6 +488,6 @@
   0.09,
   0.1,
   0.48,
-  1.25
+  1.24
  ]
 }

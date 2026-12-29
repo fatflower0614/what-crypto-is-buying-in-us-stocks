@@ -1,25 +1,25 @@
 {
- "rank": 18,
+ "rank": 19,
  "ticker": "CRCL",
  "name": "Circle Internet Group, Inc. Class A",
- "total_yi": 1.2555,
- "contract_yi": 1.1744,
- "tokenized_yi": 0.0811,
- "rank_change_24h": -2,
+ "total_yi": 1.222,
+ "contract_yi": 1.1419,
+ "tokenized_yi": 0.0801,
+ "rank_change_24h": -3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.778,
-  "short_share": 0.222
+  "long_share": 0.7725,
+  "short_share": 0.2275
  },
- "funding_8h_pct": 0.0153,
+ "funding_8h_pct": 0.0068,
  "funding_venue": "Binance",
- "share_pct": 0.82,
+ "share_pct": 0.81,
  "market_cap_yi": 122.9,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 3.34,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.45,
+ "change_24h_pct": 0.99,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.47,
   0.36,
   0.7,
-  1.26
+  1.22
  ],
  "by_venue_yi": {
-  "Binance": 0.73,
-  "OKX": 0.15,
+  "Binance": 0.71,
+  "OKX": 0.14,
   "Bitget": 0.09,
-  "trade.xyz": 0.2,
-  "Gate": 0.09
+  "trade.xyz": 0.19,
+  "Gate": 0.08
  },
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,36 +74,37 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00015263,
+   "rate_raw": 6.826e-05,
    "interval_hours": 8,
-   "rate_8h": 0.00015263,
+   "rate_8h": 6.826e-05,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 7.8958e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 6.31664e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001605342669048,
+   "rate_raw": 0.0001221468067739,
    "interval_hours": 8,
-   "rate_8h": 0.0001605342669048,
+   "rate_8h": 0.0001221468067739,
    "max_leverage": 50
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000154,
+   "rate_raw": 0.000139,
    "interval_hours": 8.0,
-   "rate_8h": 0.000154,
+   "rate_8h": 0.000139,
    "max_leverage": 50
   },
   {
@@ -487,6 +488,6 @@
   0.47,
   0.36,
   0.7,
-  1.26
+  1.22
  ]
 }

@@ -2,16 +2,16 @@
  "rank": 39,
  "ticker": "AAOI",
  "name": "Applied Optoelectronics, Inc.",
- "total_yi": 0.3058,
- "contract_yi": 0.2995,
- "tokenized_yi": 0.0063,
+ "total_yi": 0.303,
+ "contract_yi": 0.2969,
+ "tokenized_yi": 0.0061,
  "rank_change_24h": 3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6646,
-  "short_share": 0.3354
+  "long_share": 0.6758,
+  "short_share": 0.3242
  },
- "funding_8h_pct": 0.0372,
+ "funding_8h_pct": 0.029,
  "funding_venue": "Binance",
  "share_pct": 0.2,
  "market_cap_yi": 30.8,
@@ -19,7 +19,7 @@
  "tradfi_turnover_yi_usd": 2.18,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 3.42,
+ "change_24h_pct": 4.16,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.02,
   0.02,
   0.1,
-  0.31
+  0.3
  ],
  "by_venue_yi": {
-  "Binance": 0.19,
+  "Binance": 0.18,
   "OKX": 0.06,
   "Bitget": 0.02,
   "trade.xyz": 0.02,
   "Gate": 0.02
  },
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,22 +74,23 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0003724,
+   "rate_raw": 0.0002899,
    "interval_hours": 8,
-   "rate_8h": 0.0003724,
+   "rate_8h": 0.0002899,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001783544302031,
+   "rate_raw": 0.0001160040103616,
    "interval_hours": 8,
-   "rate_8h": 0.0001783544302031,
+   "rate_8h": 0.0001160040103616,
    "max_leverage": 20
   },
   {
@@ -108,9 +109,9 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000292,
+   "rate_raw": 0.000273,
    "interval_hours": 8.0,
-   "rate_8h": 0.000292,
+   "rate_8h": 0.000273,
    "max_leverage": 20
   }
  ],
@@ -487,6 +488,6 @@
   0.02,
   0.02,
   0.1,
-  0.31
+  0.3
  ]
 }

@@ -2,16 +2,16 @@
  "rank": 33,
  "ticker": "NVD",
  "name": "NVD",
- "total_yi": 0.47,
- "contract_yi": 0.3087,
+ "total_yi": 0.4689,
+ "contract_yi": 0.3076,
  "tokenized_yi": 0.1613,
  "rank_change_24h": 12,
  "long_short_accounts": {
   "venue": "Bitget",
-  "long_share": 0.3224,
-  "short_share": 0.6776
+  "long_share": 0.3293,
+  "short_share": 0.6707
  },
- "funding_8h_pct": -2.0,
+ "funding_8h_pct": -1.6992,
  "funding_venue": "Binance",
  "share_pct": 0.31,
  "market_cap_yi": null,
@@ -19,7 +19,7 @@
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x空",
- "change_24h_pct": -15.2,
+ "change_24h_pct": -15.72,
  "change_venue": "Bitget",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -61,7 +61,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,29 +74,30 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.02,
+   "rate_raw": -0.01699173,
    "interval_hours": 8,
-   "rate_8h": -0.02,
+   "rate_8h": -0.01699173,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": -0.004554,
+   "rate_raw": -0.003299,
    "interval_hours": 8.0,
-   "rate_8h": -0.004554,
+   "rate_8h": -0.003299,
    "max_leverage": 5
   },
   {
    "venue": "OKX",
-   "rate_raw": 2.28390352972e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 2.28390352972e-05,
+   "rate_8h": 0.0,
    "max_leverage": 10
   },
   {

@@ -2,24 +2,24 @@
  "rank": 3,
  "ticker": "SNDK",
  "name": "Sandisk Corporation",
- "total_yi": 16.3177,
- "contract_yi": 16.0878,
- "tokenized_yi": 0.2299,
+ "total_yi": 16.2438,
+ "contract_yi": 16.0107,
+ "tokenized_yi": 0.2331,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6667,
-  "short_share": 0.3333
+  "long_share": 0.6538,
+  "short_share": 0.3462
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 10.71,
+ "share_pct": 10.79,
  "market_cap_yi": 995.6,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 64.41,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 3.04,
+ "change_24h_pct": 3.79,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.89,
   0.57,
   3.42,
-  16.32
+  16.24
  ],
  "by_venue_yi": {
-  "Binance": 9.29,
-  "OKX": 4.95,
+  "Binance": 9.25,
+  "OKX": 4.92,
   "Bitget": 0.63,
-  "trade.xyz": 0.7,
-  "Gate": 0.76
+  "trade.xyz": 0.69,
+  "Gate": 0.75
  },
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,6 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
@@ -124,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · SNDK",
-   "headline": "Sandisk Stock Was a Laggard Today, Does That Make it a Sell?",
+   "headline": "SanDisk股票今日落后大盘，是否该卖出？",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-29 09:31",
@@ -135,7 +136,7 @@
   },
   {
    "kicker": "个股 · SNDK",
-   "headline": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why",
+   "headline": "芯片股SanDisk、镁光、英伟达和AMD今日盘前下跌，原因在此",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-29 03:56",
@@ -146,7 +147,7 @@
   },
   {
    "kicker": "个股 · SNDK",
-   "headline": "Why Sandisk Stock Dropped on Monday",
+   "headline": "SanDisk股价周一下跌的原因",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-29 00:58",
@@ -521,6 +522,6 @@
   0.89,
   0.57,
   3.42,
-  16.32
+  16.24
  ]
 }

@@ -2,24 +2,24 @@
  "rank": 11,
  "ticker": "SNXX",
  "name": "SNXX",
- "total_yi": 3.266,
- "contract_yi": 3.2269,
- "tokenized_yi": 0.0391,
+ "total_yi": 3.1273,
+ "contract_yi": 3.0893,
+ "tokenized_yi": 0.0381,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.72,
-  "short_share": 0.28
+  "long_share": 0.7147,
+  "short_share": 0.2853
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.14,
+ "share_pct": 2.08,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x多",
- "change_24h_pct": 6.1,
+ "change_24h_pct": 7.74,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.16,
   0.12,
   0.96,
-  3.27
+  3.13
  ],
  "by_venue_yi": {
-  "Binance": 2.1,
-  "OKX": 0.36,
+  "Binance": 2.03,
+  "OKX": 0.35,
   "Bitget": 0.25,
-  "trade.xyz": 0.05,
-  "Gate": 0.5
+  "trade.xyz": 0.06,
+  "Gate": 0.44
  },
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,6 +74,7 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
@@ -108,9 +109,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": -6.4752e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": -5.18016e-05,
    "max_leverage": 10
   }
  ],
@@ -487,6 +488,6 @@
   0.16,
   0.12,
   0.96,
-  3.27
+  3.13
  ]
 }

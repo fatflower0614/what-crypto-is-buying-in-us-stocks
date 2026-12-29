@@ -2,16 +2,16 @@
  "rank": 17,
  "ticker": "GOOGL",
  "name": "Alphabet Inc. Class A",
- "total_yi": 1.2706,
- "contract_yi": 1.1928,
- "tokenized_yi": 0.0778,
+ "total_yi": 1.2562,
+ "contract_yi": 1.1797,
+ "tokenized_yi": 0.0765,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8252,
-  "short_share": 0.1748
+  "long_share": 0.8264,
+  "short_share": 0.1736
  },
- "funding_8h_pct": 0.0118,
+ "funding_8h_pct": 0.0111,
  "funding_venue": "Binance",
  "share_pct": 0.83,
  "market_cap_yi": 35597.3,
@@ -19,7 +19,7 @@
  "tradfi_turnover_yi_usd": 49.55,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.02,
+ "change_24h_pct": 0.14,
  "change_venue": "Binance",
  "sector": "科技蓝筹",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.28,
   0.25,
   0.59,
-  1.27
+  1.26
  ],
  "by_venue_yi": {
   "Binance": 0.79,
   "OKX": 0.14,
   "Bitget": 0.07,
-  "trade.xyz": 0.2,
-  "Gate": 0.08
+  "trade.xyz": 0.19,
+  "Gate": 0.07
  },
- "generated_at": "2026-12-29 11:44 +08:00",
+ "generated_at": "2026-12-29 13:17 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,15 +74,16 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0001175,
+   "rate_raw": 0.0001114,
    "interval_hours": 8,
-   "rate_8h": 0.0001175,
+   "rate_8h": 0.0001114,
    "max_leverage": 50
   },
   {
@@ -108,9 +109,9 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000235,
+   "rate_raw": 0.000247,
    "interval_hours": 8.0,
-   "rate_8h": 0.000235,
+   "rate_8h": 0.000247,
    "max_leverage": 100
   }
  ],
@@ -487,6 +488,6 @@
   0.28,
   0.25,
   0.59,
-  1.27
+  1.26
  ]
 }
