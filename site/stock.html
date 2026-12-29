@@ -47,19 +47,21 @@ document.documentElement.dataset.palette=["p1","p2","p3"].includes(q)?q:"p2";})(
         <p class="chart-note" id="kline-note">正在尝试读取 Hyperliquid 小时线…</p>
         <p class="chart-note">图上价格是 <b>Hyperliquid 合约价，不是美股交易所成交价</b>。图表库：<a href="https://www.tradingview.com/" target="_blank" rel="noopener">TradingView</a> Lightweight Charts™（NOTICE：Copyright © TradingView, Inc.，按 Apache License 2.0 使用）。</p>
         <h3 class="rail-title" style="margin-top:30px"><span id="vol-title">近 30 天成交额</span></h3>
+        <p class="unit-note">单位：美元</p>
         <div class="vol-tabs" role="tablist" aria-label="成交额趋势范围">
           <button type="button" data-days="7">7 天</button>
           <button type="button" data-days="30" class="on">30 天</button>
           <button type="button" data-days="365">365 天</button>
         </div>
         <div class="chart-box"><canvas id="voltrend" width="860" height="220" role="img" aria-label="成交额趋势柱状图"></canvas></div>
-        <p class="chart-note" id="vol-note">柱状图为每天 24h 成交额快照，单位亿 USDT，今天一根高亮。历史数据积累中，缺失的日子不补数。</p>
+        <p class="chart-note" id="vol-note">柱状图为每天 24h 成交额快照，今天一根高亮。历史数据积累中，缺失的日子不补数。</p>
         <h3 class="rail-title" style="margin-top:30px">个股新闻</h3>
         <div id="st-news"></div>
       </div>
       <aside class="detail-rail">
         <div class="rail-block">
           <h3 class="rail-title">各家分布</h3>
+          <p class="unit-note">单位：美元</p>
           <div id="st-venues"></div>
         </div>
         <div class="rail-block">

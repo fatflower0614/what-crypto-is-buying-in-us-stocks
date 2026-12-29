@@ -127,6 +127,7 @@ function drawVol(canvas, series, leftLabel){
   const vcMax = Math.max(total || 0, tradfiYi || 0) || 1;
   $("st-volcompare").innerHTML = `
   <div class="vol-compare st-vc">
+    <p class="unit-note">单位：美元</p>
     <div class="vc-head">
       <h3 class="col-title">成交量对照 · 币圈 vs 美股</h3>
       
@@ -134,7 +135,7 @@ function drawVol(canvas, series, leftLabel){
     <div class="vc-stats">
       <div class="vc-stat">
         <span class="vc-stat-label"><span class="col-tag tag-crypto">币圈美股</span>24h 成交额</span>
-        <span class="vc-stat-num">${total==null?"暂无":fmt(total)}<span class="vc-stat-unit">亿 USDT</span></span>
+        <span class="vc-stat-num">${total==null?"暂无":fmt(total)}<span class="vc-stat-unit">亿</span></span>
         <span class="vc-stat-note">${esc(coverageNote(stocksMeta))} · 24 小时滚动</span>
       </div>
       <div class="vc-share">
@@ -143,7 +144,7 @@ function drawVol(canvas, series, leftLabel){
       </div>
       <div class="vc-stat vc-stat-tradfi">
         <span class="vc-stat-label"><span class="col-tag tag-tradfi">传统金融</span>美股单日成交额</span>
-        <span class="vc-stat-num">${tradfiYi==null?"暂无":fmt(tradfiYi, 1)}<span class="vc-stat-unit">亿美元</span></span>
+        <span class="vc-stat-num">${tradfiYi==null?"暂无":fmt(tradfiYi, 1)}<span class="vc-stat-unit">亿</span></span>
         <span class="vc-stat-note">TradingView 口径</span>
       </div>
     </div>
@@ -153,14 +154,14 @@ function drawVol(canvas, series, leftLabel){
         <span class="vc-val">${total==null?"暂无":fmt(total)+" 亿"}</span></div>
       <div class="vc-barline"><span class="vc-side vc-side-tradfi">美股</span>
         <span class="vc-track"><span class="vc-fill vc-fill-tradfi" style="width:${((tradfiYi||0)/vcMax*100).toFixed(1)}%"></span></span>
-        <span class="vc-val">${tradfiYi==null?"暂无":fmt(tradfiYi, 1)+" 亿美元"}</span></div>
+        <span class="vc-val">${tradfiYi==null?"暂无":fmt(tradfiYi, 1)+" 亿"}</span></div>
     </div>
     <p class="chart-note vc-note">口径：币圈为 24 小时滚动成交额（含夜盘/周末），美股为单日成交额（TradingView 口径），两边时段不完全对齐；USDT 与 USD 按 1:1 对照，未做汇率折算。双条按真实比例等比画。</p>
   </div>`;
   $("st-stats").innerHTML = [
-    [total==null ? "暂无" : fmt(total) + " 亿", "24h 成交额（USDT）"],
+    [total==null ? "暂无" : fmt(total) + " 亿", "24h 成交额"],
     [row ? row.share_pct.toFixed(2) + "%" : "—", "占币圈美股全市场"],
-    [row && row.market_cap_yi != null ? fmtMarketCap(row.market_cap_yi) + " 美元" : "—",
+    [row && row.market_cap_yi != null ? fmtMarketCap(row.market_cap_yi) : "—",
      (row && row.cap_kind === "基金规模" ? "基金规模（ETF 无市值）" : "市值")],
     [funding==null ? "暂无" : (funding >= 0 ? "+" : "") + funding.toFixed(4) + "%", "资金费（8 小时口径）"],
     [ls ? (ls.long_share * 100).toFixed(1) + "%" : "暂无", "多头账户占比" + (ls ? "（" + ls.venue + "）" : "")],
@@ -193,7 +194,7 @@ function drawVol(canvas, series, leftLabel){
       : "近 " + days + " 天成交额（已收集 " + got + " 天）";
     drawVol($("voltrend"), series, days + " 天前");
     const note = $("vol-note");
-    if(note) note.textContent = "柱状图为每天 24h 成交额快照，单位亿 USDT，今天一根高亮。历史数据积累中：本站自 2026-12-26 起每天存一份快照，目前已收集 " +
+    if(note) note.textContent = "柱状图为每天 24h 成交额快照，今天一根高亮。历史数据积累中：本站自 2026-12-26 起每天存一份快照，目前已收集 " +
       histAll.filter(v => v != null).length + " 天，缺失的日子不补数，攒够了 7/30/365 天档自然变长。";
   }
   document.querySelectorAll(".vol-tabs button").forEach(b =>
@@ -210,7 +211,7 @@ function drawVol(canvas, series, leftLabel){
     `<a href="${url}" target="_blank" rel="noopener">${esc(TICKER)} · ${label} ↗</a>`).join("<br>");
 
   /* 各家分布 + 五家资金费：读 data/tickers/{CODE}.json 真实字段。
-     by_venue_yi 为各家 24h 成交额（亿 USDT），funding 为各家费率数组。
+     by_venue_yi 为各家 24h 成交额（亿，单位美元），funding 为各家费率数组。
      读不到就如实显示暂无，不用随机份额冒充。 */
   const byVenue = (detail && detail.by_venue_yi) || null;
   if(byVenue && Object.keys(byVenue).length){
@@ -223,7 +224,7 @@ function drawVol(canvas, series, leftLabel){
     <div class="venue-legend">${shares.map(x => `
       <div class="venue-legend-row"><span class="sw" style="background:${VENUE_COLORS[x.venue]}"></span>
       <span class="vn">${esc(x.venue)}</span><span class="vs">${fmt(x.yi)} 亿 · ${x.pct.toFixed(1)}%</span></div>`).join("")}</div>
-    <p class="chart-note">各家 24h 成交额（亿 USDT）与占比，合计 ${fmt(vTotal)} 亿。</p>`;
+    <p class="chart-note">各家 24h 成交额与占比，合计 ${fmt(vTotal)} 亿。</p>`;
   } else {
     $("st-venues").innerHTML = `<div class="missing">暂无各家分布数据。</div>`;
   }

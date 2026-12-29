@@ -10,10 +10,16 @@ const VENUE_COLORS = Object.fromEntries(VENUE_ORDER.map((v,i)=>[v, cssVar("--cha
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt = (v, d=2) => Number(v).toLocaleString("zh-CN",{minimumFractionDigits:d,maximumFractionDigits:d});
-/* 市值（亿美元）→ 万亿/亿 两档显示；无值返回 — */
+/* 市值（单位：美元）→ 万亿/亿 两档显示；无值返回 — */
 const fmtMarketCap = (yi) => yi == null ? "—"
   : yi >= 10000 ? fmt(yi/10000) + " 万亿"
   : fmt(yi, yi >= 100 ? 0 : 1) + " 亿";
+/* 成交额数字后只写「亿」，单位（美元）在区块上方统一标注。数据文案里若数字后
+   还带着币种后缀，展示时收成「亿」；国债拍卖的发行规模不是成交额，原样保留。 */
+const volUnitText = (s) => String(s ?? "").replace(
+  /(\d+(?:\.\d+)?)\s*亿\s*(?:USDT|美元)/g,
+  (m, num, offset, str) =>
+    str.slice(Math.max(0, offset - 6), offset).includes("发行规模") ? m : num + " 亿");
 
 async function load(name){
   const r = await fetch(DATA_BASE + name, {cache:"no-store"});
@@ -118,7 +124,7 @@ async function renderTickerStrip(){
       const inner = `${logoHtml(it.symbol,"logo-sm")}
         <span class="sym">${esc(it.symbol)}</span>
         <span class="kind">${esc(it.label !== it.symbol ? it.label : (kindLabel[it.kind]||""))}</span>
-        <b>${fmt(it.turnover_yi,1)}</b><span class="unit">亿 USDT</span>`;
+        <b>${fmt(it.turnover_yi,1)}</b><span class="unit">亿</span>`;
       return it.kind === "stock"
         ? `<a class="ticker-item" href="${detailUrl(it.symbol)}">${inner}</a>`
         : `<span class="ticker-item">${inner}</span>`;

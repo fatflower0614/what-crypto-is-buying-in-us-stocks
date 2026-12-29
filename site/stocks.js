@@ -1,7 +1,7 @@
 /* 全部股票：默认前 50，可搜索（全名单）、可点表头排序。
    排名口径三档切换：按币圈成交额 / 按市值 / 按 TradingView 交易量（美股成交额），
    ?basis=cap|tv 直达对应模式。市值 market_cap_yi、美股成交额 tradfi_turnover_yi_usd
-   均为亿美元示例值（ETF 市值为基金规模，cap_kind 标明），真实版后端填。 */
+   单位均为美元（ETF 市值为基金规模，cap_kind 标明），真实版后端填。 */
 "use strict";
 (async () => {
   let data, overview = null;
@@ -36,14 +36,14 @@
       kicker: "全部股票 · 按市值",
       dek: "同一批币圈在交易的美股标的，改按公司市值排：成交最热的 SOXL、ANT 不一定是体量最大的。ETF 没有市值，用基金规模代替并标明；未上市公司在 <a href=\"preipo.html\">pre-IPO</a> 单独一块。",
       stamp: isSample ? "市值示例 · 量级示意" : "市值 · 后端数据",
-      foot: (isSample ? "市值是示例值（亿美元，量级示意）；" : "市值由后端填（亿美元）；") + "ETF 无市值，显示基金规模。集中度按本页样本市值合计计算。多空为账户数，不是资金金额；资金费统一为 8 小时口径。点代码进详情页。",
+      foot: (isSample ? "市值是示例值（量级示意）；" : "市值由后端填；") + "ETF 无市值，显示基金规模。集中度按本页样本市值合计计算。多空为账户数，不是资金金额；资金费统一为 8 小时口径。点代码进详情页。",
       conc: data.cap_concentration || {}, concLabel: "占样本市值",
     },
     tv: {
       kicker: "全部股票 · 按 TradingView 交易量",
       dek: "同一批币圈在交易的美股标的，改按美股成交额排（TradingView 口径）：华尔街那边谁成交最多，再对照币圈名次，看两边热度差多远。未上市公司在 <a href=\"preipo.html\">pre-IPO</a> 单独一块。",
       stamp: isSample ? "美股成交额示例 · 接入 TradingView 后替换" : "美股成交额 · TradingView 口径",
-      foot: (isSample ? "美股成交额是示例值（亿美元，单日，TradingView 口径）；" : "美股成交额由后端从 TradingView scanner 按成交额（股数×股价）取、过滤 OTC 与仙股；") + "币圈为 24 小时滚动成交额，两边时段不完全对齐，USDT 与 USD 按 1:1 对照。集中度按本页样本美股成交额合计计算。多空为账户数，不是资金金额；资金费统一为 8 小时口径。点代码进详情页。",
+      foot: (isSample ? "美股成交额是示例值（单日，TradingView 口径）；" : "美股成交额由后端从 TradingView scanner 按成交额（股数×股价）取、过滤 OTC 与仙股；") + "币圈为 24 小时滚动成交额，两边时段不完全对齐，USDT 与 USD 按 1:1 对照。集中度按本页样本美股成交额合计计算。多空为账户数，不是资金金额；资金费统一为 8 小时口径。点代码进详情页。",
       conc: concOf(byTv, "tradfi_turnover_yi_usd", tvTotal), concLabel: "占样本美股成交",
     },
   };
@@ -97,10 +97,10 @@
     $("count-note").textContent = q
       ? `搜「${query.trim()}」：${rows.length} 只（全名单 ${items.length} 只${isSample?"示例":""}，共 ${data.ticker_count} 个代码）`
       : basis === "cap"
-        ? `默认市值前 50 · 样本市值合计 ${fmtMarketCap(capTotal)} 美元${isSample?"（示例）":""}`
+        ? `默认市值前 50 · 样本市值合计 ${fmtMarketCap(capTotal)}${isSample?"（示例）":""}`
         : basis === "tv"
-          ? `默认美股成交额前 50 · 样本美股成交额合计 ${fmt(tvTotal,1)} 亿美元${isSample?"（示例）":""}`
-          : `默认前 50 · 全市场共 ${data.ticker_count} 个代码，总量 ${fmt(data.total_yi,1)} 亿 USDT${isSample?"（示例）":""}`;
+          ? `默认美股成交额前 50 · 样本美股成交额合计 ${fmt(tvTotal,1)} 亿${isSample?"（示例）":""}`
+          : `默认前 50 · 全市场共 ${data.ticker_count} 个代码，总量 ${fmt(data.total_yi,1)} 亿${isSample?"（示例）":""}`;
     const COLS = cols();
     const head = COLS.map(([k,label,cls]) =>
       `<th class="${cls}" data-key="${k}" title="点表头排序">${label}${sortKey===k ? `<span class="arrow">${sortDir>0?"▲":"▼"}</span>` : ""}</th>`).join("")
@@ -119,7 +119,7 @@
           : Math.max(14, it.total_yi/maxVol*100);
       const capCell = `<td class="n"><b>${fmtMarketCap(it.market_cap_yi)}</b>${it.cap_kind && it.cap_kind !== "市值" ? ` <span class="cap-kind">${esc(it.cap_kind)}</span>` : ""}</td>`;
       const volCell = `<td class="n"><b>${fmt(it.total_yi)}</b> 亿</td>`;
-      const tvCell = `<td class="n"><b>${fmt(it.tradfi_turnover_yi_usd,1)}</b> 亿美元</td>`;
+      const tvCell = `<td class="n"><b>${fmt(it.tradfi_turnover_yi_usd,1)}</b> 亿</td>`;
       const mid = basis === "cap"
         ? `${capCell}${volCell}
            <td class="n share-cell">${capTotal ? ((it.market_cap_yi||0)/capTotal*100).toFixed(2) : "—"}%</td>

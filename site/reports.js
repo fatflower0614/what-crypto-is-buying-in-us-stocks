@@ -13,7 +13,7 @@
       </div>
       <div class="report-body">
         <h3 class="report-headline">${esc(r.headline)}</h3>
-        <p class="report-dek">${esc(r.dek)}</p>
+        <p class="report-dek">${esc(volUnitText(r.dek))}</p>
         <p class="report-tks">${(r.tickers||[]).map(tickerChip).join("")}</p>
       </div>
     </article>`).join("");
