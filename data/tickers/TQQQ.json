@@ -1,25 +1,25 @@
 {
- "rank": 15,
+ "rank": 16,
  "ticker": "TQQQ",
  "name": "ProShares UltraPro QQQ",
- "total_yi": 1.3623,
- "contract_yi": 1.3268,
- "tokenized_yi": 0.0355,
- "rank_change_24h": 2,
+ "total_yi": 1.0462,
+ "contract_yi": 1.0165,
+ "tokenized_yi": 0.0298,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6427,
-  "short_share": 0.3573
+  "long_share": 0.6509,
+  "short_share": 0.3491
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.02,
- "market_cap_yi": 345.5,
+ "share_pct": 0.92,
+ "market_cap_yi": 348.1,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 29.62,
+ "tradfi_turnover_yi_usd": 6.44,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
- "change_24h_pct": 1.92,
+ "change_24h_pct": 1.19,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.14,
   0.09,
   0.64,
-  1.36
+  1.05
  ],
  "by_venue_yi": {
-  "Binance": 1.05,
-  "OKX": 0.11,
-  "Bitget": 0.19,
+  "Binance": 0.79,
+  "OKX": 0.08,
+  "Bitget": 0.16,
   "trade.xyz": 0.0,
   "Gate": 0.01
  },
- "generated_at": "2026-12-29 17:41 +08:00",
+ "generated_at": "2026-12-29 23:09 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,7 +75,7 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -95,16 +95,16 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 4.0141339684e-06,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 4.0141339684e-06,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 7.0694e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 5.65552e-05,
    "max_leverage": 10
   }
  ],
@@ -480,6 +480,6 @@
   0.14,
   0.09,
   0.64,
-  1.36
+  1.05
  ]
 }

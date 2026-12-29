@@ -2,24 +2,24 @@
  "rank": 3,
  "ticker": "SNDK",
  "name": "Sandisk Corporation",
- "total_yi": 14.7766,
- "contract_yi": 14.5599,
- "tokenized_yi": 0.2167,
+ "total_yi": 12.4372,
+ "contract_yi": 12.2521,
+ "tokenized_yi": 0.185,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6782,
-  "short_share": 0.3218
+  "long_share": 0.7054,
+  "short_share": 0.2946
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 11.07,
- "market_cap_yi": 995.6,
+ "share_pct": 10.91,
+ "market_cap_yi": 998.3,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 64.41,
+ "tradfi_turnover_yi_usd": 13.11,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 4.79,
+ "change_24h_pct": 0.27,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.89,
   0.57,
   3.42,
-  14.78
+  12.44
  ],
  "by_venue_yi": {
-  "Binance": 8.36,
-  "OKX": 4.48,
-  "Bitget": 0.59,
-  "trade.xyz": 0.65,
-  "Gate": 0.69
+  "Binance": 7.23,
+  "OKX": 3.74,
+  "Bitget": 0.51,
+  "trade.xyz": 0.44,
+  "Gate": 0.52
  },
- "generated_at": "2026-12-29 17:41 +08:00",
+ "generated_at": "2026-12-29 23:09 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,7 +75,7 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -88,9 +88,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 0.000152320608042,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.000152320608042,
    "max_leverage": 75
   },
   {
@@ -101,18 +101,18 @@
    "max_leverage": 100
   },
   {
+   "venue": "Bitget",
+   "rate_raw": 8e-05,
+   "interval_hours": 8.0,
+   "rate_8h": 8e-05,
+   "max_leverage": 100
+  },
+  {
    "venue": "trade.xyz",
    "rate_raw": 6.25e-06,
    "interval_hours": 1,
    "rate_8h": 5e-05,
    "max_leverage": 10
-  },
-  {
-   "venue": "Bitget",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 100
   }
  ],
  "max_leverage_by_venue": {
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · SNDK",
-   "headline": "Sandisk股价自6月以来已跌约70%。历史显示存储类股票需要多少年才能恢复",
+   "headline": "尽管芯片贸易风险，华尔街仍看好SanDisk有167%上行空间",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 17:16",
+   "time": "12-29 22:52",
    "tickers": [
     "SNDK"
    ],
-   "url": "https://www.fool.com/investing/2026/12/29/sandisk-stock-has-lost-about-70-since-june-history-says-how-many-years-memory-and-storage-stocks-take-to-recover/?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-167-upside-145242092.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · SNDK",
-   "headline": "MU、SNDK、WDC、SKHY受关注：AI存储坚挺，消费需求疲软——TrendForce警示2027年NAND供过于求",
+   "headline": "Josh Brown：美光与SanDisk的“超额盈利”来自超大规模企业支出；内存热潮如今系于大型科技公司利润率",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 17:00",
+   "time": "12-29 21:06",
    "tickers": [
     "SNDK"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-wdc-skhy-in-focus-ai-memory-holds-firm-consumer-demand-weakens-trend-force-flags-nand-oversupply-in-2027/cNdwnoeRaOa?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/microns-and-sandisks-excess-profitability-is-hyperscaler-spending-per-josh-brown-memorys-boom-now-rides-big-techs-margins?ref=yahoofinance&tlnk=yf-261229-whm5qhm6&.tsrc=rss"
   },
   {
    "kicker": "个股 · SNDK",
-   "headline": "Sandisk今日表现落后，这是否意味着该卖出",
+   "headline": "Zacks分析师博客重点提及戴尔科技、SanDisk、莱迪思半导体和CrowdStrike",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 09:31",
+   "time": "12-29 20:48",
    "tickers": [
     "SNDK"
    ],
-   "url": "https://www.fool.com/investing/2026/12/28/sandisk-stock-was-a-laggard-today-does-that-make-it-a-sell/?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-dell-124800726.html?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   0.89,
   0.57,
   3.42,
-  14.78
+  12.44
  ]
 }

@@ -2,24 +2,24 @@
  "rank": 8,
  "ticker": "SKHY",
  "name": "SKHY",
- "total_yi": 3.9094,
- "contract_yi": 3.8375,
- "tokenized_yi": 0.0719,
+ "total_yi": 3.1132,
+ "contract_yi": 3.0557,
+ "tokenized_yi": 0.0575,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6257,
-  "short_share": 0.3743
+  "long_share": 0.6384,
+  "short_share": 0.3616
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0048,
  "funding_venue": "Binance",
- "share_pct": 2.93,
+ "share_pct": 2.73,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 2.16,
+ "change_24h_pct": -0.31,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.27,
   0.23,
   1.86,
-  3.91
+  3.11
  ],
  "by_venue_yi": {
-  "Binance": 2.12,
-  "OKX": 0.3,
-  "Bitget": 0.49,
-  "trade.xyz": 0.52,
-  "Gate": 0.48
+  "Binance": 1.63,
+  "OKX": 0.24,
+  "Bitget": 0.36,
+  "trade.xyz": 0.5,
+  "Gate": 0.38
  },
- "generated_at": "2026-12-29 17:41 +08:00",
+ "generated_at": "2026-12-29 23:09 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,22 +75,22 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 4.765e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 4.765e-05,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -7.077e-07,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": -5.6616e-06,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   },
   {
@@ -102,16 +102,16 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 1.8e-05,
+   "rate_raw": 0.00017,
    "interval_hours": 8.0,
-   "rate_8h": 1.8e-05,
+   "rate_8h": 0.00017,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 7.73604447168e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 7.73604447168e-05,
    "max_leverage": 50
   }
  ],
@@ -124,37 +124,37 @@
  },
  "news": [
   {
-   "kicker": "宏观",
-   "headline": "美国对古巴的打击令股市承压——NVDA、SMCI、MSFT、SKHY受关注",
+   "kicker": "个股 · SKHY",
+   "headline": "SK海力士（NasdaqGS:SKHY）年内下跌25%，股价仍显低估",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 19:19",
+   "time": "12-23 18:06",
    "tickers": [
     "SKHY"
    ],
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTBmWWhfWFRpcjRhaEJCV1lrRU1DZTlxU0tDUVBIOVIwUUJMbW14RmJHQ0ZUd1B0T0gxRG1idzNuU2J1bVE0bFUzZzNWb2ZaM3k2cHo2UjZTcHhRczFlWFpMYXdaR1lWcFJNdHQ0cU9VNHFZeW1sR0xFWjdETzJzSGNOb3c4UXVjRVlyMU13NVVMNE1jdWQ3LQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVG0tUVlJQVQ1Q3pEWlNxVjNUVFBJLTl3bjJtbjRpTDk5ODhNSWZOZHJ4MzVzbnNLdEJzUzQ2SDdmbUc1T2xHb3JrSklYaVJYSFZmUVF3UVhpS0tUQk5oSXFNNTktUGFnbEVxelNEallJenJ5OGdxbmxXNmVRTy1WMVZDdFZpUXF4ZDJVNFJhLUF3TXIydDVUbQ?oc=5"
   },
   {
    "kicker": "个股 · SKHY",
-   "headline": "SK海力士周一股价发生了什么？——SK hynix（NASDAQ:SKHY）",
+   "headline": "SKHY股票聚焦：韩国巨头提前量产新型存储芯片",
    "dek": "",
-   "source": "Benzinga",
-   "time": "12-28 19:35",
+   "source": "Stocktwits",
+   "time": "12-28 15:59",
    "tickers": [
     "SKHY"
    ],
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOejRnNXF4enM1S1pWT1lHS1AxRVByMTlHR29WRjFaelkzZEdwZ0dzeENpRFJPdlVMRnUxN1pGRVRaeF9zOFJGNzZIYnE5WkduV05rZzE3enk2NnNiQnVJaDJwVWljbVlxeWhJdVBiWlZDbVZpbVhEOEdra2pEcTJzbTNQYmdWWmk1bkVFQjk4anotNGFMcklmcFdvYjNPdGF1M2Zlc3VBZFhpUWRTOEltRmVpd1p5cjBBdmFFZmEzVmZ0VkNtQ1E?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZDFySnZaWEZOUVN1RjM0cmlyVXBtcllCcUY1SmpGbnRJOUdjOF8tZGt6Ym1CQWJVdmxwc01vckxTY0Fzc1NKNGhraXcyYldnTG5OeFprSVN0NDVpdlFtNFVjajVINTlQQWNqR0xjVEIxSzV4cVNXcm5RcVloTi0zbDFGLUZrS0tkSXJvZm90SDdCVDFqYm5JQTJPR2EwZXZqUzhNdGdBamtCUmtxTzQ0d0dnOEVIc05kQWs2UTE2Y3pETnAybmxvcmdJWmhOOTlrVFBISVBzN1M1ZGMxdXNzeTNOWHJaMGJVVDZRTzB5NFo1ZnZu?oc=5"
   },
   {
    "kicker": "个股 · SKHY",
-   "headline": "SKHY股票受关注：韩国巨头提前开始量产新型存储芯片",
+   "headline": "Robbins LLP敦促在SK海力士投资中亏损的SKHY股东联系律所，获取牵头集体诉讼信息",
    "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 10:05",
+   "source": "Morningstar",
+   "time": "12-29 05:29",
    "tickers": [
     "SKHY"
    ],
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc19yVE5tOWRwRDhBZS1MNUdfMTJ2WU5QS3p4cTExSDJYeFRYMC1UX2xzV3c0cEozNzA2ZlhDNUd2TnUxVURKQ21OakNBbWhBaHBySTBZUFRVbFd5bEhHY2JDYjRnX3hiaEJGb0tmSVFPSm55Nm1uRzR3MUFqcW12VmJYd1pTcEJNRXJISWt2NmREOFB4?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPYlNzalljVGFlMTNNSFZiS0lHMFdwV185R0FWYW1rdDdTb0o3UDI3VGlIVWtlWnBMUkc3amZ5alBPMW01N25icE4tb1hmYzhkTTBfZ3AtSUp3VGVIaTN4WEs0RG5qZzE0QVNGZzVkQW52aFhhbU9neEFNTjI0N0liU0Q2YmZQQXZXMUowMk84MXVCX1FSTUJoYUlfYVlteTdfMHVwc080emlMNWVJUHlHbDVIVXZXLVBUa3d3dVhxMjF3ZnlQN1IyeTRtLURaQjVSSFR1YzRRMzBMVV9zVEE5N1J6SVNhNVk2UkRJUHgxOW9uZDJRa29IM2NDdl9QQ3BaRWc5WTd2NHlQX1ZZLUVYLTB3ZmJ0QmdTYnNoM2hSWG5aMGpvRDM0Snl5TnU?oc=5"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   0.27,
   0.23,
   1.86,
-  3.91
+  3.11
  ]
 }

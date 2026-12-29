@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 17:41 +08:00",
+ "generated_at": "2026-12-29 23:09 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -14,31 +14,31 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "lead": {
   "kicker": "头条 · 数据解读",
-  "headline": "古巴遭打击、涉华AI芯片法案将成法律，币圈美股成交聚焦SOXL、ANT",
-  "dek": "币圈美股总成交额 133.5 亿 USDT；其中前十占 76.1%，前二 SOXL、ANT 合计占 34.9%。据雅虎财经，美国对古巴的打击令股市承压；据路透，特朗普不会签署涉华AI芯片法案，但将任其成为法律。SOXL、ANT 在美股与币圈两边都热。",
+  "headline": "美股因古巴袭击收跌，芯片法案受关注，币圈美股成交居前的是 SOXL、ANT",
+  "dek": "据 Reuters，美股因古巴袭击收跌；据 Reuters，芯片法案受关注。SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 114.0 亿 USDT，排第一的是 SOXL（26.58 亿），第二是 ANT（13.57 亿），前十只合计占 75.1%。",
   "byline": "数据编辑部",
-  "time": "17:42",
+  "time": "23:11",
   "tickers": [
    {
     "ticker": "SOXL",
-    "turnover_yi": 28.18
+    "turnover_yi": 26.58
    },
    {
     "ticker": "ANT",
-    "turnover_yi": 18.45
+    "turnover_yi": 13.57
    },
    {
     "ticker": "SNDK",
-    "turnover_yi": 14.78
+    "turnover_yi": 12.44
    }
   ],
   "stat": {
-   "value": "34.9%",
+   "value": "35.2%",
    "label": "SOXL + ANT 占全市场成交"
   },
   "url": null
@@ -46,18 +46,16 @@
  "items": [
   {
    "kicker": "宏观",
-   "headline": "美国对古巴的打击令股市承压——NVDA、SMCI、MSFT、SKHY受关注",
+   "headline": "古巴遭袭抑制风险偏好，华尔街收跌",
    "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-28 19:19",
-   "tickers": [
-    "SKHY"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTBmWWhfWFRpcjRhaEJCV1lrRU1DZTlxU0tDUVBIOVIwUUJMbW14RmJHQ0ZUd1B0T0gxRG1idzNuU2J1bVE0bFUzZzNWb2ZaM3k2cHo2UjZTcHhRczFlWFpMYXdaR1lWcFJNdHQ0cU9VNHFZeW1sR0xFWjdETzJzSGNOb3c4UXVjRVlyMU13NVVMNE1jdWQ3LQ?oc=5"
+   "source": "Reuters",
+   "time": "12-29 09:46",
+   "tickers": [],
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
   },
   {
    "kicker": "宏观",
-   "headline": "特朗普不会签署涉华AI芯片法案，但将任其成为法律",
+   "headline": "特朗普不签署涉华AI芯片法案，但将任其成为法律",
    "dek": "",
    "source": "Reuters",
    "time": "12-28 05:39",
@@ -66,135 +64,146 @@
   },
   {
    "kicker": "宏观",
-   "headline": "今日美股：中美贸易战升级后，USA Rare Earth、MP Materials等稀土股大涨",
+   "headline": "CNA938 Rewind - 今日股市盘点：市场对伊朗-以色列停火作出反应，标普500走高",
    "dek": "",
-   "source": "Livemint",
-   "time": "12-29 10:31",
+   "source": "CNA",
+   "time": "12-29 18:19",
    "tickers": [],
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQTTlQNHhKeU56MEhsU3BYSjdJeGRHM0NndWFHT2FzOVNYYmdsWnJiSEdDZk5MMEh2QkxmZnpNY0gzRHlYYldkRjQ2dWc0ZDBubFdkUkR2UDg5cy1ST0pvWmZ5bXA0NkZlSU5odmpiLUxsOXhqdkNUTTloM3RwLUVIUGFQczBNbmhzM3BtUG9VWTdlV1YxczJ3SUtNM3dFM2lsbUdOYU01emtxelFuMG1TNzU4bzNNN2VPMFpoOFJSVkMyczJsNDJBSjllamN2NFFfdnVjSm5uWHdYTGFwcE9hM0ZKMzVIcTFFNG1CblpkZV9Pd0FxOTg4aHcyNDRvenlEWWg0ZUpvbFMxLW56Q28tbHZCaXXSAZoCQVVfeXFMTUpJZmxzdXU3SmFlRUFqT09yOFVORTBnclVaNEEtM0lvNlZYNEVHVGt4TWZJYk1JWFczR05IcU1HTF9IXzZzS1gxejdldURPM1hYRURFMTBxYWdQREVWSWNYdDVnU041WVpYU084TUZCeDBWMlcyRGg0X0hWcDBSenlEaV8xTEJvcHJwZGg4d2hjSWpVOEc3dVVkaEZPSExFcGNHNzJ4Z1AyNm5GMUd1Mk1ueDRSLTJkZFVBQzZuV1JyUGFvbmxpMlUwb2E3SkM5ZTdoV2x3aDR2WVM0V2cwTURFS3ZJSnJERUx2azBGT3g0Uzh1MHBFUll0S0hJaUtwYVhrZXd3SzRoVWozS2c2NXpPZXhLUjBrb0RB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMXFVejNiVUNsdVY5S2dQQWpqalZ3bEZTakVmMmx1SkxSazZLZW1PTUhmYkUtc3dWeWs2anlsZGNfTDdRLVE1RVlqQTBTTG9PdGVOcjE0X3AwenR5TFc4UUZHNXJDU3BxVDhlY09zMm5wdjVRSTFWSXBWOFNmYnRLQ0NzTDBPVEhyd3VjaDBrenBPcHB1eE54YzJYQm4xZV9wdFFIdWQyVTJ5ZmlkY3pMTkkyR2xtdlA0djFUck5HcUZ5dFhSUkdTUkE5eHNHdU5uOUNBYmJ5Y1BQakRjQ1phbFcyUUxkeFRZdGdxVk9JWmtWcTBz?oc=5"
   },
   {
    "kicker": "宏观",
-   "headline": "华尔街下周前瞻：投资者关注美联储会议纪要，为震荡美股之年收官",
+   "headline": "中国车企在西班牙制造电动汽车规避欧盟关税｜《华尔街日报》",
    "dek": "",
-   "source": "Reuters",
-   "time": "12-28 09:28",
+   "source": "Magzter",
+   "time": "12-29 17:45",
    "tickers": [],
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5"
-  },
-  {
-   "kicker": "个股 · SNDK",
-   "headline": "Sandisk股价自6月以来已跌约70%。历史显示存储类股票需要多少年才能恢复",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-29 17:16",
-   "tickers": [
-    "SNDK"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/29/sandisk-stock-has-lost-about-70-since-june-history-says-how-many-years-memory-and-storage-stocks-take-to-recover/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SNDK",
-   "headline": "MU、SNDK、WDC、SKHY受关注：AI存储坚挺，消费需求疲软——TrendForce警示2027年NAND供过于求",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-29 17:00",
-   "tickers": [
-    "SNDK"
-   ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-wdc-skhy-in-focus-ai-memory-holds-firm-consumer-demand-weakens-trend-force-flags-nand-oversupply-in-2027/cNdwnoeRaOa?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · NVDA",
-   "headline": "埃隆·马斯克刚刚给Nvidia和SpaceX投资者带来2027年大利好",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-29 16:20",
-   "tickers": [
-    "NVDA"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/29/elon-musk-just-gave-nvidia-and-spacex-investors-great-news-for-2027/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MU",
-   "headline": "这只存储黑马2026年跑赢MU、WDC、DRAM——华尔街认为还有140%上涨空间",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-29 14:17",
-   "tickers": [
-    "MU"
-   ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/nlst-2026-rally-outperforms-mu-wdc-dram-nasdaq-relisting-memory-prices/cNdwjOGRaOb?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · NVDA",
-   "headline": "Beth Kindig预计2027年AI芯片竞赛中Google将与Nvidia抗衡——但认为更大威胁让美光成为焦点",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-29 13:29",
-   "tickers": [
-    "NVDA"
-   ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SPCX",
-   "headline": "预测：2027年SpaceX股票将跑赢标普500指数。原因如下",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-29 13:20",
-   "tickers": [
-    "SPCX"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/29/prediction-spacex-stock-will-beat-the-s-and-p-500-in-2027-here-s-why/?.tsrc=rss"
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMXR4WEpVQm9fUi1ZR1g2RC12YU44TmgzZDRFWXhUM2hMaktoZ1N6Nkl5YjY0dm5Bb0xYZnhLUC0yTUdCc1hHOHlUcEJVT2JqQnJtMGJZUEZFV2JSbEE0bDluaTZhX0N5X0tRQ0dnVGpkYnplbTBkekVCTG96Skdnam5iRG5INVdQTkg5RkNhdDEwLWFhV0E1WG9nN2ZUUUUtZHNHNkRZeVpsNGpVa3NJSF9weWlTLUd2QzNILXhudVZFSGJtU3FMazlFd3lfdTNocDdR?oc=5"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Ross Gerber称AI需要有“道德基础”的人——“不是埃隆·马斯克”，并警告不要只依赖Anthropic的Dario Amodei",
+   "headline": "Anthropic会收购Salesforce吗？成本仅为其市值的6%",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 12:30",
+   "time": "12-29 22:52",
    "tickers": [
     "ANT"
    ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/ross-gerber-says-ai-needs-043004326.html?.tsrc=rss"
+   "url": "https://247wallst.com/investing/2026/12/29/will-anthropic-buy-salesforce-it-would-cost-just-6-of-anthropics-market-value/?.tsrc=rss"
   },
   {
-   "kicker": "个股 · MU",
-   "headline": "为什么Nvidia和Micron的股票掌握标普500指数2027年的命运",
+   "kicker": "个股 · SNDK",
+   "headline": "尽管芯片贸易风险，华尔街仍看好SanDisk有167%上行空间",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 11:03",
+   "time": "12-29 22:52",
    "tickers": [
-    "MU"
+    "SNDK"
    ],
-   "url": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-167-upside-145242092.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "黄仁勋巨额英伟达股票赠礼揭示更大内幕",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 22:51",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-massive-nvidia-stock-145124818.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "SpaceX发现其Starlink限制背后令人不安的细节",
+   "headline": "吉姆·克莱默旗下信托本周买入SpaceX，称“仓位虽小但可建仓”；星舰首次完整捕获后该股一个月涨15%",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 10:37",
+   "time": "12-29 22:51",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://www.thestreet.com/investing/stocks/spcx-elon-musk-spacex-reveals-why-it-slowed-starlink-speeds-in-ukraine?.tsrc=rss"
+   "url": "https://247wallst.com/investing/2026/12/29/jim-cramers-trust-bought-spacex-this-week-calling-it-small-but-to-build-the-stock-has-gained-15-in-a-month-after-starships-first-full-catch/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "马斯克反驳其获英伟达特殊待遇的报道",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 22:29",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://www.proactiveinvestors.com/companies/news/1104124/musk-pushes-back-on-report-of-special-treatment-from-nvidia-1104124.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "2027年谁将举足轻重？为何Anthropic和OpenAI可能榜上无名",
+   "headline": "Anthropic承认存在未披露的Claude用户数据追踪",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 02:25",
+   "time": "12-29 22:14",
    "tickers": [
     "ANT"
    ],
-   "url": "https://finance.yahoo.com/video/who-will-matter-in-2027-and-why-anthropic-and-openai-may-not-make-the-list-182553148.html?.tsrc=rss"
+   "url": "https://finance.yahoo.com/video/anthropic-admits-undisclosed-data-tracking-of-claude-users-141401519.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "Counterpoint的Neil Shah：合格的第四家供应商给买家真正筹码。美光一周跌8%，这对持有200,000美元MU股票的65岁投资者意味着什么？",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 22:11",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://247wallst.com/investing/2026/12/29/a-qualified-fourth-supplier-gives-buyers-real-leverage-says-counterpoints-neil-shah-micron-has-tumbled-8-in-a-week-heres-what-it-means-for-a-65-year-old-with-200000-in-mu/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "美光AI热潮向消费者发出昂贵警告",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 22:03",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://www.thestreet.com/investing/microns-ai-boom-carries-a-costly-warning-for-shoppers?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "Josh Brown：美光与SanDisk的“超额盈利”来自超大规模企业支出；内存热潮如今系于大型科技公司利润率",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 21:06",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://www.tikr.com/blog/microns-and-sandisks-excess-profitability-is-hyperscaler-spending-per-josh-brown-memorys-boom-now-rides-big-techs-margins?ref=yahoofinance&tlnk=yf-261229-whm5qhm6&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SPCX",
+   "headline": "马斯克称SpaceX以与其他所有人相同的价格购买英伟达芯片",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 20:36",
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · QQQ",
+   "headline": "投资$100,000于纳斯达克基金QQQ：其中$50,000与你的标普500基金重合",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 20:00",
+   "tickers": [
+    "QQQ"
+   ],
+   "url": "https://www.trefis.com/stock/qqq/articles/639503/100-000-in-nasdaq-fund-qqq-50-000-of-it-copies-your-s-p-500-fund/2026-12-29?.tsrc=rss"
   },
   {
    "kicker": "个股 · SOXL",
-   "headline": "SOXL自2021年以来已两次暴跌90%。卖出长期看跌期权还能奏效吗",
+   "headline": "SOXL自2021年以来已两次暴跌90%，卖出长期看跌期权还能奏效吗？",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-28 20:00",
@@ -205,56 +214,65 @@
   },
   {
    "kicker": "个股 · SKHY",
-   "headline": "SK海力士周一股价发生了什么？——SK hynix（NASDAQ:SKHY）",
+   "headline": "SKHY股票聚焦：韩国巨头提前量产新型存储芯片",
    "dek": "",
-   "source": "Benzinga",
-   "time": "12-28 19:35",
+   "source": "Stocktwits",
+   "time": "12-28 15:59",
    "tickers": [
     "SKHY"
    ],
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOejRnNXF4enM1S1pWT1lHS1AxRVByMTlHR29WRjFaelkzZEdwZ0dzeENpRFJPdlVMRnUxN1pGRVRaeF9zOFJGNzZIYnE5WkduV05rZzE3enk2NnNiQnVJaDJwVWljbVlxeWhJdVBiWlZDbVZpbVhEOEdra2pEcTJzbTNQYmdWWmk1bkVFQjk4anotNGFMcklmcFdvYjNPdGF1M2Zlc3VBZFhpUWRTOEltRmVpd1p5cjBBdmFFZmEzVmZ0VkNtQ1E?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZDFySnZaWEZOUVN1RjM0cmlyVXBtcllCcUY1SmpGbnRJOUdjOF8tZGt6Ym1CQWJVdmxwc01vckxTY0Fzc1NKNGhraXcyYldnTG5OeFprSVN0NDVpdlFtNFVjajVINTlQQWNqR0xjVEIxSzV4cVNXcm5RcVloTi0zbDFGLUZrS0tkSXJvZm90SDdCVDFqYm5JQTJPR2EwZXZqUzhNdGdBamtCUmtxTzQ0d0dnOEVIc05kQWs2UTE2Y3pETnAybmxvcmdJWmhOOTlrVFBISVBzN1M1ZGMxdXNzeTNOWHJaMGJVVDZRTzB5NFo1ZnZu?oc=5"
+  },
+  {
+   "kicker": "个股 · KORU",
+   "headline": "KORU 2028年6月16.000看涨期权（KORU280616C00016000）交互式股票图表 - Yahoo Finance",
+   "dek": "",
+   "source": "Yahoo! Finance Canada",
+   "time": "12-26 18:00",
+   "tickers": [
+    "KORU"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51cXpIY2hNNTR5VVJiaDB5eTAwcEdSeGxid1psRnd5LTJaN3doQ3BhWjB0Tml2d0JCLVFvRWo1VjRGcjNFdzBabmJNREpIc2ZsaU56dlpXc2NGcGZtaTFVUmFaR3NOTFJfeWRIQVFB?oc=5"
+  },
+  {
+   "kicker": "个股 · SKHY",
+   "headline": "SK海力士（NasdaqGS:SKHY）年内下跌25%，股价仍显低估",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-23 18:06",
+   "tickers": [
+    "SKHY"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVG0tUVlJQVQ1Q3pEWlNxVjNUVFBJLTl3bjJtbjRpTDk5ODhNSWZOZHJ4MzVzbnNLdEJzUzQ2SDdmbUc1T2xHb3JrSklYaVJYSFZmUVF3UVhpS0tUQk5oSXFNNTktUGFnbEVxelNEallJenJ5OGdxbmxXNmVRTy1WMVZDdFZpUXF4ZDJVNFJhLUF3TXIydDVUbQ?oc=5"
   },
   {
    "kicker": "个股 · QQQ",
-   "headline": "景顺QQQ五年展望：1万美元投入可能变成多少",
+   "headline": "QQQ月度表现回顾",
    "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-25 22:36",
+   "source": "Invesco",
+   "time": "12-17 16:00",
    "tickers": [
     "QQQ"
    ],
-   "url": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · QQQ",
-   "headline": "仅靠纳斯达克100基金QQQ能退休吗",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-25 00:50",
-   "tickers": [
-    "QQQ"
-   ],
-   "url": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24?.tsrc=rss"
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UNnZVQ0VDU19qVEtmUkVGdnVRbVhLYlRGOGVPYm13d01fbE41WUltVDk1WTc3TW5DT1o5U2FkTUVXOG9oRzNYeS1CRFNacVNUVmpQQjNsNXNoeFhTSldNUC04cXBVZVBsZkktM2YwNA?oc=5"
   }
  ],
  "events": [
   {
-   "date": "12-28",
-   "weekday": "周一",
-   "time": "19:19 北京时间",
-   "title": "美国对古巴的打击令股市承压——NVDA、SMCI、MSFT、SKHY受关注",
-   "detail": "宏观 · Yahoo Finance 报道",
-   "tickers": [
-    "SKHY"
-   ],
-   "today": false,
+   "date": "12-29",
+   "weekday": "周二",
+   "time": "09:46 北京时间",
+   "title": "古巴遭袭抑制风险偏好，华尔街收跌",
+   "detail": "宏观 · Reuters 报道",
+   "tickers": [],
+   "today": true,
    "macro_news": true
   },
   {
    "date": "12-28",
    "weekday": "周一",
    "time": "05:39 北京时间",
-   "title": "特朗普不会签署涉华AI芯片法案，但将任其成为法律",
+   "title": "特朗普不签署涉华AI芯片法案，但将任其成为法律",
    "detail": "宏观 · Reuters 报道",
    "tickers": [],
    "today": false,
@@ -263,21 +281,21 @@
   {
    "date": "12-29",
    "weekday": "周二",
-   "time": "10:31 北京时间",
-   "title": "今日美股：中美贸易战升级后，USA Rare Earth、MP Materials等稀土股大涨",
-   "detail": "宏观 · Livemint 报道",
+   "time": "18:19 北京时间",
+   "title": "CNA938 Rewind - 今日股市盘点：市场对伊朗-以色列停火作出反应，标普500走高",
+   "detail": "宏观 · CNA 报道",
    "tickers": [],
    "today": true,
    "macro_news": true
   },
   {
-   "date": "12-28",
-   "weekday": "周一",
-   "time": "09:28 北京时间",
-   "title": "华尔街下周前瞻：投资者关注美联储会议纪要，为震荡美股之年收官",
-   "detail": "宏观 · Reuters 报道",
+   "date": "12-29",
+   "weekday": "周二",
+   "time": "17:45 北京时间",
+   "title": "中国车企在西班牙制造电动汽车规避欧盟关税｜《华尔街日报》",
+   "detail": "宏观 · Magzter 报道",
    "tickers": [],
-   "today": false,
+   "today": true,
    "macro_news": true
   },
   {

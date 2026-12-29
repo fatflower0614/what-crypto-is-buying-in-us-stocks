@@ -2,24 +2,24 @@
  "rank": 5,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 7.8987,
- "contract_yi": 7.7373,
- "tokenized_yi": 0.1614,
+ "total_yi": 5.9897,
+ "contract_yi": 5.8663,
+ "tokenized_yi": 0.1234,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6547,
-  "short_share": 0.3453
+  "long_share": 0.6538,
+  "short_share": 0.3462
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0045,
  "funding_venue": "Binance",
- "share_pct": 5.92,
+ "share_pct": 5.25,
  "market_cap_yi": 8437.6,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 181.61,
+ "tradfi_turnover_yi_usd": 32.2,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 1.94,
+ "change_24h_pct": -1.43,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.75,
   0.66,
   2.86,
-  7.9
+  5.99
  ],
  "by_venue_yi": {
-  "Binance": 5.19,
-  "OKX": 1.05,
-  "Bitget": 0.42,
-  "trade.xyz": 0.61,
-  "Gate": 0.63
+  "Binance": 3.87,
+  "OKX": 0.74,
+  "Bitget": 0.32,
+  "trade.xyz": 0.42,
+  "Gate": 0.64
  },
- "generated_at": "2026-12-29 17:41 +08:00",
+ "generated_at": "2026-12-29 23:09 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,23 +75,30 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 4.461e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 4.461e-05,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 1.43121179195e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 1.43121179195e-05,
    "max_leverage": 50
+  },
+  {
+   "venue": "Gate",
+   "rate_raw": 4.79e-05,
+   "interval_hours": 8.0,
+   "rate_8h": 4.79e-05,
+   "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
@@ -101,17 +108,10 @@
    "max_leverage": 10
   },
   {
-   "venue": "Gate",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 100
-  },
-  {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": 0.000149,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 0.000149,
    "max_leverage": 100
   }
  ],
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · MU",
-   "headline": "这只存储黑马2026年跑赢MU、WDC、DRAM——华尔街认为还有140%上涨空间",
+   "headline": "Counterpoint的Neil Shah：合格的第四家供应商给买家真正筹码。美光一周跌8%，这对持有200,000美元MU股票的65岁投资者意味着什么？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 14:17",
+   "time": "12-29 22:11",
    "tickers": [
     "MU"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/nlst-2026-rally-outperforms-mu-wdc-dram-nasdaq-relisting-memory-prices/cNdwjOGRaOb?.tsrc=rss"
+   "url": "https://247wallst.com/investing/2026/12/29/a-qualified-fourth-supplier-gives-buyers-real-leverage-says-counterpoints-neil-shah-micron-has-tumbled-8-in-a-week-heres-what-it-means-for-a-65-year-old-with-200000-in-mu/?.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "为什么Nvidia和Micron的股票掌握标普500指数2027年的命运",
+   "headline": "美光AI热潮向消费者发出昂贵警告",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 11:03",
+   "time": "12-29 22:03",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss"
+   "url": "https://www.thestreet.com/investing/microns-ai-boom-carries-a-costly-warning-for-shoppers?.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "Micron和SK海力士承压，但苹果受益？五角大楼将中国最大DRAM供应商移出军事黑名单",
+   "headline": "剧情反转：特朗普政府五角大楼将中国CXMT移出黑名单；美光下跌，但CXMT的HBM仍落后一代",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 10:21",
+   "time": "12-29 21:51",
    "tickers": [
     "MU"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/cxmt-pentagon-blacklist-micron-hbm-stock?ref=yahoofinance&tlnk=yf-261229-f3xwff88&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   0.75,
   0.66,
   2.86,
-  7.9
+  5.99
  ]
 }

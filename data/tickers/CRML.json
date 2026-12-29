@@ -1,26 +1,26 @@
 {
- "rank": 50,
+ "rank": 37,
  "ticker": "CRML",
  "name": "CRML",
- "total_yi": 0.2029,
- "contract_yi": 0.2026,
+ "total_yi": 0.2874,
+ "contract_yi": 0.287,
  "tokenized_yi": 0.0003,
- "rank_change_24h": 3,
+ "rank_change_24h": 16,
  "long_short_accounts": {
-  "venue": "Binance",
-  "long_share": 0.5434,
-  "short_share": 0.4566
+  "venue": "OKX",
+  "long_share": 0.422,
+  "short_share": 0.578
  },
- "funding_8h_pct": 0.0186,
- "funding_venue": "Binance",
- "share_pct": 0.15,
+ "funding_8h_pct": 0.0149,
+ "funding_venue": "OKX",
+ "share_pct": 0.25,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 8.97,
- "change_venue": "Binance",
+ "change_24h_pct": 40.83,
+ "change_venue": "OKX",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
   null,
@@ -52,16 +52,16 @@
   0.01,
   0.0,
   0.06,
-  0.2
+  0.29
  ],
  "by_venue_yi": {
-  "Binance": 0.1,
-  "OKX": 0.09,
-  "Bitget": 0.01,
+  "Binance": 0.13,
+  "OKX": 0.13,
+  "Bitget": 0.02,
   "trade.xyz": 0.0,
-  "Gate": 0.0
+  "Gate": 0.01
  },
- "generated_at": "2026-12-29 17:41 +08:00",
+ "generated_at": "2026-12-29 23:09 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,22 +75,22 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
-   "venue": "Binance",
-   "rate_raw": 0.00018618,
+   "venue": "OKX",
+   "rate_raw": 0.0001491687734804,
    "interval_hours": 8,
-   "rate_8h": 0.00018618,
+   "rate_8h": 0.0001491687734804,
    "max_leverage": 20
   },
   {
-   "venue": "OKX",
-   "rate_raw": 0.0002929316531117,
+   "venue": "Binance",
+   "rate_raw": 1.494e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0002929316531117,
+   "rate_8h": 1.494e-05,
    "max_leverage": 20
   },
   {
@@ -480,6 +480,6 @@
   0.01,
   0.0,
   0.06,
-  0.2
+  0.29
  ]
 }

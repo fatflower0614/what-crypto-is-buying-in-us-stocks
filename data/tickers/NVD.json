@@ -1,25 +1,25 @@
 {
- "rank": 33,
+ "rank": 30,
  "ticker": "NVD",
  "name": "NVD",
- "total_yi": 0.4565,
- "contract_yi": 0.2952,
- "tokenized_yi": 0.1613,
- "rank_change_24h": 12,
+ "total_yi": 0.4271,
+ "contract_yi": 0.2661,
+ "tokenized_yi": 0.161,
+ "rank_change_24h": 15,
  "long_short_accounts": {
   "venue": "Bitget",
-  "long_share": 0.4057,
-  "short_share": 0.5943
+  "long_share": 0.5395,
+  "short_share": 0.4605
  },
- "funding_8h_pct": 0.0351,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.34,
+ "share_pct": 0.37,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x空",
- "change_24h_pct": -17.68,
+ "change_24h_pct": -14.74,
  "change_venue": "Bitget",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.08,
   0.08,
   0.09,
-  0.46
+  0.43
  ],
  "by_venue_yi": {
-  "Binance": 0.18,
+  "Binance": 0.16,
   "OKX": 0.04,
-  "Bitget": 0.23,
+  "Bitget": 0.22,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-29 17:41 +08:00",
+ "generated_at": "2026-12-29 23:09 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,29 +75,29 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00035122,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.00035122,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": -0.000717,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 5
+   "rate_8h": -0.000717,
+   "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0005651224187492,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0005651224187492,
+   "rate_8h": 0.0,
    "max_leverage": 10
   },
   {
@@ -111,7 +111,7 @@
  "max_leverage_by_venue": {
   "Binance": 20,
   "OKX": 10,
-  "Bitget": 5,
+  "Bitget": 20,
   "Gate": 20
  },
  "news": [],
@@ -480,6 +480,6 @@
   0.08,
   0.08,
   0.09,
-  0.46
+  0.43
  ]
 }

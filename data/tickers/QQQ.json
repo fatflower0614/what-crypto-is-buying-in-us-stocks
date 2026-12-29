@@ -2,24 +2,24 @@
  "rank": 9,
  "ticker": "QQQ",
  "name": "Invesco QQQ Trust Series I",
- "total_yi": 3.4124,
- "contract_yi": 3.0198,
- "tokenized_yi": 0.3926,
+ "total_yi": 2.7559,
+ "contract_yi": 2.4847,
+ "tokenized_yi": 0.2712,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5574,
-  "short_share": 0.4426
+  "long_share": 0.5497,
+  "short_share": 0.4503
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.56,
+ "share_pct": 2.42,
  "market_cap_yi": 4718.4,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 191.92,
+ "tradfi_turnover_yi_usd": 18.91,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.65,
+ "change_24h_pct": 0.4,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.47,
   0.29,
   1.86,
-  3.41
+  2.76
  ],
  "by_venue_yi": {
-  "Binance": 1.99,
-  "OKX": 0.35,
-  "Bitget": 0.64,
+  "Binance": 1.66,
+  "OKX": 0.25,
+  "Bitget": 0.47,
   "trade.xyz": 0.0,
-  "Gate": 0.43
+  "Gate": 0.38
  },
- "generated_at": "2026-12-29 17:41 +08:00",
+ "generated_at": "2026-12-29 23:09 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,7 +75,7 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -117,29 +117,29 @@
  "news": [
   {
    "kicker": "个股 · QQQ",
-   "headline": "景顺QQQ五年展望：1万美元投入可能变成多少",
+   "headline": "投资$100,000于纳斯达克基金QQQ：其中$50,000与你的标普500基金重合",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-25 22:36",
+   "time": "12-29 20:00",
    "tickers": [
     "QQQ"
    ],
-   "url": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/?.tsrc=rss"
+   "url": "https://www.trefis.com/stock/qqq/articles/639503/100-000-in-nasdaq-fund-qqq-50-000-of-it-copies-your-s-p-500-fund/2026-12-29?.tsrc=rss"
   },
   {
    "kicker": "个股 · QQQ",
-   "headline": "仅靠纳斯达克100基金QQQ能退休吗",
+   "headline": "QQQ月度表现回顾",
    "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-25 00:50",
+   "source": "Invesco",
+   "time": "12-17 16:00",
    "tickers": [
     "QQQ"
    ],
-   "url": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24?.tsrc=rss"
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UNnZVQ0VDU19qVEtmUkVGdnVRbVhLYlRGOGVPYm13d01fbE41WUltVDk1WTc3TW5DT1o5U2FkTUVXOG9oRzNYeS1CRFNacVNUVmpQQjNsNXNoeFhTSldNUC04cXBVZVBsZkktM2YwNA?oc=5"
   },
   {
    "kicker": "个股 · QQQ",
-   "headline": "QQA：在震荡的纳斯达克市场提供10.7%收益率，但不是QQQ的替代品",
+   "headline": "QQA：震荡纳斯达克中10.7%收益率，但非QQQ替代品",
    "dek": "",
    "source": "Seeking Alpha",
    "time": "12-29 16:19",
@@ -514,6 +514,6 @@
   0.47,
   0.29,
   1.86,
-  3.41
+  2.76
  ]
 }

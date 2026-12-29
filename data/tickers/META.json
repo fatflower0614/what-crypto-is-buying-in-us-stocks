@@ -1,25 +1,25 @@
 {
- "rank": 27,
+ "rank": 34,
  "ticker": "META",
  "name": "Meta Platforms Inc Class A",
- "total_yi": 0.5391,
- "contract_yi": 0.52,
- "tokenized_yi": 0.0191,
- "rank_change_24h": -1,
+ "total_yi": 0.3541,
+ "contract_yi": 0.3354,
+ "tokenized_yi": 0.0187,
+ "rank_change_24h": -8,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.2476,
-  "short_share": 0.7524
+  "long_share": 0.2525,
+  "short_share": 0.7475
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.4,
- "market_cap_yi": 18836.7,
+ "share_pct": 0.31,
+ "market_cap_yi": 18637.8,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 63.51,
+ "tradfi_turnover_yi_usd": 5.6,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.05,
+ "change_24h_pct": -0.06,
  "change_venue": "Binance",
  "sector": "科技蓝筹",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.21,
   0.11,
   0.26,
-  0.54
+  0.35
  ],
  "by_venue_yi": {
-  "Binance": 0.33,
-  "OKX": 0.02,
+  "Binance": 0.21,
+  "OKX": 0.01,
   "Bitget": 0.02,
-  "trade.xyz": 0.12,
-  "Gate": 0.05
+  "trade.xyz": 0.08,
+  "Gate": 0.04
  },
- "generated_at": "2026-12-29 17:41 +08:00",
+ "generated_at": "2026-12-29 23:09 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,7 +75,7 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -88,13 +88,20 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": -5.8249e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": -4.65992e-05,
    "max_leverage": 20
   },
   {
    "venue": "Gate",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 100
+  },
+  {
+   "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0,
@@ -106,13 +113,6 @@
    "interval_hours": 8,
    "rate_8h": 0.0,
    "max_leverage": 20
-  },
-  {
-   "venue": "Bitget",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 100
   }
  ],
  "max_leverage_by_venue": {
@@ -488,6 +488,6 @@
   0.21,
   0.11,
   0.26,
-  0.54
+  0.35
  ]
 }

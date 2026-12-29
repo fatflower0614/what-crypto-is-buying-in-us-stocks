@@ -1,26 +1,22 @@
 {
- "rank": 14,
+ "rank": 13,
  "ticker": "DRAM",
  "name": "DRAM",
- "total_yi": 1.487,
- "contract_yi": 1.4799,
- "tokenized_yi": 0.0071,
- "rank_change_24h": 6,
- "long_short_accounts": {
-  "venue": "Binance",
-  "long_share": 0.5899,
-  "short_share": 0.4101
- },
- "funding_8h_pct": 0.0,
- "funding_venue": "Binance",
- "share_pct": 1.11,
+ "total_yi": 1.6956,
+ "contract_yi": 1.6893,
+ "tokenized_yi": 0.0063,
+ "rank_change_24h": 7,
+ "long_short_accounts": null,
+ "funding_8h_pct": -0.2169,
+ "funding_venue": "trade.xyz",
+ "share_pct": 1.49,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 3.32,
- "change_venue": "Binance",
+ "change_24h_pct": -0.99,
+ "change_venue": "trade.xyz",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
   null,
@@ -52,16 +48,16 @@
   0.08,
   0.06,
   0.47,
-  1.49
+  1.7
  ],
  "by_venue_yi": {
-  "Binance": 0.83,
-  "OKX": 0.04,
-  "Bitget": 0.05,
-  "trade.xyz": 0.51,
-  "Gate": 0.06
+  "Binance": 0.69,
+  "OKX": 0.03,
+  "Bitget": 0.07,
+  "trade.xyz": 0.86,
+  "Gate": 0.05
  },
- "generated_at": "2026-12-29 17:41 +08:00",
+ "generated_at": "2026-12-29 23:09 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,33 +71,33 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
+  {
+   "venue": "trade.xyz",
+   "rate_raw": -0.0002710768,
+   "interval_hours": 1,
+   "rate_8h": -0.0021686144,
+   "max_leverage": 20
+  },
   {
    "venue": "Binance",
    "rate_raw": 0.0,
    "interval_hours": 8,
    "rate_8h": 0.0,
-   "max_leverage": 50
+   "max_leverage": 10
   },
   {
-   "venue": "trade.xyz",
-   "rate_raw": -3.2556e-05,
-   "interval_hours": 1,
-   "rate_8h": -0.000260448,
+   "venue": "Bitget",
+   "rate_raw": 0.000162,
+   "interval_hours": 8.0,
+   "rate_8h": 0.000162,
    "max_leverage": 20
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 100
-  },
-  {
-   "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0,
@@ -116,9 +112,9 @@
   }
  ],
  "max_leverage_by_venue": {
-  "Binance": 50,
+  "Binance": 10,
   "OKX": 50,
-  "Bitget": 100,
+  "Bitget": 20,
   "trade.xyz": 20,
   "Gate": 100
  },
@@ -488,6 +484,6 @@
   0.08,
   0.06,
   0.47,
-  1.49
+  1.7
  ]
 }

@@ -1,25 +1,25 @@
 {
- "rank": 28,
+ "rank": 31,
  "ticker": "COIN",
  "name": "Coinbase Global, Inc. Class A",
- "total_yi": 0.5253,
- "contract_yi": 0.5117,
- "tokenized_yi": 0.0136,
- "rank_change_24h": -13,
+ "total_yi": 0.4191,
+ "contract_yi": 0.4077,
+ "tokenized_yi": 0.0114,
+ "rank_change_24h": -16,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6203,
-  "short_share": 0.3797
+  "long_share": 0.618,
+  "short_share": 0.382
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.39,
+ "share_pct": 0.37,
  "market_cap_yi": 259.7,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 6.61,
+ "tradfi_turnover_yi_usd": 0.72,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.84,
+ "change_24h_pct": 0.23,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.82,
   0.21,
   0.71,
-  0.53
+  0.42
  ],
  "by_venue_yi": {
-  "Binance": 0.28,
+  "Binance": 0.24,
   "OKX": 0.02,
-  "Bitget": 0.06,
-  "trade.xyz": 0.13,
+  "Bitget": 0.05,
+  "trade.xyz": 0.08,
   "Gate": 0.04
  },
- "generated_at": "2026-12-29 17:41 +08:00",
+ "generated_at": "2026-12-29 23:09 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,7 +75,7 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -88,16 +88,16 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.12159e-05,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 8.97272e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 3.8e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 3.8e-05,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
@@ -488,6 +488,6 @@
   0.82,
   0.21,
   0.71,
-  0.53
+  0.42
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 17:41 +08:00",
+ "generated_at": "2026-12-29 23:09 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -14,15 +14,15 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "items": [
   {
    "type": "日报",
    "date": "2026-12-29",
-   "headline": "古巴遭打击、涉华AI芯片法案将成法律，币圈美股成交聚焦SOXL、ANT",
-   "dek": "币圈美股总成交额 133.5 亿 USDT；其中前十占 76.1%，前二 SOXL、ANT 合计占 34.9%。据雅虎财经，美国对古巴的打击令股市承压；据路透，特朗普不会签署涉华AI芯片法案，但将任其成为法律。SOXL、ANT 在美股与币圈两边都热。",
+   "headline": "美股因古巴袭击收跌，芯片法案受关注，币圈美股成交居前的是 SOXL、ANT",
+   "dek": "据 Reuters，美股因古巴袭击收跌；据 Reuters，芯片法案受关注。SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 114.0 亿 USDT，排第一的是 SOXL（26.58 亿），第二是 ANT（13.57 亿），前十只合计占 75.1%。",
    "tickers": [
     "SOXL",
     "ANT",

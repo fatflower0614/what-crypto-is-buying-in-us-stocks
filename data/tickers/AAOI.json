@@ -1,25 +1,25 @@
 {
- "rank": 38,
+ "rank": 40,
  "ticker": "AAOI",
  "name": "Applied Optoelectronics, Inc.",
- "total_yi": 0.2832,
- "contract_yi": 0.277,
- "tokenized_yi": 0.0062,
- "rank_change_24h": 4,
+ "total_yi": 0.2487,
+ "contract_yi": 0.2437,
+ "tokenized_yi": 0.005,
+ "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6661,
-  "short_share": 0.3339
+  "long_share": 0.6891,
+  "short_share": 0.3109
  },
- "funding_8h_pct": 0.014,
+ "funding_8h_pct": 0.0137,
  "funding_venue": "Binance",
- "share_pct": 0.21,
+ "share_pct": 0.22,
  "market_cap_yi": 30.4,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 2.18,
+ "tradfi_turnover_yi_usd": 0.36,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 4.15,
+ "change_24h_pct": 0.7,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.02,
   0.02,
   0.1,
-  0.28
+  0.25
  ],
  "by_venue_yi": {
-  "Binance": 0.17,
+  "Binance": 0.15,
   "OKX": 0.05,
   "Bitget": 0.01,
-  "trade.xyz": 0.03,
+  "trade.xyz": 0.02,
   "Gate": 0.02
  },
- "generated_at": "2026-12-29 17:41 +08:00",
+ "generated_at": "2026-12-29 23:09 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,22 +75,22 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00014007,
+   "rate_raw": 0.00013685,
    "interval_hours": 8,
-   "rate_8h": 0.00014007,
+   "rate_8h": 0.00013685,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 3.0466797665e-05,
+   "rate_raw": 6.99468992616e-05,
    "interval_hours": 8,
-   "rate_8h": 3.0466797665e-05,
+   "rate_8h": 6.99468992616e-05,
    "max_leverage": 20
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000185,
+   "rate_raw": 0.000282,
    "interval_hours": 8.0,
-   "rate_8h": 0.000185,
+   "rate_8h": 0.000282,
    "max_leverage": 20
   }
  ],
@@ -488,6 +488,6 @@
   0.02,
   0.02,
   0.1,
-  0.28
+  0.25
  ]
 }

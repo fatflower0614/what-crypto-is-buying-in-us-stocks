@@ -2,24 +2,24 @@
  "rank": 4,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 8.4245,
- "contract_yi": 8.0711,
- "tokenized_yi": 0.3533,
+ "total_yi": 7.0792,
+ "contract_yi": 6.7773,
+ "tokenized_yi": 0.3019,
  "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6981,
-  "short_share": 0.3019
+  "long_share": 0.7245,
+  "short_share": 0.2755
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0043,
  "funding_venue": "Binance",
- "share_pct": 6.31,
+ "share_pct": 6.21,
  "market_cap_yi": 34044.0,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 201.24,
+ "tradfi_turnover_yi_usd": 35.0,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 3.26,
+ "change_24h_pct": 1.37,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.68,
   1.49,
   5.26,
-  8.42
+  7.08
  ],
  "by_venue_yi": {
-  "Binance": 5.38,
-  "OKX": 1.47,
-  "Bitget": 0.61,
-  "trade.xyz": 0.64,
-  "Gate": 0.33
+  "Binance": 4.44,
+  "OKX": 1.35,
+  "Bitget": 0.53,
+  "trade.xyz": 0.49,
+  "Gate": 0.27
  },
- "generated_at": "2026-12-29 17:41 +08:00",
+ "generated_at": "2026-12-29 23:09 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,15 +75,15 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 4.336e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 4.336e-05,
    "max_leverage": 50
   },
   {
@@ -95,23 +95,23 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 1.18204e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 9.45632e-05,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 3.2e-05,
+   "rate_raw": 0.00011,
    "interval_hours": 8.0,
-   "rate_8h": 3.2e-05,
+   "rate_8h": 0.00011,
    "max_leverage": 100
   },
   {
    "venue": "Gate",
-   "rate_raw": 6.7e-06,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 6.7e-06,
+   "rate_8h": 0.0,
    "max_leverage": 100
   }
  ],
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · NVDA",
-   "headline": "埃隆·马斯克刚刚给Nvidia和SpaceX投资者带来2027年大利好",
+   "headline": "黄仁勋巨额英伟达股票赠礼揭示更大内幕",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 16:20",
+   "time": "12-29 22:51",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.fool.com/investing/2026/12/29/elon-musk-just-gave-nvidia-and-spacex-investors-great-news-for-2027/?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-massive-nvidia-stock-145124818.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "Beth Kindig预计2027年AI芯片竞赛中Google将与Nvidia抗衡——但认为更大威胁让美光成为焦点",
+   "headline": "马斯克反驳其获英伟达特殊待遇的报道",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 13:29",
+   "time": "12-29 22:29",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay?.tsrc=rss"
+   "url": "https://www.proactiveinvestors.com/companies/news/1104124/musk-pushes-back-on-report-of-special-treatment-from-nvidia-1104124.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "预测：现在投资Nvidia 5000美元，到2027年底在最佳情况下将值这个数",
+   "headline": "NVDA：黄仁勋大手笔赠送933,000股英伟达股票",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 13:20",
+   "time": "12-29 22:27",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.fool.com/investing/2026/12/29/prediction-a-usd5-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-jensen-huang-gifts-massive-142753597.html?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   1.68,
   1.49,
   5.26,
-  8.42
+  7.08
  ]
 }
