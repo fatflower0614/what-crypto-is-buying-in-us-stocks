@@ -993,6 +993,236 @@ def fetch_stock_news(top10):
     return items[:16], per_ticker
 
 
+# Independent market-wide news; no top-10 ticker is required in the title.
+MACRO_NEWS_QUERIES = [
+    ('(stock market OR stocks OR "Wall Street" OR "S&P 500") '
+     '(war OR strike OR strikes OR invasion OR ceasefire OR sanctions OR tariffs '
+     'OR geopolitics OR Congress OR bill OR legislation) when:3d'),
+    ('(chips OR chip OR semiconductors OR semiconductor) '
+     '("export controls" OR "export control" OR "export restrictions" OR '
+     '"export curbs" OR "export ban" OR "chip bill" OR "export bill" OR legislation) when:3d'),
+    ('("US stocks" OR "stock market" OR "Wall Street" OR "S&P 500" OR Nasdaq) '
+     '(tariffs OR "trade war" OR "government shutdown" OR "debt ceiling" OR '
+     '"rate cut" OR "rate hike" OR "Federal Reserve") when:3d'),
+]
+MACRO_MARKETS_RE = re.compile(
+    r"\b(?:stocks|stock market|stock futures|wall street|wall st|s&p(?: 500)?|"
+    r"nasdaq|dow|equities|investors|markets|market selloff|sell-off|selloff)\b")
+MACRO_CHIPS_RE = re.compile(
+    r"\b(?:export[ -](?:controls?|restrictions?|curbs|bans?|limits|bill)|"
+    r"chips? (?:act|legislation|export bill)|chips and science act|"
+    r"semiconductor (?:bill|act|legislation|restrictions)|"
+    r"chip exports?|chips? export\w*)\b")
+MACRO_GEO_RE = re.compile(
+    r"\b(?:war|wars|military|airstrikes?|air strikes?|strikes?|strikes? against|"
+    r"invasion|invades?|invaded|ceasefire|attacks?|attacked|sanctions?|"
+    r"geopolitical|geopolitics|missiles?|blockade|conflict|coups?)\b")
+MACRO_PLACES = {
+    "Cuba": r"cuba|cuban|havana", "Iran": r"iran|iranian",
+    "Israel": r"israel|israeli|gaza", "Russia-Ukraine": r"russia|russian|ukraine|ukrainian",
+    "Taiwan": r"taiwan(?:ese)?", "North Korea": r"north korea(?:n)?",
+    "Venezuela": r"venezuela(?:n)?", "Middle East": r"middle east|mideast|hormuz|yemen|iraq|syria|lebanon",
+    "China": r"china|chinese", "Greenland": r"greenland",
+}
+MACRO_NOISE_RE = re.compile(
+    r"\b(?:opinion|perspective|price war|strike price|labor strike|workers strike|"
+    r"prediction|predictions|price forecast|should you buy)\b|"
+    r"^opinion|\bwsj opinion\b")
+MACRO_SOURCES = {"Reuters", "AP News", "Associated Press", "CNBC", "Bloomberg",
+                 "Bloomberg.com", "WSJ", "The Wall Street Journal", "Yahoo Finance",
+                 "BBC", "CBS News", "NBC News", "PBS", "Axios", "The New York Times",
+                 "Financial Times", "Barron's", "MarketWatch", "AFP.com"}
+
+
+def macro_news_topic(title):
+    """Classify a headline as a market-wide event; None = ordinary/other news."""
+    t = (title or "").lower().replace("’", "'").replace("u.s.", "us")
+    if not t or MACRO_NOISE_RE.search(t) or LISTICLE_RE.search(title):
+        return None
+    market = bool(MACRO_MARKETS_RE.search(t))
+    place = next((name for name, pat in MACRO_PLACES.items()
+                  if re.search(r"\b(?:" + pat + r")\b", t)), None)
+    geo = bool(MACRO_GEO_RE.search(t))
+    if geo and "trade war" in t and not re.search(
+            r"\b(?:military|airstrikes?|invasion|ceasefire|sanctions?|strikes?)\b", t):
+        geo = False
+    # "Strike"/"attack" alone can describe a company or a labor dispute.
+    strong_geo = re.search(
+        r"\b(?:war|military|airstrikes?|invasion|invades?|invaded|ceasefire|"
+        r"sanctions?|geopolitical|geopolitics|missiles?|blockade)\b", t)
+    if geo and not place and not strong_geo:
+        geo = False
+
+    export = bool(MACRO_CHIPS_RE.search(t))
+    chip_bill = bool(re.search(r"\b(?:chips?|semiconductors?|ai)\b.*\b(?:bill|legislation)\b", t)
+                     and re.search(r"\b(?:us|trump|congress|senate|house|china|chinese|"
+                                   r"export|exports|law|passes|passed|veto)\b", t))
+    # Prefer the cause written first when one headline mentions both.
+    export_topic = export or chip_bill
+    if market and geo and place:
+        if export_topic:
+            geo_pos = min([m.start() for m in [MACRO_GEO_RE.search(t),
+                          re.search(r"\b(?:" + MACRO_PLACES[place] + r")\b", t)] if m])
+            em = MACRO_CHIPS_RE.search(t) or re.search(r"\b(?:chips?|semiconductors?)\b", t)
+            if em and em.start() < geo_pos:
+                return "export-controls"
+        return "geo:" + place
+    if export_topic:
+        # Standalone policy news need not mention stocks or any ticker.
+        if market or chip_bill or re.search(
+                r"\b(?:us|trump|congress|senate|white house|commerce department|"
+                r"china|chinese|washington|biden)\b", t):
+            return "export-controls"
+    if market and geo:
+        return "geo:" + (place or "other")
+    if market:
+        if re.search(r"\b(?:tariffs?|trade war|trade deal|trade talks)\b", t):
+            return "trade"
+        if re.search(r"\b(?:government shutdown|debt ceiling)\b", t):
+            return "budget"
+        if re.search(r"\b(?:congress|senate|lawmakers|legislation)\b", t) and re.search(
+                r"\b(?:pass(?:es|ed)?|approv\w*|bill|law|votes?|voted|legislation)\b", t):
+            return "legislation"
+        if re.search(r"\b(?:fed|federal reserve|fomc)\b", t) and re.search(
+                r"\b(?:cuts?|hikes?|raises?|lowers?|holds?|minutes|rates?)\b", t):
+            return "fed"
+    return None
+
+
+def _news_datetime(time_s):
+    """Restore Beijing datetime from the existing MM-DD HH:MM news field."""
+    try:
+        now = now_bj()
+        dt = datetime.strptime(f"{now.year}-{time_s}", "%Y-%m-%d %H:%M").replace(tzinfo=BJ)
+        if dt - now > timedelta(days=180):
+            dt = dt.replace(year=now.year - 1)
+        elif now - dt > timedelta(days=180):
+            dt = dt.replace(year=now.year + 1)
+        return dt
+    except (ValueError, TypeError):
+        return None
+
+
+def _recent_macro(item):
+    dt = _news_datetime(item.get("time") or "")
+    if dt is None:
+        return False
+    age = now_bj() - dt
+    return timedelta(minutes=-10) <= age <= timedelta(hours=72)
+
+
+def fetch_macro_news():
+    """Separate Google News RSS lane. Returns (grouped feeds, failed feeds)."""
+    from email.utils import parsedate_to_datetime
+    from urllib.parse import quote_plus
+    feeds, errors = [], []
+    for q in MACRO_NEWS_QUERIES:
+        url = ("https://news.google.com/rss/search?q=" + quote_plus(q)
+               + "&hl=en-US&gl=US&ceid=US:en")
+        rows = []
+        try:
+            for row in _rss_items(url):
+                title = row["title"]
+                source = row["source"]
+                if source and title.endswith(" - " + source):
+                    title = title[:-(len(source) + 3)].strip()
+                else:
+                    title = re.sub(r"\s+-\s+[^-]+$", "", title).strip()
+                if not title or not row["link"] or not macro_news_topic(title):
+                    continue
+                try:
+                    dt = parsedate_to_datetime(row["pub"])
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=timezone.utc)
+                    dt = dt.astimezone(BJ)
+                except Exception:  # noqa: BLE001 - undated news cannot be verified as recent
+                    continue
+                item = {"kicker": "宏观", "headline": title, "dek": "",
+                        "source": source or "Google News",
+                        "time": dt.strftime("%m-%d %H:%M"), "tickers": [],
+                        "url": row["link"]}
+                if _recent_macro(item):
+                    rows.append(item)
+        except Exception as e:  # noqa: BLE001
+            print(f"macro news rss failed: {e}")
+            errors.append(f"{type(e).__name__}: {e}")
+            continue
+        # Prefer wire services and major publishers; preserve Google's order
+        # among sources of the same priority.
+        rows.sort(key=lambda x: (
+            0 if x["source"] in {"Reuters", "AP News", "Associated Press"} else
+            1 if x["source"] in MACRO_SOURCES else 2))
+        feeds.append(rows)
+    if not feeds:
+        raise ValueError("all macro news feeds failed: " + "; ".join(errors))
+    return feeds, errors
+
+
+def merge_macro_news(items, per_ticker, events, feeds, limit=4):
+    """Reclassify fetched stock news, add macro stories, and prepend both."""
+    collected = list(items)
+    for rows in (per_ticker or {}).values():
+        collected.extend(rows)
+
+    reclassified = [dict(it, kicker="宏观") for it in collected
+                    if it.get("headline") and macro_news_topic(it["headline"])
+                    and _recent_macro(it)]
+    # Interleave independent queries so one event cannot fill the whole lane.
+    independent = []
+    feeds = feeds or []
+    for i in range(max([len(f) for f in feeds] or [0])):
+        for f in feeds:
+            if i < len(f):
+                independent.append(f[i])
+
+    selected, topics, titles, urls = [], set(), set(), set()
+    # First one story per topic; existing stock-news items are promoted first.
+    for candidate in reclassified + independent:
+        topic = macro_news_topic(candidate.get("headline"))
+        title = candidate.get("headline", "").lower()
+        url = candidate.get("url")
+        if not topic or topic in topics or title in titles or (url and url in urls):
+            continue
+        selected.append(dict(candidate, kicker="宏观"))
+        topics.add(topic); titles.add(title)
+        if url:
+            urls.add(url)
+        if len(selected) >= limit:
+            break
+
+    remaining = []
+    for it in items:
+        title = (it.get("headline") or "").lower()
+        if title in titles or (it.get("url") and it["url"] in urls):
+            continue
+        topic = macro_news_topic(it.get("headline"))
+        if topic and _recent_macro(it) and topic in topics:
+            continue  # another report of the same macro event
+        if it.get("kicker") == "宏观":
+            continue  # expired or unselected macro item from a fallback run
+        remaining.append(it)
+
+    # Remove macro rows carried by a previous calendar fallback before rebuilding.
+    calendar = [ev for ev in events if not ev.get("macro_news")]
+    macro_events = []
+    for it in selected:
+        dt = _news_datetime(it["time"])
+        if dt is None:
+            continue
+        ev = _event_row(dt, it["headline"], f"宏观 · {it.get('source') or 'Google News'} 报道",
+                        list(it.get("tickers") or []))
+        ev.pop("_sort")
+        ev["macro_news"] = True
+        macro_events.append(ev)
+
+    by_ticker = {}
+    for tk, rows in (per_ticker or {}).items():
+        by_ticker[tk] = [
+            dict(it, kicker="宏观") if macro_news_topic(it.get("headline")) and _recent_macro(it)
+            else it for it in rows]
+    return selected + remaining, macro_events + calendar, by_ticker
+
+
 # ---------------------------------------------------------------- headline
 def headline_news(prev_news):
     """Editorial material for the headline prompt: news items, 今日大事,
@@ -1000,13 +1230,23 @@ def headline_news(prev_news):
     fabricates them). Titles/excerpts/authors only, capped."""
     def cut(text, n=220):
         return str(text or "")[:n]
+    all_items = prev_news.get("items") or []
+    all_events = prev_news.get("events") or []
+    macro_items = [r for r in all_items if r.get("kicker") == "宏观"]
+    item_rows = (macro_items[:4] + [r for r in all_items if r.get("kicker") != "宏观"][:4]
+                 if macro_items else all_items[:4])
+    # Keep some calendar material alongside the prioritized macro events.
+    event_rows = ([e for e in all_events if e.get("macro_news")][:4]
+                  + [e for e in all_events if not e.get("macro_news")][:3]
+                  if any(e.get("macro_news") for e in all_events) else all_events[:3])
     return {
         "items": [{"headline": cut(r.get("headline")), "dek": cut(r.get("dek")),
-                   "source": r.get("source"), "tickers": r.get("tickers") or []}
-                  for r in (prev_news.get("items") or [])[:4]],
+                   "source": r.get("source"), "tickers": r.get("tickers") or [],
+                   **({"kicker": "宏观"} if r.get("kicker") == "宏观" else {})}
+                  for r in item_rows],
         "events": [{"title": cut(r.get("title")), "detail": cut(r.get("detail")),
                     "tickers": r.get("tickers") or []}
-                   for r in (prev_news.get("events") or [])[:3]],
+                   for r in event_rows],
         "voices": [{"side": r.get("side"), "author": r.get("author"),
                     "excerpt": cut(r.get("excerpt")),
                     "tickers": r.get("tickers") or []}
@@ -1047,6 +1287,14 @@ def template_headline(facts):
             "stat": {"value": f"{facts['top2_share_pct']:.1f}%",
                      "label": f"{top[0]['ticker']} + {top[1]['ticker']} 占全市场成交"},
             "url": None}
+    macro = [r for r in ((facts.get("news") or {}).get("items") or [])
+             if r.get("kicker") == "宏观" and r.get("headline")]
+    if macro:
+        # Fallback quotes fetched headlines verbatim; no generated event.
+        lead["headline"] = macro[0]["headline"]
+        quoted = "；".join(
+            f"据 {r.get('source') or 'Google News'}：{r['headline']}" for r in macro[:2])
+        lead["dek"] = quoted + "。" + dek
     return answer, lead
 
 
@@ -1148,6 +1396,11 @@ def llm_headline(facts):
         "说两边都热必须在 both_hot）。同样不要堆超过 4 个股票代码。\n"
         "3. answer（一句话回答「今天币圈美股在买啥」，30 到 75 个汉字）：先点出成交前二和主线事件，"
         "再补一句与传统美股的差异。\n"
+        "宏观新闻优先：news.items 中 kicker 为「宏观」的是全市场大事。只要有这类材料，"
+        "主标题必须优先使用宏观新闻，而不是常规日历或单只股票新闻；有两条不同的重要宏观新闻时，"
+        "主标题写一条、导语补充另一条，或在主标题中并列两条。今日答案也要体现宏观事件。"
+        "宏观新闻与币圈成交只能并列叙述，材料没有写明时，不得声称宏观事件导致了币圈资金流向。"
+        "法案进展必须严格按原文表述，不得扩大或改写其状态。\n"
         "4. 只能转述材料里明确写了的事件和观点，材料外的事件、因果臆测、价格预测一律不许编。\n"
         "5. 用语清晰：禁用「币股」这种生造简称，统一写「币圈美股」；写占比或份额时必须把分母写清楚，"
         "例如「前十只占全部币圈美股总成交的 70.2%，ANT 和 NVDA 两只合计占 24.3%」，不要只写「前十占比」「前二合计」。\n"
@@ -1710,6 +1963,17 @@ def main():
     except Exception as e:  # noqa: BLE001
         news_items, news_by_ticker = prev_news.get("items") or [], {}
         status["stock_news_rss"] = f"missing: {type(e).__name__}: {e}"[:160]
+    try:
+        macro_feeds, macro_errors = fetch_macro_news()
+        count = sum(len(f) for f in macro_feeds)
+        status["macro_news_rss"] = (
+            f"partial: {len(macro_errors)} feed(s) failed; " + "; ".join(macro_errors)
+            if macro_errors else ("ok" if count else "ok: no recent macro news"))[:160]
+    except Exception as e:  # noqa: BLE001
+        macro_feeds = []
+        status["macro_news_rss"] = f"missing: {type(e).__name__}: {e}"[:160]
+    news_items, news_events, news_by_ticker = merge_macro_news(
+        news_items, news_by_ticker, news_events, macro_feeds)
     facts = {"total_yi": yi(total_usd, 2),
              "top10_share_pct": round(sum(a["share_pct"] for a in top10), 1),
              "top2_share_pct": round(sum(a["share_pct"] for a in ranked[:2]), 1),
