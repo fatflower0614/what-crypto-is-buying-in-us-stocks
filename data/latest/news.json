@@ -1,468 +1,479 @@
 {
-  "generated_at": "2026-12-29 04:07 +08:00",
-  "sample": false,
-  "source_status": {
-    "binance_perp": "ok",
-    "binance_bstocks": "ok",
-    "okx": "ok",
-    "bitget": "ok",
-    "gate": "ok",
-    "tradexyz": "ok",
-    "tradingview": "ok",
-    "apewisdom": "ok",
-    "binance_leverage": "ok:www.binance.com",
-    "events_cev": "ok",
-    "stock_news_rss": "ok",
-    "headline": "llm:deepseek-v4-flash-0731",
-    "okx_strip": "ok"
-  },
-  "lead": {
-    "kicker": "头条 · 数据解读",
-    "headline": "今日 FOMC 纪要落地，币圈美股成交榜前二由 AI 双雄 SOXL、ANT 包揽",
-    "dek": "币圈美股总成交中，前十合计占 75.9%，前二 SOXL、ANT 合计占 36.1%。消息面上，FOMC 纪要发布，据 Wall St Engine，NVDA 预计下财年销售增长 75.0%。反差在于，SPY 在传统美股成交居首，却未进币圈前十。",
-    "byline": "数据编辑部",
-    "time": "04:08",
-    "tickers": [
-      {
-        "ticker": "SOXL",
-        "turnover_yi": 32.25
-      },
-      {
-        "ticker": "ANT",
-        "turnover_yi": 23.48
-      },
-      {
-        "ticker": "SNDK",
-        "turnover_yi": 15.78
-      }
-    ],
-    "stat": {
-      "value": "36.1%",
-      "label": "SOXL + ANT 占全市场成交"
-    },
-    "url": null
-  },
-  "items": [
-    {
-      "kicker": "个股 · NVDA",
-      "headline": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-29 03:33",
-      "tickers": [
-        "NVDA"
-      ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-underweight-stance-detracts-193317022.html?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · MU",
-      "headline": "Micron Stock Looks Incredibly Cheap Heading Into 2027. Here's What Investors Might Be Missing.",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-29 03:22",
-      "tickers": [
-        "MU"
-      ],
-      "url": "https://www.fool.com/investing/2026/12/28/micron-stock-looks-incredibly-cheap-heading-into-2027-here-s-what-investors-might-be-missing/?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · NVDA",
-      "headline": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-29 03:00",
-      "tickers": [
-        "NVDA"
-      ],
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64462382/nvidia-megaspeed-singapore-server-charges?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · ANT",
-      "headline": "Who will matter in 2027 and why Anthropic and OpenAI may not make the list",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-29 02:25",
-      "tickers": [
-        "ANT"
-      ],
-      "url": "https://finance.yahoo.com/video/who-will-matter-in-2027-and-why-anthropic-and-openai-may-not-make-the-list-182553148.html?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · SPCX",
-      "headline": "‘Starship Will Enable Radical Breakthroughs in Understanding the Universe,’ Says Elon Musk. SpaceX Stock Has Surged 22% in a Month",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-29 01:51",
-      "tickers": [
-        "SPCX"
-      ],
-      "url": "https://247wallst.com/investing/2026/12/28/starship-will-enable-radical-breakthroughs-in-understanding-the-universe-says-elon-musk-spacex-stock-has-surged-22-in-a-month/?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · SPCX",
-      "headline": "Is SpaceX (SPCX) Following Meta's 2013 Breakout Script?",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-29 01:35",
-      "tickers": [
-        "SPCX"
-      ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-following-metas-2013-173500592.html?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · ANT",
-      "headline": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-29 01:18",
-      "tickers": [
-        "ANT"
-      ],
-      "url": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · SNDK",
-      "headline": "Why Sandisk Stock Dropped on Monday",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-29 00:58",
-      "tickers": [
-        "SNDK"
-      ],
-      "url": "https://www.fool.com/investing/2026/12/28/why-sandisk-stock-dropped-on-monday/?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · SNDK",
-      "headline": "SanDisk Is Down 11% in a Week as Memory Stocks Slide but Still Up 190% This Year. What Will It Take to Get SNDK Stock Back to $95?",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-29 00:49",
-      "tickers": [
-        "SNDK"
-      ],
-      "url": "https://247wallst.com/investing/2026/12/28/sandisk-is-down-11-in-a-week-as-memory-stocks-slide-but-still-up-190-this-year-what-will-it-take-to-get-sndk-stock-back-to-95/?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · MU",
-      "headline": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-29 00:05",
-      "tickers": [
-        "MU"
-      ],
-      "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · SOXL",
-      "headline": "SOXL Has Crashed 90% Twice Since 2021. Can Selling Long-Dated Puts Still Work?",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-28 20:00",
-      "tickers": [
-        "SOXL"
-      ],
-      "url": "https://www.barchart.com/story/news/9451463/soxl-has-crashed-90-twice-since-2021-can-selling-long-dated-puts-still-work?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · SKHY",
-      "headline": "US Strike On Cuba Weighs On Stocks — NVDA, SMCI, MSFT, SKHY In Focus",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-28 19:19",
-      "tickers": [
-        "SKHY"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTBmWWhfWFRpcjRhaEJCV1lrRU1DZTlxU0tDUVBIOVIwUUJMbW14RmJHQ0ZUd1B0T0gxRG1idzNuU2J1bVE0bFUzZzNWb2ZaM3k2cHo2UjZTcHhRczFlWFpMYXdaR1lWcFJNdHQ0cU9VNHFZeW1sR0xFWjdETzJzSGNOb3c4UXVjRVlyMU13NVVMNE1jdWQ3LQ?oc=5"
-    },
-    {
-      "kicker": "个股 · SKHY",
-      "headline": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-28 10:05",
-      "tickers": [
-        "SKHY"
-      ],
-      "url": "https://stocktwits.com/news-articles/markets/equity/skhy-stock-in-focus-south-korean-giant-starts-mass-production-of-new-memory-chip-ahead-of-schedule/cNdM3iSRaBu?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · QQQ",
-      "headline": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-25 22:36",
-      "tickers": [
-        "QQQ"
-      ],
-      "url": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · KORU",
-      "headline": "Koru Medical Systems Stock Price Forecast. Should You Buy KRMD?",
-      "dek": "",
-      "source": "StockInvest.us",
-      "time": "12-25 06:27",
-      "tickers": [
-        "KORU"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zeG1pTWVPSkI5ejdOd0JxYXZYQ3JtOVdBOElKb2pwTlA1OHphZ3NnN0xOUTVsbjBPdlV5LUxzcERwRzVlNVhURg?oc=5"
-    },
-    {
-      "kicker": "个股 · QQQ",
-      "headline": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-25 00:50",
-      "tickers": [
-        "QQQ"
-      ],
-      "url": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24?.tsrc=rss"
-    }
+ "generated_at": "2026-12-29 11:44 +08:00",
+ "sample": false,
+ "source_status": {
+  "binance_perp": "ok",
+  "binance_bstocks": "ok",
+  "okx": "ok",
+  "bitget": "ok",
+  "gate": "ok",
+  "tradexyz": "ok",
+  "tradingview": "ok",
+  "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
+  "headline": "llm:deepseek-v4-flash-0731",
+  "okx_strip": "ok"
+ },
+ "lead": {
+  "kicker": "头条 · 数据解读",
+  "headline": "瑞银预计Micron到2028年底或回购四成，币圈美股今日资金涌向SOXL与ANT",
+  "dek": "今日币圈美股总成交152.3亿美元，前十占全部币圈美股总成交的76.1%，SOXL与ANT两只合计占36.0%。据瑞银观点，Micron到2028年底或回购约四成股票；消息面上，五角大楼将中国最大内存供应商移出军事黑名单。传统美股成交第一的SPY在币圈只排第16，未入前十。",
+  "byline": "数据编辑部",
+  "time": "11:45",
+  "tickers": [
+   {
+    "ticker": "SOXL",
+    "turnover_yi": 32.95
+   },
+   {
+    "ticker": "ANT",
+    "turnover_yi": 21.91
+   },
+   {
+    "ticker": "SNDK",
+    "turnover_yi": 16.32
+   }
   ],
-  "events": [
-    {
-      "date": "12-30",
-      "weekday": "周三",
-      "time": "02:00 北京时间",
-      "title": "美国 7-Year 国债拍卖",
-      "detail": "发行规模 440 亿美元",
-      "tickers": [],
-      "today": false
-    },
-    {
-      "date": "12-31",
-      "weekday": "周四",
-      "time": "03:00 北京时间",
-      "title": "FOMC 会议纪要",
-      "detail": "Federal Reserve 发布",
-      "tickers": [],
-      "today": false
-    },
-    {
-      "date": "12-31",
-      "weekday": "周四",
-      "time": "21:30 北京时间",
-      "title": "美国初请失业金",
-      "detail": "DOL 发布；前值 181K",
-      "tickers": [],
-      "today": false
-    },
-    {
-      "date": "01-01",
-      "weekday": "周五",
-      "time": "21:30 北京时间",
-      "title": "NEE 财报（预估日期）",
-      "detail": "公司财报发布",
-      "tickers": [
-        "NEE"
-      ],
-      "today": false
-    },
-    {
-      "date": "01-01",
-      "weekday": "周五",
-      "time": "21:30 北京时间",
-      "title": "TSLA 财报（预估日期）",
-      "detail": "公司财报发布",
-      "tickers": [
-        "TSLA"
-      ],
-      "today": false
-    },
-    {
-      "date": "01-01",
-      "weekday": "周五",
-      "time": "21:30 北京时间",
-      "title": "美股休市",
-      "detail": "元旦，纽交所休市",
-      "tickers": [],
-      "today": false
-    },
-    {
-      "date": "01-02",
-      "weekday": "周六",
-      "time": "21:30 北京时间",
-      "title": "美股休市",
-      "detail": "周末休市",
-      "tickers": [],
-      "today": false
-    },
-    {
-      "date": "01-03",
-      "weekday": "周日",
-      "time": "21:30 北京时间",
-      "title": "美股休市",
-      "detail": "周末休市",
-      "tickers": [],
-      "today": false
-    }
-  ],
-  "voices": [
-    {
-      "side": "tradfi",
-      "author": "Beth Kindig",
-      "handle": "@Beth_Kindig",
-      "time": "12-29 07:09",
-      "excerpt": "Five years ago, Apple $AAPL generated nearly $118 billion in TTM operating income, or nearly 7X that of Nvidia $NVDA and Micron $MU combined. Now, Nvidia and Micron generated $385.6 billion in TTM operating income, nearly 2.5X Apple's.",
-      "replies": 17,
-      "reposts": 13,
-      "likes": 101,
-      "tickers": [
-        "NVDA",
-        "MU",
-        "AAPL"
-      ],
-      "url": "https://x.com/Beth_Kindig/status/2137687462986096749"
-    },
-    {
-      "side": "tradfi",
-      "author": "unusual_whales",
-      "handle": "@unusual_whales",
-      "time": "12-29 04:19",
-      "excerpt": "BREAKING: Anthropic, $ANT, confirmed Claude Desktop ran an undisclosed check on some users' computers, gathering hardware, network and system data.",
-      "replies": 139,
-      "reposts": 230,
-      "likes": 2004,
-      "tickers": [
-        "ANT"
-      ],
-      "url": "https://x.com/unusual_whales/status/2137644579335889189"
-    },
-    {
-      "side": "tradfi",
-      "author": "Beth Kindig",
-      "handle": "@Beth_Kindig",
-      "time": "12-29 03:41",
-      "excerpt": "Google and Nvidia could go neck-and-neck on accelerator volumes in 2027, with Nvidia estimated to ship 8.8 million Rubin chips next year, per UBS, while Google could ship 8.8 million to 10 million TPUs. $GOOG and $NVDA alone could account for roughly 75% of total HBM demand next year.",
-      "replies": 23,
-      "reposts": 13,
-      "likes": 195,
-      "tickers": [
-        "NVDA",
-        "GOOG"
-      ],
-      "url": "https://x.com/Beth_Kindig/status/2137635083506921759"
-    },
-    {
-      "side": "tradfi",
-      "author": "Wall St Engine",
-      "handle": "@wallstengine",
-      "time": "12-28 21:25",
-      "excerpt": "SpaceX alone could add 10 gigawatts of data center capacity next year per Jefferies. That's about 37% of the 27 gigawatts expected across the whole US. Jefferies sees $SPCX spending $1.5 trillion from 2027 to 2030.",
-      "replies": 40,
-      "reposts": 35,
-      "likes": 483,
-      "tickers": [
-        "SPCX"
-      ],
-      "url": "https://x.com/wallstengine/status/2137540498076447068"
-    },
-    {
-      "side": "tradfi",
-      "author": "Wall St Engine",
-      "handle": "@wallstengine",
-      "time": "12-28 19:00",
-      "excerpt": "UBS thinks Micron $MU could buy back about 40% of its own stock by the end of 2028. That'd be about $344 billion at Thursday's price.",
-      "replies": 42,
-      "reposts": 76,
-      "likes": 1132,
-      "tickers": [
-        "MU"
-      ],
-      "url": "https://x.com/wallstengine/status/2137503871375458731"
-    },
-    {
-      "side": "tradfi",
-      "author": "Barchart",
-      "handle": "@Barchart",
-      "time": "12-28 13:05",
-      "excerpt": "S&P 500 $SPY facing imminent Death Cross as early as Tuesday! The last one marked the bottom in April 2025.",
-      "replies": 71,
-      "reposts": 77,
-      "likes": 699,
-      "tickers": [
-        "SPY"
-      ],
-      "url": "https://x.com/Barchart/status/2137414693375349041"
-    },
-    {
-      "side": "crypto",
-      "author": "MB.hl",
-      "handle": "@MBxxvv",
-      "time": "12-28 21:35",
-      "excerpt": "Hyperliquid HIP-3 open interest ranked by asset class: 1. Stocks $2.52B, 2. Indices $1.32B, 3. Commodities $540.3M, 4. ETFs $180.6M, 5. FX $59.0M, 6. Pre-IPO $14.7M, 7. Crypto $8.5M, 8. Rates $2.4M.",
-      "replies": 7,
-      "reposts": 1,
-      "likes": 21,
-      "tickers": [],
-      "url": "https://x.com/MBxxvv/status/2137542836052693054"
-    },
-    {
-      "side": "crypto",
-      "author": "Coingecko",
-      "handle": "@coingecko",
-      "time": "12-28 21:19",
-      "excerpt": "NEWS: Strategy skips buying Bitcoin this week, instead repurchases $243M of $STRC.",
-      "replies": 74,
-      "reposts": 35,
-      "likes": 481,
-      "tickers": [
-        "MSTR"
-      ],
-      "url": "https://x.com/coingecko/status/2137539043965497599"
-    },
-    {
-      "side": "crypto",
-      "author": "Nick Research",
-      "handle": "@Nick_Researcher",
-      "time": "12-28 17:17",
-      "excerpt": "$3.54B in tokenized stocks could become the foundation of a new DeFi credit market — there's a gap between tokenized equity supply and actual borrowing demand (bStocks $1.20B, Ondo $899M, xStocks $709M).",
-      "replies": 45,
-      "reposts": 7,
-      "likes": 124,
-      "tickers": [],
-      "url": "https://x.com/Nick_Researcher/status/2137478095380558072"
-    },
-    {
-      "side": "crypto",
-      "author": "VietnamPenguin",
-      "handle": "@VietnamPenguin",
-      "time": "12-28 13:46",
-      "excerpt": "Meanwhile, somewhere on Hyperliquid... The spread between the exact same pre-IPO perps from @entropyIO and @tradexyz is hitting 10%.",
-      "replies": 9,
-      "reposts": 2,
-      "likes": 77,
-      "tickers": [],
-      "url": "https://x.com/VietnamPenguin/status/2137424825438400741"
-    },
-    {
-      "side": "crypto",
-      "author": "Branxi",
-      "handle": "@OG_Branxi",
-      "time": "12-28 00:52",
-      "excerpt": "Perp DEX in 2027: Hyperliquid's share of perp DEX OI rose from 46% to 57% driven by HIP-3 markets, and RWA perps could overtake crypto in OI on Hyperliquid and Variational. Entropy's OI is 82% concentrated in Anthropic.",
-      "replies": 23,
-      "reposts": 2,
-      "likes": 103,
-      "tickers": [
-        "ANT"
-      ],
-      "url": "https://x.com/OG_Branxi/status/2137230261414989892"
-    },
-    {
-      "side": "crypto",
-      "author": "0xVexter",
-      "handle": "@Vexter",
-      "time": "12-27 19:28",
-      "excerpt": "@tradexyz and @entropyIO are going head to head on 25 active stock and pre-IPO perps on Hyperliquid: Entropy runs 4x lower base funding (1.4% vs 5.5% APR) on 20/25 pairs, while xyz: holds 21.5x more OI on Anthropic and io: leads OpenAI (16.6x).",
-      "replies": 14,
-      "reposts": 2,
-      "likes": 63,
-      "tickers": [
-        "ANT"
-      ],
-      "url": "https://x.com/Vexter/status/2137148587783905605"
-    }
-  ]
+  "stat": {
+   "value": "36.0%",
+   "label": "SOXL + ANT 占全市场成交"
+  },
+  "url": null
+ },
+ "items": [
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 11:03",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 10:45",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-024539638.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SPCX",
+   "headline": "SpaceX uncovers troubling details behind its Starlink limits",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 10:37",
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://www.thestreet.com/investing/stocks/spcx-elon-musk-spacex-reveals-why-it-slowed-starlink-speeds-in-ukraine?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 10:21",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "Sandisk Stock Was a Laggard Today, Does That Make it a Sell?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 09:31",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/28/sandisk-stock-was-a-laggard-today-does-that-make-it-a-sell/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SPCX",
+   "headline": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 08:50",
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it?ref=yahoofinance&tlnk=yf-261228-hjpx87wq&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "Micron Stock Price Forecast — What Financial Analysts Expect in 2027",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 06:29",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-price-forecast-financial-222944784.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 03:56",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-sandisk-micron-nvidia-195605630.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Who will matter in 2027 and why Anthropic and OpenAI may not make the list",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 02:25",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://finance.yahoo.com/video/who-will-matter-in-2027-and-why-anthropic-and-openai-may-not-make-the-list-182553148.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-29 01:18",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SOXL",
+   "headline": "SOXL Has Crashed 90% Twice Since 2021. Can Selling Long-Dated Puts Still Work?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 20:00",
+   "tickers": [
+    "SOXL"
+   ],
+   "url": "https://www.barchart.com/story/news/9451463/soxl-has-crashed-90-twice-since-2021-can-selling-long-dated-puts-still-work?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SKHY",
+   "headline": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 10:05",
+   "tickers": [
+    "SKHY"
+   ],
+   "url": "https://stocktwits.com/news-articles/markets/equity/skhy-stock-in-focus-south-korean-giant-starts-mass-production-of-new-memory-chip-ahead-of-schedule/cNdM3iSRaBu?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · QQQ",
+   "headline": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-25 22:36",
+   "tickers": [
+    "QQQ"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · KORU",
+   "headline": "Koru Medical Systems Stock Price Forecast. Should You Buy KRMD?",
+   "dek": "",
+   "source": "StockInvest.us",
+   "time": "12-25 06:27",
+   "tickers": [
+    "KORU"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zeG1pTWVPSkI5ejdOd0JxYXZYQ3JtOVdBOElKb2pwTlA1OHphZ3NnN0xOUTVsbjBPdlV5LUxzcERwRzVlNVhURg?oc=5"
+  },
+  {
+   "kicker": "个股 · QQQ",
+   "headline": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-25 00:50",
+   "tickers": [
+    "QQQ"
+   ],
+   "url": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SKHY",
+   "headline": "SK Hynix (NasdaqGS:SKHY) Stock Still Looks Undervalued On Its 25% YTD Drop",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-23 18:06",
+   "tickers": [
+    "SKHY"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVG0tUVlJQVQ1Q3pEWlNxVjNUVFBJLTl3bjJtbjRpTDk5ODhNSWZOZHJ4MzVzbnNLdEJzUzQ2SDdmbUc1T2xHb3JrSklYaVJYSFZmUVF3UVhpS0tUQk5oSXFNNTktUGFnbEVxelNEallJenJ5OGdxbmxXNmVRTy1WMVZDdFZpUXF4ZDJVNFJhLUF3TXIydDVUbQ?oc=5"
+  }
+ ],
+ "events": [
+  {
+   "date": "12-30",
+   "weekday": "周三",
+   "time": "02:00 北京时间",
+   "title": "美国 7-Year 国债拍卖",
+   "detail": "发行规模 440 亿美元",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "12-31",
+   "weekday": "周四",
+   "time": "03:00 北京时间",
+   "title": "FOMC 会议纪要",
+   "detail": "Federal Reserve 发布",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "12-31",
+   "weekday": "周四",
+   "time": "21:30 北京时间",
+   "title": "美国初请失业金",
+   "detail": "DOL 发布；前值 181K",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "01-01",
+   "weekday": "周五",
+   "time": "21:30 北京时间",
+   "title": "NEE 财报（预估日期）",
+   "detail": "公司财报发布",
+   "tickers": [
+    "NEE"
+   ],
+   "today": false
+  },
+  {
+   "date": "01-01",
+   "weekday": "周五",
+   "time": "21:30 北京时间",
+   "title": "TSLA 财报（预估日期）",
+   "detail": "公司财报发布",
+   "tickers": [
+    "TSLA"
+   ],
+   "today": false
+  },
+  {
+   "date": "01-01",
+   "weekday": "周五",
+   "time": "21:30 北京时间",
+   "title": "美股休市",
+   "detail": "元旦，纽交所休市",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "01-02",
+   "weekday": "周六",
+   "time": "21:30 北京时间",
+   "title": "美股休市",
+   "detail": "周末休市",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "01-03",
+   "weekday": "周日",
+   "time": "21:30 北京时间",
+   "title": "美股休市",
+   "detail": "周末休市",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "01-04",
+   "weekday": "周一",
+   "time": "21:30 北京时间",
+   "title": "MCHP 财报（预估日期）",
+   "detail": "公司财报发布",
+   "tickers": [
+    "MCHP"
+   ],
+   "today": false
+  }
+ ],
+ "voices": [
+  {
+   "side": "tradfi",
+   "author": "Beth Kindig",
+   "handle": "@Beth_Kindig",
+   "time": "12-29 07:09",
+   "excerpt": "Five years ago, Apple $AAPL generated nearly $118 billion in TTM operating income, or nearly 7X that of Nvidia $NVDA and Micron $MU combined. Now, Nvidia and Micron generated $385.6 billion in TTM operating income, nearly 2.5X Apple's.",
+   "replies": 17,
+   "reposts": 13,
+   "likes": 101,
+   "tickers": [
+    "NVDA",
+    "MU",
+    "AAPL"
+   ],
+   "url": "https://x.com/Beth_Kindig/status/2137687462986096749"
+  },
+  {
+   "side": "tradfi",
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "time": "12-29 04:19",
+   "excerpt": "BREAKING: Anthropic, $ANT, confirmed Claude Desktop ran an undisclosed check on some users' computers, gathering hardware, network and system data.",
+   "replies": 139,
+   "reposts": 230,
+   "likes": 2004,
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://x.com/unusual_whales/status/2137644579335889189"
+  },
+  {
+   "side": "tradfi",
+   "author": "Beth Kindig",
+   "handle": "@Beth_Kindig",
+   "time": "12-29 03:41",
+   "excerpt": "Google and Nvidia could go neck-and-neck on accelerator volumes in 2027, with Nvidia estimated to ship 8.8 million Rubin chips next year, per UBS, while Google could ship 8.8 million to 10 million TPUs. $GOOG and $NVDA alone could account for roughly 75% of total HBM demand next year.",
+   "replies": 23,
+   "reposts": 13,
+   "likes": 195,
+   "tickers": [
+    "NVDA",
+    "GOOG"
+   ],
+   "url": "https://x.com/Beth_Kindig/status/2137635083506921759"
+  },
+  {
+   "side": "tradfi",
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "time": "12-28 21:25",
+   "excerpt": "SpaceX alone could add 10 gigawatts of data center capacity next year per Jefferies. That's about 37% of the 27 gigawatts expected across the whole US. Jefferies sees $SPCX spending $1.5 trillion from 2027 to 2030.",
+   "replies": 40,
+   "reposts": 35,
+   "likes": 483,
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://x.com/wallstengine/status/2137540498076447068"
+  },
+  {
+   "side": "tradfi",
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "time": "12-28 19:00",
+   "excerpt": "UBS thinks Micron $MU could buy back about 40% of its own stock by the end of 2028. That'd be about $344 billion at Thursday's price.",
+   "replies": 42,
+   "reposts": 76,
+   "likes": 1132,
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://x.com/wallstengine/status/2137503871375458731"
+  },
+  {
+   "side": "tradfi",
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "time": "12-28 13:05",
+   "excerpt": "S&P 500 $SPY facing imminent Death Cross as early as Tuesday! The last one marked the bottom in April 2025.",
+   "replies": 71,
+   "reposts": 77,
+   "likes": 699,
+   "tickers": [
+    "SPY"
+   ],
+   "url": "https://x.com/Barchart/status/2137414693375349041"
+  },
+  {
+   "side": "crypto",
+   "author": "MB.hl",
+   "handle": "@MBxxvv",
+   "time": "12-28 21:35",
+   "excerpt": "Hyperliquid HIP-3 open interest ranked by asset class: 1. Stocks $2.52B, 2. Indices $1.32B, 3. Commodities $540.3M, 4. ETFs $180.6M, 5. FX $59.0M, 6. Pre-IPO $14.7M, 7. Crypto $8.5M, 8. Rates $2.4M.",
+   "replies": 7,
+   "reposts": 1,
+   "likes": 21,
+   "tickers": [],
+   "url": "https://x.com/MBxxvv/status/2137542836052693054"
+  },
+  {
+   "side": "crypto",
+   "author": "Coingecko",
+   "handle": "@coingecko",
+   "time": "12-28 21:19",
+   "excerpt": "NEWS: Strategy skips buying Bitcoin this week, instead repurchases $243M of $STRC.",
+   "replies": 74,
+   "reposts": 35,
+   "likes": 481,
+   "tickers": [
+    "MSTR"
+   ],
+   "url": "https://x.com/coingecko/status/2137539043965497599"
+  },
+  {
+   "side": "crypto",
+   "author": "Nick Research",
+   "handle": "@Nick_Researcher",
+   "time": "12-28 17:17",
+   "excerpt": "$3.54B in tokenized stocks could become the foundation of a new DeFi credit market — there's a gap between tokenized equity supply and actual borrowing demand (bStocks $1.20B, Ondo $899M, xStocks $709M).",
+   "replies": 45,
+   "reposts": 7,
+   "likes": 124,
+   "tickers": [],
+   "url": "https://x.com/Nick_Researcher/status/2137478095380558072"
+  },
+  {
+   "side": "crypto",
+   "author": "VietnamPenguin",
+   "handle": "@VietnamPenguin",
+   "time": "12-28 13:46",
+   "excerpt": "Meanwhile, somewhere on Hyperliquid... The spread between the exact same pre-IPO perps from @entropyIO and @tradexyz is hitting 10%.",
+   "replies": 9,
+   "reposts": 2,
+   "likes": 77,
+   "tickers": [],
+   "url": "https://x.com/VietnamPenguin/status/2137424825438400741"
+  },
+  {
+   "side": "crypto",
+   "author": "Branxi",
+   "handle": "@OG_Branxi",
+   "time": "12-28 00:52",
+   "excerpt": "Perp DEX in 2027: Hyperliquid's share of perp DEX OI rose from 46% to 57% driven by HIP-3 markets, and RWA perps could overtake crypto in OI on Hyperliquid and Variational. Entropy's OI is 82% concentrated in Anthropic.",
+   "replies": 23,
+   "reposts": 2,
+   "likes": 103,
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://x.com/OG_Branxi/status/2137230261414989892"
+  },
+  {
+   "side": "crypto",
+   "author": "0xVexter",
+   "handle": "@Vexter",
+   "time": "12-27 19:28",
+   "excerpt": "@tradexyz and @entropyIO are going head to head on 25 active stock and pre-IPO perps on Hyperliquid: Entropy runs 4x lower base funding (1.4% vs 5.5% APR) on 20/25 pairs, while xyz: holds 21.5x more OI on Anthropic and io: leads OpenAI (16.6x).",
+   "replies": 14,
+   "reposts": 2,
+   "likes": 63,
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://x.com/Vexter/status/2137148587783905605"
+  }
+ ]
 }

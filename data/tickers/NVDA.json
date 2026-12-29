@@ -2,24 +2,24 @@
  "rank": 4,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 11.8292,
- "contract_yi": 11.4083,
- "tokenized_yi": 0.4208,
+ "total_yi": 10.2279,
+ "contract_yi": 9.8014,
+ "tokenized_yi": 0.4265,
  "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7423,
-  "short_share": 0.2577
+  "long_share": 0.729,
+  "short_share": 0.271
  },
- "funding_8h_pct": 0.0087,
+ "funding_8h_pct": 0.0013,
  "funding_venue": "Binance",
- "share_pct": 7.66,
+ "share_pct": 6.71,
  "market_cap_yi": 34039.2,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 140.33,
+ "tradfi_turnover_yi_usd": 201.24,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.01,
+ "change_24h_pct": 2.06,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.68,
   1.49,
   5.26,
-  11.83
+  10.23
  ],
  "by_venue_yi": {
-  "Binance": 7.44,
-  "OKX": 1.97,
-  "Bitget": 0.86,
-  "trade.xyz": 1.15,
-  "Gate": 0.41
+  "Binance": 6.52,
+  "OKX": 1.73,
+  "Bitget": 0.84,
+  "trade.xyz": 0.76,
+  "Gate": 0.38
  },
- "generated_at": "2026-12-29 04:07 +08:00",
+ "generated_at": "2026-12-29 11:44 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,37 +80,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 8.679e-05,
+   "rate_raw": 1.297e-05,
    "interval_hours": 8,
-   "rate_8h": 8.679e-05,
+   "rate_8h": 1.297e-05,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 1.28087701431e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 1.28087701431e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.9295e-05,
+   "rate_raw": 1.6309e-05,
    "interval_hours": 1,
-   "rate_8h": 0.00015436,
+   "rate_8h": 0.000130472,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 2.9e-05,
+   "rate_raw": 4.1e-05,
    "interval_hours": 8.0,
-   "rate_8h": 2.9e-05,
+   "rate_8h": 4.1e-05,
    "max_leverage": 100
   },
   {
    "venue": "Gate",
-   "rate_raw": 4.89e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 4.89e-05,
+   "rate_8h": 0.0,
    "max_leverage": 100
   }
  ],
@@ -124,36 +124,36 @@
  "news": [
   {
    "kicker": "个股 · NVDA",
-   "headline": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally",
+   "headline": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 03:33",
+   "time": "12-29 11:03",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-underweight-stance-detracts-193317022.html?.tsrc=rss"
+   "url": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
+   "headline": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 03:00",
+   "time": "12-29 10:45",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64462382/nvidia-megaspeed-singapore-server-charges?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+   "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-024539638.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
+   "headline": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 02:50",
+   "time": "12-29 09:20",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.tikr.com/blog/musk-ais-intelligence-density-potential-is-vastly-greater-that-makes-spacexs-reported-250-billion-nvidia-order-go-further?ref=yahoofinance&tlnk=yf-261228-79p8xjrp&.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -521,6 +521,6 @@
   1.68,
   1.49,
   5.26,
-  11.83
+  10.23
  ]
 }

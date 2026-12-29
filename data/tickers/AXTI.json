@@ -1,25 +1,25 @@
 {
- "rank": 49,
+ "rank": 48,
  "ticker": "AXTI",
  "name": "AXT, Inc.",
- "total_yi": 0.2339,
- "contract_yi": 0.2268,
- "tokenized_yi": 0.0071,
- "rank_change_24h": 7,
+ "total_yi": 0.2436,
+ "contract_yi": 0.2353,
+ "tokenized_yi": 0.0083,
+ "rank_change_24h": 8,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6399,
-  "short_share": 0.3601
+  "long_share": 0.63,
+  "short_share": 0.37
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.15,
+ "share_pct": 0.16,
  "market_cap_yi": 23.1,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 1.66,
+ "tradfi_turnover_yi_usd": 2.17,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -3.35,
+ "change_24h_pct": 1.08,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.01,
   0.01,
   0.06,
-  0.23
+  0.24
  ],
  "by_venue_yi": {
-  "Binance": 0.16,
+  "Binance": 0.17,
   "OKX": 0.03,
   "Bitget": 0.02,
   "trade.xyz": 0.0,
   "Gate": 0.03
  },
- "generated_at": "2026-12-29 04:07 +08:00",
+ "generated_at": "2026-12-29 11:44 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -101,9 +101,9 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 2.3e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 2.3e-05,
+   "rate_8h": 0.0,
    "max_leverage": 20
   }
  ],
@@ -479,6 +479,6 @@
   0.01,
   0.01,
   0.06,
-  0.23
+  0.24
  ]
 }

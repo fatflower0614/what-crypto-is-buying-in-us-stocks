@@ -2,24 +2,24 @@
  "rank": 6,
  "ticker": "SOXS",
  "name": "Direxion Daily Semiconductor Bear 3X ETF",
- "total_yi": 6.7619,
- "contract_yi": 6.574,
- "tokenized_yi": 0.1879,
+ "total_yi": 7.2229,
+ "contract_yi": 7.0548,
+ "tokenized_yi": 0.1681,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6335,
-  "short_share": 0.3665
+  "long_share": 0.6394,
+  "short_share": 0.3606
  },
- "funding_8h_pct": -0.0649,
+ "funding_8h_pct": -0.2499,
  "funding_venue": "Binance",
- "share_pct": 4.38,
+ "share_pct": 4.74,
  "market_cap_yi": 13.0,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 26.58,
+ "tradfi_turnover_yi_usd": 30.95,
  "tradfi_sample": false,
  "etf_leverage": "3x空",
- "change_24h_pct": -1.31,
+ "change_24h_pct": -8.77,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.55,
   0.3,
   2.45,
-  6.76
+  7.22
  ],
  "by_venue_yi": {
-  "Binance": 4.72,
-  "OKX": 0.69,
-  "Bitget": 0.95,
-  "trade.xyz": 0.17,
+  "Binance": 5.12,
+  "OKX": 0.78,
+  "Bitget": 0.84,
+  "trade.xyz": 0.24,
   "Gate": 0.24
  },
- "generated_at": "2026-12-29 04:07 +08:00",
+ "generated_at": "2026-12-29 11:44 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,42 +80,42 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.0006494,
+   "rate_raw": -0.00249876,
    "interval_hours": 8,
-   "rate_8h": -0.0006494,
-   "max_leverage": 10
-  },
-  {
-   "venue": "Bitget",
-   "rate_raw": -0.000116,
-   "interval_hours": 8.0,
-   "rate_8h": -0.000116,
-   "max_leverage": 20
+   "rate_8h": -0.00249876,
+   "max_leverage": 25
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0005619567309473,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": -0.0005619567309473,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
-   "venue": "Gate",
-   "rate_raw": -0.0005664,
-   "interval_hours": 1.0,
-   "rate_8h": -0.0045312,
-   "max_leverage": 100
+   "venue": "Bitget",
+   "rate_raw": -0.000268,
+   "interval_hours": 8.0,
+   "rate_8h": -0.000268,
+   "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -0.0004961313,
+   "rate_raw": 1.7259e-06,
    "interval_hours": 1,
-   "rate_8h": -0.0039690504,
+   "rate_8h": 1.38072e-05,
    "max_leverage": 10
+  },
+  {
+   "venue": "Gate",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 100
   }
  ],
  "max_leverage_by_venue": {
-  "Binance": 10,
+  "Binance": 25,
   "OKX": 20,
   "Bitget": 20,
   "trade.xyz": 10,
@@ -521,6 +521,6 @@
   0.55,
   0.3,
   2.45,
-  6.76
+  7.22
  ]
 }

@@ -2,24 +2,24 @@
  "rank": 2,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 23.4777,
- "contract_yi": 23.2465,
- "tokenized_yi": 0.2312,
+ "total_yi": 21.915,
+ "contract_yi": 21.6851,
+ "tokenized_yi": 0.2299,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.1566,
-  "short_share": 0.8434
+  "long_share": 0.1582,
+  "short_share": 0.8418
  },
- "funding_8h_pct": -0.0172,
+ "funding_8h_pct": -0.0034,
  "funding_venue": "Binance",
- "share_pct": 15.2,
+ "share_pct": 14.39,
  "market_cap_yi": 20992.3,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 99.89,
+ "tradfi_turnover_yi_usd": 148.31,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.08,
+ "change_24h_pct": -1.18,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.93,
   1.63,
   6.02,
-  23.48
+  21.91
  ],
  "by_venue_yi": {
-  "Binance": 13.69,
-  "OKX": 4.43,
-  "Bitget": 1.85,
-  "trade.xyz": 2.55,
-  "Gate": 0.96
+  "Binance": 12.66,
+  "OKX": 4.29,
+  "Bitget": 1.78,
+  "trade.xyz": 2.34,
+  "Gate": 0.85
  },
- "generated_at": "2026-12-29 04:07 +08:00",
+ "generated_at": "2026-12-29 11:44 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,30 +80,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.00017182,
+   "rate_raw": -3.432e-05,
    "interval_hours": 8,
-   "rate_8h": -0.00017182,
+   "rate_8h": -3.432e-05,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0002242458143063,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": -0.0002242458143063,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -3.44883e-05,
+   "rate_raw": 5.1709e-06,
    "interval_hours": 1,
-   "rate_8h": -0.0002759064,
+   "rate_8h": 4.13672e-05,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": -6.6e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": -6.6e-05,
+   "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
@@ -146,14 +146,14 @@
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem",
+   "headline": "Barclays Sees Anthropic’s Revenue Growth Slowing to 14%",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-28 23:44",
+   "time": "12-29 03:46",
    "tickers": [
     "ANT"
    ],
-   "url": "https://finance.yahoo.com/technology/article/anthropic-stock-has-been-soaring-while-openai-has-a-20-billion-problem-154436873.html?.tsrc=rss"
+   "url": "https://app.moby.co/home/news/news-barclays-sees-anthropics-revenue-growth-slowing-to-14?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -521,6 +521,6 @@
   1.93,
   1.63,
   6.02,
-  23.48
+  21.91
  ]
 }

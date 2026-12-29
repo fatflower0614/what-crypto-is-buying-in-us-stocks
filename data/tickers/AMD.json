@@ -1,25 +1,25 @@
 {
- "rank": 24,
+ "rank": 21,
  "ticker": "AMD",
  "name": "Advanced Micro Devices, Inc.",
- "total_yi": 0.9154,
- "contract_yi": 0.8905,
- "tokenized_yi": 0.0249,
- "rank_change_24h": -3,
+ "total_yi": 0.9908,
+ "contract_yi": 0.9633,
+ "tokenized_yi": 0.0275,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5446,
-  "short_share": 0.4554
+  "long_share": 0.5447,
+  "short_share": 0.4553
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.59,
+ "share_pct": 0.65,
  "market_cap_yi": 7890.5,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 46.2,
+ "tradfi_turnover_yi_usd": 71.62,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.23,
+ "change_24h_pct": 3.0,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.14,
   0.06,
   0.36,
-  0.92
+  0.99
  ],
  "by_venue_yi": {
-  "Binance": 0.67,
+  "Binance": 0.7,
   "OKX": 0.06,
-  "Bitget": 0.07,
+  "Bitget": 0.08,
   "trade.xyz": 0.07,
-  "Gate": 0.04
+  "Gate": 0.09
  },
- "generated_at": "2026-12-29 04:07 +08:00",
+ "generated_at": "2026-12-29 11:44 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -86,23 +86,9 @@
    "max_leverage": 25
   },
   {
-   "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
-   "interval_hours": 1,
-   "rate_8h": 5e-05,
-   "max_leverage": 10
-  },
-  {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 20
-  },
-  {
-   "venue": "OKX",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
    "rate_8h": 0.0,
    "max_leverage": 20
   },
@@ -112,6 +98,20 @@
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 50
+  },
+  {
+   "venue": "trade.xyz",
+   "rate_raw": 6.25e-06,
+   "interval_hours": 1,
+   "rate_8h": 5e-05,
+   "max_leverage": 10
+  },
+  {
+   "venue": "OKX",
+   "rate_raw": 0.0,
+   "interval_hours": 8,
+   "rate_8h": 0.0,
+   "max_leverage": 20
   }
  ],
  "max_leverage_by_venue": {
@@ -487,6 +487,6 @@
   0.14,
   0.06,
   0.36,
-  0.92
+  0.99
  ]
 }

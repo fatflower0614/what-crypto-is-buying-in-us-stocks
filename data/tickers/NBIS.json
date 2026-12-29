@@ -1,25 +1,25 @@
 {
- "rank": 22,
+ "rank": 25,
  "ticker": "NBIS",
  "name": "Nebius Group N.V. Class A",
- "total_yi": 0.9575,
- "contract_yi": 0.92,
- "tokenized_yi": 0.0375,
- "rank_change_24h": 0,
+ "total_yi": 0.9126,
+ "contract_yi": 0.8806,
+ "tokenized_yi": 0.0321,
+ "rank_change_24h": -3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6309,
-  "short_share": 0.3691
+  "long_share": 0.6218,
+  "short_share": 0.3782
  },
- "funding_8h_pct": 0.0048,
+ "funding_8h_pct": 0.024,
  "funding_venue": "Binance",
- "share_pct": 0.62,
+ "share_pct": 0.6,
  "market_cap_yi": 278.8,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 8.86,
+ "tradfi_turnover_yi_usd": 11.9,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.56,
+ "change_24h_pct": 2.57,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.07,
   0.07,
   0.34,
-  0.96
+  0.91
  ],
  "by_venue_yi": {
-  "Binance": 0.61,
+  "Binance": 0.58,
   "OKX": 0.03,
-  "Bitget": 0.1,
+  "Bitget": 0.08,
   "trade.xyz": 0.11,
   "Gate": 0.1
  },
- "generated_at": "2026-12-29 04:07 +08:00",
+ "generated_at": "2026-12-29 11:44 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,16 +80,16 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 4.849e-05,
+   "rate_raw": 0.00023962,
    "interval_hours": 8,
-   "rate_8h": 4.849e-05,
+   "rate_8h": 0.00023962,
    "max_leverage": 25
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 2.37865e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.000190292,
    "max_leverage": 10
   },
   {
@@ -101,16 +101,16 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 3.4e-05,
+   "rate_raw": 0.000134,
    "interval_hours": 8.0,
-   "rate_8h": 3.4e-05,
+   "rate_8h": 0.000134,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 6.73032027232e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 6.73032027232e-05,
    "max_leverage": 20
   }
  ],
@@ -487,6 +487,6 @@
   0.07,
   0.07,
   0.34,
-  0.96
+  0.91
  ]
 }

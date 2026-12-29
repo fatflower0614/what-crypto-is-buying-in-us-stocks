@@ -1,25 +1,25 @@
 {
- "rank": 43,
+ "rank": 39,
  "ticker": "AAOI",
  "name": "Applied Optoelectronics, Inc.",
- "total_yi": 0.2903,
- "contract_yi": 0.2833,
- "tokenized_yi": 0.007,
- "rank_change_24h": -1,
+ "total_yi": 0.3058,
+ "contract_yi": 0.2995,
+ "tokenized_yi": 0.0063,
+ "rank_change_24h": 3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6875,
-  "short_share": 0.3125
+  "long_share": 0.6646,
+  "short_share": 0.3354
  },
- "funding_8h_pct": 0.0163,
+ "funding_8h_pct": 0.0372,
  "funding_venue": "Binance",
- "share_pct": 0.19,
+ "share_pct": 0.2,
  "market_cap_yi": 30.8,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 1.49,
+ "tradfi_turnover_yi_usd": 2.18,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.52,
+ "change_24h_pct": 3.42,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.02,
   0.02,
   0.1,
-  0.29
+  0.31
  ],
  "by_venue_yi": {
-  "Binance": 0.18,
-  "OKX": 0.05,
+  "Binance": 0.19,
+  "OKX": 0.06,
   "Bitget": 0.02,
   "trade.xyz": 0.02,
   "Gate": 0.02
  },
- "generated_at": "2026-12-29 04:07 +08:00",
+ "generated_at": "2026-12-29 11:44 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,17 +80,24 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00016261,
+   "rate_raw": 0.0003724,
    "interval_hours": 8,
-   "rate_8h": 0.00016261,
+   "rate_8h": 0.0003724,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 1.56327252601e-05,
+   "rate_raw": 0.0001783544302031,
    "interval_hours": 8,
-   "rate_8h": 1.56327252601e-05,
+   "rate_8h": 0.0001783544302031,
    "max_leverage": 20
+  },
+  {
+   "venue": "trade.xyz",
+   "rate_raw": 6.25e-06,
+   "interval_hours": 1,
+   "rate_8h": 5e-05,
+   "max_leverage": 10
   },
   {
    "venue": "Gate",
@@ -100,17 +107,10 @@
    "max_leverage": 50
   },
   {
-   "venue": "trade.xyz",
-   "rate_raw": 2.31847e-05,
-   "interval_hours": 1,
-   "rate_8h": 0.0001854776,
-   "max_leverage": 10
-  },
-  {
    "venue": "Bitget",
-   "rate_raw": 5.5e-05,
+   "rate_raw": 0.000292,
    "interval_hours": 8.0,
-   "rate_8h": 5.5e-05,
+   "rate_8h": 0.000292,
    "max_leverage": 20
   }
  ],
@@ -487,6 +487,6 @@
   0.02,
   0.02,
   0.1,
-  0.29
+  0.31
  ]
 }

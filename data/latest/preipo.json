@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 04:07 +08:00",
+ "generated_at": "2026-12-29 11:44 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -20,8 +20,8 @@
   {
    "company": "OpenAI",
    "code": "OPENAI",
-   "turnover_usd": 27864398.29,
-   "turnover_yi": 0.28,
+   "turnover_usd": 33139834.04,
+   "turnover_yi": 0.33,
    "venues": [
     "Binance",
     "Bitget",
@@ -34,8 +34,8 @@
   {
    "company": "Anduril",
    "code": "ANDURIL",
-   "turnover_usd": 511971.22,
-   "turnover_yi": 0.01,
+   "turnover_usd": 264307.85,
+   "turnover_yi": 0.0,
    "venues": [
     "Gate",
     "trade.xyz"
@@ -45,7 +45,7 @@
   {
    "company": "Kalshi",
    "code": "KALSHI",
-   "turnover_usd": 343432.3,
+   "turnover_usd": 151720.15,
    "turnover_yi": 0.0,
    "venues": [
     "Gate",
@@ -56,7 +56,7 @@
   {
    "company": "Moonshot AI",
    "code": "MOONSHOT",
-   "turnover_usd": 105564.62,
+   "turnover_usd": 112713.74,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -69,7 +69,7 @@
   {
    "company": "DeepSeek",
    "code": "DEEPSEEK",
-   "turnover_usd": 99480.0,
+   "turnover_usd": 95033.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -79,7 +79,7 @@
   {
    "company": "Stripe",
    "code": "STRIPE",
-   "turnover_usd": 85586.84,
+   "turnover_usd": 59664.97,
    "turnover_yi": 0.0,
    "venues": [
     "trade.xyz"
@@ -89,7 +89,7 @@
   {
    "company": "Neuralink",
    "code": "NEURALINK",
-   "turnover_usd": 38766.0,
+   "turnover_usd": 47190.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -99,7 +99,7 @@
   {
    "company": "Polymarket",
    "code": "POLYMARKET",
-   "turnover_usd": 31762.1,
+   "turnover_usd": 29284.22,
    "turnover_yi": 0.0,
    "venues": [
     "Bitget",
@@ -110,7 +110,7 @@
   {
    "company": "Oura",
    "code": "OURA",
-   "turnover_usd": 24277.67,
+   "turnover_usd": 20318.22,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -123,7 +123,7 @@
   {
    "company": "Dangote",
    "code": "DANGOTE",
-   "turnover_usd": 808.0,
+   "turnover_usd": 90.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"

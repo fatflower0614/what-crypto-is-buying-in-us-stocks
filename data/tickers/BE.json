@@ -2,24 +2,24 @@
  "rank": 46,
  "ticker": "BE",
  "name": "Bloom Energy Corporation Class A",
- "total_yi": 0.2599,
- "contract_yi": 0.255,
- "tokenized_yi": 0.0049,
+ "total_yi": 0.2487,
+ "contract_yi": 0.2458,
+ "tokenized_yi": 0.0029,
  "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5205,
-  "short_share": 0.4795
+  "long_share": 0.5301,
+  "short_share": 0.4699
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0014,
  "funding_venue": "Binance",
- "share_pct": 0.17,
+ "share_pct": 0.16,
  "market_cap_yi": 628.0,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 8.3,
+ "tradfi_turnover_yi_usd": 12.44,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.1,
+ "change_24h_pct": 3.77,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.02,
   0.02,
   0.09,
-  0.26
+  0.25
  ],
  "by_venue_yi": {
   "Binance": 0.18,
   "OKX": 0.01,
-  "Bitget": 0.03,
+  "Bitget": 0.02,
   "trade.xyz": 0.02,
   "Gate": 0.02
  },
- "generated_at": "2026-12-29 04:07 +08:00",
+ "generated_at": "2026-12-29 11:44 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,10 +80,17 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 1.409e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 1.409e-05,
    "max_leverage": 25
+  },
+  {
+   "venue": "trade.xyz",
+   "rate_raw": 9.3366e-06,
+   "interval_hours": 1,
+   "rate_8h": 7.46928e-05,
+   "max_leverage": 10
   },
   {
    "venue": "Bitget",
@@ -91,13 +98,6 @@
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 20
-  },
-  {
-   "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
-   "interval_hours": 1,
-   "rate_8h": 5e-05,
-   "max_leverage": 10
   },
   {
    "venue": "Gate",
@@ -108,9 +108,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 4.25165017916e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 4.25165017916e-05,
    "max_leverage": 20
   }
  ],
@@ -487,6 +487,6 @@
   0.02,
   0.02,
   0.09,
-  0.26
+  0.25
  ]
 }

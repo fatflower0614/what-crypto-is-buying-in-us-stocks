@@ -1,25 +1,25 @@
 {
- "rank": 39,
+ "rank": 33,
  "ticker": "NVD",
  "name": "NVD",
- "total_yi": 0.3125,
- "contract_yi": 0.1769,
- "tokenized_yi": 0.1356,
- "rank_change_24h": 6,
+ "total_yi": 0.47,
+ "contract_yi": 0.3087,
+ "tokenized_yi": 0.1613,
+ "rank_change_24h": 12,
  "long_short_accounts": {
   "venue": "Bitget",
-  "long_share": 0.3471,
-  "short_share": 0.6529
+  "long_share": 0.3224,
+  "short_share": 0.6776
  },
- "funding_8h_pct": -0.5893,
+ "funding_8h_pct": -2.0,
  "funding_venue": "Binance",
- "share_pct": 0.2,
+ "share_pct": 0.31,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x空",
- "change_24h_pct": 0.3,
+ "change_24h_pct": -15.2,
  "change_venue": "Bitget",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.08,
   0.08,
   0.09,
-  0.31
+  0.47
  ],
  "by_venue_yi": {
-  "Binance": 0.12,
-  "OKX": 0.02,
-  "Bitget": 0.17,
+  "Binance": 0.19,
+  "OKX": 0.04,
+  "Bitget": 0.23,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-29 04:07 +08:00",
+ "generated_at": "2026-12-29 11:44 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,35 +80,35 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.00589289,
+   "rate_raw": -0.02,
    "interval_hours": 8,
-   "rate_8h": -0.00589289,
-   "max_leverage": 7
+   "rate_8h": -0.02,
+   "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.001892,
+   "rate_raw": -0.004554,
    "interval_hours": 8.0,
-   "rate_8h": 0.001892,
+   "rate_8h": -0.004554,
    "max_leverage": 5
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0058851133172871,
+   "rate_raw": 2.28390352972e-05,
    "interval_hours": 8,
-   "rate_8h": -0.0058851133172871,
+   "rate_8h": 2.28390352972e-05,
    "max_leverage": 10
   },
   {
    "venue": "Gate",
-   "rate_raw": -0.0041721,
-   "interval_hours": 1.0,
-   "rate_8h": -0.0333768,
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
    "max_leverage": 20
   }
  ],
  "max_leverage_by_venue": {
-  "Binance": 7,
+  "Binance": 20,
   "OKX": 10,
   "Bitget": 5,
   "Gate": 20
@@ -479,6 +479,6 @@
   0.08,
   0.08,
   0.09,
-  0.31
+  0.47
  ]
 }
