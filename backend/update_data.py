@@ -1016,6 +1016,8 @@ def fetch_stock_news(top10):
                     continue
                 if not any(al in low for al in aliases):
                     continue
+                if tk == "KORU" and ("krmd" in low or "koru medical" in low):
+                    continue
                 if title.lower() in seen:
                     continue
                 seen.add(title.lower())
