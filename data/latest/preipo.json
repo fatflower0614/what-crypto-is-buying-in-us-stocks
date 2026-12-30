@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -14,15 +14,15 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "items": [
   {
    "company": "OpenAI",
    "code": "OPENAI",
-   "turnover_usd": 14661266.16,
-   "turnover_yi": 0.15,
+   "turnover_usd": 14207181.75,
+   "turnover_yi": 0.14,
    "venues": [
     "Binance",
     "Bitget",
@@ -35,7 +35,7 @@
   {
    "company": "Kalshi",
    "code": "KALSHI",
-   "turnover_usd": 407860.92,
+   "turnover_usd": 353417.25,
    "turnover_yi": 0.0,
    "venues": [
     "Gate",
@@ -46,7 +46,7 @@
   {
    "company": "Anduril",
    "code": "ANDURIL",
-   "turnover_usd": 190100.42,
+   "turnover_usd": 216156.33,
    "turnover_yi": 0.0,
    "venues": [
     "Gate",
@@ -57,7 +57,7 @@
   {
    "company": "Neuralink",
    "code": "NEURALINK",
-   "turnover_usd": 188735.0,
+   "turnover_usd": 212159.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -67,7 +67,7 @@
   {
    "company": "Oura",
    "code": "OURA",
-   "turnover_usd": 133146.46,
+   "turnover_usd": 111915.14,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -80,7 +80,7 @@
   {
    "company": "Moonshot AI",
    "code": "MOONSHOT",
-   "turnover_usd": 63017.69,
+   "turnover_usd": 103310.25,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -91,9 +91,19 @@
    "note": "月之暗面，Kimi 背后中国大模型公司"
   },
   {
+   "company": "DeepSeek",
+   "code": "DEEPSEEK",
+   "turnover_usd": 62384.0,
+   "turnover_yi": 0.0,
+   "venues": [
+    "Gate"
+   ],
+   "note": "深度求索，中国开源大模型研究公司"
+  },
+  {
    "company": "Polymarket",
    "code": "POLYMARKET",
-   "turnover_usd": 25493.95,
+   "turnover_usd": 27270.99,
    "turnover_yi": 0.0,
    "venues": [
     "Bitget",
@@ -104,7 +114,7 @@
   {
    "company": "Stripe",
    "code": "STRIPE",
-   "turnover_usd": 14882.05,
+   "turnover_usd": 9523.48,
    "turnover_yi": 0.0,
    "venues": [
     "trade.xyz"
@@ -112,19 +122,9 @@
    "note": "全球头部在线支付与商户结算基础设施"
   },
   {
-   "company": "DeepSeek",
-   "code": "DEEPSEEK",
-   "turnover_usd": 9917.0,
-   "turnover_yi": 0.0,
-   "venues": [
-    "Gate"
-   ],
-   "note": "深度求索，中国开源大模型研究公司"
-  },
-  {
    "company": "Dangote",
    "code": "DANGOTE",
-   "turnover_usd": 5971.0,
+   "turnover_usd": 7264.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"

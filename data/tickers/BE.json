@@ -1,29 +1,28 @@
 {
- "rank": 40,
+ "rank": 38,
  "ticker": "BE",
  "name": "Bloom Energy Corporation Class A",
- "total_yi": 0.2387,
- "contract_yi": 0.2345,
- "tokenized_yi": 0.0041,
+ "total_yi": 0.2652,
+ "contract_yi": 0.261,
+ "tokenized_yi": 0.0042,
  "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5566,
-  "short_share": 0.4434
+  "long_share": 0.5693,
+  "short_share": 0.4307
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.2,
- "market_cap_yi": 633.1,
+ "share_pct": 0.21,
+ "market_cap_yi": 616.5,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 14.98,
+ "tradfi_turnover_yi_usd": 6.82,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.99,
+ "change_24h_pct": -3.04,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.02,
   0.09,
   0.23,
-  0.24
+  0.24,
+  0.27
  ],
  "by_venue_yi": {
-  "Binance": 0.16,
-  "OKX": 0.01,
-  "Bitget": 0.01,
-  "trade.xyz": 0.03,
-  "Gate": 0.02
+  "Binance": 0.18,
+  "OKX": 0.02,
+  "Bitget": 0.02,
+  "trade.xyz": 0.04,
+  "Gate": 0.01
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,7 +75,7 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -88,17 +88,17 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 2.66264e-05,
+   "rate_raw": 6.9425e-06,
    "interval_hours": 1,
-   "rate_8h": 0.0002130112,
+   "rate_8h": 5.554e-05,
    "max_leverage": 10
   },
   {
-   "venue": "Gate",
+   "venue": "OKX",
    "rate_raw": 0.0,
-   "interval_hours": 8.0,
+   "interval_hours": 8,
    "rate_8h": 0.0,
-   "max_leverage": 50
+   "max_leverage": 20
   },
   {
    "venue": "Bitget",
@@ -108,11 +108,11 @@
    "max_leverage": 20
   },
   {
-   "venue": "OKX",
+   "venue": "Gate",
    "rate_raw": 0.0,
-   "interval_hours": 8,
+   "interval_hours": 8.0,
    "rate_8h": 0.0,
-   "max_leverage": 20
+   "max_leverage": 50
   }
  ],
  "max_leverage_by_venue": {
@@ -483,11 +483,11 @@
   null,
   null,
   null,
-  null,
   0.02,
   0.02,
   0.09,
   0.23,
-  0.24
+  0.24,
+  0.27
  ]
 }

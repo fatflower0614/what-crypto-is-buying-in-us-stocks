@@ -1,29 +1,28 @@
 {
- "rank": 23,
+ "rank": 24,
  "ticker": "NBIS",
  "name": "Nebius Group N.V. Class A",
- "total_yi": 0.651,
- "contract_yi": 0.6356,
- "tokenized_yi": 0.0154,
- "rank_change_24h": 2,
+ "total_yi": 0.6241,
+ "contract_yi": 0.6054,
+ "tokenized_yi": 0.0187,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6415,
-  "short_share": 0.3585
+  "long_share": 0.6281,
+  "short_share": 0.3719
  },
- "funding_8h_pct": 0.0181,
+ "funding_8h_pct": 0.011,
  "funding_venue": "Binance",
- "share_pct": 0.55,
- "market_cap_yi": 274.9,
+ "share_pct": 0.49,
+ "market_cap_yi": 266.9,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 10.1,
+ "tradfi_turnover_yi_usd": 4.97,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -3.18,
+ "change_24h_pct": -3.8,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.07,
   0.34,
   0.63,
-  0.65
+  0.65,
+  0.62
  ],
  "by_venue_yi": {
-  "Binance": 0.46,
+  "Binance": 0.43,
   "OKX": 0.02,
-  "Bitget": 0.04,
+  "Bitget": 0.05,
   "trade.xyz": 0.07,
   "Gate": 0.06
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,15 +75,15 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00018111,
+   "rate_raw": 0.00010987,
    "interval_hours": 8,
-   "rate_8h": 0.00018111,
+   "rate_8h": 0.00010987,
    "max_leverage": 25
   },
   {
@@ -102,16 +102,16 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0002,
+   "rate_raw": 6.9e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0002,
+   "rate_8h": 6.9e-05,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 7.86708192366e-05,
+   "rate_raw": 3.75519204402e-05,
    "interval_hours": 8,
-   "rate_8h": 7.86708192366e-05,
+   "rate_8h": 3.75519204402e-05,
    "max_leverage": 20
   }
  ],
@@ -483,11 +483,11 @@
   null,
   null,
   null,
-  null,
   0.07,
   0.07,
   0.34,
   0.63,
-  0.65
+  0.65,
+  0.62
  ]
 }

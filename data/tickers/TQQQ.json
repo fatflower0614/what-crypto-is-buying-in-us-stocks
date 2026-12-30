@@ -1,29 +1,28 @@
 {
- "rank": 15,
+ "rank": 16,
  "ticker": "TQQQ",
  "name": "ProShares UltraPro QQQ",
- "total_yi": 0.9141,
- "contract_yi": 0.8818,
- "tokenized_yi": 0.0323,
- "rank_change_24h": 1,
+ "total_yi": 1.0353,
+ "contract_yi": 0.9874,
+ "tokenized_yi": 0.0479,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6628,
-  "short_share": 0.3372
+  "long_share": 0.6573,
+  "short_share": 0.3427
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.77,
- "market_cap_yi": 348.1,
+ "share_pct": 0.81,
+ "market_cap_yi": 343.3,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 28.06,
+ "tradfi_turnover_yi_usd": 14.44,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
- "change_24h_pct": -1.12,
+ "change_24h_pct": -2.56,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.09,
   0.64,
   1.05,
-  0.91
+  0.91,
+  1.04
  ],
  "by_venue_yi": {
-  "Binance": 0.67,
-  "OKX": 0.08,
-  "Bitget": 0.16,
+  "Binance": 0.76,
+  "OKX": 0.09,
+  "Bitget": 0.18,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,7 +75,7 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -95,16 +95,16 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0001209339053929,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0001209339053929,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.92957e-05,
+   "rate_raw": 3.06937e-05,
    "interval_hours": 1,
-   "rate_8h": 0.0001543656,
+   "rate_8h": 0.0002455496,
    "max_leverage": 10
   }
  ],
@@ -475,11 +475,11 @@
   null,
   null,
   null,
-  null,
   0.14,
   0.09,
   0.64,
   1.05,
-  0.91
+  0.91,
+  1.04
  ]
 }

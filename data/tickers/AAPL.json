@@ -1,29 +1,28 @@
 {
- "rank": 24,
+ "rank": 23,
  "ticker": "AAPL",
  "name": "Apple Inc.",
- "total_yi": 0.6278,
- "contract_yi": 0.5979,
- "tokenized_yi": 0.0299,
- "rank_change_24h": 2,
+ "total_yi": 0.6913,
+ "contract_yi": 0.6524,
+ "tokenized_yi": 0.0389,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4345,
-  "short_share": 0.5655
+  "long_share": 0.4307,
+  "short_share": 0.5693
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.53,
- "market_cap_yi": 49955.8,
+ "share_pct": 0.54,
+ "market_cap_yi": 49903.5,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 71.07,
+ "tradfi_turnover_yi_usd": 22.39,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.16,
+ "change_24h_pct": -0.94,
  "change_venue": "Binance",
  "sector": "科技蓝筹",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.11,
   0.29,
   0.56,
-  0.63
+  0.63,
+  0.69
  ],
  "by_venue_yi": {
-  "Binance": 0.35,
-  "OKX": 0.04,
-  "Bitget": 0.02,
-  "trade.xyz": 0.13,
-  "Gate": 0.09
+  "Binance": 0.39,
+  "OKX": 0.05,
+  "Bitget": 0.03,
+  "trade.xyz": 0.15,
+  "Gate": 0.06
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,7 +75,7 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -88,9 +88,16 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 4.651e-06,
+   "rate_raw": -1.11109e-05,
    "interval_hours": 1,
-   "rate_8h": 3.7208e-05,
+   "rate_8h": -8.88872e-05,
+   "max_leverage": 20
+  },
+  {
+   "venue": "OKX",
+   "rate_raw": 0.0,
+   "interval_hours": 8,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
@@ -99,13 +106,6 @@
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 100
-  },
-  {
-   "venue": "OKX",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
-   "rate_8h": 0.0,
-   "max_leverage": 20
   },
   {
    "venue": "Bitget",
@@ -483,11 +483,11 @@
   null,
   null,
   null,
-  null,
   0.12,
   0.11,
   0.29,
   0.56,
-  0.63
+  0.63,
+  0.69
  ]
 }

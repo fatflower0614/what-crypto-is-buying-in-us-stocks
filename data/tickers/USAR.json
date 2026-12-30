@@ -1,29 +1,28 @@
 {
- "rank": 18,
+ "rank": 26,
  "ticker": "USAR",
  "name": "USA Rare Earth, Inc. Class A",
- "total_yi": 0.7992,
- "contract_yi": 0.7886,
- "tokenized_yi": 0.0106,
- "rank_change_24h": 3,
+ "total_yi": 0.5109,
+ "contract_yi": 0.5025,
+ "tokenized_yi": 0.0084,
+ "rank_change_24h": -8,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6616,
-  "short_share": 0.3384
+  "long_share": 0.6685,
+  "short_share": 0.3315
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.67,
- "market_cap_yi": 29.7,
+ "share_pct": 0.4,
+ "market_cap_yi": 31.2,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 10.95,
+ "tradfi_turnover_yi_usd": 2.81,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 7.07,
+ "change_24h_pct": -8.84,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.03,
   0.29,
   0.81,
-  0.8
+  0.8,
+  0.51
  ],
  "by_venue_yi": {
-  "Binance": 0.46,
-  "OKX": 0.22,
+  "Binance": 0.29,
+  "OKX": 0.14,
   "Bitget": 0.02,
-  "trade.xyz": 0.08,
-  "Gate": 0.02
+  "trade.xyz": 0.06,
+  "Gate": 0.01
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,7 +75,7 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -88,24 +88,17 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.000115991937219,
+   "rate_raw": 0.0001691380910886,
    "interval_hours": 8,
-   "rate_8h": 0.000115991937219,
+   "rate_8h": 0.0001691380910886,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 8.3749e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 6.69992e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 10
-  },
-  {
-   "venue": "Gate",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 25
   },
   {
    "venue": "Bitget",
@@ -113,6 +106,13 @@
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 20
+  },
+  {
+   "venue": "Gate",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 25
   }
  ],
  "max_leverage_by_venue": {
@@ -483,11 +483,11 @@
   null,
   null,
   null,
-  null,
   0.06,
   0.03,
   0.29,
   0.81,
-  0.8
+  0.8,
+  0.51
  ]
 }

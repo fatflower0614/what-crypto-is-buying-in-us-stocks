@@ -2,28 +2,27 @@
  "rank": 1,
  "ticker": "SOXL",
  "name": "Direxion Daily Semiconductor Bull 3X ETF",
- "total_yi": 27.2938,
- "contract_yi": 26.7031,
- "tokenized_yi": 0.5907,
+ "total_yi": 28.0622,
+ "contract_yi": 27.4197,
+ "tokenized_yi": 0.6424,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7375,
-  "short_share": 0.2625
+  "long_share": 0.7863,
+  "short_share": 0.2137
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 22.88,
+ "share_pct": 21.96,
  "market_cap_yi": 161.5,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 51.12,
+ "tradfi_turnover_yi_usd": 31.03,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
- "change_24h_pct": -4.14,
+ "change_24h_pct": -4.96,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   1.56,
   11.17,
   26.58,
-  27.29
+  27.29,
+  28.06
  ],
  "by_venue_yi": {
-  "Binance": 15.18,
-  "OKX": 5.49,
-  "Bitget": 4.25,
-  "trade.xyz": 0.74,
-  "Gate": 1.63
+  "Binance": 15.67,
+  "OKX": 5.39,
+  "Bitget": 4.54,
+  "trade.xyz": 0.76,
+  "Gate": 1.7
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,7 +75,7 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -88,9 +88,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 3.97554320136e-05,
+   "rate_raw": 0.0001158951589487,
    "interval_hours": 8,
-   "rate_8h": 3.97554320136e-05,
+   "rate_8h": 0.0001158951589487,
    "max_leverage": 50
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 2.39961e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.0001919688,
    "max_leverage": 10
   }
  ],
@@ -125,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · SOXL",
-   "headline": "SOXL自2021年以来两次暴跌90%，卖出长期看跌期权还能奏效吗？",
+   "headline": "SOXL自2021年以来已两次暴跌90% 卖出长期看跌期权仍可行？",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-28 20:00",
@@ -136,7 +136,7 @@
   },
   {
    "kicker": "个股 · SOXL",
-   "headline": "Kash Patel的披露显示，在特朗普称“买入好时机”当天，他大举买入SOXL",
+   "headline": "Kash Patel的披露显示 他在特朗普称“买入好时机”当天大举买入SOXL",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-10 20:07",
@@ -147,7 +147,7 @@
   },
   {
    "kicker": "个股 · SOXL",
-   "headline": "SOXL暴跌32%，创史上第三差单日表现，较6月纪录下跌90%；其追踪的芯片指数下跌43%",
+   "headline": "SOXL下跌32% 创历史第三大单日跌幅 较6月纪录下跌90% 其追踪的芯片指数下跌43%",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "11-21 06:03",
@@ -517,11 +517,11 @@
   null,
   null,
   null,
-  null,
   2.49,
   1.56,
   11.17,
   26.58,
-  27.29
+  27.29,
+  28.06
  ]
 }

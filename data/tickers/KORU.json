@@ -2,28 +2,27 @@
  "rank": 9,
  "ticker": "KORU",
  "name": "Direxion Daily MSCI South Korea Bull 3X ETF",
- "total_yi": 3.8841,
- "contract_yi": 3.7566,
- "tokenized_yi": 0.1275,
- "rank_change_24h": -2,
+ "total_yi": 3.6648,
+ "contract_yi": 3.5118,
+ "tokenized_yi": 0.153,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.815,
-  "short_share": 0.185
+  "long_share": 0.8168,
+  "short_share": 0.1832
  },
- "funding_8h_pct": 0.0133,
+ "funding_8h_pct": 0.0291,
  "funding_venue": "Binance",
- "share_pct": 3.26,
+ "share_pct": 2.87,
  "market_cap_yi": 8.2,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 2.54,
+ "tradfi_turnover_yi_usd": 1.05,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
- "change_24h_pct": -4.69,
+ "change_24h_pct": -4.23,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.73,
   3.01,
   5.8,
-  3.88
+  3.88,
+  3.66
  ],
  "by_venue_yi": {
-  "Binance": 2.51,
-  "OKX": 0.36,
-  "Bitget": 0.56,
-  "trade.xyz": 0.41,
-  "Gate": 0.04
+  "Binance": 2.36,
+  "OKX": 0.34,
+  "Bitget": 0.62,
+  "trade.xyz": 0.32,
+  "Gate": 0.03
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,15 +75,15 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00013333,
+   "rate_raw": 0.00029073,
    "interval_hours": 8,
-   "rate_8h": 0.00013333,
+   "rate_8h": 0.00029073,
    "max_leverage": 25
   },
   {
@@ -94,18 +94,18 @@
    "max_leverage": 100
   },
   {
-   "venue": "trade.xyz",
-   "rate_raw": 7.8093e-06,
-   "interval_hours": 1,
-   "rate_8h": 6.24744e-05,
-   "max_leverage": 10
+   "venue": "OKX",
+   "rate_raw": 0.0001575762779147,
+   "interval_hours": 8,
+   "rate_8h": 0.0001575762779147,
+   "max_leverage": 20
   },
   {
-   "venue": "OKX",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
-   "rate_8h": 0.0,
-   "max_leverage": 20
+   "venue": "trade.xyz",
+   "rate_raw": 6.4989e-06,
+   "interval_hours": 1,
+   "rate_8h": 5.19912e-05,
+   "max_leverage": 10
   },
   {
    "venue": "Gate",
@@ -125,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · KORU",
-   "headline": "KORU年初至今上涨236%，但单日交易中市值蒸发一半",
+   "headline": "KORU年内上涨236% 但单日市值蒸发一半",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "06-07 23:30",
@@ -136,18 +136,7 @@
   },
   {
    "kicker": "个股 · KORU",
-   "headline": "KORU 2028年6月16日看涨期权（KORU280616C00016000）交互式股票图表 - Yahoo Finance",
-   "dek": "",
-   "source": "Yahoo! Finance Canada",
-   "time": "12-26 18:00",
-   "tickers": [
-    "KORU"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51cXpIY2hNNTR5VVJiaDB5eTAwcEdSeGxid1psRnd5LTJaN3doQ3BhWjB0Tml2d0JCLVFvRWo1VjRGcjNFdzBabmJNREpIc2ZsaU56dlpXc2NGcGZtaTFVUmFaR3NOTFJfeWRIQVFB?oc=5"
-  },
-  {
-   "kicker": "个股 · KORU",
-   "headline": "KORU：为何韩国股市2027年可能企稳（评级上调）(NYSEARCA:KORU)",
+   "headline": "KORU：为何韩国股市2027年可能企稳（上调评级）（NYSEARCA:KORU）",
    "dek": "",
    "source": "Seeking Alpha",
    "time": "12-21 16:00",
@@ -155,6 +144,17 @@
     "KORU"
    ],
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ29EMXJZMS1YMm5neEhVZU5iZnYwSElsLUFNSTRXbEMzMlQ2MXh5UC1LMFo5VnpZOU1UXzUweGhac2d2RFVqTmJSNUkxTks5cEtackdRblB0UU5yTGtZMU1DLUtnTkhwQ3l2eE56bW9wTk1ZZkljcTV1MFJ0eUc3MjRoZ2gxSktieC1EcW9NR3pUSFB6ZjJiZkVRRDc0dlh5elE?oc=5"
+  },
+  {
+   "kicker": "个股 · KORU",
+   "headline": "KORU 2028年6月16.000看涨期权（KORU280616C00016000）互动股票图表 - 雅虎财经",
+   "dek": "",
+   "source": "Yahoo! Finance Canada",
+   "time": "12-26 18:00",
+   "tickers": [
+    "KORU"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51cXpIY2hNNTR5VVJiaDB5eTAwcEdSeGxid1psRnd5LTJaN3doQ3BhWjB0Tml2d0JCLVFvRWo1VjRGcjNFdzBabmJNREpIc2ZsaU56dlpXc2NGcGZtaTFVUmFaR3NOTFJfeWRIQVFB?oc=5"
   }
  ],
  "turnover_history_yi": [
@@ -517,11 +517,11 @@
   null,
   null,
   null,
-  null,
   0.62,
   0.73,
   3.01,
   5.8,
-  3.88
+  3.88,
+  3.66
  ]
 }

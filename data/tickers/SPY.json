@@ -1,29 +1,28 @@
 {
- "rank": 19,
+ "rank": 18,
  "ticker": "SPY",
  "name": "State Street SPDR S&P 500 ETF",
- "total_yi": 0.7543,
- "contract_yi": 0.7097,
- "tokenized_yi": 0.0446,
- "rank_change_24h": -1,
+ "total_yi": 0.8258,
+ "contract_yi": 0.7762,
+ "tokenized_yi": 0.0496,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4531,
-  "short_share": 0.5469
+  "long_share": 0.4507,
+  "short_share": 0.5493
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0114,
  "funding_venue": "Binance",
- "share_pct": 0.63,
- "market_cap_yi": 7904.8,
+ "share_pct": 0.65,
+ "market_cap_yi": 7905.7,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 241.09,
+ "tradfi_turnover_yi_usd": 79.74,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.24,
+ "change_24h_pct": -0.58,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.15,
   0.87,
   0.89,
-  0.75
+  0.75,
+  0.83
  ],
  "by_venue_yi": {
-  "Binance": 0.59,
-  "OKX": 0.03,
-  "Bitget": 0.04,
+  "Binance": 0.64,
+  "OKX": 0.05,
+  "Bitget": 0.05,
   "trade.xyz": 0.0,
-  "Gate": 0.1
+  "Gate": 0.09
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,26 +75,19 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 0.00011448,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.00011448,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 100
-  },
-  {
-   "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0,
@@ -106,6 +99,13 @@
    "interval_hours": 8,
    "rate_8h": 0.0,
    "max_leverage": 50
+  },
+  {
+   "venue": "Bitget",
+   "rate_raw": 0.000101,
+   "interval_hours": 8.0,
+   "rate_8h": 0.000101,
+   "max_leverage": 100
   }
  ],
  "max_leverage_by_venue": {
@@ -475,11 +475,11 @@
   null,
   null,
   null,
-  null,
   0.36,
   0.15,
   0.87,
   0.89,
-  0.75
+  0.75,
+  0.83
  ]
 }

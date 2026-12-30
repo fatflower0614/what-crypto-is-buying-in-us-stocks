@@ -1,29 +1,28 @@
 {
- "rank": 22,
+ "rank": 25,
  "ticker": "MUU",
  "name": "Direxion Daily MU Bull 2X ETF",
- "total_yi": 0.6614,
- "contract_yi": 0.6538,
- "tokenized_yi": 0.0076,
- "rank_change_24h": 0,
+ "total_yi": 0.5621,
+ "contract_yi": 0.5561,
+ "tokenized_yi": 0.006,
+ "rank_change_24h": -3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6385,
-  "short_share": 0.3615
+  "long_share": 0.6397,
+  "short_share": 0.3603
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.55,
+ "share_pct": 0.44,
  "market_cap_yi": 16.5,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 3.4,
+ "tradfi_turnover_yi_usd": 1.56,
  "tradfi_sample": false,
  "etf_leverage": "2x多",
- "change_24h_pct": -8.99,
+ "change_24h_pct": -7.02,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.05,
   0.21,
   0.73,
-  0.66
+  0.66,
+  0.56
  ],
  "by_venue_yi": {
-  "Binance": 0.54,
+  "Binance": 0.46,
   "OKX": 0.04,
-  "Bitget": 0.04,
-  "trade.xyz": 0.01,
+  "Bitget": 0.03,
+  "trade.xyz": 0.02,
   "Gate": 0.02
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,7 +75,7 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -88,16 +88,16 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 9.6746312822e-06,
+   "rate_raw": 2.10147363139e-05,
    "interval_hours": 8,
-   "rate_8h": 9.6746312822e-06,
+   "rate_8h": 2.10147363139e-05,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000131,
+   "rate_raw": 5e-06,
    "interval_hours": 8.0,
-   "rate_8h": 0.000131,
+   "rate_8h": 5e-06,
    "max_leverage": 20
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 8.25214e-05,
+   "rate_raw": 5.00345e-05,
    "interval_hours": 1,
-   "rate_8h": 0.0006601712,
+   "rate_8h": 0.000400276,
    "max_leverage": 10
   }
  ],
@@ -483,11 +483,11 @@
   null,
   null,
   null,
-  null,
   0.05,
   0.05,
   0.21,
   0.73,
-  0.66
+  0.66,
+  0.56
  ]
 }

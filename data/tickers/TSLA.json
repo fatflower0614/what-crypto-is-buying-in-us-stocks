@@ -1,29 +1,28 @@
 {
- "rank": 27,
+ "rank": 21,
  "ticker": "TSLA",
  "name": "Tesla, Inc.",
- "total_yi": 0.5992,
- "contract_yi": 0.5479,
- "tokenized_yi": 0.0513,
- "rank_change_24h": -3,
+ "total_yi": 0.7344,
+ "contract_yi": 0.6844,
+ "tokenized_yi": 0.05,
+ "rank_change_24h": 6,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6943,
-  "short_share": 0.3057
+  "long_share": 0.6921,
+  "short_share": 0.3079
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.5,
- "market_cap_yi": 15250.9,
+ "share_pct": 0.57,
+ "market_cap_yi": 15188.1,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 60.36,
+ "tradfi_turnover_yi_usd": 33.63,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.25,
+ "change_24h_pct": -0.17,
  "change_venue": "Binance",
  "sector": "科技蓝筹",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.11,
   0.33,
   0.64,
-  0.6
+  0.6,
+  0.73
  ],
  "by_venue_yi": {
-  "Binance": 0.33,
-  "OKX": 0.08,
+  "Binance": 0.4,
+  "OKX": 0.1,
   "Bitget": 0.05,
-  "trade.xyz": 0.07,
-  "Gate": 0.06
+  "trade.xyz": 0.11,
+  "Gate": 0.08
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,7 +75,7 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -87,13 +87,6 @@
    "max_leverage": 25
   },
   {
-   "venue": "OKX",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
-   "rate_8h": 0.0,
-   "max_leverage": 50
-  },
-  {
    "venue": "trade.xyz",
    "rate_raw": 6.25e-06,
    "interval_hours": 1,
@@ -101,17 +94,24 @@
    "max_leverage": 20
   },
   {
-   "venue": "Bitget",
-   "rate_raw": 0.000142,
-   "interval_hours": 8.0,
-   "rate_8h": 0.000142,
-   "max_leverage": 100
+   "venue": "OKX",
+   "rate_raw": 0.0,
+   "interval_hours": 8,
+   "rate_8h": 0.0,
+   "max_leverage": 50
   },
   {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0,
+   "max_leverage": 100
+  },
+  {
+   "venue": "Bitget",
+   "rate_raw": 5.5e-05,
+   "interval_hours": 8.0,
+   "rate_8h": 5.5e-05,
    "max_leverage": 100
   }
  ],
@@ -483,11 +483,11 @@
   null,
   null,
   null,
-  null,
   0.24,
   0.11,
   0.33,
   0.64,
-  0.6
+  0.6,
+  0.73
  ]
 }

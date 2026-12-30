@@ -2,28 +2,27 @@
  "rank": 2,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 19.88,
- "contract_yi": 19.6594,
- "tokenized_yi": 0.2207,
+ "total_yi": 24.0455,
+ "contract_yi": 23.8279,
+ "tokenized_yi": 0.2176,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.2048,
-  "short_share": 0.7952
+  "long_share": 0.1764,
+  "short_share": 0.8236
  },
- "funding_8h_pct": -0.0059,
+ "funding_8h_pct": -0.01,
  "funding_venue": "Binance",
- "share_pct": 16.66,
- "market_cap_yi": 20606.0,
+ "share_pct": 18.81,
+ "market_cap_yi": 20095.4,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 169.51,
+ "tradfi_turnover_yi_usd": 75.6,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.92,
+ "change_24h_pct": -2.11,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   1.63,
   6.02,
   13.57,
-  19.88
+  19.88,
+  24.05
  ],
  "by_venue_yi": {
-  "Binance": 10.73,
-  "OKX": 4.09,
-  "Bitget": 1.43,
-  "trade.xyz": 2.87,
-  "Gate": 0.76
+  "Binance": 13.56,
+  "OKX": 4.6,
+  "Bitget": 1.68,
+  "trade.xyz": 3.3,
+  "Gate": 0.9
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,36 +75,36 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -5.907e-05,
+   "rate_raw": -9.962e-05,
    "interval_hours": 8,
-   "rate_8h": -5.907e-05,
+   "rate_8h": -9.962e-05,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": -2.91658689752e-05,
+   "rate_raw": -0.0001280114629831,
    "interval_hours": 8,
-   "rate_8h": -2.91658689752e-05,
+   "rate_8h": -0.0001280114629831,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -3.12308e-05,
+   "rate_raw": -1.84784e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0002498464,
+   "rate_8h": -0.0001478272,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": -0.000153,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": -0.000153,
    "max_leverage": 100
   },
   {
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · ANT",
-   "headline": "DeepSeek在1000美元测试中击败OpenAI和Anthropic，一位经济学家称这对AI交易意味着什么",
+   "headline": "SpaceX在被发现后停止使用Anthropic AI训练Grok 据《纽约时报》报道",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 03:03",
+   "time": "12-31 00:40",
    "tickers": [
     "ANT"
    ],
-   "url": "https://finance.yahoo.com/markets/article/deepseek-beat-openai-and-anthropic-in-a-1000-test-heres-what-one-economist-says-that-means-for-the-ai-trade-190348771.html?.tsrc=rss"
+   "url": "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Arthur Hayes称Anthropic和OpenAI是“烂生意”，但不会做空它们",
+   "headline": "马斯克上午称AI“实验室”“极其自命不凡” 随后SpaceX因被曝用Anthropic AI训练Grok下跌3%",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 09:54",
+   "time": "12-31 00:57",
    "tickers": [
     "ANT"
    ],
-   "url": "https://beincrypto.com/arthur-hayes-short-anthropic-openai/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "url": "https://247wallst.com/investing/2026/12/30/elon-musk-called-ai-labs-extremely-pretentious-this-morning-now-spacex-is-sliding-3-on-a-report-it-used-anthropics-ai-to-train-grok/?.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "分析师警告：Anthropic可主导AI，但仍可能是糟糕的投资",
+   "headline": "Dan Niles称 企业已在AI账单上转向“代币最小化” 这对Nvidia和Anthropic是坏消息",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 06:40",
+   "time": "12-31 00:52",
    "tickers": [
     "ANT"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-can-dominate-ai-and-still-be-a-terrible-investment-warns-analyst/cNdDIkbRafQ?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/companies-have-shifted-to-token-minimization-on-ai-bills-per-dan-niles-thats-bad-news-for-nvidia-and-anthropic?ref=yahoofinance&tlnk=yf-261230-qq4368q4&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -517,11 +517,11 @@
   null,
   null,
   null,
-  null,
   1.93,
   1.63,
   6.02,
   13.57,
-  19.88
+  19.88,
+  24.05
  ]
 }

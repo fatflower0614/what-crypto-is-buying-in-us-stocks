@@ -2,28 +2,27 @@
  "rank": 35,
  "ticker": "MSTU",
  "name": "MSTU",
- "total_yi": 0.3139,
- "contract_yi": 0.2162,
- "tokenized_yi": 0.0977,
- "rank_change_24h": 4,
+ "total_yi": 0.2898,
+ "contract_yi": 0.1973,
+ "tokenized_yi": 0.0925,
+ "rank_change_24h": 0,
  "long_short_accounts": {
-  "venue": "Binance",
-  "long_share": 0.6423,
-  "short_share": 0.3577
+  "venue": "Bitget",
+  "long_share": 0.5288,
+  "short_share": 0.4712
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": -0.0461,
  "funding_venue": "Binance",
- "share_pct": 0.26,
+ "share_pct": 0.23,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x多",
- "change_24h_pct": -2.05,
- "change_venue": "Binance",
+ "change_24h_pct": 0.68,
+ "change_venue": "Bitget",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.07,
   0.15,
   0.25,
-  0.31
+  0.31,
+  0.29
  ],
  "by_venue_yi": {
-  "Binance": 0.14,
-  "OKX": 0.03,
-  "Bitget": 0.14,
+  "Binance": 0.13,
+  "OKX": 0.02,
+  "Bitget": 0.13,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,29 +75,29 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": -0.00046078,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -0.00046078,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000251,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.000251,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0002925267527614,
+   "rate_raw": -0.000713098487253,
    "interval_hours": 8,
-   "rate_8h": -0.0002925267527614,
+   "rate_8h": -0.000713098487253,
    "max_leverage": 10
   },
   {
@@ -475,11 +475,11 @@
   null,
   null,
   null,
-  null,
   0.13,
   0.07,
   0.15,
   0.25,
-  0.31
+  0.31,
+  0.29
  ]
 }

@@ -1,29 +1,28 @@
 {
- "rank": 50,
+ "rank": 37,
  "ticker": "CYPH",
  "name": "Cypherpunk Technologies Inc.",
- "total_yi": 0.1665,
- "contract_yi": 0.1641,
- "tokenized_yi": 0.0024,
- "rank_change_24h": 21,
+ "total_yi": 0.2674,
+ "contract_yi": 0.2612,
+ "tokenized_yi": 0.0061,
+ "rank_change_24h": 13,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4556,
-  "short_share": 0.5444
+  "long_share": 0.4237,
+  "short_share": 0.5763
  },
- "funding_8h_pct": -0.329,
+ "funding_8h_pct": -0.4118,
  "funding_venue": "Binance",
- "share_pct": 0.14,
- "market_cap_yi": 2.0,
+ "share_pct": 0.21,
+ "market_cap_yi": 2.4,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 0.48,
+ "tradfi_turnover_yi_usd": 0.51,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 23.8,
+ "change_24h_pct": 24.49,
  "change_venue": "Binance",
  "sector": "其他",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.01,
   0.02,
   0.07,
-  0.17
+  0.17,
+  0.27
  ],
  "by_venue_yi": {
-  "Binance": 0.07,
-  "OKX": 0.06,
+  "Binance": 0.14,
+  "OKX": 0.08,
   "Bitget": 0.03,
   "trade.xyz": 0.0,
-  "Gate": 0.01
+  "Gate": 0.02
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,29 +75,29 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.00329006,
+   "rate_raw": -0.00411754,
    "interval_hours": 8,
-   "rate_8h": -0.00329006,
+   "rate_8h": -0.00411754,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0042174183173004,
+   "rate_raw": -0.0034979598134237,
    "interval_hours": 8,
-   "rate_8h": -0.0042174183173004,
+   "rate_8h": -0.0034979598134237,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.00093,
+   "rate_raw": -0.002838,
    "interval_hours": 8.0,
-   "rate_8h": 0.00093,
+   "rate_8h": -0.002838,
    "max_leverage": 20
   },
   {
@@ -475,11 +475,11 @@
   null,
   null,
   null,
-  null,
   0.01,
   0.01,
   0.02,
   0.07,
-  0.17
+  0.17,
+  0.27
  ]
 }

@@ -2,28 +2,27 @@
  "rank": 4,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 7.8229,
- "contract_yi": 7.6973,
- "tokenized_yi": 0.1256,
- "rank_change_24h": 1,
+ "total_yi": 8.4986,
+ "contract_yi": 8.3774,
+ "tokenized_yi": 0.1212,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7289,
-  "short_share": 0.2711
+  "long_share": 0.7282,
+  "short_share": 0.2718
  },
- "funding_8h_pct": 0.0183,
+ "funding_8h_pct": 0.0153,
  "funding_venue": "Binance",
- "share_pct": 6.56,
- "market_cap_yi": 8437.6,
+ "share_pct": 6.65,
+ "market_cap_yi": 8054.2,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 205.66,
+ "tradfi_turnover_yi_usd": 83.72,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -4.4,
+ "change_24h_pct": -3.49,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.66,
   2.86,
   5.99,
-  7.82
+  7.82,
+  8.5
  ],
  "by_venue_yi": {
-  "Binance": 4.56,
-  "OKX": 0.94,
-  "Bitget": 0.43,
-  "trade.xyz": 0.52,
-  "Gate": 1.37
+  "Binance": 5.04,
+  "OKX": 1.14,
+  "Bitget": 0.44,
+  "trade.xyz": 0.65,
+  "Gate": 1.23
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,43 +75,43 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00018271,
+   "rate_raw": 0.00015255,
    "interval_hours": 8,
-   "rate_8h": 0.00018271,
+   "rate_8h": 0.00015255,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0001863,
+   "rate_raw": 9.56e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0001863,
+   "rate_8h": 9.56e-05,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001820862799635,
+   "rate_raw": 0.0001118508234345,
    "interval_hours": 8,
-   "rate_8h": 0.0001820862799635,
+   "rate_8h": 0.0001118508234345,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 9.3192e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 7.45536e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000244,
+   "rate_raw": 9.2e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.000244,
+   "rate_8h": 9.2e-05,
    "max_leverage": 100
   }
  ],
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · MU",
-   "headline": "美光(MU)股价遭公允价值下调，分析师权衡AI需求与利润率风险",
+   "headline": "美光董事MaryAnn Wright上周出售近400万美元股票 中国芯片期限逼近 内存巨头一周下跌7%",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 11:08",
+   "time": "12-30 23:02",
    "tickers": [
     "MU"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-sees-fair-030826183.html?.tsrc=rss"
+   "url": "https://247wallst.com/investing/2026/12/30/micron-director-maryann-wright-sold-nearly-4-million-of-stock-last-week-now-the-memory-giant-has-fallen-7-in-a-week-as-a-china-chip-deadline-looms/?.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "美光科技(MU)持续下跌，原因在这里",
+   "headline": "Sandisk股票比美光承担更多内存价格风险",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 10:38",
+   "time": "12-30 22:20",
    "tickers": [
     "MU"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-keeps-declining-023837921.html?.tsrc=rss"
+   "url": "https://www.trefis.com/stock/mu/articles/640328/sandisk-stock-carries-more-memory-price-risk-than-micron/2026-12-30?.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "今日股市（12月29日）：纳指下滑，美光领跌科技股，美债收益率上升",
+   "headline": "你现在应该担心美光股票吗？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 07:40",
+   "time": "12-30 21:20",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/?.tsrc=rss"
+   "url": "https://www.trefis.com/stock/mu/articles/640181/should-you-be-worried-about-micron-stock-now/2026-12-30?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -517,11 +517,11 @@
   null,
   null,
   null,
-  null,
   0.75,
   0.66,
   2.86,
   5.99,
-  7.82
+  7.82,
+  8.5
  ]
 }

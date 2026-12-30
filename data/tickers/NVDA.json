@@ -2,28 +2,27 @@
  "rank": 5,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 6.0293,
- "contract_yi": 5.7474,
- "tokenized_yi": 0.282,
- "rank_change_24h": -1,
+ "total_yi": 6.6899,
+ "contract_yi": 6.3453,
+ "tokenized_yi": 0.3446,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7371,
-  "short_share": 0.2629
+  "long_share": 0.7601,
+  "short_share": 0.2399
  },
  "funding_8h_pct": 0.0134,
  "funding_venue": "Binance",
- "share_pct": 5.05,
- "market_cap_yi": 34044.0,
+ "share_pct": 5.23,
+ "market_cap_yi": 33626.4,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 190.81,
+ "tradfi_turnover_yi_usd": 89.07,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.27,
+ "change_24h_pct": -2.65,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   1.49,
   5.26,
   7.08,
-  6.03
+  6.03,
+  6.69
  ],
  "by_venue_yi": {
-  "Binance": 3.74,
-  "OKX": 1.04,
-  "Bitget": 0.45,
-  "trade.xyz": 0.54,
-  "Gate": 0.26
+  "Binance": 4.11,
+  "OKX": 1.15,
+  "Bitget": 0.47,
+  "trade.xyz": 0.63,
+  "Gate": 0.32
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,43 +75,43 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00013357,
+   "rate_raw": 0.00013356,
    "interval_hours": 8,
-   "rate_8h": 0.00013357,
+   "rate_8h": 0.00013356,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 7.24381009639e-05,
+   "rate_raw": 4.34648103665e-05,
    "interval_hours": 8,
-   "rate_8h": 7.24381009639e-05,
+   "rate_8h": 4.34648103665e-05,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 2.24077e-05,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 0.0001792616,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000203,
+   "rate_raw": 0.000108,
    "interval_hours": 8.0,
-   "rate_8h": 0.000203,
+   "rate_8h": 0.000108,
    "max_leverage": 100
   },
   {
    "venue": "Gate",
-   "rate_raw": 1.66e-05,
+   "rate_raw": 5e-07,
    "interval_hours": 8.0,
-   "rate_8h": 1.66e-05,
+   "rate_8h": 5e-07,
    "max_leverage": 100
   }
  ],
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · NVDA",
-   "headline": "预测：投资英伟达1万美元，到2027年底将值这么多",
+   "headline": "亚马逊持续上调英伟达芯片的租金 却不提高自家芯片租金",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 14:20",
+   "time": "12-31 00:51",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.fool.com/investing/2026/12/30/prediction-usd10-000-invested-in-nvidia-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss"
+   "url": "https://finance.yahoo.com/technology/ai/articles/amazon-keeps-raising-rent-nvidia-165111087.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "Ed Yardeni认为NVDA对OpenAI和Anthropic构成新威胁——称华尔街的悲观情绪对2027年有利",
+   "headline": "英伟达 vs. AMD：我预测5000美元投资其中一只 到2027年底价值更高",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 14:00",
+   "time": "12-31 00:35",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-nvda-new-threat-openai-anthropic-wall-street-bearish-mood-bullish-2027/cNdypb9Rafv?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/30/nvidia-vs-amd-my-prediction-is-that-a-usd5-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "特朗普AI雄心遭遇电力阻碍，NVDA、BE、GEV、EOSE受关注——美国最大电网运营商预警2027年风险",
+   "headline": "尽管存在科技股担忧 这位策略师为何看好Nvidia和Broadcom",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 13:29",
+   "time": "12-31 00:25",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-be-gev-eose-trump-ai-ambitions-power-snag-america-largest-grid-operator-2027-risks/cNdyoEgRaft?.tsrc=rss"
+   "url": "https://www.thestreet.com/investing/why-this-strategist-favors-nvidia-and-broadcom-despite-tech-fears?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -517,11 +517,11 @@
   null,
   null,
   null,
-  null,
   1.68,
   1.49,
   5.26,
   7.08,
-  6.03
+  6.03,
+  6.69
  ]
 }

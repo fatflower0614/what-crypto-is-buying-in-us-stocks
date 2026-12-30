@@ -1,29 +1,28 @@
 {
- "rank": 26,
+ "rank": 31,
  "ticker": "CRWV",
  "name": "CoreWeave, Inc. Class A",
- "total_yi": 0.6104,
- "contract_yi": 0.6014,
- "tokenized_yi": 0.009,
- "rank_change_24h": -3,
+ "total_yi": 0.3971,
+ "contract_yi": 0.3893,
+ "tokenized_yi": 0.0078,
+ "rank_change_24h": -5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5218,
-  "short_share": 0.4782
+  "long_share": 0.5279,
+  "short_share": 0.4721
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.51,
- "market_cap_yi": 325.4,
+ "share_pct": 0.31,
+ "market_cap_yi": 317.9,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 19.79,
+ "tradfi_turnover_yi_usd": 9.75,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -3.46,
+ "change_24h_pct": -5.46,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.03,
   0.18,
   0.66,
-  0.61
+  0.61,
+  0.4
  ],
  "by_venue_yi": {
-  "Binance": 0.42,
-  "OKX": 0.09,
+  "Binance": 0.27,
+  "OKX": 0.04,
   "Bitget": 0.02,
-  "trade.xyz": 0.06,
+  "trade.xyz": 0.05,
   "Gate": 0.02
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,7 +75,7 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -87,18 +87,18 @@
    "max_leverage": 25
   },
   {
-   "venue": "OKX",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
-   "rate_8h": 0.0,
-   "max_leverage": 20
-  },
-  {
    "venue": "trade.xyz",
    "rate_raw": 6.25e-06,
    "interval_hours": 1,
    "rate_8h": 5e-05,
    "max_leverage": 10
+  },
+  {
+   "venue": "OKX",
+   "rate_raw": 0.0,
+   "interval_hours": 8,
+   "rate_8h": 0.0,
+   "max_leverage": 20
   },
   {
    "venue": "Bitget",
@@ -483,11 +483,11 @@
   null,
   null,
   null,
-  null,
   0.04,
   0.03,
   0.18,
   0.66,
-  0.61
+  0.61,
+  0.4
  ]
 }

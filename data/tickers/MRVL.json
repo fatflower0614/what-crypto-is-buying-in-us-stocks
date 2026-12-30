@@ -1,29 +1,28 @@
 {
- "rank": 31,
+ "rank": 32,
  "ticker": "MRVL",
  "name": "Marvell Technology, Inc.",
- "total_yi": 0.3767,
- "contract_yi": 0.3694,
- "tokenized_yi": 0.0073,
- "rank_change_24h": -2,
+ "total_yi": 0.3668,
+ "contract_yi": 0.3599,
+ "tokenized_yi": 0.0068,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6173,
-  "short_share": 0.3827
+  "long_share": 0.6083,
+  "short_share": 0.3917
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0136,
  "funding_venue": "Binance",
- "share_pct": 0.32,
- "market_cap_yi": 1421.9,
+ "share_pct": 0.29,
+ "market_cap_yi": 1400.7,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 18.42,
+ "tradfi_turnover_yi_usd": 5.72,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.3,
+ "change_24h_pct": -0.66,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.05,
   0.25,
   0.43,
-  0.38
+  0.38,
+  0.37
  ],
  "by_venue_yi": {
-  "Binance": 0.26,
+  "Binance": 0.25,
   "OKX": 0.03,
   "Bitget": 0.03,
   "trade.xyz": 0.02,
   "Gate": 0.04
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,15 +75,15 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0001357,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0001357,
    "max_leverage": 50
   },
   {
@@ -95,16 +95,16 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000143,
+   "rate_raw": 0.000132,
    "interval_hours": 8.0,
-   "rate_8h": 0.000143,
+   "rate_8h": 0.000132,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 8.43700136717e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 8.43700136717e-05,
    "max_leverage": 50
   },
   {
@@ -483,11 +483,11 @@
   null,
   null,
   null,
-  null,
   0.05,
   0.05,
   0.25,
   0.43,
-  0.38
+  0.38,
+  0.37
  ]
 }

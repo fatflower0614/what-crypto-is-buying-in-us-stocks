@@ -2,28 +2,27 @@
  "rank": 3,
  "ticker": "SNDK",
  "name": "Sandisk Corporation",
- "total_yi": 9.0628,
- "contract_yi": 8.9092,
- "tokenized_yi": 0.1536,
+ "total_yi": 11.2373,
+ "contract_yi": 11.0702,
+ "tokenized_yi": 0.1671,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7198,
-  "short_share": 0.2802
+  "long_share": 0.7244,
+  "short_share": 0.2756
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0103,
  "funding_venue": "Binance",
- "share_pct": 7.6,
- "market_cap_yi": 998.3,
+ "share_pct": 8.79,
+ "market_cap_yi": 984.9,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 60.66,
+ "tradfi_turnover_yi_usd": 32.03,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.44,
+ "change_24h_pct": -0.26,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.57,
   3.42,
   12.44,
-  9.06
+  9.06,
+  11.24
  ],
  "by_venue_yi": {
-  "Binance": 5.03,
-  "OKX": 2.77,
-  "Bitget": 0.44,
-  "trade.xyz": 0.35,
-  "Gate": 0.48
+  "Binance": 6.21,
+  "OKX": 3.42,
+  "Bitget": 0.46,
+  "trade.xyz": 0.5,
+  "Gate": 0.65
  },
- "generated_at": "2026-12-30 14:42 +08:00",
+ "generated_at": "2026-12-31 01:06 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -75,36 +75,29 @@
   "events_cev": "ok",
   "stock_news_rss": "ok",
   "macro_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 0.00010276,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.00010276,
    "max_leverage": 75
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 0.00021390198688,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.00021390198688,
    "max_leverage": 75
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": 2.19e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 100
-  },
-  {
-   "venue": "Bitget",
-   "rate_raw": 0.000104,
-   "interval_hours": 8.0,
-   "rate_8h": 0.000104,
+   "rate_8h": 2.19e-05,
    "max_leverage": 100
   },
   {
@@ -113,6 +106,13 @@
    "interval_hours": 1,
    "rate_8h": 5e-05,
    "max_leverage": 10
+  },
+  {
+   "venue": "Bitget",
+   "rate_raw": 0.000125,
+   "interval_hours": 8.0,
+   "rate_8h": 0.000125,
+   "max_leverage": 100
   }
  ],
  "max_leverage_by_venue": {
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · SNDK",
-   "headline": "预测：投资闪迪和美光1000美元，到2027年底将值这么多",
+   "headline": "集邦咨询预计NAND价格下跌3%至8% 2027年供应过剩 SanDisk先于美光AI内存感受到影响",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 08:20",
+   "time": "12-31 00:11",
    "tickers": [
     "SNDK"
    ],
-   "url": "https://www.fool.com/investing/2026/12/29/prediction-a-usd1-000-investment-in-sandisk-and-micron-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/trendforce-sees-nand-prices-falling-3-to-8-and-a-2027-oversupply-sandisk-feels-it-before-microns-ai-memory-does?ref=yahoofinance&tlnk=yf-261230-g6hhqw7m&.tsrc=rss"
   },
   {
    "kicker": "个股 · SNDK",
-   "headline": "TrendForce预计闪存价格最高下跌8%，闪迪56%业务暴露于风险",
+   "headline": "SanDisk是2026年标普500指数表现第二佳股票 2027年能否成为最佳？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 05:19",
+   "time": "12-30 23:36",
    "tickers": [
     "SNDK"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-flash-prices-falling-211937605.html?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/30/sandisk-was-the-second-best-s-and-p-500-performer-in-2026-can-it-be-the-best-in-2027/?.tsrc=rss"
   },
   {
    "kicker": "个股 · SNDK",
-   "headline": "美光vs.闪迪：一只AI股票2027年可能涨得更高",
+   "headline": "闪存价格下季度或下跌8% SanDisk股价已跌70%",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 03:00",
+   "time": "12-30 22:37",
    "tickers": [
     "SNDK"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-sandisk-one-ai-190000680.html?.tsrc=rss"
+   "url": "https://247wallst.com/investing/2026/12/30/sandisk-stock-is-down-70-as-flash-prices-could-drop-8-next-quarter/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -517,11 +517,11 @@
   null,
   null,
   null,
-  null,
   0.89,
   0.57,
   3.42,
   12.44,
-  9.06
+  9.06,
+  11.24
  ]
 }
