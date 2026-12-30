@@ -2,24 +2,24 @@
  "rank": 1,
  "ticker": "SOXL",
  "name": "Direxion Daily Semiconductor Bull 3X ETF",
- "total_yi": 26.2489,
- "contract_yi": 25.7275,
- "tokenized_yi": 0.5215,
+ "total_yi": 27.2938,
+ "contract_yi": 26.7031,
+ "tokenized_yi": 0.5907,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7196,
-  "short_share": 0.2804
+  "long_share": 0.7375,
+  "short_share": 0.2625
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 22.11,
- "market_cap_yi": 154.7,
+ "share_pct": 22.88,
+ "market_cap_yi": 161.5,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 49.06,
+ "tradfi_turnover_yi_usd": 51.12,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
- "change_24h_pct": -5.89,
+ "change_24h_pct": -4.14,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.56,
   11.17,
   26.58,
-  26.25
+  27.29
  ],
  "by_venue_yi": {
-  "Binance": 14.56,
-  "OKX": 5.74,
-  "Bitget": 3.57,
-  "trade.xyz": 0.83,
-  "Gate": 1.56
+  "Binance": 15.18,
+  "OKX": 5.49,
+  "Bitget": 4.25,
+  "trade.xyz": 0.74,
+  "Gate": 1.63
  },
- "generated_at": "2026-12-30 05:52 +08:00",
+ "generated_at": "2026-12-30 14:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,9 +88,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 3.97554320136e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 3.97554320136e-05,
    "max_leverage": 50
   },
   {
@@ -125,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · SOXL",
-   "headline": "SOXL自2021年以来已两次暴跌90%。卖出长期看跌期权还有效吗？",
+   "headline": "SOXL自2021年以来两次暴跌90%，卖出长期看跌期权还能奏效吗？",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-28 20:00",
@@ -136,7 +136,7 @@
   },
   {
    "kicker": "个股 · SOXL",
-   "headline": "Kash Patel的披露显示，特朗普说“绝佳买入时机”当天有大笔SOXL买入",
+   "headline": "Kash Patel的披露显示，在特朗普称“买入好时机”当天，他大举买入SOXL",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-10 20:07",
@@ -147,7 +147,7 @@
   },
   {
    "kicker": "个股 · SOXL",
-   "headline": "SOXL暴跌32%，创史上第三差单日表现，较6月纪录下跌90%。其追踪的芯片指数下跌43%",
+   "headline": "SOXL暴跌32%，创史上第三差单日表现，较6月纪录下跌90%；其追踪的芯片指数下跌43%",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "11-21 06:03",
@@ -522,6 +522,6 @@
   1.56,
   11.17,
   26.58,
-  26.25
+  27.29
  ]
 }

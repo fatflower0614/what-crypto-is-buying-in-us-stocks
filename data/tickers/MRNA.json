@@ -1,25 +1,25 @@
 {
- "rank": 44,
+ "rank": 43,
  "ticker": "MRNA",
  "name": "Moderna, Inc.",
- "total_yi": 0.2219,
- "contract_yi": 0.2172,
- "tokenized_yi": 0.0047,
- "rank_change_24h": 5,
+ "total_yi": 0.2236,
+ "contract_yi": 0.2191,
+ "tokenized_yi": 0.0046,
+ "rank_change_24h": 6,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5115,
-  "short_share": 0.4885
+  "long_share": 0.5615,
+  "short_share": 0.4385
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
  "share_pct": 0.19,
  "market_cap_yi": 950.1,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 21.01,
+ "tradfi_turnover_yi_usd": 21.1,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 7.42,
+ "change_24h_pct": 7.78,
  "change_venue": "Binance",
  "sector": "其他",
  "turnover_30d_yi": [
@@ -56,12 +56,12 @@
  ],
  "by_venue_yi": {
   "Binance": 0.13,
-  "OKX": 0.03,
+  "OKX": 0.04,
   "Bitget": 0.01,
   "trade.xyz": 0.05,
   "Gate": 0.0
  },
- "generated_at": "2026-12-30 05:52 +08:00",
+ "generated_at": "2026-12-30 14:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 05:52 +08:00",
+ "generated_at": "2026-12-30 14:42 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -17,81 +17,81 @@
   "headline": "llm:deepseek-v4-flash-0731",
   "okx_strip": "ok"
  },
- "headline_answer": "币圈美股今日买最多的是SOXL和ANT，主线事件为美国打击古巴、涉华AI芯片法案将自动成为法律；与传统美股比，SOXL是币圈独热，ANT两边都热。",
- "total_yi": 118.7,
+ "headline_answer": "今日币圈美股在买 SOXL 与 ANT；宏观主线为古巴袭击事件、芯片法案将自动成为法律。与传统美股不同，SPY 居首但币圈靠后，ANT 两边同热。",
+ "total_yi": 119.31,
  "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，USD1 不计；含 rToken/bStocks/Gate gStocks/xStocks 与 Ondo/X 前缀代币化现货",
- "top10_share_pct": 75.1,
+ "top10_share_pct": 76.4,
  "ticker_count": 3143,
  "compare_mode": "stocks_side_by_side",
  "ticker_strip": [
   {
    "symbol": "BTC",
    "label": "BTC 永续",
-   "turnover_yi": 201.9,
+   "turnover_yi": 219.2,
    "kind": "crypto"
   },
   {
    "symbol": "ETH",
    "label": "ETH 永续",
-   "turnover_yi": 147.3,
+   "turnover_yi": 156.4,
    "kind": "crypto"
   },
   {
    "symbol": "HYPE",
    "label": "HYPE 永续",
-   "turnover_yi": 11.4,
+   "turnover_yi": 12.7,
    "kind": "crypto"
   },
   {
    "symbol": "SOXL",
    "label": "SOXL",
-   "turnover_yi": 26.25,
+   "turnover_yi": 27.29,
    "kind": "stock"
   },
   {
    "symbol": "ANT",
    "label": "ANT",
-   "turnover_yi": 18.76,
+   "turnover_yi": 19.88,
    "kind": "stock"
   },
   {
    "symbol": "SNDK",
    "label": "SNDK",
-   "turnover_yi": 9.47,
+   "turnover_yi": 9.06,
    "kind": "stock"
   },
   {
    "symbol": "MU",
    "label": "MU",
-   "turnover_yi": 7.35,
+   "turnover_yi": 7.82,
    "kind": "stock"
   },
   {
    "symbol": "NVDA",
    "label": "NVDA",
-   "turnover_yi": 6.05,
+   "turnover_yi": 6.03,
    "kind": "stock"
   },
   {
    "symbol": "SOXS",
    "label": "SOXS",
-   "turnover_yi": 5.74,
+   "turnover_yi": 5.44,
    "kind": "stock"
   },
   {
    "symbol": "XAU",
    "label": "黄金",
-   "turnover_yi": 19.7,
+   "turnover_yi": 21.5,
    "kind": "commodity"
   },
   {
    "symbol": "WTI",
    "label": "石油",
-   "turnover_yi": 3.0,
+   "turnover_yi": 3.4,
    "kind": "commodity"
   }
  ],
- "leveraged_etf_yi": 42.98,
- "leveraged_etf_share_pct": 36.2,
- "leveraged_etf_count": 60
+ "leveraged_etf_yi": 41.96,
+ "leveraged_etf_share_pct": 35.2,
+ "leveraged_etf_count": 59
 }

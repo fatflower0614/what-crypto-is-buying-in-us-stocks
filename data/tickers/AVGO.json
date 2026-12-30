@@ -1,25 +1,25 @@
 {
- "rank": 29,
+ "rank": 28,
  "ticker": "AVGO",
  "name": "Broadcom Inc.",
- "total_yi": 0.4312,
- "contract_yi": 0.4114,
- "tokenized_yi": 0.0198,
- "rank_change_24h": 3,
+ "total_yi": 0.444,
+ "contract_yi": 0.4218,
+ "tokenized_yi": 0.0222,
+ "rank_change_24h": 4,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5157,
-  "short_share": 0.4843
+  "long_share": 0.4979,
+  "short_share": 0.5021
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.36,
+ "share_pct": 0.37,
  "market_cap_yi": 19333.0,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 52.51,
+ "tradfi_turnover_yi_usd": 52.86,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.44,
+ "change_24h_pct": -0.56,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.05,
   0.24,
   0.41,
-  0.43
+  0.44
  ],
  "by_venue_yi": {
   "Binance": 0.28,
-  "OKX": 0.04,
+  "OKX": 0.05,
   "Bitget": 0.03,
   "trade.xyz": 0.02,
-  "Gate": 0.06
+  "Gate": 0.07
  },
- "generated_at": "2026-12-30 05:52 +08:00",
+ "generated_at": "2026-12-30 14:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -102,16 +102,16 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": 2e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 2e-05,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 7.3041e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 5.84328e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   }
  ],
@@ -488,6 +488,6 @@
   0.05,
   0.24,
   0.41,
-  0.43
+  0.44
  ]
 }

@@ -2,24 +2,24 @@
  "rank": 5,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 6.0527,
- "contract_yi": 5.7678,
- "tokenized_yi": 0.2849,
+ "total_yi": 6.0293,
+ "contract_yi": 5.7474,
+ "tokenized_yi": 0.282,
  "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7242,
-  "short_share": 0.2758
+  "long_share": 0.7371,
+  "short_share": 0.2629
  },
- "funding_8h_pct": 0.0096,
+ "funding_8h_pct": 0.0134,
  "funding_venue": "Binance",
- "share_pct": 5.1,
+ "share_pct": 5.05,
  "market_cap_yi": 34044.0,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 188.33,
+ "tradfi_turnover_yi_usd": 190.81,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.04,
+ "change_24h_pct": -1.27,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.49,
   5.26,
   7.08,
-  6.05
+  6.03
  ],
  "by_venue_yi": {
-  "Binance": 3.72,
-  "OKX": 1.12,
-  "Bitget": 0.48,
-  "trade.xyz": 0.47,
-  "Gate": 0.27
+  "Binance": 3.74,
+  "OKX": 1.04,
+  "Bitget": 0.45,
+  "trade.xyz": 0.54,
+  "Gate": 0.26
  },
- "generated_at": "2026-12-30 05:52 +08:00",
+ "generated_at": "2026-12-30 14:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,37 +81,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 9.612e-05,
+   "rate_raw": 0.00013357,
    "interval_hours": 8,
-   "rate_8h": 9.612e-05,
+   "rate_8h": 0.00013357,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 3.69514053837e-05,
+   "rate_raw": 7.24381009639e-05,
    "interval_hours": 8,
-   "rate_8h": 3.69514053837e-05,
+   "rate_8h": 7.24381009639e-05,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.42172e-05,
+   "rate_raw": 2.24077e-05,
    "interval_hours": 1,
-   "rate_8h": 0.0001137376,
+   "rate_8h": 0.0001792616,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000137,
+   "rate_raw": 0.000203,
    "interval_hours": 8.0,
-   "rate_8h": 0.000137,
+   "rate_8h": 0.000203,
    "max_leverage": 100
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": 1.66e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 1.66e-05,
    "max_leverage": 100
   }
  ],
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · NVDA",
-   "headline": "迈克尔·伯里警告英伟达，其担保额达118B美元",
+   "headline": "预测：投资英伟达1万美元，到2027年底将值这么多",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 05:33",
+   "time": "12-30 14:20",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-nvidia-guarantees-213304110.html?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/30/prediction-usd10-000-invested-in-nvidia-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "英伟达面临芯片竞争加剧，客户权衡谷歌与AMD - 路透",
+   "headline": "Ed Yardeni认为NVDA对OpenAI和Anthropic构成新威胁——称华尔街的悲观情绪对2027年有利",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 05:30",
+   "time": "12-30 14:00",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html?.tsrc=rss"
+   "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-nvda-new-threat-openai-anthropic-wall-street-bearish-mood-bullish-2027/cNdypb9Rafv?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "Gene Munster：黄仁勋明年离职“被摆上台面”，连英伟达多头也接受交接",
+   "headline": "特朗普AI雄心遭遇电力阻碍，NVDA、BE、GEV、EOSE受关注——美国最大电网运营商预警2027年风险",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 05:07",
+   "time": "12-30 13:29",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.tikr.com/blog/jensen-huang-leaving-is-on-the-table-next-year-per-gene-munster-even-an-nvidia-bull-allows-a-handoff?ref=yahoofinance&tlnk=yf-261229-365mg7rc&.tsrc=rss"
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-be-gev-eose-trump-ai-ambitions-power-snag-america-largest-grid-operator-2027-risks/cNdyoEgRaft?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   1.49,
   5.26,
   7.08,
-  6.05
+  6.03
  ]
 }

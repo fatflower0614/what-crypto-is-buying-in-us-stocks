@@ -1,25 +1,25 @@
 {
- "rank": 17,
+ "rank": 16,
  "ticker": "CRCL",
  "name": "Circle Internet Group, Inc. Class A",
- "total_yi": 0.8841,
- "contract_yi": 0.8207,
- "tokenized_yi": 0.0634,
- "rank_change_24h": 2,
+ "total_yi": 0.9106,
+ "contract_yi": 0.8319,
+ "tokenized_yi": 0.0787,
+ "rank_change_24h": 3,
  "long_short_accounts": {
   "venue": "Binance",
   "long_share": 0.7791,
   "short_share": 0.2209
  },
- "funding_8h_pct": 0.0148,
+ "funding_8h_pct": 0.0062,
  "funding_venue": "Binance",
- "share_pct": 0.74,
+ "share_pct": 0.76,
  "market_cap_yi": 118.7,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 2.91,
+ "tradfi_turnover_yi_usd": 2.95,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.81,
+ "change_24h_pct": -2.23,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.36,
   0.7,
   0.89,
-  0.88
+  0.91
  ],
  "by_venue_yi": {
-  "Binance": 0.52,
-  "OKX": 0.12,
-  "Bitget": 0.07,
+  "Binance": 0.54,
+  "OKX": 0.13,
+  "Bitget": 0.06,
   "trade.xyz": 0.13,
   "Gate": 0.05
  },
- "generated_at": "2026-12-30 05:52 +08:00",
+ "generated_at": "2026-12-30 14:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00014828,
+   "rate_raw": 6.164e-05,
    "interval_hours": 8,
-   "rate_8h": 0.00014828,
+   "rate_8h": 6.164e-05,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.6516e-05,
+   "rate_raw": 8.3167e-06,
    "interval_hours": 1,
-   "rate_8h": 0.000132128,
+   "rate_8h": 6.65336e-05,
    "max_leverage": 10
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001166767872628,
+   "rate_raw": 0.0001674487744975,
    "interval_hours": 8,
-   "rate_8h": 0.0001166767872628,
+   "rate_8h": 0.0001674487744975,
    "max_leverage": 50
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000163,
+   "rate_raw": 0.000123,
    "interval_hours": 8.0,
-   "rate_8h": 0.000163,
+   "rate_8h": 0.000123,
    "max_leverage": 50
   },
   {
@@ -488,6 +488,6 @@
   0.36,
   0.7,
   0.89,
-  0.88
+  0.91
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 05:52 +08:00",
+ "generated_at": "2026-12-30 14:42 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -21,8 +21,8 @@
   {
    "company": "OpenAI",
    "code": "OPENAI",
-   "turnover_usd": 14364261.94,
-   "turnover_yi": 0.14,
+   "turnover_usd": 14661266.16,
+   "turnover_yi": 0.15,
    "venues": [
     "Binance",
     "Bitget",
@@ -35,7 +35,7 @@
   {
    "company": "Kalshi",
    "code": "KALSHI",
-   "turnover_usd": 407773.61,
+   "turnover_usd": 407860.92,
    "turnover_yi": 0.0,
    "venues": [
     "Gate",
@@ -46,7 +46,7 @@
   {
    "company": "Anduril",
    "code": "ANDURIL",
-   "turnover_usd": 197639.46,
+   "turnover_usd": 190100.42,
    "turnover_yi": 0.0,
    "venues": [
     "Gate",
@@ -57,7 +57,7 @@
   {
    "company": "Neuralink",
    "code": "NEURALINK",
-   "turnover_usd": 157636.0,
+   "turnover_usd": 188735.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -65,22 +65,9 @@
    "note": "马斯克旗下植入式脑机接口公司"
   },
   {
-   "company": "Moonshot AI",
-   "code": "MOONSHOT",
-   "turnover_usd": 50620.92,
-   "turnover_yi": 0.0,
-   "venues": [
-    "Binance",
-    "Bitget",
-    "Gate",
-    "OKX"
-   ],
-   "note": "月之暗面，Kimi 背后中国大模型公司"
-  },
-  {
    "company": "Oura",
    "code": "OURA",
-   "turnover_usd": 48583.15,
+   "turnover_usd": 133146.46,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -91,9 +78,22 @@
    "note": "芬兰智能健康监测戒指硬件厂商"
   },
   {
+   "company": "Moonshot AI",
+   "code": "MOONSHOT",
+   "turnover_usd": 63017.69,
+   "turnover_yi": 0.0,
+   "venues": [
+    "Binance",
+    "Bitget",
+    "Gate",
+    "OKX"
+   ],
+   "note": "月之暗面，Kimi 背后中国大模型公司"
+  },
+  {
    "company": "Polymarket",
    "code": "POLYMARKET",
-   "turnover_usd": 19755.8,
+   "turnover_usd": 25493.95,
    "turnover_yi": 0.0,
    "venues": [
     "Bitget",
@@ -104,7 +104,7 @@
   {
    "company": "Stripe",
    "code": "STRIPE",
-   "turnover_usd": 19519.53,
+   "turnover_usd": 14882.05,
    "turnover_yi": 0.0,
    "venues": [
     "trade.xyz"
@@ -114,7 +114,7 @@
   {
    "company": "DeepSeek",
    "code": "DEEPSEEK",
-   "turnover_usd": 9420.0,
+   "turnover_usd": 9917.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -124,7 +124,7 @@
   {
    "company": "Dangote",
    "code": "DANGOTE",
-   "turnover_usd": 1672.0,
+   "turnover_usd": 5971.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"

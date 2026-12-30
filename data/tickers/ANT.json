@@ -2,24 +2,24 @@
  "rank": 2,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 18.7629,
- "contract_yi": 18.5474,
- "tokenized_yi": 0.2156,
+ "total_yi": 19.88,
+ "contract_yi": 19.6594,
+ "tokenized_yi": 0.2207,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.1818,
-  "short_share": 0.8182
+  "long_share": 0.2048,
+  "short_share": 0.7952
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": -0.0059,
  "funding_venue": "Binance",
- "share_pct": 15.81,
+ "share_pct": 16.66,
  "market_cap_yi": 20606.0,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 166.21,
+ "tradfi_turnover_yi_usd": 169.51,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.96,
+ "change_24h_pct": -2.92,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.63,
   6.02,
   13.57,
-  18.76
+  19.88
  ],
  "by_venue_yi": {
-  "Binance": 10.15,
-  "OKX": 3.85,
-  "Bitget": 1.34,
-  "trade.xyz": 2.71,
-  "Gate": 0.71
+  "Binance": 10.73,
+  "OKX": 4.09,
+  "Bitget": 1.43,
+  "trade.xyz": 2.87,
+  "Gate": 0.76
  },
- "generated_at": "2026-12-30 05:52 +08:00",
+ "generated_at": "2026-12-30 14:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,23 +81,23 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": -5.907e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -5.907e-05,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": -2.91658689752e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -2.91658689752e-05,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": -3.12308e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": -0.0002498464,
    "max_leverage": 10
   },
   {
@@ -125,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · ANT",
-   "headline": "DeepSeek在1,000美元测试中击败OpenAI和Anthropic。一位经济学家解读这对AI交易意味着什么",
+   "headline": "DeepSeek在1000美元测试中击败OpenAI和Anthropic，一位经济学家称这对AI交易意味着什么",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-30 03:03",
@@ -136,25 +136,25 @@
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Anthropic在隐私批评声中取消Claude桌面版“防欺诈测试”",
+   "headline": "Arthur Hayes称Anthropic和OpenAI是“烂生意”，但不会做空它们",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 01:59",
+   "time": "12-30 09:54",
    "tickers": [
     "ANT"
    ],
-   "url": "https://finance.yahoo.com/technology/article/anthropic-axes-claude-desktop-fraud-prevention-test-amid-privacy-criticism-175927406.html?.tsrc=rss"
+   "url": "https://beincrypto.com/arthur-hayes-short-anthropic-openai/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Anthropic步入2027年之际面临意想不到的挑战",
+   "headline": "分析师警告：Anthropic可主导AI，但仍可能是糟糕的投资",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 05:02",
+   "time": "12-30 06:40",
    "tickers": [
     "ANT"
    ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-faces-unexpected-challenge-heading-210242206.html?.tsrc=rss"
+   "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-can-dominate-ai-and-still-be-a-terrible-investment-warns-analyst/cNdDIkbRafQ?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   1.63,
   6.02,
   13.57,
-  18.76
+  19.88
  ]
 }

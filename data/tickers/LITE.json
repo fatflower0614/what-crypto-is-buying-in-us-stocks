@@ -2,24 +2,24 @@
  "rank": 37,
  "ticker": "LITE",
  "name": "Lumentum Holdings, Inc.",
- "total_yi": 0.303,
- "contract_yi": 0.2968,
- "tokenized_yi": 0.0062,
+ "total_yi": 0.2676,
+ "contract_yi": 0.2621,
+ "tokenized_yi": 0.0056,
  "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5842,
-  "short_share": 0.4158
+  "long_share": 0.594,
+  "short_share": 0.406
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.26,
+ "share_pct": 0.22,
  "market_cap_yi": 575.9,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 17.79,
+ "tradfi_turnover_yi_usd": 18.07,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.47,
+ "change_24h_pct": -1.68,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.02,
   0.12,
   0.3,
-  0.3
+  0.27
  ],
  "by_venue_yi": {
-  "Binance": 0.21,
-  "OKX": 0.03,
+  "Binance": 0.19,
+  "OKX": 0.02,
   "Bitget": 0.02,
   "trade.xyz": 0.01,
-  "Gate": 0.04
+  "Gate": 0.03
  },
- "generated_at": "2026-12-30 05:52 +08:00",
+ "generated_at": "2026-12-30 14:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -109,9 +109,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -1.852e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": -1.4816e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   }
  ],
@@ -488,6 +488,6 @@
   0.02,
   0.12,
   0.3,
-  0.3
+  0.27
  ]
 }

@@ -2,24 +2,24 @@
  "rank": 23,
  "ticker": "NBIS",
  "name": "Nebius Group N.V. Class A",
- "total_yi": 0.6752,
- "contract_yi": 0.6597,
- "tokenized_yi": 0.0155,
+ "total_yi": 0.651,
+ "contract_yi": 0.6356,
+ "tokenized_yi": 0.0154,
  "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6423,
-  "short_share": 0.3577
+  "long_share": 0.6415,
+  "short_share": 0.3585
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0181,
  "funding_venue": "Binance",
- "share_pct": 0.57,
+ "share_pct": 0.55,
  "market_cap_yi": 274.9,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 9.86,
+ "tradfi_turnover_yi_usd": 10.1,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.81,
+ "change_24h_pct": -3.18,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.07,
   0.34,
   0.63,
-  0.68
+  0.65
  ],
  "by_venue_yi": {
-  "Binance": 0.47,
+  "Binance": 0.46,
   "OKX": 0.02,
   "Bitget": 0.04,
   "trade.xyz": 0.07,
   "Gate": 0.06
  },
- "generated_at": "2026-12-30 05:52 +08:00",
+ "generated_at": "2026-12-30 14:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,9 +81,9 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 0.00018111,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.00018111,
    "max_leverage": 25
   },
   {
@@ -102,16 +102,16 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 1e-06,
+   "rate_raw": 0.0002,
    "interval_hours": 8.0,
-   "rate_8h": 1e-06,
+   "rate_8h": 0.0002,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 7.86708192366e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 7.86708192366e-05,
    "max_leverage": 20
   }
  ],
@@ -488,6 +488,6 @@
   0.07,
   0.34,
   0.63,
-  0.68
+  0.65
  ]
 }

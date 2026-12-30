@@ -2,24 +2,24 @@
  "rank": 38,
  "ticker": "GPRO",
  "name": "GPRO",
- "total_yi": 0.3011,
- "contract_yi": 0.2909,
- "tokenized_yi": 0.0102,
+ "total_yi": 0.2623,
+ "contract_yi": 0.2547,
+ "tokenized_yi": 0.0076,
  "rank_change_24h": -10,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4377,
-  "short_share": 0.5623
+  "long_share": 0.4608,
+  "short_share": 0.5392
  },
- "funding_8h_pct": -0.0858,
+ "funding_8h_pct": 0.0627,
  "funding_venue": "Binance",
- "share_pct": 0.25,
+ "share_pct": 0.22,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -9.98,
+ "change_24h_pct": -14.41,
  "change_venue": "Binance",
  "sector": "其他",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.01,
   0.06,
   0.5,
-  0.3
+  0.26
  ],
  "by_venue_yi": {
-  "Binance": 0.2,
-  "OKX": 0.08,
+  "Binance": 0.17,
+  "OKX": 0.07,
   "Bitget": 0.01,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-30 05:52 +08:00",
+ "generated_at": "2026-12-30 14:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,16 +81,16 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.00085826,
+   "rate_raw": 0.0006268,
    "interval_hours": 8,
-   "rate_8h": -0.00085826,
+   "rate_8h": 0.0006268,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0013705911979321,
+   "rate_raw": 0.0016216504055546,
    "interval_hours": 8,
-   "rate_8h": -0.0013705911979321,
+   "rate_8h": 0.0016216504055546,
    "max_leverage": 20
   },
   {
@@ -480,6 +480,6 @@
   0.01,
   0.06,
   0.5,
-  0.3
+  0.26
  ]
 }

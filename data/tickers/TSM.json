@@ -1,17 +1,17 @@
 {
- "rank": 42,
+ "rank": 39,
  "ticker": "TSM",
  "name": "TSM",
- "total_yi": 0.242,
- "contract_yi": 0.2375,
- "tokenized_yi": 0.0045,
- "rank_change_24h": -1,
+ "total_yi": 0.2389,
+ "contract_yi": 0.2334,
+ "tokenized_yi": 0.0055,
+ "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7392,
-  "short_share": 0.2608
+  "long_share": 0.7266,
+  "short_share": 0.2734
  },
- "funding_8h_pct": 0.0137,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
  "share_pct": 0.2,
  "market_cap_yi": null,
@@ -19,7 +19,7 @@
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.38,
+ "change_24h_pct": -0.07,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -61,7 +61,7 @@
   "trade.xyz": 0.03,
   "Gate": 0.03
  },
- "generated_at": "2026-12-30 05:52 +08:00",
+ "generated_at": "2026-12-30 14:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,37 +81,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0001371,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0001371,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.36056e-05,
+   "rate_raw": 1.3306e-05,
    "interval_hours": 1,
-   "rate_8h": 0.0001088448,
+   "rate_8h": 0.000106448,
    "max_leverage": 10
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0002196,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0002196,
+   "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001806858010916,
+   "rate_raw": 7.31151082808e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0001806858010916,
+   "rate_8h": 7.31151082808e-05,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000115,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.000115,
+   "rate_8h": 0.0,
    "max_leverage": 20
   }
  ],

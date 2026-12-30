@@ -1,25 +1,25 @@
 {
- "rank": 40,
+ "rank": 41,
  "ticker": "CBRS",
  "name": "Cerebras Systems, Inc. Class A",
- "total_yi": 0.254,
- "contract_yi": 0.2497,
- "tokenized_yi": 0.0043,
- "rank_change_24h": -5,
+ "total_yi": 0.2365,
+ "contract_yi": 0.2316,
+ "tokenized_yi": 0.0049,
+ "rank_change_24h": -6,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5873,
-  "short_share": 0.4127
+  "long_share": 0.5791,
+  "short_share": 0.4209
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.21,
+ "share_pct": 0.2,
  "market_cap_yi": 285.6,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 5.4,
+ "tradfi_turnover_yi_usd": 5.44,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -4.7,
+ "change_24h_pct": -4.51,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.01,
   0.06,
   0.35,
-  0.25
+  0.24
  ],
  "by_venue_yi": {
-  "Binance": 0.19,
+  "Binance": 0.18,
   "OKX": 0.02,
   "Bitget": 0.01,
-  "trade.xyz": 0.03,
+  "trade.xyz": 0.02,
   "Gate": 0.01
  },
- "generated_at": "2026-12-30 05:52 +08:00",
+ "generated_at": "2026-12-30 14:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,9 +88,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -1.49099e-05,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": -0.0001192792,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   },
   {
@@ -488,6 +488,6 @@
   0.01,
   0.06,
   0.35,
-  0.25
+  0.24
  ]
 }
