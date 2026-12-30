@@ -2,24 +2,24 @@
  "rank": 4,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 8.4986,
- "contract_yi": 8.3774,
- "tokenized_yi": 0.1212,
+ "total_yi": 8.3753,
+ "contract_yi": 8.2608,
+ "tokenized_yi": 0.1145,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7282,
-  "short_share": 0.2718
+  "long_share": 0.7321,
+  "short_share": 0.2679
  },
- "funding_8h_pct": 0.0153,
+ "funding_8h_pct": 0.0231,
  "funding_venue": "Binance",
- "share_pct": 6.65,
+ "share_pct": 6.42,
  "market_cap_yi": 8054.2,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 83.72,
+ "tradfi_turnover_yi_usd": 175.38,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -3.49,
+ "change_24h_pct": -2.04,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   2.86,
   5.99,
   7.82,
-  8.5
+  8.38
  ],
  "by_venue_yi": {
-  "Binance": 5.04,
-  "OKX": 1.14,
-  "Bitget": 0.44,
-  "trade.xyz": 0.65,
-  "Gate": 1.23
+  "Binance": 4.92,
+  "OKX": 1.18,
+  "Bitget": 0.43,
+  "trade.xyz": 0.59,
+  "Gate": 1.26
  },
- "generated_at": "2026-12-31 01:06 +08:00",
+ "generated_at": "2026-12-31 07:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,23 +81,23 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00015255,
+   "rate_raw": 0.00023115,
    "interval_hours": 8,
-   "rate_8h": 0.00015255,
+   "rate_8h": 0.00023115,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 9.56e-05,
+   "rate_raw": 0.0001546,
    "interval_hours": 8.0,
-   "rate_8h": 9.56e-05,
+   "rate_8h": 0.0001546,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001118508234345,
+   "rate_raw": 0.0001714146906978,
    "interval_hours": 8,
-   "rate_8h": 0.0001118508234345,
+   "rate_8h": 0.0001714146906978,
    "max_leverage": 50
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 9.2e-05,
+   "rate_raw": 5.3e-05,
    "interval_hours": 8.0,
-   "rate_8h": 9.2e-05,
+   "rate_8h": 5.3e-05,
    "max_leverage": 100
   }
  ],
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · MU",
-   "headline": "美光董事MaryAnn Wright上周出售近400万美元股票 中国芯片期限逼近 内存巨头一周下跌7%",
+   "headline": "苹果存储成本飙升——为何这对美光和三星是个警告",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 23:02",
+   "time": "12-31 01:49",
    "tickers": [
     "MU"
    ],
-   "url": "https://247wallst.com/investing/2026/12/30/micron-director-maryann-wright-sold-nearly-4-million-of-stock-last-week-now-the-memory-giant-has-fallen-7-in-a-week-as-a-china-chip-deadline-looms/?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "Sandisk股票比美光承担更多内存价格风险",
+   "headline": "美光股票面临2027年定价问题",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 22:20",
+   "time": "12-31 06:33",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.trefis.com/stock/mu/articles/640328/sandisk-stock-carries-more-memory-price-risk-than-micron/2026-12-30?.tsrc=rss"
+   "url": "https://www.thestreet.com/investing/stocks/micron-stock-2027-pricing-problem-trendforce?.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "你现在应该担心美光股票吗？",
+   "headline": "集邦咨询预计DRAM价格最高上涨8%。这对美光股票意味着什么？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 21:20",
+   "time": "12-31 06:08",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.trefis.com/stock/mu/articles/640181/should-you-be-worried-about-micron-stock-now/2026-12-30?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-dram-prices-rising-220836412.html?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   2.86,
   5.99,
   7.82,
-  8.5
+  8.38
  ]
 }

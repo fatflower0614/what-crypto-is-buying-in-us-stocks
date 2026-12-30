@@ -2,24 +2,24 @@
  "rank": 14,
  "ticker": "GOOGL",
  "name": "Alphabet Inc. Class A",
- "total_yi": 1.6029,
- "contract_yi": 1.5345,
- "tokenized_yi": 0.0684,
+ "total_yi": 1.6214,
+ "contract_yi": 1.5541,
+ "tokenized_yi": 0.0673,
  "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8266,
-  "short_share": 0.1734
+  "long_share": 0.8307,
+  "short_share": 0.1693
  },
- "funding_8h_pct": 0.012,
+ "funding_8h_pct": 0.018,
  "funding_venue": "Binance",
- "share_pct": 1.25,
+ "share_pct": 1.24,
  "market_cap_yi": 34692.7,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 21.5,
+ "tradfi_turnover_yi_usd": 59.72,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.71,
+ "change_24h_pct": -0.84,
  "change_venue": "Binance",
  "sector": "科技蓝筹",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.59,
   1.06,
   1.75,
-  1.6
+  1.62
  ],
  "by_venue_yi": {
-  "Binance": 0.89,
-  "OKX": 0.14,
+  "Binance": 0.84,
+  "OKX": 0.16,
   "Bitget": 0.07,
-  "trade.xyz": 0.44,
-  "Gate": 0.06
+  "trade.xyz": 0.49,
+  "Gate": 0.07
  },
- "generated_at": "2026-12-31 01:06 +08:00",
+ "generated_at": "2026-12-31 07:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00011998,
+   "rate_raw": 0.00017959,
    "interval_hours": 8,
-   "rate_8h": 0.00011998,
+   "rate_8h": 0.00017959,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 7.2204e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 5.77632e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 6.74187341505e-05,
+   "rate_raw": 9.79725406125e-05,
    "interval_hours": 8,
-   "rate_8h": 6.74187341505e-05,
+   "rate_8h": 9.79725406125e-05,
    "max_leverage": 50
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000175,
+   "rate_raw": 0.000199,
    "interval_hours": 8.0,
-   "rate_8h": 0.000175,
+   "rate_8h": 0.000199,
    "max_leverage": 100
   },
   {
@@ -488,6 +488,6 @@
   0.59,
   1.06,
   1.75,
-  1.6
+  1.62
  ]
 }

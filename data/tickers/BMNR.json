@@ -1,25 +1,25 @@
 {
- "rank": 33,
+ "rank": 30,
  "ticker": "BMNR",
  "name": "BitMine Immersion Technologies Inc",
- "total_yi": 0.3639,
- "contract_yi": 0.3453,
- "tokenized_yi": 0.0185,
- "rank_change_24h": 0,
+ "total_yi": 0.421,
+ "contract_yi": 0.3965,
+ "tokenized_yi": 0.0245,
+ "rank_change_24h": 3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5723,
-  "short_share": 0.4277
+  "long_share": 0.559,
+  "short_share": 0.441
  },
- "funding_8h_pct": 0.0209,
+ "funding_8h_pct": 0.1004,
  "funding_venue": "Binance",
- "share_pct": 0.28,
+ "share_pct": 0.32,
  "market_cap_yi": 79.9,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 1.91,
+ "tradfi_turnover_yi_usd": 4.3,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.85,
+ "change_24h_pct": 0.31,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.17,
   0.29,
   0.35,
-  0.36
+  0.42
  ],
  "by_venue_yi": {
-  "Binance": 0.27,
+  "Binance": 0.32,
   "OKX": 0.02,
-  "Bitget": 0.05,
+  "Bitget": 0.06,
   "trade.xyz": 0.01,
   "Gate": 0.01
  },
- "generated_at": "2026-12-31 01:06 +08:00",
+ "generated_at": "2026-12-31 07:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00020923,
+   "rate_raw": 0.00100421,
    "interval_hours": 8,
-   "rate_8h": 0.00020923,
+   "rate_8h": 0.00100421,
    "max_leverage": 25
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000291,
+   "rate_raw": 0.000638,
    "interval_hours": 8.0,
-   "rate_8h": 0.000291,
+   "rate_8h": 0.000638,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001094746529627,
+   "rate_raw": 0.0006486939808479,
    "interval_hours": 8,
-   "rate_8h": 0.0001094746529627,
+   "rate_8h": 0.0006486939808479,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.24841e-05,
+   "rate_raw": 0.0001219241,
    "interval_hours": 1,
-   "rate_8h": 9.98728e-05,
+   "rate_8h": 0.0009753928,
    "max_leverage": 10
   },
   {
@@ -488,6 +488,6 @@
   0.17,
   0.29,
   0.35,
-  0.36
+  0.42
  ]
 }

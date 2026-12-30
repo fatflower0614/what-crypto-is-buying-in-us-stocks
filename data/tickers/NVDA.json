@@ -2,24 +2,24 @@
  "rank": 5,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 6.6899,
- "contract_yi": 6.3453,
- "tokenized_yi": 0.3446,
+ "total_yi": 7.9983,
+ "contract_yi": 7.6108,
+ "tokenized_yi": 0.3874,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7601,
-  "short_share": 0.2399
+  "long_share": 0.7671,
+  "short_share": 0.2329
  },
- "funding_8h_pct": 0.0134,
+ "funding_8h_pct": 0.0176,
  "funding_venue": "Binance",
- "share_pct": 5.23,
+ "share_pct": 6.13,
  "market_cap_yi": 33626.4,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 89.07,
+ "tradfi_turnover_yi_usd": 214.95,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.65,
+ "change_24h_pct": -2.67,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   5.26,
   7.08,
   6.03,
-  6.69
+  8.0
  ],
  "by_venue_yi": {
-  "Binance": 4.11,
-  "OKX": 1.15,
-  "Bitget": 0.47,
-  "trade.xyz": 0.63,
-  "Gate": 0.32
+  "Binance": 4.66,
+  "OKX": 1.38,
+  "Bitget": 0.52,
+  "trade.xyz": 1.08,
+  "Gate": 0.36
  },
- "generated_at": "2026-12-31 01:06 +08:00",
+ "generated_at": "2026-12-31 07:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,16 +81,16 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00013356,
+   "rate_raw": 0.00017583,
    "interval_hours": 8,
-   "rate_8h": 0.00013356,
+   "rate_8h": 0.00017583,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 4.34648103665e-05,
+   "rate_raw": 0.0001580036256354,
    "interval_hours": 8,
-   "rate_8h": 4.34648103665e-05,
+   "rate_8h": 0.0001580036256354,
    "max_leverage": 50
   },
   {
@@ -102,16 +102,16 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000108,
+   "rate_raw": 0.000142,
    "interval_hours": 8.0,
-   "rate_8h": 0.000108,
+   "rate_8h": 0.000142,
    "max_leverage": 100
   },
   {
    "venue": "Gate",
-   "rate_raw": 5e-07,
+   "rate_raw": 8e-05,
    "interval_hours": 8.0,
-   "rate_8h": 5e-07,
+   "rate_8h": 8e-05,
    "max_leverage": 100
   }
  ],
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · NVDA",
-   "headline": "亚马逊持续上调英伟达芯片的租金 却不提高自家芯片租金",
+   "headline": "Hydra Host联合创始人认为OpenAI Jalapeno芯片不太可能撼动英伟达领先地位",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 00:51",
+   "time": "12-31 06:05",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/amazon-keeps-raising-rent-nvidia-165111087.html?.tsrc=rss"
+   "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "英伟达 vs. AMD：我预测5000美元投资其中一只 到2027年底价值更高",
+   "headline": "谷歌2027年或能匹敌英伟达AI芯片产量",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 00:35",
+   "time": "12-31 07:15",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.fool.com/investing/2026/12/30/nvidia-vs-amd-my-prediction-is-that-a-usd5-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/?.tsrc=rss"
+   "url": "https://finance.yahoo.com/technology/ai/articles/google-could-match-nvidias-ai-231510180.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "尽管存在科技股担忧 这位策略师为何看好Nvidia和Broadcom",
+   "headline": "英伟达、微软和Alphabet刚刚获得期权交易员的大力信心投票",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 00:25",
+   "time": "12-31 07:13",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.thestreet.com/investing/why-this-strategist-favors-nvidia-and-broadcom-despite-tech-fears?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/options/articles/nvidia-microsoft-alphabet-just-got-231325292.html?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   5.26,
   7.08,
   6.03,
-  6.69
+  8.0
  ]
 }

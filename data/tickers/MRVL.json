@@ -1,25 +1,25 @@
 {
- "rank": 32,
+ "rank": 33,
  "ticker": "MRVL",
  "name": "Marvell Technology, Inc.",
- "total_yi": 0.3668,
- "contract_yi": 0.3599,
- "tokenized_yi": 0.0068,
- "rank_change_24h": -1,
+ "total_yi": 0.3714,
+ "contract_yi": 0.3664,
+ "tokenized_yi": 0.005,
+ "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6083,
-  "short_share": 0.3917
+  "long_share": 0.6181,
+  "short_share": 0.3819
  },
- "funding_8h_pct": 0.0136,
+ "funding_8h_pct": 0.0134,
  "funding_venue": "Binance",
- "share_pct": 0.29,
+ "share_pct": 0.28,
  "market_cap_yi": 1400.7,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 5.72,
+ "tradfi_turnover_yi_usd": 21.85,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.66,
+ "change_24h_pct": -0.72,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -56,12 +56,12 @@
  ],
  "by_venue_yi": {
   "Binance": 0.25,
-  "OKX": 0.03,
+  "OKX": 0.02,
   "Bitget": 0.03,
   "trade.xyz": 0.02,
   "Gate": 0.04
  },
- "generated_at": "2026-12-31 01:06 +08:00",
+ "generated_at": "2026-12-31 07:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,9 +81,9 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0001357,
+   "rate_raw": 0.00013364,
    "interval_hours": 8,
-   "rate_8h": 0.0001357,
+   "rate_8h": 0.00013364,
    "max_leverage": 50
   },
   {
@@ -95,23 +95,23 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000132,
+   "rate_raw": 0.000242,
    "interval_hours": 8.0,
-   "rate_8h": 0.000132,
+   "rate_8h": 0.000242,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 8.43700136717e-05,
+   "rate_raw": 0.0002289658849233,
    "interval_hours": 8,
-   "rate_8h": 8.43700136717e-05,
+   "rate_8h": 0.0002289658849233,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 9.0969e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 7.27752e-05,
    "max_leverage": 10
   }
  ],

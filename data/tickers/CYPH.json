@@ -1,25 +1,25 @@
 {
- "rank": 37,
+ "rank": 36,
  "ticker": "CYPH",
  "name": "Cypherpunk Technologies Inc.",
- "total_yi": 0.2674,
- "contract_yi": 0.2612,
- "tokenized_yi": 0.0061,
- "rank_change_24h": 13,
+ "total_yi": 0.3073,
+ "contract_yi": 0.2994,
+ "tokenized_yi": 0.0079,
+ "rank_change_24h": 14,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4237,
-  "short_share": 0.5763
+  "long_share": 0.4207,
+  "short_share": 0.5793
  },
- "funding_8h_pct": -0.4118,
+ "funding_8h_pct": -0.7725,
  "funding_venue": "Binance",
- "share_pct": 0.21,
+ "share_pct": 0.24,
  "market_cap_yi": 2.4,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 0.51,
+ "tradfi_turnover_yi_usd": 0.79,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 24.49,
+ "change_24h_pct": 30.38,
  "change_venue": "Binance",
  "sector": "其他",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.02,
   0.07,
   0.17,
-  0.27
+  0.31
  ],
  "by_venue_yi": {
-  "Binance": 0.14,
-  "OKX": 0.08,
-  "Bitget": 0.03,
+  "Binance": 0.17,
+  "OKX": 0.09,
+  "Bitget": 0.04,
   "trade.xyz": 0.0,
   "Gate": 0.02
  },
- "generated_at": "2026-12-31 01:06 +08:00",
+ "generated_at": "2026-12-31 07:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,23 +81,23 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.00411754,
+   "rate_raw": -0.00772471,
    "interval_hours": 8,
-   "rate_8h": -0.00411754,
+   "rate_8h": -0.00772471,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0034979598134237,
+   "rate_raw": -0.0046213997888563,
    "interval_hours": 8,
-   "rate_8h": -0.0034979598134237,
+   "rate_8h": -0.0046213997888563,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": -0.002838,
+   "rate_raw": -0.0043,
    "interval_hours": 8.0,
-   "rate_8h": -0.002838,
+   "rate_8h": -0.0043,
    "max_leverage": 20
   },
   {
@@ -480,6 +480,6 @@
   0.02,
   0.07,
   0.17,
-  0.27
+  0.31
  ]
 }

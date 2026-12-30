@@ -1,25 +1,25 @@
 {
- "rank": 22,
+ "rank": 21,
  "ticker": "EWY",
  "name": "iShares MSCI South Korea ETF",
- "total_yi": 0.7156,
- "contract_yi": 0.7102,
- "tokenized_yi": 0.0054,
- "rank_change_24h": -5,
+ "total_yi": 0.7291,
+ "contract_yi": 0.724,
+ "tokenized_yi": 0.0052,
+ "rank_change_24h": -4,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5352,
-  "short_share": 0.4648
+  "long_share": 0.5403,
+  "short_share": 0.4597
  },
- "funding_8h_pct": 0.0045,
+ "funding_8h_pct": 0.0032,
  "funding_venue": "Binance",
  "share_pct": 0.56,
  "market_cap_yi": 184.6,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 4.89,
+ "tradfi_turnover_yi_usd": 11.57,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.33,
+ "change_24h_pct": -1.38,
  "change_venue": "Binance",
  "sector": "韩国与亚太",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.79,
   1.59,
   0.82,
-  0.72
+  0.73
  ],
  "by_venue_yi": {
-  "Binance": 0.53,
+  "Binance": 0.55,
   "OKX": 0.02,
   "Bitget": 0.03,
-  "trade.xyz": 0.11,
+  "trade.xyz": 0.1,
   "Gate": 0.03
  },
- "generated_at": "2026-12-31 01:06 +08:00",
+ "generated_at": "2026-12-31 07:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 4.517e-05,
+   "rate_raw": 3.161e-05,
    "interval_hours": 8,
-   "rate_8h": 4.517e-05,
+   "rate_8h": 3.161e-05,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 1.33836e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.0001070688,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000117,
+   "rate_raw": 5.4e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.000117,
+   "rate_8h": 5.4e-05,
    "max_leverage": 100
   },
   {
    "venue": "Gate",
-   "rate_raw": 1.57e-05,
+   "rate_raw": 6.02e-05,
    "interval_hours": 8.0,
-   "rate_8h": 1.57e-05,
+   "rate_8h": 6.02e-05,
    "max_leverage": 100
   },
   {
@@ -488,6 +488,6 @@
   0.79,
   1.59,
   0.82,
-  0.72
+  0.73
  ]
 }

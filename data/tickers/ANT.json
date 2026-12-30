@@ -2,24 +2,24 @@
  "rank": 2,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 24.0455,
- "contract_yi": 23.8279,
- "tokenized_yi": 0.2176,
+ "total_yi": 22.9502,
+ "contract_yi": 22.7392,
+ "tokenized_yi": 0.211,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.1764,
-  "short_share": 0.8236
+  "long_share": 0.159,
+  "short_share": 0.841
  },
- "funding_8h_pct": -0.01,
+ "funding_8h_pct": -0.011,
  "funding_venue": "Binance",
- "share_pct": 18.81,
+ "share_pct": 17.59,
  "market_cap_yi": 20095.4,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 75.6,
+ "tradfi_turnover_yi_usd": 172.53,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.11,
+ "change_24h_pct": 1.6,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   6.02,
   13.57,
   19.88,
-  24.05
+  22.95
  ],
  "by_venue_yi": {
-  "Binance": 13.56,
-  "OKX": 4.6,
-  "Bitget": 1.68,
-  "trade.xyz": 3.3,
-  "Gate": 0.9
+  "Binance": 13.08,
+  "OKX": 4.29,
+  "Bitget": 1.64,
+  "trade.xyz": 3.03,
+  "Gate": 0.91
  },
- "generated_at": "2026-12-31 01:06 +08:00",
+ "generated_at": "2026-12-31 07:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -9.962e-05,
+   "rate_raw": -0.00011008,
    "interval_hours": 8,
-   "rate_8h": -9.962e-05,
+   "rate_8h": -0.00011008,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0001280114629831,
+   "rate_raw": -5.18361260495e-05,
    "interval_hours": 8,
-   "rate_8h": -0.0001280114629831,
+   "rate_8h": -5.18361260495e-05,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -1.84784e-05,
+   "rate_raw": -2.86581e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0001478272,
+   "rate_8h": -0.0002292648,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": -0.000153,
+   "rate_raw": -0.00014,
    "interval_hours": 8.0,
-   "rate_8h": -0.000153,
+   "rate_8h": -0.00014,
    "max_leverage": 100
   },
   {
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · ANT",
-   "headline": "SpaceX在被发现后停止使用Anthropic AI训练Grok 据《纽约时报》报道",
+   "headline": "Anthropic在Claude应用测试后急于赢回信任",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 00:40",
+   "time": "12-31 07:17",
    "tickers": [
     "ANT"
    ],
-   "url": "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html?.tsrc=rss"
+   "url": "https://www.thestreet.com/investing/stocks/anthropic-scrambles-to-win-back-trust-after-claude-app-test?.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "马斯克上午称AI“实验室”“极其自命不凡” 随后SpaceX因被曝用Anthropic AI训练Grok下跌3%",
+   "headline": "观点：斯科特·加洛韦称Anthropic“将比OpenAI更值钱”，微软持股处于弱势",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 00:57",
+   "time": "12-31 06:50",
    "tickers": [
     "ANT"
    ],
-   "url": "https://247wallst.com/investing/2026/12/30/elon-musk-called-ai-labs-extremely-pretentious-this-morning-now-spacex-is-sliding-3-on-a-report-it-used-anthropics-ai-to-train-grok/?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/opinion-anthropic-is-going-to-be-worth-more-than-openai-per-scott-galloway-microsoft-holds-the-weaker-stake?ref=yahoofinance&tlnk=yf-261230-m9crfgmh&.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Dan Niles称 企业已在AI账单上转向“代币最小化” 这对Nvidia和Anthropic是坏消息",
+   "headline": "Anthropic押注近9010亿美元AI需求。但其自身追踪工具或让银行三思",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 00:52",
+   "time": "12-31 05:43",
    "tickers": [
     "ANT"
    ],
-   "url": "https://www.tikr.com/blog/companies-have-shifted-to-token-minimization-on-ai-bills-per-dan-niles-thats-bad-news-for-nvidia-and-anthropic?ref=yahoofinance&tlnk=yf-261230-qq4368q4&.tsrc=rss"
+   "url": "https://www.ibtimes.com/anthropic-privacy-controversy-enterprise-sales-risk-3811434?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   6.02,
   13.57,
   19.88,
-  24.05
+  22.95
  ]
 }

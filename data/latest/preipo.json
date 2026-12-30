@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 01:06 +08:00",
+ "generated_at": "2026-12-31 07:42 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -21,8 +21,8 @@
   {
    "company": "OpenAI",
    "code": "OPENAI",
-   "turnover_usd": 14207181.75,
-   "turnover_yi": 0.14,
+   "turnover_usd": 17917690.9,
+   "turnover_yi": 0.18,
    "venues": [
     "Binance",
     "Bitget",
@@ -33,20 +33,9 @@
    "note": "ChatGPT 背后公司，头部通用大模型厂商"
   },
   {
-   "company": "Kalshi",
-   "code": "KALSHI",
-   "turnover_usd": 353417.25,
-   "turnover_yi": 0.0,
-   "venues": [
-    "Gate",
-    "trade.xyz"
-   ],
-   "note": "美国受 CFTC 监管的合规事件预测市场"
-  },
-  {
    "company": "Anduril",
    "code": "ANDURIL",
-   "turnover_usd": 216156.33,
+   "turnover_usd": 170373.43,
    "turnover_yi": 0.0,
    "venues": [
     "Gate",
@@ -55,32 +44,9 @@
    "note": "美国国防科技与自主无人机系统公司"
   },
   {
-   "company": "Neuralink",
-   "code": "NEURALINK",
-   "turnover_usd": 212159.0,
-   "turnover_yi": 0.0,
-   "venues": [
-    "Gate"
-   ],
-   "note": "马斯克旗下植入式脑机接口公司"
-  },
-  {
-   "company": "Oura",
-   "code": "OURA",
-   "turnover_usd": 111915.14,
-   "turnover_yi": 0.0,
-   "venues": [
-    "Binance",
-    "Bitget",
-    "Gate",
-    "OKX"
-   ],
-   "note": "芬兰智能健康监测戒指硬件厂商"
-  },
-  {
    "company": "Moonshot AI",
    "code": "MOONSHOT",
-   "turnover_usd": 103310.25,
+   "turnover_usd": 127357.16,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -91,9 +57,22 @@
    "note": "月之暗面，Kimi 背后中国大模型公司"
   },
   {
+   "company": "Oura",
+   "code": "OURA",
+   "turnover_usd": 95731.58,
+   "turnover_yi": 0.0,
+   "venues": [
+    "Binance",
+    "Bitget",
+    "Gate",
+    "OKX"
+   ],
+   "note": "芬兰智能健康监测戒指硬件厂商"
+  },
+  {
    "company": "DeepSeek",
    "code": "DEEPSEEK",
-   "turnover_usd": 62384.0,
+   "turnover_usd": 64180.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -101,20 +80,30 @@
    "note": "深度求索，中国开源大模型研究公司"
   },
   {
-   "company": "Polymarket",
-   "code": "POLYMARKET",
-   "turnover_usd": 27270.99,
+   "company": "Neuralink",
+   "code": "NEURALINK",
+   "turnover_usd": 50643.0,
    "turnover_yi": 0.0,
    "venues": [
-    "Bitget",
     "Gate"
    ],
-   "note": "基于区块链的全球事件预测市场"
+   "note": "马斯克旗下植入式脑机接口公司"
+  },
+  {
+   "company": "Kalshi",
+   "code": "KALSHI",
+   "turnover_usd": 13064.31,
+   "turnover_yi": 0.0,
+   "venues": [
+    "Gate",
+    "trade.xyz"
+   ],
+   "note": "美国受 CFTC 监管的合规事件预测市场"
   },
   {
    "company": "Stripe",
    "code": "STRIPE",
-   "turnover_usd": 9523.48,
+   "turnover_usd": 12532.95,
    "turnover_yi": 0.0,
    "venues": [
     "trade.xyz"
@@ -124,12 +113,23 @@
   {
    "company": "Dangote",
    "code": "DANGOTE",
-   "turnover_usd": 7264.0,
+   "turnover_usd": 7482.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
    ],
    "note": "尼日利亚大型工业、水泥与炼油集团"
+  },
+  {
+   "company": "Polymarket",
+   "code": "POLYMARKET",
+   "turnover_usd": 3638.73,
+   "turnover_yi": 0.0,
+   "venues": [
+    "Bitget",
+    "Gate"
+   ],
+   "note": "基于区块链的全球事件预测市场"
   }
  ]
 }

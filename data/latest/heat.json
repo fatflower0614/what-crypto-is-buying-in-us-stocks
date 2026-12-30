@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 01:06 +08:00",
+ "generated_at": "2026-12-31 07:42 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -21,128 +21,128 @@
   {
    "rank": 1,
    "ticker": "SPY",
-   "mentions": 246,
+   "mentions": 269,
    "rank_change_24h": 0
   },
   {
    "rank": 2,
    "ticker": "MU",
-   "mentions": 227,
-   "rank_change_24h": 1
+   "mentions": 152,
+   "rank_change_24h": 0
   },
   {
    "rank": 3,
    "ticker": "NVDA",
-   "mentions": 128,
-   "rank_change_24h": -1
+   "mentions": 146,
+   "rank_change_24h": 0
   },
   {
    "rank": 4,
    "ticker": "QQQ",
-   "mentions": 55,
-   "rank_change_24h": 1
+   "mentions": 96,
+   "rank_change_24h": 2
   },
   {
    "rank": 5,
-   "ticker": "GOOGL",
-   "mentions": 46,
-   "rank_change_24h": 5
+   "ticker": "SPCX",
+   "mentions": 50,
+   "rank_change_24h": 3
   },
   {
    "rank": 6,
-   "ticker": "SPCX",
+   "ticker": "PLTR",
    "mentions": 42,
-   "rank_change_24h": 22
-  },
-  {
-   "rank": 7,
-   "ticker": "GOOG",
-   "mentions": 37,
    "rank_change_24h": 4
   },
   {
+   "rank": 7,
+   "ticker": "PANW",
+   "mentions": 38,
+   "rank_change_24h": 54
+  },
+  {
    "rank": 8,
-   "ticker": "PLTR",
+   "ticker": "DTE",
    "mentions": 37,
-   "rank_change_24h": 30
+   "rank_change_24h": 3
   },
   {
    "rank": 9,
-   "ticker": "IT",
-   "mentions": 28,
-   "rank_change_24h": 17
+   "ticker": "GOOG",
+   "mentions": 31,
+   "rank_change_24h": -2
   },
   {
    "rank": 10,
-   "ticker": "DTE",
-   "mentions": 26,
-   "rank_change_24h": -1
+   "ticker": "GOOGL",
+   "mentions": 31,
+   "rank_change_24h": -5
   }
  ],
  "tradfi_turnover": [
   {
    "rank": 1,
-   "ticker": "NVDA",
-   "turnover_yi_usd": 89.07,
+   "ticker": "SPY",
+   "turnover_yi_usd": 367.56,
    "rank_change_24h": null
   },
   {
    "rank": 2,
-   "ticker": "MU",
-   "turnover_yi_usd": 83.72,
+   "ticker": "NVDA",
+   "turnover_yi_usd": 214.95,
    "rank_change_24h": null
   },
   {
    "rank": 3,
-   "ticker": "SPY",
-   "turnover_yi_usd": 79.74,
+   "ticker": "QQQ",
+   "turnover_yi_usd": 200.46,
    "rank_change_24h": null
   },
   {
    "rank": 4,
-   "ticker": "ANT",
-   "turnover_yi_usd": 75.6,
+   "ticker": "MU",
+   "turnover_yi_usd": 175.38,
    "rank_change_24h": null
   },
   {
    "rank": 5,
-   "ticker": "QQQ",
-   "turnover_yi_usd": 63.16,
+   "ticker": "ANT",
+   "turnover_yi_usd": 172.53,
    "rank_change_24h": null
   },
   {
    "rank": 6,
    "ticker": "SPCX",
-   "turnover_yi_usd": 53.58,
+   "turnover_yi_usd": 142.42,
    "rank_change_24h": null
   },
   {
    "rank": 7,
-   "ticker": "TSLA",
-   "turnover_yi_usd": 33.63,
+   "ticker": "AAPL",
+   "turnover_yi_usd": 94.4,
    "rank_change_24h": null
   },
   {
    "rank": 8,
-   "ticker": "SNDK",
-   "turnover_yi_usd": 32.03,
+   "ticker": "META",
+   "turnover_yi_usd": 82.03,
    "rank_change_24h": null
   },
   {
    "rank": 9,
-   "ticker": "SOXL",
-   "turnover_yi_usd": 31.03,
+   "ticker": "TSLA",
+   "turnover_yi_usd": 76.29,
    "rank_change_24h": null
   },
   {
    "rank": 10,
-   "ticker": "AMD",
-   "turnover_yi_usd": 26.98,
+   "ticker": "MSFT",
+   "turnover_yi_usd": 70.23,
    "rank_change_24h": null
   }
  ],
  "tradfi_total_volume": {
-  "turnover_yi_usd": 2080.0,
+  "turnover_yi_usd": 6481.4,
   "sample": false,
   "source": "TradingView scanner",
   "note": "美股全市场单日成交额：NASDAQ/NYSE/AMEX、股价≥5 美元、股票+基金，按成交额（股数×股价）汇总；与币圈 24h 滚动成交额时段口径不同，USDT 与 USD 按 1:1 对照。"
@@ -150,20 +150,20 @@
  "volume_compare": [
   {
    "ticker": "SOXL",
-   "crypto_yi": 28.06,
-   "tradfi_yi_usd": 31.03,
+   "crypto_yi": 29.59,
+   "tradfi_yi_usd": 56.44,
    "sample": false
   },
   {
    "ticker": "ANT",
-   "crypto_yi": 24.05,
-   "tradfi_yi_usd": 75.6,
+   "crypto_yi": 22.95,
+   "tradfi_yi_usd": 172.53,
    "sample": false
   },
   {
    "ticker": "SNDK",
-   "crypto_yi": 11.24,
-   "tradfi_yi_usd": 32.03,
+   "crypto_yi": 11.55,
+   "tradfi_yi_usd": 59.29,
    "sample": false
   }
  ]

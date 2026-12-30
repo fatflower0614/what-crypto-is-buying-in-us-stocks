@@ -2,24 +2,24 @@
  "rank": 7,
  "ticker": "SPCX",
  "name": "Space Exploration Technologies Corp",
- "total_yi": 4.5719,
- "contract_yi": 4.4676,
- "tokenized_yi": 0.1043,
+ "total_yi": 5.0219,
+ "contract_yi": 4.9146,
+ "tokenized_yi": 0.1073,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6442,
-  "short_share": 0.3558
+  "long_share": 0.6096,
+  "short_share": 0.3904
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 3.58,
+ "share_pct": 3.85,
  "market_cap_yi": 20982.7,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 53.58,
+ "tradfi_turnover_yi_usd": 142.42,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -5.54,
+ "change_24h_pct": -2.41,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.28,
   2.43,
   4.47,
-  4.57
+  5.02
  ],
  "by_venue_yi": {
-  "Binance": 2.59,
-  "OKX": 0.87,
-  "Bitget": 0.2,
-  "trade.xyz": 0.68,
-  "Gate": 0.23
+  "Binance": 2.95,
+  "OKX": 0.82,
+  "Bitget": 0.22,
+  "trade.xyz": 0.8,
+  "Gate": 0.22
  },
- "generated_at": "2026-12-31 01:06 +08:00",
+ "generated_at": "2026-12-31 07:42 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,27 +88,27 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 3.02935798116e-05,
+   "rate_raw": 4.42381522675e-05,
    "interval_hours": 8,
-   "rate_8h": 3.02935798116e-05,
+   "rate_8h": 4.42381522675e-05,
    "max_leverage": 75
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 8.3648e-06,
+   "rate_raw": 1.93687e-05,
    "interval_hours": 1,
-   "rate_8h": 6.69184e-05,
+   "rate_8h": 0.0001549496,
    "max_leverage": 20
   },
   {
-   "venue": "Gate",
-   "rate_raw": 0.0,
+   "venue": "Bitget",
+   "rate_raw": 1.6e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 1.6e-05,
    "max_leverage": 100
   },
   {
-   "venue": "Bitget",
+   "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0,
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · SPCX",
-   "headline": "马斯克希望SpaceX和特斯拉员工遵守的黄金法则",
+   "headline": "SpaceX下跌2%，因报道称其用Claude训练Grok；马斯克抨击“半真半假与彻头彻尾的谎言”",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-30 23:08",
+   "time": "12-31 05:48",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://finance.yahoo.com/video/elon-musks-golden-rule-that-he-wants-spacex-tesla-employees-to-follow-150806293.html?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/spacex-falls-2-on-report-it-trained-grok-on-claude-musk-slams-half-truths-and-outright-lies?ref=yahoofinance&tlnk=yf-261230-j9wcjm9j&.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "Intuitive Machines股价2026年下跌43% SpaceX刚进入其地盘",
+   "headline": "英伟达vs. SpaceX：眼下1000美元该买哪只AI股？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 00:57",
+   "time": "12-31 05:35",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://247wallst.com/investing/2026/12/30/intuitive-machines-stock-is-down-43-in-2026-and-spacex-just-moved-onto-its-turf/?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/30/nvidia-vs-spacex-heres-the-better-artificial-intelligence-ai-stock-to-buy-with-1000-right-now/?.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "尴尬的Grok丑闻后 SpaceX股价下跌3%",
+   "headline": "马斯克：SpaceX现已运行“超过120万块Blackwell”。英伟达潜在最大买家并未放缓",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 00:47",
+   "time": "12-31 04:48",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://beincrypto.com/spacex-stock-falls-grok-scandal-anthropic-ai/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+   "url": "https://www.tikr.com/blog/musk-spacex-now-runs-over-1-2m-blackwells-nvidias-would-be-biggest-buyer-isnt-slowing?ref=yahoofinance&tlnk=yf-261230-h2cxv4hp&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   1.28,
   2.43,
   4.47,
-  4.57
+  5.02
  ]
 }
