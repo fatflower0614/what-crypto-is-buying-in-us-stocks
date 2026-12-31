@@ -1,26 +1,22 @@
 {
- "rank": 10,
+ "rank": 15,
  "ticker": "DRAM",
  "name": "DRAM",
- "total_yi": 3.0549,
- "contract_yi": 3.0435,
- "tokenized_yi": 0.0114,
- "rank_change_24h": -3,
- "long_short_accounts": {
-  "venue": "Binance",
-  "long_share": 0.6015,
-  "short_share": 0.3985
- },
- "funding_8h_pct": 0.0202,
- "funding_venue": "Binance",
- "share_pct": 2.34,
+ "total_yi": 1.4347,
+ "contract_yi": 1.4304,
+ "tokenized_yi": 0.0043,
+ "rank_change_24h": -8,
+ "long_short_accounts": null,
+ "funding_8h_pct": 0.005,
+ "funding_venue": "trade.xyz",
+ "share_pct": 1.12,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -3.43,
- "change_venue": "Binance",
+ "change_24h_pct": -2.06,
+ "change_venue": "trade.xyz",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
   null,
@@ -52,16 +48,16 @@
   0.47,
   1.7,
   4.58,
-  3.05
+  1.43
  ],
  "by_venue_yi": {
-  "Binance": 1.33,
-  "OKX": 0.16,
-  "Bitget": 0.25,
-  "trade.xyz": 1.25,
-  "Gate": 0.07
+  "Binance": 0.63,
+  "OKX": 0.05,
+  "Bitget": 0.07,
+  "trade.xyz": 0.64,
+  "Gate": 0.04
  },
- "generated_at": "2026-12-31 07:42 +08:00",
+ "generated_at": "2026-12-31 14:39 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -80,38 +76,38 @@
  },
  "funding": [
   {
-   "venue": "Binance",
-   "rate_raw": 0.00020161,
-   "interval_hours": 8,
-   "rate_8h": 0.00020161,
-   "max_leverage": 50
-  },
-  {
    "venue": "trade.xyz",
-   "rate_raw": 1.07302e-05,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 8.58416e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 20
   },
   {
+   "venue": "Binance",
+   "rate_raw": 0.00024677,
+   "interval_hours": 8,
+   "rate_8h": 0.00024677,
+   "max_leverage": 50
+  },
+  {
    "venue": "Bitget",
-   "rate_raw": 2.9e-05,
+   "rate_raw": 0.000169,
    "interval_hours": 8.0,
-   "rate_8h": 2.9e-05,
+   "rate_8h": 0.000169,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 1.25166129805e-05,
+   "rate_raw": 2.59415945572e-05,
    "interval_hours": 8,
-   "rate_8h": 1.25166129805e-05,
+   "rate_8h": 2.59415945572e-05,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0001026,
+   "rate_raw": 0.0002721,
    "interval_hours": 8.0,
-   "rate_8h": 0.0001026,
+   "rate_8h": 0.0002721,
    "max_leverage": 100
   }
  ],
@@ -122,41 +118,7 @@
   "trade.xyz": 20,
   "Gate": 100
  },
- "news": [
-  {
-   "kicker": "个股 · DRAM",
-   "headline": "这只存储黑马2026年击败MU、WDC、DRAM——华尔街预计还有140%上涨空间",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-29 14:17",
-   "tickers": [
-    "DRAM"
-   ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/nlst-2026-rally-outperforms-mu-wdc-dram-nasdaq-relisting-memory-prices/cNdwjOGRaOb?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · DRAM",
-   "headline": "每日ETF资金流向：DRAM遭资金流出",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-02 07:26",
-   "tickers": [
-    "DRAM"
-   ],
-   "url": "http://www.etf.com/sections/daily-etf-flows/daily-etf-flows-outflows-hit-dram?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · DRAM",
-   "headline": "闪迪：DRAM成本上升的威胁小于NAND价格下跌（SNDK）",
-   "dek": "",
-   "source": "Seeking Alpha",
-   "time": "12-30 23:05",
-   "tickers": [
-    "DRAM"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTDlOUEs4dFlHcUVscXpYcl9nY1Y1U1lDbi1hdVhySVVESHZtY0x0NzkweXhJcTRPSmhyTmtfS2RhYU03QmRQdkZiNnlOdmFST0lWQUIwb1RKRmNFaDQ0OEpZczQxcjFpYVpSOXhGQUJ1RXVPOTRPTTZLM0RIQ1R5ZnYtZDVKdm41V3FRVzQ3X2hUWl9xaEplSnlFdTI2SWtfaDhlV181dUtMNXFUR0o5YnZR?oc=5"
-  }
- ],
+ "news": [],
  "turnover_history_yi": [
   null,
   null,
@@ -522,6 +484,6 @@
   0.47,
   1.7,
   4.58,
-  3.05
+  1.43
  ]
 }

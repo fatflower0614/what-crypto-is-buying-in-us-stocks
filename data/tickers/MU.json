@@ -1,25 +1,25 @@
 {
- "rank": 4,
+ "rank": 5,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 8.3753,
- "contract_yi": 8.2608,
- "tokenized_yi": 0.1145,
- "rank_change_24h": 0,
+ "total_yi": 7.9849,
+ "contract_yi": 7.8761,
+ "tokenized_yi": 0.1089,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7321,
-  "short_share": 0.2679
+  "long_share": 0.7346,
+  "short_share": 0.2654
  },
- "funding_8h_pct": 0.0231,
+ "funding_8h_pct": 0.0198,
  "funding_venue": "Binance",
- "share_pct": 6.42,
+ "share_pct": 6.21,
  "market_cap_yi": 8054.2,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 175.38,
+ "tradfi_turnover_yi_usd": 176.16,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.04,
+ "change_24h_pct": -3.02,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   2.86,
   5.99,
   7.82,
-  8.38
+  7.98
  ],
  "by_venue_yi": {
-  "Binance": 4.92,
-  "OKX": 1.18,
-  "Bitget": 0.43,
-  "trade.xyz": 0.59,
-  "Gate": 1.26
+  "Binance": 4.67,
+  "OKX": 1.16,
+  "Bitget": 0.4,
+  "trade.xyz": 0.56,
+  "Gate": 1.19
  },
- "generated_at": "2026-12-31 07:42 +08:00",
+ "generated_at": "2026-12-31 14:39 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,23 +81,23 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00023115,
+   "rate_raw": 0.00019813,
    "interval_hours": 8,
-   "rate_8h": 0.00023115,
+   "rate_8h": 0.00019813,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0001546,
+   "rate_raw": 0.0002669,
    "interval_hours": 8.0,
-   "rate_8h": 0.0001546,
+   "rate_8h": 0.0002669,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001714146906978,
+   "rate_raw": 0.0001382107373312,
    "interval_hours": 8,
-   "rate_8h": 0.0001714146906978,
+   "rate_8h": 0.0001382107373312,
    "max_leverage": 50
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 5.3e-05,
+   "rate_raw": 9e-05,
    "interval_hours": 8.0,
-   "rate_8h": 5.3e-05,
+   "rate_8h": 9e-05,
    "max_leverage": 100
   }
  ],
@@ -125,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · MU",
-   "headline": "苹果存储成本飙升——为何这对美光和三星是个警告",
+   "headline": "苹果内存成本飙升——为什么这对美光和三星是警示",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-31 01:49",
@@ -136,25 +136,25 @@
   },
   {
    "kicker": "个股 · MU",
-   "headline": "美光股票面临2027年定价问题",
+   "headline": "美光及中国以外其他AI芯片概念股值得投资者关注",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 06:33",
+   "time": "12-31 11:13",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.thestreet.com/investing/stocks/micron-stock-2027-pricing-problem-trendforce?.tsrc=rss"
+   "url": "https://finance.yahoo.com/technology/ai/articles/micron-stock-other-ai-chip-031328676.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "集邦咨询预计DRAM价格最高上涨8%。这对美光股票意味着什么？",
+   "headline": "MU：Chamath Palihapitiya称美光、三星和SK海力士为2026年大赢家——称美光CEO为投资者带来近6000亿美元回报",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 06:08",
+   "time": "12-31 10:25",
    "tickers": [
     "MU"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-dram-prices-rising-220836412.html?.tsrc=rss"
+   "url": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-micron-samsung-sk-hynix-2026-winners-mu-ceo-investors-600b/cN3GAWxRaXI?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   2.86,
   5.99,
   7.82,
-  8.38
+  7.98
  ]
 }

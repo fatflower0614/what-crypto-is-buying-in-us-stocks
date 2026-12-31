@@ -1,25 +1,25 @@
 {
- "rank": 5,
+ "rank": 4,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 7.9983,
- "contract_yi": 7.6108,
- "tokenized_yi": 0.3874,
- "rank_change_24h": 0,
+ "total_yi": 8.7656,
+ "contract_yi": 8.328,
+ "tokenized_yi": 0.4376,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7671,
-  "short_share": 0.2329
+  "long_share": 0.8143,
+  "short_share": 0.1857
  },
- "funding_8h_pct": 0.0176,
+ "funding_8h_pct": 0.0065,
  "funding_venue": "Binance",
- "share_pct": 6.13,
+ "share_pct": 6.82,
  "market_cap_yi": 33626.4,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 214.95,
+ "tradfi_turnover_yi_usd": 216.03,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.67,
+ "change_24h_pct": -3.11,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   5.26,
   7.08,
   6.03,
-  8.0
+  8.77
  ],
  "by_venue_yi": {
-  "Binance": 4.66,
-  "OKX": 1.38,
-  "Bitget": 0.52,
-  "trade.xyz": 1.08,
+  "Binance": 5.04,
+  "OKX": 1.63,
+  "Bitget": 0.59,
+  "trade.xyz": 1.16,
   "Gate": 0.36
  },
- "generated_at": "2026-12-31 07:42 +08:00",
+ "generated_at": "2026-12-31 14:39 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,16 +81,16 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00017583,
+   "rate_raw": 6.48e-05,
    "interval_hours": 8,
-   "rate_8h": 0.00017583,
+   "rate_8h": 6.48e-05,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001580036256354,
+   "rate_raw": 0.0001122344724357,
    "interval_hours": 8,
-   "rate_8h": 0.0001580036256354,
+   "rate_8h": 0.0001122344724357,
    "max_leverage": 50
   },
   {
@@ -102,16 +102,16 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000142,
+   "rate_raw": 0.000105,
    "interval_hours": 8.0,
-   "rate_8h": 0.000142,
+   "rate_8h": 0.000105,
    "max_leverage": 100
   },
   {
    "venue": "Gate",
-   "rate_raw": 8e-05,
+   "rate_raw": 0.0001436,
    "interval_hours": 8.0,
-   "rate_8h": 8e-05,
+   "rate_8h": 0.0001436,
    "max_leverage": 100
   }
  ],
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · NVDA",
-   "headline": "Hydra Host联合创始人认为OpenAI Jalapeno芯片不太可能撼动英伟达领先地位",
+   "headline": "英伟达股价今年跌约25%，但先锋科技ETF涨约15%，这是我的选择",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 06:05",
+   "time": "12-31 14:23",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/31/nvidia-stock-is-down-about-25-this-year-but-vanguard-s-tech-etf-is-up-about-15-here-s-my-pick/?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "谷歌2027年或能匹敌英伟达AI芯片产量",
+   "headline": "迈克尔·伯里向英伟达投资者发出强烈信号",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 07:15",
+   "time": "12-31 14:07",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/google-could-match-nvidias-ai-231510180.html?.tsrc=rss"
+   "url": "https://www.thestreet.com/investing/stocks/michael-burry-nvidia-stock-investors-message?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "英伟达、微软和Alphabet刚刚获得期权交易员的大力信心投票",
+   "headline": "IREN联席CEO在比特币挖矿时代渐入尾声之际吹捧微软、英伟达胜果——为何投资者仍担忧？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 07:13",
+   "time": "12-31 13:29",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://finance.yahoo.com/markets/options/articles/nvidia-microsoft-alphabet-just-got-231325292.html?.tsrc=rss"
+   "url": "https://stocktwits.com/news-articles/markets/equity/iren-ceo-touts-microsoft-nvidia-wins-bitcoin-mining-era-winds-down-investors-worried/cN3GwOMRaXj?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   5.26,
   7.08,
   6.03,
-  8.0
+  8.77
  ]
 }

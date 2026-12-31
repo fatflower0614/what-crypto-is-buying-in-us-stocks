@@ -2,24 +2,24 @@
  "rank": 27,
  "ticker": "MUU",
  "name": "Direxion Daily MU Bull 2X ETF",
- "total_yi": 0.5057,
- "contract_yi": 0.5012,
- "tokenized_yi": 0.0045,
+ "total_yi": 0.4869,
+ "contract_yi": 0.4831,
+ "tokenized_yi": 0.0038,
  "rank_change_24h": -5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6425,
-  "short_share": 0.3575
+  "long_share": 0.6407,
+  "short_share": 0.3593
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0114,
  "funding_venue": "Binance",
- "share_pct": 0.39,
- "market_cap_yi": 16.5,
+ "share_pct": 0.38,
+ "market_cap_yi": 14.6,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 2.88,
+ "tradfi_turnover_yi_usd": 2.91,
  "tradfi_sample": false,
  "etf_leverage": "2x多",
- "change_24h_pct": -4.12,
+ "change_24h_pct": -6.16,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.21,
   0.73,
   0.66,
-  0.51
+  0.49
  ],
  "by_venue_yi": {
-  "Binance": 0.41,
+  "Binance": 0.39,
   "OKX": 0.03,
   "Bitget": 0.03,
   "trade.xyz": 0.01,
-  "Gate": 0.02
+  "Gate": 0.01
  },
- "generated_at": "2026-12-31 07:42 +08:00",
+ "generated_at": "2026-12-31 14:39 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,23 +81,23 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0001141,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0001141,
    "max_leverage": 25
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0001685553204611,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0001685553204611,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": 0.000257,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 0.000257,
    "max_leverage": 20
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 5.39325e-05,
+   "rate_raw": 4.16406e-05,
    "interval_hours": 1,
-   "rate_8h": 0.00043146,
+   "rate_8h": 0.0003331248,
    "max_leverage": 10
   }
  ],
@@ -488,6 +488,6 @@
   0.21,
   0.73,
   0.66,
-  0.51
+  0.49
  ]
 }

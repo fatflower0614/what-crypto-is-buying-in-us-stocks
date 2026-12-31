@@ -1,25 +1,25 @@
 {
- "rank": 14,
+ "rank": 13,
  "ticker": "GOOGL",
  "name": "Alphabet Inc. Class A",
- "total_yi": 1.6214,
- "contract_yi": 1.5541,
- "tokenized_yi": 0.0673,
- "rank_change_24h": -1,
+ "total_yi": 1.601,
+ "contract_yi": 1.5298,
+ "tokenized_yi": 0.0712,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8307,
-  "short_share": 0.1693
+  "long_share": 0.8134,
+  "short_share": 0.1866
  },
- "funding_8h_pct": 0.018,
+ "funding_8h_pct": 0.0118,
  "funding_venue": "Binance",
- "share_pct": 1.24,
+ "share_pct": 1.25,
  "market_cap_yi": 34692.7,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 59.72,
+ "tradfi_turnover_yi_usd": 59.83,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.84,
+ "change_24h_pct": -1.52,
  "change_venue": "Binance",
  "sector": "科技蓝筹",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.59,
   1.06,
   1.75,
-  1.62
+  1.6
  ],
  "by_venue_yi": {
-  "Binance": 0.84,
-  "OKX": 0.16,
-  "Bitget": 0.07,
-  "trade.xyz": 0.49,
+  "Binance": 0.8,
+  "OKX": 0.17,
+  "Bitget": 0.06,
+  "trade.xyz": 0.51,
   "Gate": 0.07
  },
- "generated_at": "2026-12-31 07:42 +08:00",
+ "generated_at": "2026-12-31 14:39 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,9 +81,9 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00017959,
+   "rate_raw": 0.00011839,
    "interval_hours": 8,
-   "rate_8h": 0.00017959,
+   "rate_8h": 0.00011839,
    "max_leverage": 50
   },
   {
@@ -95,23 +95,23 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 9.79725406125e-05,
+   "rate_raw": 0.0001383693850066,
    "interval_hours": 8,
-   "rate_8h": 9.79725406125e-05,
+   "rate_8h": 0.0001383693850066,
    "max_leverage": 50
   },
   {
-   "venue": "Bitget",
-   "rate_raw": 0.000199,
+   "venue": "Gate",
+   "rate_raw": 8.93e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.000199,
+   "rate_8h": 8.93e-05,
    "max_leverage": 100
   },
   {
-   "venue": "Gate",
-   "rate_raw": 0.0,
+   "venue": "Bitget",
+   "rate_raw": 0.000229,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 0.000229,
    "max_leverage": 100
   }
  ],
@@ -488,6 +488,6 @@
   0.59,
   1.06,
   1.75,
-  1.62
+  1.6
  ]
 }

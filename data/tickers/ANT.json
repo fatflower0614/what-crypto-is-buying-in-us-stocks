@@ -2,24 +2,24 @@
  "rank": 2,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 22.9502,
- "contract_yi": 22.7392,
- "tokenized_yi": 0.211,
+ "total_yi": 23.6499,
+ "contract_yi": 23.4408,
+ "tokenized_yi": 0.2091,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.159,
-  "short_share": 0.841
+  "long_share": 0.1647,
+  "short_share": 0.8353
  },
- "funding_8h_pct": -0.011,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 17.59,
+ "share_pct": 18.4,
  "market_cap_yi": 20095.4,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 172.53,
+ "tradfi_turnover_yi_usd": 173.56,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 1.6,
+ "change_24h_pct": 1.53,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   6.02,
   13.57,
   19.88,
-  22.95
+  23.65
  ],
  "by_venue_yi": {
-  "Binance": 13.08,
-  "OKX": 4.29,
-  "Bitget": 1.64,
-  "trade.xyz": 3.03,
-  "Gate": 0.91
+  "Binance": 13.48,
+  "OKX": 4.33,
+  "Bitget": 1.71,
+  "trade.xyz": 3.2,
+  "Gate": 0.93
  },
- "generated_at": "2026-12-31 07:42 +08:00",
+ "generated_at": "2026-12-31 14:39 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.00011008,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": -0.00011008,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": -5.18361260495e-05,
+   "rate_raw": -0.0001023261607275,
    "interval_hours": 8,
-   "rate_8h": -5.18361260495e-05,
+   "rate_8h": -0.0001023261607275,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -2.86581e-05,
+   "rate_raw": -2.15162e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0002292648,
+   "rate_8h": -0.0001721296,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": -0.00014,
+   "rate_raw": -3.9e-05,
    "interval_hours": 8.0,
-   "rate_8h": -0.00014,
+   "rate_8h": -3.9e-05,
    "max_leverage": 100
   },
   {
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · ANT",
-   "headline": "Anthropic在Claude应用测试后急于赢回信任",
+   "headline": "间谍软件风波后，Anthropic将安全列为2027年头号优先——支持立法",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 07:17",
+   "time": "12-31 12:36",
    "tickers": [
     "ANT"
    ],
-   "url": "https://www.thestreet.com/investing/stocks/anthropic-scrambles-to-win-back-trust-after-claude-app-test?.tsrc=rss"
+   "url": "https://stocktwits.com/news-articles/markets/equity/after-spyware-debacle-anthropic-makes-security-top-priority-for-2027-bats-for-legislation/cN3GuDQRaX0?.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "观点：斯科特·加洛韦称Anthropic“将比OpenAI更值钱”，微软持股处于弱势",
+   "headline": "SPCX、ANT个股聚焦：Futurum CEO称“Anthropic现在需要SpaceX”——“这就像中国、美国、稀土和芯片”",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 06:50",
+   "time": "12-31 12:17",
    "tickers": [
     "ANT"
    ],
-   "url": "https://www.tikr.com/blog/opinion-anthropic-is-going-to-be-worth-more-than-openai-per-scott-galloway-microsoft-holds-the-weaker-stake?ref=yahoofinance&tlnk=yf-261230-m9crfgmh&.tsrc=rss"
+   "url": "https://stocktwits.com/news-articles/markets/equity/spcx-ant-stocks-futurum-ceo-anthropic-needs-space-x-right-now-ai-training-grok-elon-musk/cN3GuW0RaXW?.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Anthropic押注近9010亿美元AI需求。但其自身追踪工具或让银行三思",
+   "headline": "黑客正在觊觎AI皇冠上的明珠：Anthropic据报挫败攻击，谷歌遭遇Gemini代码失窃",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 05:43",
+   "time": "12-31 11:27",
    "tickers": [
     "ANT"
    ],
-   "url": "https://www.ibtimes.com/anthropic-privacy-controversy-enterprise-sales-risk-3811434?.tsrc=rss"
+   "url": "https://finance.yahoo.com/technology/ai/articles/hackers-coming-ai-crown-jewels-032704950.html?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   6.02,
   13.57,
   19.88,
-  22.95
+  23.65
  ]
 }

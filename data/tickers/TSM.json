@@ -1,25 +1,25 @@
 {
- "rank": 35,
+ "rank": 37,
  "ticker": "TSM",
  "name": "TSM",
- "total_yi": 0.3146,
- "contract_yi": 0.3083,
- "tokenized_yi": 0.0063,
- "rank_change_24h": 4,
+ "total_yi": 0.3228,
+ "contract_yi": 0.3174,
+ "tokenized_yi": 0.0054,
+ "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7247,
-  "short_share": 0.2753
+  "long_share": 0.7197,
+  "short_share": 0.2803
  },
- "funding_8h_pct": 0.027,
+ "funding_8h_pct": 0.0025,
  "funding_venue": "Binance",
- "share_pct": 0.24,
+ "share_pct": 0.25,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.5,
+ "change_24h_pct": -1.56,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,7 +52,7 @@
   0.24,
   0.23,
   0.24,
-  0.31
+  0.32
  ],
  "by_venue_yi": {
   "Binance": 0.18,
@@ -61,7 +61,7 @@
   "trade.xyz": 0.06,
   "Gate": 0.03
  },
- "generated_at": "2026-12-31 07:42 +08:00",
+ "generated_at": "2026-12-31 14:39 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,37 +81,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00026986,
+   "rate_raw": 2.496e-05,
    "interval_hours": 8,
-   "rate_8h": 0.00026986,
+   "rate_8h": 2.496e-05,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.42419e-05,
+   "rate_raw": 6.7831e-06,
    "interval_hours": 1,
-   "rate_8h": 0.0001139352,
+   "rate_8h": 5.42648e-05,
    "max_leverage": 10
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0002633,
+   "rate_raw": 7.21e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0002633,
+   "rate_8h": 7.21e-05,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0002043696390415,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0002043696390415,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000336,
+   "rate_raw": 4.9e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.000336,
+   "rate_8h": 4.9e-05,
    "max_leverage": 20
   }
  ],
@@ -488,6 +488,6 @@
   0.24,
   0.23,
   0.24,
-  0.31
+  0.32
  ]
 }

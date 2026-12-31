@@ -2,16 +2,16 @@
  "rank": 48,
  "ticker": "NVD",
  "name": "NVD",
- "total_yi": 0.1991,
- "contract_yi": 0.0464,
- "tokenized_yi": 0.1526,
+ "total_yi": 0.1982,
+ "contract_yi": 0.0455,
+ "tokenized_yi": 0.1527,
  "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Bitget",
-  "long_share": 0.5241,
-  "short_share": 0.4759
+  "long_share": 0.5238,
+  "short_share": 0.4762
  },
- "funding_8h_pct": 0.0381,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
  "share_pct": 0.15,
  "market_cap_yi": null,
@@ -19,7 +19,7 @@
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x空",
- "change_24h_pct": 5.41,
+ "change_24h_pct": 6.21,
  "change_venue": "Bitget",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -61,7 +61,7 @@
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-31 07:42 +08:00",
+ "generated_at": "2026-12-31 14:39 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,9 +81,9 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00038143,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.00038143,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {

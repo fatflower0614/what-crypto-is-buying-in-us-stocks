@@ -1,25 +1,25 @@
 {
- "rank": 13,
+ "rank": 10,
  "ticker": "MSTR",
  "name": "Strategy Inc Class A",
- "total_yi": 1.9439,
- "contract_yi": 1.8449,
- "tokenized_yi": 0.099,
- "rank_change_24h": -1,
+ "total_yi": 2.6435,
+ "contract_yi": 2.5029,
+ "tokenized_yi": 0.1406,
+ "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7682,
-  "short_share": 0.2318
+  "long_share": 0.6987,
+  "short_share": 0.3013
  },
- "funding_8h_pct": 0.0184,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.49,
+ "share_pct": 2.06,
  "market_cap_yi": 264.4,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 16.0,
+ "tradfi_turnover_yi_usd": 16.65,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 2.69,
+ "change_24h_pct": 6.25,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   2.05,
   1.77,
   2.0,
-  1.94
+  2.64
  ],
  "by_venue_yi": {
-  "Binance": 1.23,
-  "OKX": 0.24,
-  "Bitget": 0.28,
-  "trade.xyz": 0.08,
-  "Gate": 0.11
+  "Binance": 1.7,
+  "OKX": 0.34,
+  "Bitget": 0.33,
+  "trade.xyz": 0.14,
+  "Gate": 0.13
  },
- "generated_at": "2026-12-31 07:42 +08:00",
+ "generated_at": "2026-12-31 14:39 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,38 +81,38 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00018416,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.00018416,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000252,
+   "rate_raw": 5.1e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.000252,
+   "rate_8h": 5.1e-05,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001941924434096,
-   "interval_hours": 8,
-   "rate_8h": 0.0001941924434096,
-   "max_leverage": 50
-  },
-  {
-   "venue": "Gate",
    "rate_raw": 0.0,
-   "interval_hours": 8.0,
+   "interval_hours": 8,
    "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 1.2678e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 1.01424e-05,
    "max_leverage": 10
+  },
+  {
+   "venue": "Gate",
+   "rate_raw": 9.28e-05,
+   "interval_hours": 8.0,
+   "rate_8h": 9.28e-05,
+   "max_leverage": 50
   }
  ],
  "max_leverage_by_venue": {
@@ -122,7 +122,41 @@
   "trade.xyz": 10,
   "Gate": 50
  },
- "news": [],
+ "news": [
+  {
+   "kicker": "个股 · MSTR",
+   "headline": "为什么Strategy的“极限股票”可能“比债务更糟”",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-31 06:15",
+   "tickers": [
+    "MSTR"
+   ],
+   "url": "https://unchainedcrypto.com/why-strategys-stretch-stock-could-be-borderline-worse-than-debt/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MSTR",
+   "headline": "Circle Internet vs. Strategy：哪家加密货币业务的营收趋势更好？",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-31 03:42",
+   "tickers": [
+    "MSTR"
+   ],
+   "url": "https://www.fool.com/coverage/charts/2026/12/30/circle-internet-vs-strategy-which-cryptoccurrency-business-has-the-better-revenue-trend/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MSTR",
+   "headline": "Strategy一个月下跌21%。MSTR股价要回到80美元需要什么条件？",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-31 00:40",
+   "tickers": [
+    "MSTR"
+   ],
+   "url": "https://www.tikr.com/blog/strategy-is-down-23-in-a-month-what-will-it-take-to-get-mstr-stock-back-to-80?ref=yahoofinance&tlnk=yf-261230-6365wj92&.tsrc=rss"
+  }
+ ],
  "turnover_history_yi": [
   null,
   null,
@@ -488,6 +522,6 @@
   2.05,
   1.77,
   2.0,
-  1.94
+  2.64
  ]
 }

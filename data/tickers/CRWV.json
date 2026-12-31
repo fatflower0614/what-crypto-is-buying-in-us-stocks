@@ -2,24 +2,24 @@
  "rank": 32,
  "ticker": "CRWV",
  "name": "CoreWeave, Inc. Class A",
- "total_yi": 0.4033,
- "contract_yi": 0.3959,
- "tokenized_yi": 0.0074,
+ "total_yi": 0.4031,
+ "contract_yi": 0.3955,
+ "tokenized_yi": 0.0076,
  "rank_change_24h": -6,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5489,
-  "short_share": 0.4511
+  "long_share": 0.5269,
+  "short_share": 0.4731
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
  "share_pct": 0.31,
  "market_cap_yi": 317.9,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 18.87,
+ "tradfi_turnover_yi_usd": 18.91,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -4.46,
+ "change_24h_pct": -5.01,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -55,13 +55,13 @@
   0.4
  ],
  "by_venue_yi": {
-  "Binance": 0.28,
+  "Binance": 0.29,
   "OKX": 0.03,
   "Bitget": 0.02,
   "trade.xyz": 0.05,
   "Gate": 0.02
  },
- "generated_at": "2026-12-31 07:42 +08:00",
+ "generated_at": "2026-12-31 14:39 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,9 +88,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": -5.3417e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": -4.27336e-05,
    "max_leverage": 10
   },
   {

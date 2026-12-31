@@ -2,24 +2,24 @@
  "rank": 9,
  "ticker": "QQQ",
  "name": "Invesco QQQ Trust Series I",
- "total_yi": 3.1061,
- "contract_yi": 2.9365,
- "tokenized_yi": 0.1695,
+ "total_yi": 3.0341,
+ "contract_yi": 2.8653,
+ "tokenized_yi": 0.1688,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5624,
-  "short_share": 0.4376
+  "long_share": 0.5735,
+  "short_share": 0.4265
  },
- "funding_8h_pct": 0.0223,
+ "funding_8h_pct": 0.0062,
  "funding_venue": "Binance",
- "share_pct": 2.38,
- "market_cap_yi": 4759.1,
+ "share_pct": 2.36,
+ "market_cap_yi": 4756.6,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 200.46,
+ "tradfi_turnover_yi_usd": 201.25,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.62,
+ "change_24h_pct": -1.32,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.86,
   2.76,
   2.71,
-  3.11
+  3.03
  ],
  "by_venue_yi": {
-  "Binance": 2.04,
+  "Binance": 1.97,
   "OKX": 0.32,
   "Bitget": 0.34,
   "trade.xyz": 0.0,
   "Gate": 0.4
  },
- "generated_at": "2026-12-31 07:42 +08:00",
+ "generated_at": "2026-12-31 14:39 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,9 +81,9 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00022304,
+   "rate_raw": 6.22e-05,
    "interval_hours": 8,
-   "rate_8h": 0.00022304,
+   "rate_8h": 6.22e-05,
    "max_leverage": 25
   },
   {
@@ -95,9 +95,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001633571795247,
+   "rate_raw": 1.03033619618e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0001633571795247,
+   "rate_8h": 1.03033619618e-05,
    "max_leverage": 50
   },
   {
@@ -117,7 +117,7 @@
  "news": [
   {
    "kicker": "个股 · QQQ",
-   "headline": "QQQ 2026年收官上涨10%——马丁·瓦尔萨夫斯基解释该基金如何9年实现4.6倍回报",
+   "headline": "QQQ 2026年收涨10%——Martin Varsavsky解释该基金如何在9年内带来4.6倍回报",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-30 12:40",
@@ -128,7 +128,7 @@
   },
   {
    "kicker": "个股 · QQQ",
-   "headline": "10万美元投入纳斯达克基金QQQ：其中5万美元复制你的标普500基金",
+   "headline": "纳斯达克基金QQQ投入10万美元：其中5万美元复制你的标普500基金",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-29 20:00",
@@ -139,14 +139,14 @@
   },
   {
    "kicker": "个股 · QQQ",
-   "headline": "QQQ 2026年12月674.000看涨期权（QQQ261230C00674000）股价、新闻、报价与历史",
+   "headline": "QQQ月度表现回顾",
    "dek": "",
-   "source": "Yahoo! Finance Canada",
-   "time": "12-31 04:11",
+   "source": "Invesco",
+   "time": "12-17 16:00",
    "tickers": [
     "QQQ"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuZmk1R0FfUlJqbC1fc0ZpZDNmQlI4ekxrbFgzSklRTTN0ZGtEMEdYeGRoTEFpejhpcjVVQk9NX085aWhNX3E0UVlpOHFrUjBqRXRYaDRjbC02UkgyaGE4TmlRQ1g?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UNnZVQ0VDU19qVEtmUkVGdnVRbVhLYlRGOGVPYm13d01fbE41WUltVDk1WTc3TW5DT1o5U2FkTUVXOG9oRzNYeS1CRFNacVNUVmpQQjNsNXNoeFhTSldNUC04cXBVZVBsZkktM2YwNA?oc=5"
   }
  ],
  "turnover_history_yi": [
@@ -514,6 +514,6 @@
   1.86,
   2.76,
   2.71,
-  3.11
+  3.03
  ]
 }

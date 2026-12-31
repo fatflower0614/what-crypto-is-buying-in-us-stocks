@@ -1,25 +1,25 @@
 {
- "rank": 11,
+ "rank": 12,
  "ticker": "SKHY",
  "name": "SKHY",
- "total_yi": 2.3056,
- "contract_yi": 2.2699,
- "tokenized_yi": 0.0357,
- "rank_change_24h": 0,
+ "total_yi": 1.8806,
+ "contract_yi": 1.8506,
+ "tokenized_yi": 0.03,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6518,
-  "short_share": 0.3482
+  "long_share": 0.6649,
+  "short_share": 0.3351
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0013,
  "funding_venue": "Binance",
- "share_pct": 1.77,
+ "share_pct": 1.46,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.11,
+ "change_24h_pct": -1.3,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.86,
   3.11,
   2.62,
-  2.31
+  1.88
  ],
  "by_venue_yi": {
-  "Binance": 1.2,
-  "OKX": 0.22,
-  "Bitget": 0.25,
-  "trade.xyz": 0.3,
-  "Gate": 0.35
+  "Binance": 0.98,
+  "OKX": 0.19,
+  "Bitget": 0.19,
+  "trade.xyz": 0.23,
+  "Gate": 0.3
  },
- "generated_at": "2026-12-31 07:42 +08:00",
+ "generated_at": "2026-12-31 14:39 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,37 +81,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 1.329e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 1.329e-05,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 2.87e-05,
+   "rate_raw": 4.75e-05,
    "interval_hours": 8.0,
-   "rate_8h": 2.87e-05,
+   "rate_8h": 4.75e-05,
    "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -8.8474e-06,
+   "rate_raw": -7.0843e-06,
    "interval_hours": 1,
-   "rate_8h": -7.07792e-05,
+   "rate_8h": -5.66744e-05,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": 3.3e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 3.3e-05,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 9.39965065277e-05,
+   "rate_raw": 0.000130286904367,
    "interval_hours": 8,
-   "rate_8h": 9.39965065277e-05,
+   "rate_8h": 0.000130286904367,
    "max_leverage": 50
   }
  ],
@@ -488,6 +488,6 @@
   1.86,
   3.11,
   2.62,
-  2.31
+  1.88
  ]
 }

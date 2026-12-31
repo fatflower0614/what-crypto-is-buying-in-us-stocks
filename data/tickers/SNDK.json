@@ -2,24 +2,24 @@
  "rank": 3,
  "ticker": "SNDK",
  "name": "Sandisk Corporation",
- "total_yi": 11.5465,
- "contract_yi": 11.3765,
- "tokenized_yi": 0.17,
+ "total_yi": 11.4084,
+ "contract_yi": 11.2445,
+ "tokenized_yi": 0.1639,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7527,
-  "short_share": 0.2473
+  "long_share": 0.771,
+  "short_share": 0.229
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 8.85,
+ "share_pct": 8.87,
  "market_cap_yi": 984.9,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 59.29,
+ "tradfi_turnover_yi_usd": 59.47,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.64,
+ "change_24h_pct": -2.18,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   3.42,
   12.44,
   9.06,
-  11.55
+  11.41
  ],
  "by_venue_yi": {
   "Binance": 6.31,
-  "OKX": 3.55,
-  "Bitget": 0.44,
-  "trade.xyz": 0.51,
-  "Gate": 0.73
+  "OKX": 3.53,
+  "Bitget": 0.42,
+  "trade.xyz": 0.45,
+  "Gate": 0.7
  },
- "generated_at": "2026-12-31 07:42 +08:00",
+ "generated_at": "2026-12-31 14:39 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,16 +88,16 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0002048880052312,
+   "rate_raw": 0.0001450956659048,
    "interval_hours": 8,
-   "rate_8h": 0.0002048880052312,
+   "rate_8h": 0.0001450956659048,
    "max_leverage": 75
   },
   {
    "venue": "Gate",
-   "rate_raw": 7.94e-05,
+   "rate_raw": 3.64e-05,
    "interval_hours": 8.0,
-   "rate_8h": 7.94e-05,
+   "rate_8h": 3.64e-05,
    "max_leverage": 100
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 6.8e-05,
+   "rate_raw": 7.6e-05,
    "interval_hours": 8.0,
-   "rate_8h": 6.8e-05,
+   "rate_8h": 7.6e-05,
    "max_leverage": 100
   }
  ],
@@ -125,7 +125,29 @@
  "news": [
   {
    "kicker": "个股 · SNDK",
-   "headline": "闪迪（SNDK）44%销售额来自数据中心，高于一年前的12%",
+   "headline": "SanDisk（SNDK）105亿美元回购释放何种信号？",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-31 13:09",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-signaling-10-5-050928037.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "MU、SKHY、SNDK受关注：TrendForce称内存成本飙升抑制设备销量——警示2027年1月需求风险",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-31 11:39",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://stocktwits.com/news-articles/markets/equity/mu-skhy-sndk-trendforce-soaring-memory-costs-dent-gadget-sales-january-2027-demand-risks/cN3GtgPRaXX?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "SanDisk（SNDK）数据中心收入占比达44%，高于一年前的12%",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-31 03:41",
@@ -133,28 +155,6 @@
     "SNDK"
    ],
    "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-generated-44-sales-194150067.html?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SNDK",
-   "headline": "SK海力士vs.闪迪：现在哪只存储股更值得买入？",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-31 00:57",
-   "tickers": [
-    "SNDK"
-   ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-vs-sandisk-memory-165700475.html?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SNDK",
-   "headline": "集邦咨询预计NAND价格下跌3%至8%且2027年供应过剩。闪迪比美光的AI内存更早感受到影响",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-31 00:11",
-   "tickers": [
-    "SNDK"
-   ],
-   "url": "https://www.tikr.com/blog/trendforce-sees-nand-prices-falling-3-to-8-and-a-2027-oversupply-sandisk-feels-it-before-microns-ai-memory-does?ref=yahoofinance&tlnk=yf-261230-g6hhqw7m&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   3.42,
   12.44,
   9.06,
-  11.55
+  11.41
  ]
 }

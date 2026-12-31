@@ -2,24 +2,24 @@
  "rank": 18,
  "ticker": "INTC",
  "name": "Intel Corporation",
- "total_yi": 0.8938,
- "contract_yi": 0.8651,
- "tokenized_yi": 0.0287,
+ "total_yi": 0.906,
+ "contract_yi": 0.8766,
+ "tokenized_yi": 0.0295,
  "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7715,
-  "short_share": 0.2285
+  "long_share": 0.7722,
+  "short_share": 0.2278
  },
- "funding_8h_pct": 0.0114,
+ "funding_8h_pct": 0.0081,
  "funding_venue": "Binance",
- "share_pct": 0.69,
+ "share_pct": 0.7,
  "market_cap_yi": 3056.1,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 31.64,
+ "tradfi_turnover_yi_usd": 31.7,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.67,
+ "change_24h_pct": -2.6,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.48,
   1.01,
   0.75,
-  0.89
+  0.91
  ],
  "by_venue_yi": {
-  "Binance": 0.61,
+  "Binance": 0.63,
   "OKX": 0.08,
   "Bitget": 0.06,
-  "trade.xyz": 0.09,
+  "trade.xyz": 0.08,
   "Gate": 0.05
  },
- "generated_at": "2026-12-31 07:42 +08:00",
+ "generated_at": "2026-12-31 14:39 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,9 +81,9 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00011407,
+   "rate_raw": 8.122e-05,
    "interval_hours": 8,
-   "rate_8h": 0.00011407,
+   "rate_8h": 8.122e-05,
    "max_leverage": 25
   },
   {
@@ -95,23 +95,23 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 8.56989703335e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 8.56989703335e-05,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 7.3e-05,
+   "rate_raw": 6.3e-05,
    "interval_hours": 8.0,
-   "rate_8h": 7.3e-05,
+   "rate_8h": 6.3e-05,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": 9.1e-06,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 9.1e-06,
    "max_leverage": 75
   }
  ],
@@ -488,6 +488,6 @@
   0.48,
   1.01,
   0.75,
-  0.89
+  0.91
  ]
 }
