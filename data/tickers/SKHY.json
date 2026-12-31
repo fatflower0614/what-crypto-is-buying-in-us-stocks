@@ -1,29 +1,28 @@
 {
- "rank": 12,
+ "rank": 15,
  "ticker": "SKHY",
  "name": "SKHY",
- "total_yi": 1.8806,
- "contract_yi": 1.8506,
- "tokenized_yi": 0.03,
- "rank_change_24h": -1,
+ "total_yi": 1.5319,
+ "contract_yi": 1.508,
+ "tokenized_yi": 0.0238,
+ "rank_change_24h": -3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6649,
-  "short_share": 0.3351
+  "long_share": 0.6723,
+  "short_share": 0.3277
  },
- "funding_8h_pct": 0.0013,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.46,
+ "share_pct": 1.24,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.3,
+ "change_24h_pct": -1.67,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   1.86,
   3.11,
   2.62,
-  1.88
+  1.88,
+  1.53
  ],
  "by_venue_yi": {
-  "Binance": 0.98,
-  "OKX": 0.19,
-  "Bitget": 0.19,
-  "trade.xyz": 0.23,
-  "Gate": 0.3
+  "Binance": 0.83,
+  "OKX": 0.17,
+  "Bitget": 0.13,
+  "trade.xyz": 0.19,
+  "Gate": 0.22
  },
- "generated_at": "2026-12-31 14:39 +08:00",
+ "generated_at": "2027-01-01 01:18 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,38 +81,38 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 1.329e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 1.329e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 4.75e-05,
+   "rate_raw": 5.62e-05,
    "interval_hours": 8.0,
-   "rate_8h": 4.75e-05,
+   "rate_8h": 5.62e-05,
    "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -7.0843e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": -5.66744e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   },
   {
-   "venue": "Bitget",
-   "rate_raw": 3.3e-05,
-   "interval_hours": 8.0,
-   "rate_8h": 3.3e-05,
-   "max_leverage": 100
+   "venue": "OKX",
+   "rate_raw": 6.83462413758e-05,
+   "interval_hours": 8,
+   "rate_8h": 6.83462413758e-05,
+   "max_leverage": 50
   },
   {
-   "venue": "OKX",
-   "rate_raw": 0.000130286904367,
-   "interval_hours": 8,
-   "rate_8h": 0.000130286904367,
-   "max_leverage": 50
+   "venue": "Bitget",
+   "rate_raw": 3.9e-05,
+   "interval_hours": 8.0,
+   "rate_8h": 3.9e-05,
+   "max_leverage": 100
   }
  ],
  "max_leverage_by_venue": {
@@ -482,12 +482,12 @@
   null,
   null,
   null,
-  null,
   0.27,
   0.23,
   1.86,
   3.11,
   2.62,
-  1.88
+  1.88,
+  1.53
  ]
 }

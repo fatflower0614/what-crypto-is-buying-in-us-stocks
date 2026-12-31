@@ -1,29 +1,28 @@
 {
- "rank": 32,
+ "rank": 33,
  "ticker": "CRWV",
  "name": "CoreWeave, Inc. Class A",
- "total_yi": 0.4031,
- "contract_yi": 0.3955,
- "tokenized_yi": 0.0076,
- "rank_change_24h": -6,
+ "total_yi": 0.4062,
+ "contract_yi": 0.4008,
+ "tokenized_yi": 0.0055,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5269,
-  "short_share": 0.4731
+  "long_share": 0.5345,
+  "short_share": 0.4655
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.31,
- "market_cap_yi": 317.9,
+ "share_pct": 0.33,
+ "market_cap_yi": 303.1,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 18.91,
+ "tradfi_turnover_yi_usd": 6.38,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -5.01,
+ "change_24h_pct": -4.89,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.18,
   0.66,
   0.61,
-  0.4
+  0.4,
+  0.41
  ],
  "by_venue_yi": {
-  "Binance": 0.29,
-  "OKX": 0.03,
+  "Binance": 0.31,
+  "OKX": 0.02,
   "Bitget": 0.02,
-  "trade.xyz": 0.05,
-  "Gate": 0.02
+  "trade.xyz": 0.04,
+  "Gate": 0.01
  },
- "generated_at": "2026-12-31 14:39 +08:00",
+ "generated_at": "2027-01-01 01:18 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,23 +88,23 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -5.3417e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": -4.27336e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 10
-  },
-  {
-   "venue": "OKX",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
-   "rate_8h": 0.0,
-   "max_leverage": 20
   },
   {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0,
+   "max_leverage": 20
+  },
+  {
+   "venue": "OKX",
+   "rate_raw": 2.0532119491e-05,
+   "interval_hours": 8,
+   "rate_8h": 2.0532119491e-05,
    "max_leverage": 20
   },
   {
@@ -482,12 +482,12 @@
   null,
   null,
   null,
-  null,
   0.04,
   0.03,
   0.18,
   0.66,
   0.61,
-  0.4
+  0.4,
+  0.41
  ]
 }

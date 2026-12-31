@@ -1,29 +1,28 @@
 {
- "rank": 19,
+ "rank": 18,
  "ticker": "TSLA",
  "name": "Tesla, Inc.",
- "total_yi": 0.8226,
- "contract_yi": 0.7744,
- "tokenized_yi": 0.0482,
- "rank_change_24h": 8,
+ "total_yi": 0.8371,
+ "contract_yi": 0.781,
+ "tokenized_yi": 0.0561,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6982,
-  "short_share": 0.3018
+  "long_share": 0.6879,
+  "short_share": 0.3121
  },
- "funding_8h_pct": 0.0019,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.64,
- "market_cap_yi": 15188.1,
+ "share_pct": 0.68,
+ "market_cap_yi": 15318.5,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 76.45,
+ "tradfi_turnover_yi_usd": 36.47,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.31,
+ "change_24h_pct": 0.47,
  "change_venue": "Binance",
  "sector": "科技蓝筹",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.33,
   0.64,
   0.6,
-  0.82
+  0.82,
+  0.84
  ],
  "by_venue_yi": {
-  "Binance": 0.46,
-  "OKX": 0.1,
+  "Binance": 0.5,
+  "OKX": 0.07,
   "Bitget": 0.06,
-  "trade.xyz": 0.11,
-  "Gate": 0.09
+  "trade.xyz": 0.12,
+  "Gate": 0.08
  },
- "generated_at": "2026-12-31 14:39 +08:00",
+ "generated_at": "2027-01-01 01:18 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,16 +81,16 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 1.894e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 1.894e-05,
+   "rate_8h": 0.0,
    "max_leverage": 25
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -7.586e-07,
+   "rate_raw": 1.2086e-06,
    "interval_hours": 1,
-   "rate_8h": -6.0688e-06,
+   "rate_8h": 9.6688e-06,
    "max_leverage": 20
   },
   {
@@ -101,17 +101,17 @@
    "max_leverage": 50
   },
   {
-   "venue": "Gate",
+   "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
-   "venue": "Bitget",
-   "rate_raw": 0.000139,
+   "venue": "Gate",
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.000139,
+   "rate_8h": 0.0,
    "max_leverage": 100
   }
  ],
@@ -482,12 +482,12 @@
   null,
   null,
   null,
-  null,
   0.24,
   0.11,
   0.33,
   0.64,
   0.6,
-  0.82
+  0.82,
+  0.84
  ]
 }

@@ -1,29 +1,28 @@
 {
- "rank": 9,
+ "rank": 10,
  "ticker": "QQQ",
  "name": "Invesco QQQ Trust Series I",
- "total_yi": 3.0341,
- "contract_yi": 2.8653,
- "tokenized_yi": 0.1688,
- "rank_change_24h": 1,
+ "total_yi": 2.8622,
+ "contract_yi": 2.7891,
+ "tokenized_yi": 0.0731,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5735,
-  "short_share": 0.4265
+  "long_share": 0.573,
+  "short_share": 0.427
  },
- "funding_8h_pct": 0.0062,
+ "funding_8h_pct": 0.0046,
  "funding_venue": "Binance",
- "share_pct": 2.36,
+ "share_pct": 2.31,
  "market_cap_yi": 4756.6,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 201.25,
+ "tradfi_turnover_yi_usd": 93.88,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.32,
+ "change_24h_pct": -1.93,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   1.86,
   2.76,
   2.71,
-  3.03
+  3.03,
+  2.86
  ],
  "by_venue_yi": {
-  "Binance": 1.97,
-  "OKX": 0.32,
-  "Bitget": 0.34,
+  "Binance": 1.88,
+  "OKX": 0.35,
+  "Bitget": 0.2,
   "trade.xyz": 0.0,
-  "Gate": 0.4
+  "Gate": 0.43
  },
- "generated_at": "2026-12-31 14:39 +08:00",
+ "generated_at": "2027-01-01 01:18 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,9 +81,9 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 6.22e-05,
+   "rate_raw": 4.562e-05,
    "interval_hours": 8,
-   "rate_8h": 6.22e-05,
+   "rate_8h": 4.562e-05,
    "max_leverage": 25
   },
   {
@@ -95,9 +95,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 1.03033619618e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 1.03033619618e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
@@ -117,7 +117,7 @@
  "news": [
   {
    "kicker": "个股 · QQQ",
-   "headline": "QQQ 2026年收涨10%——Martin Varsavsky解释该基金如何在9年内带来4.6倍回报",
+   "headline": "QQQ 2026年收官上涨10%——Martin Varsavsky解释该基金如何在9年内实现4.6倍回报",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-30 12:40",
@@ -128,25 +128,25 @@
   },
   {
    "kicker": "个股 · QQQ",
-   "headline": "纳斯达克基金QQQ投入10万美元：其中5万美元复制你的标普500基金",
+   "headline": "将$1 Million的QQQ转换？分散操作，节省$89,000",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 20:00",
+   "time": "01-01 00:15",
    "tickers": [
     "QQQ"
    ],
-   "url": "https://www.trefis.com/stock/qqq/articles/639503/100-000-in-nasdaq-fund-qqq-50-000-of-it-copies-your-s-p-500-fund/2026-12-29?.tsrc=rss"
+   "url": "https://www.trefis.com/stock/qqq/articles/640825/converting-1-million-of-qqq-five-years-can-save-89-000/2026-12-31?.tsrc=rss"
   },
   {
    "kicker": "个股 · QQQ",
-   "headline": "QQQ月度表现回顾",
+   "headline": "QQQ 2026年12月746.000看涨期权（QQQ261231C00746000）股价、新闻、报价和历史数据",
    "dek": "",
-   "source": "Invesco",
-   "time": "12-17 16:00",
+   "source": "Yahoo Finance UK",
+   "time": "12-31 18:57",
    "tickers": [
     "QQQ"
    ],
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UNnZVQ0VDU19qVEtmUkVGdnVRbVhLYlRGOGVPYm13d01fbE41WUltVDk1WTc3TW5DT1o5U2FkTUVXOG9oRzNYeS1CRFNacVNUVmpQQjNsNXNoeFhTSldNUC04cXBVZVBsZkktM2YwNA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FU0lPSFZXS1FLczBRZ09DM0pwYXI1OHdPNHF0ZU5lekNLN3NXNzhzRENDQ0dzdTVKX0o2c2p1WDJRQUtlSU5xQXpqbmdpVWdMX0EtUC1uSWk2bm1BLWcxRERqTjI?oc=5"
   }
  ],
  "turnover_history_yi": [
@@ -508,12 +508,12 @@
   null,
   null,
   null,
-  null,
   0.47,
   0.29,
   1.86,
   2.76,
   2.71,
-  3.03
+  3.03,
+  2.86
  ]
 }

@@ -1,29 +1,28 @@
 {
- "rank": 50,
+ "rank": 49,
  "ticker": "RAM",
  "name": "RAM",
- "total_yi": 0.1766,
- "contract_yi": 0.0396,
- "tokenized_yi": 0.137,
- "rank_change_24h": 12,
+ "total_yi": 0.1617,
+ "contract_yi": 0.0245,
+ "tokenized_yi": 0.1372,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Bitget",
-  "long_share": 0.6467,
-  "short_share": 0.3533
+  "long_share": 0.5976,
+  "short_share": 0.4024
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.14,
+ "share_pct": 0.13,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x多",
- "change_24h_pct": -4.39,
+ "change_24h_pct": -3.62,
  "change_venue": "Bitget",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.03,
   0.11,
   0.11,
-  0.18
+  0.18,
+  0.16
  ],
  "by_venue_yi": {
-  "Binance": 0.03,
+  "Binance": 0.02,
   "OKX": 0.0,
-  "Bitget": 0.15,
+  "Bitget": 0.14,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-31 14:39 +08:00",
+ "generated_at": "2027-01-01 01:18 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -94,18 +94,18 @@
    "max_leverage": 20
   },
   {
-   "venue": "OKX",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
-   "rate_8h": 0.0,
-   "max_leverage": 10
-  },
-  {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 20
+  },
+  {
+   "venue": "OKX",
+   "rate_raw": 0.0,
+   "interval_hours": 8,
+   "rate_8h": 0.0,
+   "max_leverage": 10
   }
  ],
  "max_leverage_by_venue": {
@@ -474,12 +474,12 @@
   null,
   null,
   null,
-  null,
   0.0,
   0.0,
   0.03,
   0.11,
   0.11,
-  0.18
+  0.18,
+  0.16
  ]
 }

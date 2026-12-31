@@ -1,29 +1,28 @@
 {
- "rank": 43,
+ "rank": 46,
  "ticker": "PANW",
  "name": "Palo Alto Networks, Inc.",
- "total_yi": 0.2382,
- "contract_yi": 0.2362,
- "tokenized_yi": 0.002,
- "rank_change_24h": 22,
+ "total_yi": 0.2125,
+ "contract_yi": 0.2118,
+ "tokenized_yi": 0.0008,
+ "rank_change_24h": -3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4476,
-  "short_share": 0.5524
+  "long_share": 0.451,
+  "short_share": 0.549
  },
- "funding_8h_pct": -0.005,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.19,
- "market_cap_yi": 4168.3,
+ "share_pct": 0.17,
+ "market_cap_yi": 4293.2,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 42.47,
+ "tradfi_turnover_yi_usd": 14.33,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 2.78,
+ "change_24h_pct": -4.28,
  "change_venue": "Binance",
  "sector": "其他",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.04,
   0.06,
   0.09,
-  0.24
+  0.24,
+  0.21
  ],
  "by_venue_yi": {
-  "Binance": 0.16,
-  "OKX": 0.03,
+  "Binance": 0.14,
+  "OKX": 0.02,
   "Bitget": 0.02,
   "trade.xyz": 0.03,
   "Gate": 0.0
  },
- "generated_at": "2026-12-31 14:39 +08:00",
+ "generated_at": "2027-01-01 01:18 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,23 +81,23 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -4.998e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": -4.998e-05,
+   "rate_8h": 0.0,
    "max_leverage": 25
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -3.59518e-05,
+   "rate_raw": -6.9999e-06,
    "interval_hours": 1,
-   "rate_8h": -0.0002876144,
+   "rate_8h": -5.59992e-05,
    "max_leverage": 10
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.000171774306964,
+   "rate_raw": -1.73693310006e-05,
    "interval_hours": 8,
-   "rate_8h": -0.000171774306964,
+   "rate_8h": -1.73693310006e-05,
    "max_leverage": 20
   },
   {
@@ -482,12 +482,12 @@
   null,
   null,
   null,
-  null,
   0.01,
   0.01,
   0.04,
   0.06,
   0.09,
-  0.24
+  0.24,
+  0.21
  ]
 }

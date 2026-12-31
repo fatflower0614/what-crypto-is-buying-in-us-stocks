@@ -1,29 +1,28 @@
 {
- "rank": 34,
+ "rank": 30,
  "ticker": "MSTU",
  "name": "MSTU",
- "total_yi": 0.3633,
- "contract_yi": 0.2535,
- "tokenized_yi": 0.1098,
- "rank_change_24h": 1,
+ "total_yi": 0.411,
+ "contract_yi": 0.3016,
+ "tokenized_yi": 0.1094,
+ "rank_change_24h": 4,
  "long_short_accounts": {
-  "venue": "Bitget",
-  "long_share": 0.5299,
-  "short_share": 0.4701
+  "venue": "Binance",
+  "long_share": 0.6456,
+  "short_share": 0.3544
  },
- "funding_8h_pct": -0.03,
+ "funding_8h_pct": -0.0574,
  "funding_venue": "Binance",
- "share_pct": 0.28,
+ "share_pct": 0.33,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x多",
- "change_24h_pct": 12.14,
- "change_venue": "Bitget",
+ "change_24h_pct": 3.74,
+ "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.15,
   0.25,
   0.31,
-  0.36
+  0.36,
+  0.41
  ],
  "by_venue_yi": {
-  "Binance": 0.16,
+  "Binance": 0.19,
   "OKX": 0.03,
-  "Bitget": 0.17,
+  "Bitget": 0.18,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-31 14:39 +08:00",
+ "generated_at": "2027-01-01 01:18 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,23 +81,23 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.00030011,
+   "rate_raw": -0.00057409,
    "interval_hours": 8,
-   "rate_8h": -0.00030011,
+   "rate_8h": -0.00057409,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000148,
+   "rate_raw": -8.2e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.000148,
+   "rate_8h": -8.2e-05,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0004105516564788,
+   "rate_raw": -0.0009163560008833,
    "interval_hours": 8,
-   "rate_8h": -0.0004105516564788,
+   "rate_8h": -0.0009163560008833,
    "max_leverage": 10
   },
   {
@@ -474,12 +474,12 @@
   null,
   null,
   null,
-  null,
   0.13,
   0.07,
   0.15,
   0.25,
   0.31,
-  0.36
+  0.36,
+  0.41
  ]
 }

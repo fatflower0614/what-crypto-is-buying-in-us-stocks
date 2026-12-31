@@ -2,28 +2,27 @@
  "rank": 5,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 7.9849,
- "contract_yi": 7.8761,
- "tokenized_yi": 0.1089,
- "rank_change_24h": -1,
+ "total_yi": 7.2981,
+ "contract_yi": 7.1942,
+ "tokenized_yi": 0.1039,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7346,
-  "short_share": 0.2654
+  "long_share": 0.7325,
+  "short_share": 0.2675
  },
- "funding_8h_pct": 0.0198,
+ "funding_8h_pct": 0.0088,
  "funding_venue": "Binance",
- "share_pct": 6.21,
- "market_cap_yi": 8054.2,
+ "share_pct": 5.9,
+ "market_cap_yi": 7894.5,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 176.16,
+ "tradfi_turnover_yi_usd": 80.8,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -3.02,
+ "change_24h_pct": -2.88,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   2.86,
   5.99,
   7.82,
-  7.98
+  7.98,
+  7.3
  ],
  "by_venue_yi": {
-  "Binance": 4.67,
-  "OKX": 1.16,
-  "Bitget": 0.4,
-  "trade.xyz": 0.56,
+  "Binance": 4.42,
+  "OKX": 1.05,
+  "Bitget": 0.3,
+  "trade.xyz": 0.34,
   "Gate": 1.19
  },
- "generated_at": "2026-12-31 14:39 +08:00",
+ "generated_at": "2027-01-01 01:18 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,23 +81,23 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00019813,
+   "rate_raw": 8.751e-05,
    "interval_hours": 8,
-   "rate_8h": 0.00019813,
+   "rate_8h": 8.751e-05,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0002669,
+   "rate_raw": 0.00016,
    "interval_hours": 8.0,
-   "rate_8h": 0.0002669,
+   "rate_8h": 0.00016,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001382107373312,
+   "rate_raw": 7.79032764824e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0001382107373312,
+   "rate_8h": 7.79032764824e-05,
    "max_leverage": 50
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 9e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 9e-05,
+   "rate_8h": 0.0,
    "max_leverage": 100
   }
  ],
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · MU",
-   "headline": "苹果内存成本飙升——为什么这对美光和三星是警示",
+   "headline": "美光正面临2026年以来最长连跌，分析师力挺——我选择买入",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 01:49",
+   "time": "12-31 23:29",
    "tickers": [
     "MU"
    ],
-   "url": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html?.tsrc=rss"
+   "url": "https://247wallst.com/investing/2026/12/31/micron-is-staring-down-its-longest-losing-streak-of-2026-while-analysts-defend-it-im-buying/?.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "美光及中国以外其他AI芯片概念股值得投资者关注",
+   "headline": "前大使尼古拉斯·伯恩斯称“中国需要从美国进口存储芯片”，美光已成谈判筹码",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 11:13",
+   "time": "12-31 22:21",
    "tickers": [
     "MU"
    ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/micron-stock-other-ai-chip-031328676.html?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/china-needs-memory-chips-from-the-united-states-says-ex-ambassador-nicholas-burns-micron-is-now-a-bargaining-chip?ref=yahoofinance&tlnk=yf-261231-vfjrh97m&.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "MU：Chamath Palihapitiya称美光、三星和SK海力士为2026年大赢家——称美光CEO为投资者带来近6000亿美元回报",
+   "headline": "封装支出扩大，美光（MU）股价可能被低估16%",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 10:25",
+   "time": "12-31 22:09",
    "tickers": [
     "MU"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-micron-samsung-sk-hynix-2026-winners-mu-ceo-investors-600b/cN3GAWxRaXI?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-may-16-140935765.html?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -516,12 +516,12 @@
   null,
   null,
   null,
-  null,
   0.75,
   0.66,
   2.86,
   5.99,
   7.82,
-  7.98
+  7.98,
+  7.3
  ]
 }

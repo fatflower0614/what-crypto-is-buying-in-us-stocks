@@ -1,29 +1,28 @@
 {
- "rank": 30,
+ "rank": 31,
  "ticker": "AVGO",
  "name": "Broadcom Inc.",
- "total_yi": 0.4296,
- "contract_yi": 0.4083,
- "tokenized_yi": 0.0212,
- "rank_change_24h": -2,
+ "total_yi": 0.4093,
+ "contract_yi": 0.3879,
+ "tokenized_yi": 0.0214,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5234,
-  "short_share": 0.4766
+  "long_share": 0.5043,
+  "short_share": 0.4957
  },
- "funding_8h_pct": 0.004,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
  "share_pct": 0.33,
- "market_cap_yi": 19039.3,
+ "market_cap_yi": 18834.0,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 64.65,
+ "tradfi_turnover_yi_usd": 16.71,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.7,
+ "change_24h_pct": -2.6,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.24,
   0.41,
   0.44,
-  0.43
+  0.43,
+  0.41
  ],
  "by_venue_yi": {
-  "Binance": 0.27,
-  "OKX": 0.04,
+  "Binance": 0.26,
+  "OKX": 0.03,
   "Bitget": 0.02,
   "trade.xyz": 0.03,
-  "Gate": 0.07
+  "Gate": 0.06
  },
- "generated_at": "2026-12-31 14:39 +08:00",
+ "generated_at": "2027-01-01 01:18 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,9 +81,9 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 3.985e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 3.985e-05,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
@@ -95,23 +95,23 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 2.08891049967e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 2.08891049967e-05,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 1.91062e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.0001528496,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 4.8e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 4.8e-05,
+   "rate_8h": 0.0,
    "max_leverage": 20
   }
  ],
@@ -482,12 +482,12 @@
   null,
   null,
   null,
-  null,
   0.04,
   0.05,
   0.24,
   0.41,
   0.44,
-  0.43
+  0.43,
+  0.41
  ]
 }

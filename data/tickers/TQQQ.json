@@ -1,29 +1,28 @@
 {
- "rank": 16,
+ "rank": 13,
  "ticker": "TQQQ",
  "name": "ProShares UltraPro QQQ",
- "total_yi": 1.2145,
- "contract_yi": 1.1609,
- "tokenized_yi": 0.0535,
- "rank_change_24h": -1,
+ "total_yi": 1.6363,
+ "contract_yi": 1.5859,
+ "tokenized_yi": 0.0504,
+ "rank_change_24h": 3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6752,
-  "short_share": 0.3248
+  "long_share": 0.6878,
+  "short_share": 0.3122
  },
- "funding_8h_pct": 0.0144,
+ "funding_8h_pct": 0.0077,
  "funding_venue": "Binance",
- "share_pct": 0.94,
+ "share_pct": 1.32,
  "market_cap_yi": 343.3,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 30.5,
+ "tradfi_turnover_yi_usd": 16.88,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
- "change_24h_pct": -4.13,
+ "change_24h_pct": -5.89,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.64,
   1.05,
   0.91,
-  1.21
+  1.21,
+  1.64
  ],
  "by_venue_yi": {
-  "Binance": 0.88,
-  "OKX": 0.11,
-  "Bitget": 0.21,
+  "Binance": 1.27,
+  "OKX": 0.14,
+  "Bitget": 0.22,
   "trade.xyz": 0.01,
   "Gate": 0.0
  },
- "generated_at": "2026-12-31 14:39 +08:00",
+ "generated_at": "2027-01-01 01:18 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00014384,
+   "rate_raw": 7.723e-05,
    "interval_hours": 8,
-   "rate_8h": 0.00014384,
+   "rate_8h": 7.723e-05,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000201,
+   "rate_raw": 3.8e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.000201,
+   "rate_8h": 3.8e-05,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001899246223241,
+   "rate_raw": 6.5917683583e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0001899246223241,
+   "rate_8h": 6.5917683583e-05,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 5.06732e-05,
+   "rate_raw": 5.50673e-05,
    "interval_hours": 1,
-   "rate_8h": 0.0004053856,
+   "rate_8h": 0.0004405384,
    "max_leverage": 10
   }
  ],
@@ -474,12 +474,12 @@
   null,
   null,
   null,
-  null,
   0.14,
   0.09,
   0.64,
   1.05,
   0.91,
-  1.21
+  1.21,
+  1.64
  ]
 }

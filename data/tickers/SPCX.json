@@ -1,29 +1,28 @@
 {
- "rank": 6,
+ "rank": 7,
  "ticker": "SPCX",
  "name": "Space Exploration Technologies Corp",
- "total_yi": 5.2833,
- "contract_yi": 5.1674,
- "tokenized_yi": 0.1159,
- "rank_change_24h": 2,
+ "total_yi": 4.0973,
+ "contract_yi": 4.0057,
+ "tokenized_yi": 0.0916,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6118,
-  "short_share": 0.3882
+  "long_share": 0.6386,
+  "short_share": 0.3614
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.11,
- "market_cap_yi": 20982.7,
+ "share_pct": 3.31,
+ "market_cap_yi": 20507.4,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 142.72,
+ "tradfi_turnover_yi_usd": 38.73,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.09,
+ "change_24h_pct": 0.06,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   1.28,
   2.43,
   4.47,
-  5.28
+  5.28,
+  4.1
  ],
  "by_venue_yi": {
-  "Binance": 3.04,
-  "OKX": 0.85,
-  "Bitget": 0.23,
-  "trade.xyz": 0.93,
-  "Gate": 0.24
+  "Binance": 2.58,
+  "OKX": 0.54,
+  "Bitget": 0.18,
+  "trade.xyz": 0.64,
+  "Gate": 0.15
  },
- "generated_at": "2026-12-31 14:39 +08:00",
+ "generated_at": "2027-01-01 01:18 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,16 +88,16 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 1.14558e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 9.16464e-05,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 2.78535847624e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 2.78535847624e-05,
    "max_leverage": 75
   },
   {
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · SPCX",
-   "headline": "SpaceX冲击2026年最后一周太空竞赛——SPCX回落但击败ECHO、RDW、RKLB、FLY、LUNR和ASTS",
+   "headline": "不只是SpaceX，这只太空股正在打造自己的太空帝国",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 13:09",
+   "time": "01-01 00:21",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/spacex-shoots-for-moon-2026-final-weekly-space-race-spcx-slips-beats-echo-rdw-rklb-fly-lunr-asts/cN3GvtdRaX1?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/31/beyond-spacex-this-space-stock-is-building-a-space-empire-of-its-own/?.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "“我把它们切断了”：马斯克称特斯拉和SpaceX曾因“污染数据”失去Anthropic访问权，但几天后恢复",
+   "headline": "SpaceX（SPCX）股价上涨9%后估值已充分",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 10:44",
+   "time": "01-01 00:07",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/cut-them-off-elon-musk-024401743.html?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-stock-looks-fully-160729611.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "SpaceX还是英伟达？分析师预期哪只股票2027年表现更好？",
+   "headline": "SpaceX面临关于$120.5 Billion的Anthropic交易质疑",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 10:33",
+   "time": "12-31 23:49",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/?.tsrc=rss"
+   "url": "https://finance.yahoo.com/technology/ai/articles/spacex-faces-questions-over-120-154903205.html?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -516,12 +516,12 @@
   null,
   null,
   null,
-  null,
   0.59,
   0.36,
   1.28,
   2.43,
   4.47,
-  5.28
+  5.28,
+  4.1
  ]
 }

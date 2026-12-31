@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 14:39 +08:00",
+ "generated_at": "2027-01-01 01:18 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -19,26 +19,26 @@
  },
  "lead": {
   "kicker": "头条 · 数据解读",
-  "headline": "古巴打击受关注，芯片出口管制受关注，币圈美股成交居前的是 SOXL、ANT",
-  "dek": "据 Reuters，古巴打击受关注；据 CNBC，芯片出口管制受关注。SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 128.6 亿 USDT，排第一的是 SOXL（28.28 亿），第二是 ANT（23.65 亿），前十只合计占 77.4%。",
+  "headline": "芯片法案受关注，古巴打击受关注，币圈美股成交居前的是 SOXL、ANT",
+  "dek": "据 CBS News，芯片法案受关注；据 Yahoo Finance，古巴打击受关注。SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 123.6 亿 USDT，排第一的是 SOXL（29.50 亿），第二是 ANT（22.56 亿），前十只合计占 77.1%。",
   "byline": "数据编辑部",
-  "time": "14:39",
+  "time": "01:19",
   "tickers": [
    {
     "ticker": "SOXL",
-    "turnover_yi": 28.28
+    "turnover_yi": 29.5
    },
    {
     "ticker": "ANT",
-    "turnover_yi": 23.65
+    "turnover_yi": 22.56
    },
    {
     "ticker": "SNDK",
-    "turnover_yi": 11.41
+    "turnover_yi": 9.43
    }
   ],
   "stat": {
-   "value": "40.4%",
+   "value": "42.1%",
    "label": "SOXL + ANT 占全市场成交"
   },
   "url": null
@@ -46,186 +46,120 @@
  "items": [
   {
    "kicker": "宏观",
-   "headline": "古巴遭打击次日，欧美股市几无变动",
+   "headline": "特朗普称不会签署的芯片法案有何内容？",
    "dek": "",
-   "source": "Reuters",
-   "time": "12-30 00:49",
+   "source": "CBS News",
+   "time": "12-31 05:40",
    "tickers": [],
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTm51di1BTGU4b2xLSEUybENGQ2E1WEc5VEstQ3FMLUtWOUNoVkxNbGE2c09IZEhiWEdsWkozbXV1YXQ1OUFmTktzYmFQaldIbWdaVWJUUmNVRWE3U1dXTnVpcE5nX0xWTkQ3akRud3VlcWtsc1RUN21mZTUzdXlfSUwxcGI?oc=5"
   },
   {
    "kicker": "宏观",
-   "headline": "拜伦·迪特称芯片出口管制法案“方向正确的一步”",
-   "dek": "",
-   "source": "CNBC",
-   "time": "12-29 00:54",
-   "tickers": [],
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeG9RUEpBeDZwNUd2aE5kSkZ2YmN3dWdRNGtzMVBNZXBDbXI2cm9qLUVTSmV4VFNRS0NtZXpmYktRNElUMUp0ZzdUeDlGWHR5VXZnR2JUYUNTWTNEa3BvZ1M2aEhhZlZuX1lPSENKSV9oUnBVRmhSV2VrSjlqUWNrZ0luQUFFWDhmandmNmhFUnpISllOTFFPb2QxU3FpS1k2WVh0djBFZUltZjVZWkk1b0xHMHlYVmxy?oc=5"
-  },
-  {
-   "kicker": "宏观",
-   "headline": "股市的地缘政治盲点或使其错失年末行情",
+   "headline": "古巴遭打击次日，美欧股市基本持平",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-29 22:45",
+   "time": "12-30 02:54",
    "tickers": [],
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWNCTXdKQV8xY0FmLU9QV0RnUUh5c2tIcERiM0t4RzZYZHhyTWhzNFg0MlJzbXhMR2ZUc1prRkFHLWxvNUJIOWdCU2lPMWZHelZTQVM4U0Y1V19SbmM1a1BSbjFkdzNiR2dGTVF1ZFd1c1lDY0xjdGdfUVJrWmJVUFlJU3JmMGlVaXdTU1ZRdm5PYW14ejN3OWtfU2paUlE4cGVYYUJBZTdOSi1oYmFFOFI0a18xdnlH?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3duSGU5cnNzUXBIV3VHSGg5ZzVBWUFlSmpqa0J3TnZsNzE3UkI3UlRTSTc5QmhQN3lSSDhybUhZWE5ESWZyZUJjSjE0OGdJV0NSU2lmRDRjMjVBaUxrd3VOZVVaS1Z2ZW9taG9YckNOSG1CLUJzNkwwb3AxRDR0SXY4S0psbkxFRDZ0blp3?oc=5"
   },
   {
    "kicker": "宏观",
-   "headline": "伊朗战争与AI塑造2026年股市——OMXS30上涨17.26%",
+   "headline": "华尔街期货下滑，油价因美国可能打击伊朗的报道上涨逾5%",
+   "dek": "",
+   "source": "Moneycontrol.com",
+   "time": "12-31 18:43",
+   "tickers": [],
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbzhldUVha3d5dDlZd0cyQVVBdkZobTFQQXZQYW5OWU9NaWVRaHhTZVJnakJUd0tXRGc5REE1TFRmT1hyb1dTOXh5ZXR3NV9uMkQzaXd3NlpSbklyX3hwWUhURzFLd2dJMmxpS1RyRFVYMHlSSFdRQ3JMR0J3aGc4M045VnUtOUJLaS1abTlrLVhtWkczekNLbktFZGs1U3RLMjNBS01FNUZfVGQtb0h1andJTUpGb3NadDFDVklwN3Q4dG10ajAyUUxuM2t4SVpDQ2hlMkVGc2ZuT2dpUloyZkthSUZmZ9IB6wFBVV95cUxOeXp0UzgydHBqOWpqX0RjMWlDTE1GS1VPeDFlZF80OHJ6VGFRMThOa2hzbGw0ejdyRnFtOGpQVXVlOEhBaENvZXdaN3lJdlQwZGdVdjhGUnVHckRCeTNNRk5GVnFTMEZOb0NQdHpjM05PNXJOc0QyTW9ZaG9ONnZ0aGtmX0tGY18zTHVkOTBaV0I1Zk9ZM0RYSWtPd09FUTZOb1dTcHVEYmhwOGdtdEt6ZHY3MzluUkd3S25oMHRuRlFQZ1R6QXF1d3VFWFFCMUJEcHR4bWN6cTJrLU8ydmxvUTFkSHZTV1Baa2ow?oc=5"
+  },
+  {
+   "kicker": "宏观",
+   "headline": "中东股市：海湾交易所上涨，投资者无视航运风险和地缘政治",
    "dek": "",
    "source": "marketscreener.com",
-   "time": "12-31 00:55",
+   "time": "12-30 21:24",
    "tickers": [],
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZE5vZEZ0Rkh3M0xUVmQwZjNkZTRIQVJSeDlIczFTcmVjQVZpcXFndDRyQ1k5aUd1YkVFM2tTM2hkcDNIay1Gekc1SXB3YlVXdHBYdk9mWWhnYWxJRFBnd3o0UFk4QV9scnpqaTV5dGpidGE1Z2l0bkJXUmFXTkNZRWhjNDZBVFE0SnJDMjdxVnJNZGNCd2JZQ2RaakJkZ3hXOFFRSkNEZU5xYk9GRE9kT0YxWDhGdGlRakZtdVY2d0JJZmZLWm1wYnhJcnU?oc=5"
-  },
-  {
-   "kicker": "个股 · NVDA",
-   "headline": "英伟达股价今年跌约25%，但先锋科技ETF涨约15%，这是我的选择",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-31 14:23",
-   "tickers": [
-    "NVDA"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/31/nvidia-stock-is-down-about-25-this-year-but-vanguard-s-tech-etf-is-up-about-15-here-s-my-pick/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · NVDA",
-   "headline": "迈克尔·伯里向英伟达投资者发出强烈信号",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-31 14:07",
-   "tickers": [
-    "NVDA"
-   ],
-   "url": "https://www.thestreet.com/investing/stocks/michael-burry-nvidia-stock-investors-message?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SNDK",
-   "headline": "SanDisk（SNDK）105亿美元回购释放何种信号？",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-31 13:09",
-   "tickers": [
-    "SNDK"
-   ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-signaling-10-5-050928037.html?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SPCX",
-   "headline": "SpaceX冲击2026年最后一周太空竞赛——SPCX回落但击败ECHO、RDW、RKLB、FLY、LUNR和ASTS",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-31 13:09",
-   "tickers": [
-    "SPCX"
-   ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/spacex-shoots-for-moon-2026-final-weekly-space-race-spcx-slips-beats-echo-rdw-rklb-fly-lunr-asts/cN3GvtdRaX1?.tsrc=rss"
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcFJ2SzZUUWhOWEtzdnplWWtGYnBPM2MxSlVkRy1NVEtuV2ppQ21TZkN0bkNVTE5aTUgwOXdDTWhvekpqZVNYcWlrVXNEalQ1VkhrRVJLa1h2ckFHMDU4aXFKSnVrSzk2UTlQRjVIU05RY01RR2kxWnp3bWtfNF9LcVE2T0hEZUtkbnVJMi1pSnF1dk1uSk4ybENWb1RTWkpYTGFoZlZybF9rZWtQZFppSldRa0Fnc1dlOHBfTkJlVHRnUFRwalRrZmRGZkhVbWNs?oc=5"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "间谍软件风波后，Anthropic将安全列为2027年头号优先——支持立法",
+   "headline": "Anthropic股价下跌，CEO优先考虑安全，马斯克发布Grok 5测试版",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 12:36",
+   "time": "12-31 23:51",
    "tickers": [
     "ANT"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/after-spyware-debacle-anthropic-makes-security-top-priority-for-2027-bats-for-legislation/cN3GuDQRaX0?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · ANT",
-   "headline": "SPCX、ANT个股聚焦：Futurum CEO称“Anthropic现在需要SpaceX”——“这就像中国、美国、稀土和芯片”",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-31 12:17",
-   "tickers": [
-    "ANT"
-   ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/spcx-ant-stocks-futurum-ceo-anthropic-needs-space-x-right-now-ai-training-grok-elon-musk/cN3GuW0RaXW?.tsrc=rss"
+   "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · SNDK",
-   "headline": "MU、SKHY、SNDK受关注：TrendForce称内存成本飙升抑制设备销量——警示2027年1月需求风险",
+   "headline": "为何SanDisk可能成为2027年市场上最具上涨空间的股票",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 11:39",
+   "time": "12-31 23:33",
    "tickers": [
     "SNDK"
    ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/mu-skhy-sndk-trendforce-soaring-memory-costs-dent-gadget-sales-january-2027-demand-risks/cN3GtgPRaXX?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/31/here-s-why-sandisk-could-have-the-most-upside-of-any-stock-in-the-market-in-2027/?.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "美光及中国以外其他AI芯片概念股值得投资者关注",
+   "headline": "美光正面临2026年以来最长连跌，分析师力挺——我选择买入",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 11:13",
+   "time": "12-31 23:29",
    "tickers": [
     "MU"
    ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/micron-stock-other-ai-chip-031328676.html?.tsrc=rss"
+   "url": "https://247wallst.com/investing/2026/12/31/micron-is-staring-down-its-longest-losing-streak-of-2026-while-analysts-defend-it-im-buying/?.tsrc=rss"
   },
   {
-   "kicker": "个股 · SPCX",
-   "headline": "“我把它们切断了”：马斯克称特斯拉和SpaceX曾因“污染数据”失去Anthropic访问权，但几天后恢复",
+   "kicker": "个股 · ANT",
+   "headline": "Anthropic股价创1999年以来美国大型IPO最佳开局",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 10:44",
+   "time": "12-31 23:08",
    "tickers": [
-    "SPCX"
+    "ANT"
    ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/cut-them-off-elon-musk-024401743.html?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MSTR",
-   "headline": "为什么Strategy的“极限股票”可能“比债务更糟”",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-31 06:15",
-   "tickers": [
-    "MSTR"
-   ],
-   "url": "https://unchainedcrypto.com/why-strategys-stretch-stock-could-be-borderline-worse-than-debt/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MSTR",
-   "headline": "Circle Internet vs. Strategy：哪家加密货币业务的营收趋势更好？",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-31 03:42",
-   "tickers": [
-    "MSTR"
-   ],
-   "url": "https://www.fool.com/coverage/charts/2026/12/30/circle-internet-vs-strategy-which-cryptoccurrency-business-has-the-better-revenue-trend/?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/article/anthropic-stock-is-off-to-the-best-start-of-any-giant-us-ipo-since-1999-150812910.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "苹果内存成本飙升——为什么这对美光和三星是警示",
+   "headline": "前大使尼古拉斯·伯恩斯称“中国需要从美国进口存储芯片”，美光已成谈判筹码",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 01:49",
+   "time": "12-31 22:21",
    "tickers": [
     "MU"
    ],
-   "url": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/china-needs-memory-chips-from-the-united-states-says-ex-ambassador-nicholas-burns-micron-is-now-a-bargaining-chip?ref=yahoofinance&tlnk=yf-261231-vfjrh97m&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "SanDisk今年一度飙升后暴跌70%，为何2027年可能重新上涨？",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-31 22:10",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/31/sandisk-soared-this-year-before-dropping-70-heres-why-it-could-start-climbing-again-in-2027/?.tsrc=rss"
   },
   {
    "kicker": "个股 · KORU",
-   "headline": "KORU 2028年6月28.500看涨期权（KORU280616C00028500）交互式股价图表",
+   "headline": "KORU 2028年6月13.000看涨期权（KORU280616C00013000）股价、新闻、报价和历史数据",
    "dek": "",
    "source": "Yahoo Finance UK",
-   "time": "12-30 22:28",
+   "time": "12-31 07:58",
    "tickers": [
     "KORU"
    ],
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JVDVBQmdkUUVkOXp1UE1vaTZwRHpYQkFFZlpRejd3cU9ZY0s4cDJCNkRJT1F0a0M4eVFEa2xSWG9LeEE5MW1lVldXVFpsSVREMjkyaWZlRUF3aDduaXdsb2dnTGFNbkdTelI5U1lR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DODEzRHk1amFhOEJUZ1VXajBFaU9JS3JFTldPZmZ3Njl2bXhNVHU5LUdwcmRLX2tfeWtUVEpmNnFJMWxkSzdWLVIwVlFkR2c0anhZME5UcXU5a00zUGpsZEg2aEtHUQ?oc=5"
   },
   {
    "kicker": "个股 · QQQ",
-   "headline": "QQQ 2026年收涨10%——Martin Varsavsky解释该基金如何在9年内带来4.6倍回报",
+   "headline": "QQQ 2026年收官上涨10%——Martin Varsavsky解释该基金如何在9年内实现4.6倍回报",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-30 12:40",
@@ -235,19 +169,8 @@
    "url": "https://stocktwits.com/news-articles/markets/equity/qqq-is-ending-2026-up-10-martin-varsavsky-explains-how-the-fund-delivered-4-6x-returns-in-9-years/cNdynvhRafp?.tsrc=rss"
   },
   {
-   "kicker": "个股 · QQQ",
-   "headline": "纳斯达克基金QQQ投入10万美元：其中5万美元复制你的标普500基金",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "12-29 20:00",
-   "tickers": [
-    "QQQ"
-   ],
-   "url": "https://www.trefis.com/stock/qqq/articles/639503/100-000-in-nasdaq-fund-qqq-50-000-of-it-copies-your-s-p-500-fund/2026-12-29?.tsrc=rss"
-  },
-  {
    "kicker": "个股 · SOXL",
-   "headline": "SOXL自2021年以来两次暴跌90%。卖出长期看跌期权还能奏效吗？",
+   "headline": "SOXL自2021年以来已两次暴跌90%，卖出长期看跌期权还有效吗？",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "12-28 20:00",
@@ -255,34 +178,101 @@
     "SOXL"
    ],
    "url": "https://www.barchart.com/story/news/9451463/soxl-has-crashed-90-twice-since-2021-can-selling-long-dated-puts-still-work?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SOXL",
+   "headline": "Kash Patel的披露文件显示，在特朗普称“绝佳买入时机”当天大举买入SOXL",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-10 20:07",
+   "tickers": [
+    "SOXL"
+   ],
+   "url": "https://247wallst.com/investing/2026/12/10/kash-patels-disclosure-shows-a-big-soxl-buy-the-day-trump-said-great-time-to-buy/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SOXS",
+   "headline": "纳斯达克、道指、标普500期货上涨，黄仁勋重返英伟达引发$3T市场涨势：SOXS、IBRX、HPE、TSM受关注",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "11-24 10:13",
+   "tickers": [
+    "SOXS"
+   ],
+   "url": "https://stocktwits.com/news-articles/markets/equity/stock-market-today-nasdaq-dow-futures-rise-jensen-huang-returns-nvidia/cNbrsSNR9jM?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SOXS",
+   "headline": "SOXS上涨11%，美光因担忧中国存储芯片竞争加剧而下滑",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "07-16 00:33",
+   "tickers": [
+    "SOXS"
+   ],
+   "url": "https://247wallst.com/investing/etf/2026/07/15/soxs-jumps-11-as-micron-slides-on-fears-of-fiercer-chinese-memory-chip-competition/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · KORU",
+   "headline": "KORU年内上涨236%，但单个交易日市值腰斩",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "06-07 23:30",
+   "tickers": [
+    "KORU"
+   ],
+   "url": "https://247wallst.com/investing/2026/06/07/koru-is-up-236-year-to-date-but-just-lost-half-its-value-in-a-single-trading-day/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MSTR",
+   "headline": "Strategy增持Snowflake（SNOW），视为高上行空间的企业AI受益者",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-01 00:46",
+   "tickers": [
+    "MSTR"
+   ],
+   "url": "https://finance.yahoo.com/technology/ai/articles/strategy-expands-position-snowflake-snow-164628157.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "标普500（SPX）2027年能否触及8,800点？Evercore为何认为成长股和NVDA将领涨",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-01 00:37",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://finance.yahoo.com/news/p-500-spx-hit-8-163742007.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "随着GPU和软件护城河扩大，Strategy增加了对英伟达（NVDA）的敞口",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-01 00:30",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://finance.yahoo.com/technology/ai/articles/strategy-increased-nvidia-corp-nvda-163052555.html?.tsrc=rss"
   }
  ],
  "events": [
   {
+   "date": "12-31",
+   "weekday": "周四",
+   "time": "05:40 北京时间",
+   "title": "特朗普称不会签署的芯片法案有何内容？",
+   "detail": "宏观 · CBS News 报道",
+   "tickers": [],
+   "today": false,
+   "macro_news": true
+  },
+  {
    "date": "12-30",
    "weekday": "周三",
-   "time": "00:49 北京时间",
-   "title": "古巴遭打击次日，欧美股市几无变动",
-   "detail": "宏观 · Reuters 报道",
-   "tickers": [],
-   "today": false,
-   "macro_news": true
-  },
-  {
-   "date": "12-29",
-   "weekday": "周二",
-   "time": "00:54 北京时间",
-   "title": "拜伦·迪特称芯片出口管制法案“方向正确的一步”",
-   "detail": "宏观 · CNBC 报道",
-   "tickers": [],
-   "today": false,
-   "macro_news": true
-  },
-  {
-   "date": "12-29",
-   "weekday": "周二",
-   "time": "22:45 北京时间",
-   "title": "股市的地缘政治盲点或使其错失年末行情",
+   "time": "02:54 北京时间",
+   "title": "古巴遭打击次日，美欧股市基本持平",
    "detail": "宏观 · Yahoo Finance 报道",
    "tickers": [],
    "today": false,
@@ -291,21 +281,22 @@
   {
    "date": "12-31",
    "weekday": "周四",
-   "time": "00:55 北京时间",
-   "title": "伊朗战争与AI塑造2026年股市——OMXS30上涨17.26%",
-   "detail": "宏观 · marketscreener.com 报道",
+   "time": "18:43 北京时间",
+   "title": "华尔街期货下滑，油价因美国可能打击伊朗的报道上涨逾5%",
+   "detail": "宏观 · Moneycontrol.com 报道",
    "tickers": [],
-   "today": true,
+   "today": false,
    "macro_news": true
   },
   {
-   "date": "12-31",
-   "weekday": "周四",
-   "time": "21:30 北京时间",
-   "title": "美国初请失业金",
-   "detail": "DOL 发布；前值 181K",
+   "date": "12-30",
+   "weekday": "周三",
+   "time": "21:24 北京时间",
+   "title": "中东股市：海湾交易所上涨，投资者无视航运风险和地缘政治",
+   "detail": "宏观 · marketscreener.com 报道",
    "tickers": [],
-   "today": true
+   "today": false,
+   "macro_news": true
   },
   {
    "date": "01-01",
@@ -316,7 +307,7 @@
    "tickers": [
     "NEE"
    ],
-   "today": false
+   "today": true
   },
   {
    "date": "01-01",
@@ -327,7 +318,7 @@
    "tickers": [
     "TSLA"
    ],
-   "today": false
+   "today": true
   },
   {
    "date": "01-01",
@@ -336,7 +327,7 @@
    "title": "美股休市",
    "detail": "元旦，纽交所休市",
    "tickers": [],
-   "today": false
+   "today": true
   },
   {
    "date": "01-02",
@@ -383,7 +374,16 @@
    "weekday": "周四",
    "time": "21:30 北京时间",
    "title": "美国初请失业金",
-   "detail": "DOL 发布；前值 181K",
+   "detail": "DOL 发布；前值 188K",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "01-08",
+   "weekday": "周五",
+   "time": "21:30 北京时间",
+   "title": "美国非农就业",
+   "detail": "BLS 发布；前值 -6K payrolls",
    "tickers": [],
    "today": false
   }
