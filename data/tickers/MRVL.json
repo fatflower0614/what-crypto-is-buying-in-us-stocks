@@ -1,25 +1,25 @@
 {
- "rank": 32,
+ "rank": 29,
  "ticker": "MRVL",
  "name": "Marvell Technology, Inc.",
- "total_yi": 0.4091,
- "contract_yi": 0.4032,
- "tokenized_yi": 0.0058,
- "rank_change_24h": 1,
+ "total_yi": 0.4335,
+ "contract_yi": 0.4272,
+ "tokenized_yi": 0.0063,
+ "rank_change_24h": 4,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6189,
-  "short_share": 0.3811
+  "long_share": 0.6144,
+  "short_share": 0.3856
  },
- "funding_8h_pct": 0.0095,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.33,
+ "share_pct": 0.36,
  "market_cap_yi": 1386.1,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 5.31,
+ "tradfi_turnover_yi_usd": 18.97,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.84,
+ "change_24h_pct": -1.59,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.43,
   0.38,
   0.38,
-  0.41
+  0.43
  ],
  "by_venue_yi": {
-  "Binance": 0.3,
+  "Binance": 0.32,
   "OKX": 0.02,
-  "Bitget": 0.03,
+  "Bitget": 0.02,
   "trade.xyz": 0.02,
   "Gate": 0.04
  },
- "generated_at": "2027-01-01 01:18 +08:00",
+ "generated_at": "2027-01-01 07:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 9.539e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 9.539e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 5.52e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 5.52e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "Bitget",
-   "rate_raw": 7.5e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 7.5e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 6.05593379806e-05,
+   "rate_raw": 1.7845769914e-06,
    "interval_hours": 8,
-   "rate_8h": 6.05593379806e-05,
+   "rate_8h": 1.7845769914e-06,
    "max_leverage": 50
   },
   {
@@ -488,6 +488,6 @@
   0.43,
   0.38,
   0.38,
-  0.41
+  0.43
  ]
 }

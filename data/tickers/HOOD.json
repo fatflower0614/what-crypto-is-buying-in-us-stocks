@@ -1,25 +1,25 @@
 {
- "rank": 41,
+ "rank": 42,
  "ticker": "HOOD",
  "name": "Robinhood Markets, Inc. Class A",
- "total_yi": 0.2453,
- "contract_yi": 0.2393,
- "tokenized_yi": 0.006,
- "rank_change_24h": 6,
+ "total_yi": 0.231,
+ "contract_yi": 0.2257,
+ "tokenized_yi": 0.0053,
+ "rank_change_24h": 5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6015,
-  "short_share": 0.3985
+  "long_share": 0.5943,
+  "short_share": 0.4057
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0099,
  "funding_venue": "Binance",
- "share_pct": 0.2,
+ "share_pct": 0.19,
  "market_cap_yi": 632.9,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 3.5,
+ "tradfi_turnover_yi_usd": 9.25,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.28,
+ "change_24h_pct": -1.41,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.21,
   0.23,
   0.22,
-  0.25
+  0.23
  ],
  "by_venue_yi": {
-  "Binance": 0.19,
+  "Binance": 0.18,
   "OKX": 0.01,
   "Bitget": 0.01,
   "trade.xyz": 0.02,
   "Gate": 0.01
  },
- "generated_at": "2027-01-01 01:18 +08:00",
+ "generated_at": "2027-01-01 07:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 9.894e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 9.894e-05,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": -1.6932e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": -1.35456e-05,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": 5e-06,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 5e-06,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 1.58012192577e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 1.58012192577e-05,
    "max_leverage": 20
   },
   {
@@ -488,6 +488,6 @@
   0.21,
   0.23,
   0.22,
-  0.25
+  0.23
  ]
 }

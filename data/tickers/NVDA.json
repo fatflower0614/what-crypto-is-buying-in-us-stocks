@@ -2,24 +2,24 @@
  "rank": 4,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 7.9012,
- "contract_yi": 7.4307,
- "tokenized_yi": 0.4705,
+ "total_yi": 6.761,
+ "contract_yi": 6.2946,
+ "tokenized_yi": 0.4664,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8068,
-  "short_share": 0.1932
+  "long_share": 0.8114,
+  "short_share": 0.1886
  },
- "funding_8h_pct": 0.016,
+ "funding_8h_pct": 0.0187,
  "funding_venue": "Binance",
- "share_pct": 6.39,
+ "share_pct": 5.66,
  "market_cap_yi": 32800.8,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 74.56,
+ "tradfi_turnover_yi_usd": 189.9,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.79,
+ "change_24h_pct": -1.02,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   7.08,
   6.03,
   8.77,
-  7.9
+  6.76
  ],
  "by_venue_yi": {
-  "Binance": 4.49,
-  "OKX": 1.47,
+  "Binance": 4.04,
+  "OKX": 1.26,
   "Bitget": 0.56,
-  "trade.xyz": 1.08,
-  "Gate": 0.3
+  "trade.xyz": 0.62,
+  "Gate": 0.28
  },
- "generated_at": "2027-01-01 01:18 +08:00",
+ "generated_at": "2027-01-01 07:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,37 +81,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00016,
+   "rate_raw": 0.00018726,
    "interval_hours": 8,
-   "rate_8h": 0.00016,
+   "rate_8h": 0.00018726,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001256892966464,
+   "rate_raw": 0.0001836680847665,
    "interval_hours": 8,
-   "rate_8h": 0.0001256892966464,
+   "rate_8h": 0.0001836680847665,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 1.06893e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 8.55144e-05,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000157,
+   "rate_raw": 0.000103,
    "interval_hours": 8.0,
-   "rate_8h": 0.000157,
+   "rate_8h": 0.000103,
    "max_leverage": 100
   },
   {
    "venue": "Gate",
-   "rate_raw": 7.35e-05,
+   "rate_raw": 0.0001036,
    "interval_hours": 8.0,
-   "rate_8h": 7.35e-05,
+   "rate_8h": 0.0001036,
    "max_leverage": 100
   }
  ],
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · NVDA",
-   "headline": "标普500（SPX）2027年能否触及8,800点？Evercore为何认为成长股和NVDA将领涨",
+   "headline": "预测：Nvidia股价到2027年底将达到这个价位",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 00:37",
+   "time": "01-01 06:53",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://finance.yahoo.com/news/p-500-spx-hit-8-163742007.html?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-2027/?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "随着GPU和软件护城河扩大，Strategy增加了对英伟达（NVDA）的敞口",
+   "headline": "12月31日股市：AI芯片调查余波中，Nvidia 2026年收跌",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 00:30",
+   "time": "01-01 06:39",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/strategy-increased-nvidia-corp-nvda-163052555.html?.tsrc=rss"
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "英伟达RTX 5070以$549发布。如今存储芯片优先供应AI服务器，美光已选择客户",
+   "headline": "英伟达（NVDA）跌幅大于大盘：需注意的重要事实",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 00:06",
+   "time": "01-01 05:45",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.tikr.com/blog/nvidias-rtx-5070-launched-at-549-now-memory-goes-to-ai-servers-first-micron-picked-its-customers?ref=yahoofinance&tlnk=yf-261231-rv4hr552&.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-registers-bigger-fall-214503628.html?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   7.08,
   6.03,
   8.77,
-  7.9
+  6.76
  ]
 }

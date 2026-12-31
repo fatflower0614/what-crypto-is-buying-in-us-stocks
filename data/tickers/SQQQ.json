@@ -1,25 +1,25 @@
 {
- "rank": 29,
+ "rank": 31,
  "ticker": "SQQQ",
  "name": "ProShares UltraPro Short QQQ",
- "total_yi": 0.4335,
- "contract_yi": 0.4259,
- "tokenized_yi": 0.0075,
- "rank_change_24h": 6,
+ "total_yi": 0.4101,
+ "contract_yi": 0.4031,
+ "tokenized_yi": 0.007,
+ "rank_change_24h": 4,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5362,
-  "short_share": 0.4638
+  "long_share": 0.5122,
+  "short_share": 0.4878
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.35,
+ "share_pct": 0.34,
  "market_cap_yi": 14.5,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 9.33,
+ "tradfi_turnover_yi_usd": 16.45,
  "tradfi_sample": false,
  "etf_leverage": "3x空",
- "change_24h_pct": 5.99,
+ "change_24h_pct": 3.87,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.37,
   0.34,
   0.35,
-  0.43
+  0.41
  ],
  "by_venue_yi": {
-  "Binance": 0.34,
-  "OKX": 0.03,
-  "Bitget": 0.06,
+  "Binance": 0.33,
+  "OKX": 0.02,
+  "Bitget": 0.05,
   "trade.xyz": 0.0,
   "Gate": 0.01
  },
- "generated_at": "2027-01-01 01:18 +08:00",
+ "generated_at": "2027-01-01 07:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -480,6 +480,6 @@
   0.37,
   0.34,
   0.35,
-  0.43
+  0.41
  ]
 }

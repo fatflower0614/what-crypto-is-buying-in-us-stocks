@@ -2,24 +2,24 @@
  "rank": 2,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 22.562,
- "contract_yi": 22.3018,
- "tokenized_yi": 0.2602,
+ "total_yi": 21.1786,
+ "contract_yi": 20.9346,
+ "tokenized_yi": 0.2439,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.2126,
-  "short_share": 0.7874
+  "long_share": 0.2401,
+  "short_share": 0.7599
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 18.25,
+ "share_pct": 17.74,
  "market_cap_yi": 20500.4,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 82.64,
+ "tradfi_turnover_yi_usd": 155.75,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -6.6,
+ "change_24h_pct": -6.88,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   13.57,
   19.88,
   23.65,
-  22.56
+  21.18
  ],
  "by_venue_yi": {
-  "Binance": 11.87,
-  "OKX": 4.49,
-  "Bitget": 2.28,
-  "trade.xyz": 3.18,
-  "Gate": 0.75
+  "Binance": 11.24,
+  "OKX": 4.44,
+  "Bitget": 2.13,
+  "trade.xyz": 2.58,
+  "Gate": 0.79
  },
- "generated_at": "2027-01-01 01:18 +08:00",
+ "generated_at": "2027-01-01 07:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -95,9 +95,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -4.978e-07,
+   "rate_raw": -5.2309e-06,
    "interval_hours": 1,
-   "rate_8h": -3.9824e-06,
+   "rate_8h": -4.18472e-05,
    "max_leverage": 10
   },
   {
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · ANT",
-   "headline": "Anthropic股价创1999年以来美国大型IPO最佳开局",
+   "headline": "Anthropic的隐私问题刚刚冲击华尔街",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 23:08",
+   "time": "01-01 06:07",
    "tickers": [
     "ANT"
    ],
-   "url": "https://finance.yahoo.com/markets/article/anthropic-stock-is-off-to-the-best-start-of-any-giant-us-ipo-since-1999-150812910.html?.tsrc=rss"
+   "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Anthropic股价下跌，CEO优先考虑安全，马斯克发布Grok 5测试版",
+   "headline": "Anthropic 2026年以抛售收官，但仍是难以击败的AI公司",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "12-31 23:51",
+   "time": "01-01 05:12",
    "tickers": [
     "ANT"
    ],
-   "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html?.tsrc=rss"
+   "url": "https://finance.yahoo.com/video/anthropic-ends-2026-with-a-sell-off-but-remains-the-ai-company-to-beat-211229136.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "SpaceX一直在向竞争对手Anthropic付费以协助运营Grok机器人",
+   "headline": "埃隆·马斯克在Anthropic上押注巨大，如今已显现",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 00:57",
+   "time": "01-01 07:17",
    "tickers": [
     "ANT"
    ],
-   "url": "https://247wallst.com/investing/2026/12/31/spacex-has-been-paying-its-rival-anthropic-to-help-run-grok-bot/?.tsrc=rss"
+   "url": "https://www.thestreet.com/investing/elon-musk-spacex-used-anthropic-claude-to-train-grok?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   13.57,
   19.88,
   23.65,
-  22.56
+  21.18
  ]
 }

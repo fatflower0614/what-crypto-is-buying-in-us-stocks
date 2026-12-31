@@ -1,25 +1,25 @@
 {
- "rank": 16,
+ "rank": 15,
  "ticker": "SPY",
  "name": "State Street SPDR S&P 500 ETF",
- "total_yi": 1.2424,
- "contract_yi": 1.1903,
- "tokenized_yi": 0.0521,
- "rank_change_24h": 1,
+ "total_yi": 1.3781,
+ "contract_yi": 1.3254,
+ "tokenized_yi": 0.0526,
+ "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5286,
-  "short_share": 0.4714
+  "long_share": 0.5494,
+  "short_share": 0.4506
  },
- "funding_8h_pct": 0.0068,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.0,
+ "share_pct": 1.15,
  "market_cap_yi": 7859.1,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 114.07,
+ "tradfi_turnover_yi_usd": 473.53,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.59,
+ "change_24h_pct": -1.02,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.89,
   0.75,
   1.02,
-  1.24
+  1.38
  ],
  "by_venue_yi": {
-  "Binance": 0.9,
-  "OKX": 0.11,
-  "Bitget": 0.06,
+  "Binance": 1.02,
+  "OKX": 0.09,
+  "Bitget": 0.07,
   "trade.xyz": 0.0,
-  "Gate": 0.17
+  "Gate": 0.2
  },
- "generated_at": "2027-01-01 01:18 +08:00",
+ "generated_at": "2027-01-01 07:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 6.785e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 6.785e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 8e-07,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 8e-07,
+   "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001038476890843,
+   "rate_raw": 4.9470465172e-06,
    "interval_hours": 8,
-   "rate_8h": 0.0001038476890843,
+   "rate_8h": 4.9470465172e-06,
    "max_leverage": 50
   },
   {
    "venue": "Bitget",
-   "rate_raw": 5.5e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 5.5e-05,
+   "rate_8h": 0.0,
    "max_leverage": 100
   }
  ],
@@ -480,6 +480,6 @@
   0.89,
   0.75,
   1.02,
-  1.24
+  1.38
  ]
 }

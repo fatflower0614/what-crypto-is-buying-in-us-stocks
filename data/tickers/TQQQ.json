@@ -1,25 +1,25 @@
 {
- "rank": 13,
+ "rank": 12,
  "ticker": "TQQQ",
  "name": "ProShares UltraPro QQQ",
- "total_yi": 1.6363,
- "contract_yi": 1.5859,
- "tokenized_yi": 0.0504,
- "rank_change_24h": 3,
+ "total_yi": 1.6707,
+ "contract_yi": 1.6249,
+ "tokenized_yi": 0.0458,
+ "rank_change_24h": 4,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6878,
-  "short_share": 0.3122
+  "long_share": 0.6879,
+  "short_share": 0.3121
  },
- "funding_8h_pct": 0.0077,
+ "funding_8h_pct": 0.0046,
  "funding_venue": "Binance",
- "share_pct": 1.32,
+ "share_pct": 1.4,
  "market_cap_yi": 343.3,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 16.88,
+ "tradfi_turnover_yi_usd": 33.43,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
- "change_24h_pct": -5.89,
+ "change_24h_pct": -3.6,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.05,
   0.91,
   1.21,
-  1.64
+  1.67
  ],
  "by_venue_yi": {
-  "Binance": 1.27,
+  "Binance": 1.33,
   "OKX": 0.14,
-  "Bitget": 0.22,
+  "Bitget": 0.19,
   "trade.xyz": 0.01,
   "Gate": 0.0
  },
- "generated_at": "2027-01-01 01:18 +08:00",
+ "generated_at": "2027-01-01 07:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 7.723e-05,
+   "rate_raw": 4.553e-05,
    "interval_hours": 8,
-   "rate_8h": 7.723e-05,
+   "rate_8h": 4.553e-05,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 3.8e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 3.8e-05,
+   "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 6.5917683583e-05,
+   "rate_raw": 7.11724863692e-05,
    "interval_hours": 8,
-   "rate_8h": 6.5917683583e-05,
+   "rate_8h": 7.11724863692e-05,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 5.50673e-05,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 0.0004405384,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   }
  ],
@@ -480,6 +480,6 @@
   1.05,
   0.91,
   1.21,
-  1.64
+  1.67
  ]
 }

@@ -1,25 +1,25 @@
 {
- "rank": 12,
+ "rank": 13,
  "ticker": "SNXX",
  "name": "SNXX",
- "total_yi": 1.6449,
- "contract_yi": 1.6165,
- "tokenized_yi": 0.0285,
- "rank_change_24h": -1,
+ "total_yi": 1.6545,
+ "contract_yi": 1.6272,
+ "tokenized_yi": 0.0273,
+ "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7306,
-  "short_share": 0.2694
+  "long_share": 0.7524,
+  "short_share": 0.2476
  },
- "funding_8h_pct": 0.0051,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.33,
+ "share_pct": 1.39,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x多",
- "change_24h_pct": -6.05,
+ "change_24h_pct": -4.64,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   2.09,
   1.64,
   2.0,
-  1.64
+  1.65
  ],
  "by_venue_yi": {
-  "Binance": 1.11,
+  "Binance": 1.13,
   "OKX": 0.17,
   "Bitget": 0.16,
-  "trade.xyz": 0.04,
+  "trade.xyz": 0.03,
   "Gate": 0.16
  },
- "generated_at": "2027-01-01 01:18 +08:00",
+ "generated_at": "2027-01-01 07:41 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,9 +81,9 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 5.074e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 5.074e-05,
+   "rate_8h": 0.0,
    "max_leverage": 25
   },
   {
@@ -94,24 +94,24 @@
    "max_leverage": 25
   },
   {
-   "venue": "Gate",
-   "rate_raw": 0.0002431,
+   "venue": "Bitget",
+   "rate_raw": 3.1e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0002431,
+   "rate_8h": 3.1e-05,
    "max_leverage": 100
   },
   {
-   "venue": "Bitget",
-   "rate_raw": 0.000124,
+   "venue": "Gate",
+   "rate_raw": 0.0002158,
    "interval_hours": 8.0,
-   "rate_8h": 0.000124,
+   "rate_8h": 0.0002158,
    "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.8002e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 5.44016e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   }
  ],
@@ -488,6 +488,6 @@
   2.09,
   1.64,
   2.0,
-  1.64
+  1.65
  ]
 }
