@@ -1,29 +1,28 @@
 {
- "rank": 30,
+ "rank": 32,
  "ticker": "BMNR",
  "name": "BitMine Immersion Technologies Inc",
- "total_yi": 0.3667,
- "contract_yi": 0.355,
- "tokenized_yi": 0.0118,
+ "total_yi": 0.1457,
+ "contract_yi": 0.1369,
+ "tokenized_yi": 0.0088,
  "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5526,
-  "short_share": 0.4474
+  "long_share": 0.5542,
+  "short_share": 0.4458
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.35,
- "market_cap_yi": 78.6,
+ "share_pct": 0.34,
+ "market_cap_yi": 79.6,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 5.01,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -3.68,
+ "change_24h_pct": 3.83,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.29,
   0.35,
   0.48,
-  0.37
+  0.37,
+  0.15
  ],
  "by_venue_yi": {
-  "Binance": 0.32,
-  "OKX": 0.02,
+  "Binance": 0.11,
+  "OKX": 0.01,
   "Bitget": 0.02,
-  "trade.xyz": 0.01,
+  "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,13 +87,6 @@
    "max_leverage": 25
   },
   {
-   "venue": "OKX",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
-   "rate_8h": 0.0,
-   "max_leverage": 20
-  },
-  {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
@@ -101,10 +94,17 @@
    "max_leverage": 20
   },
   {
+   "venue": "OKX",
+   "rate_raw": 0.0,
+   "interval_hours": 8,
+   "rate_8h": 0.0,
+   "max_leverage": 20
+  },
+  {
    "venue": "trade.xyz",
-   "rate_raw": 7.70855e-05,
+   "rate_raw": 0.0001972379,
    "interval_hours": 1,
-   "rate_8h": 0.000616684,
+   "rate_8h": 0.0015779032,
    "max_leverage": 10
   },
   {
@@ -481,13 +481,13 @@
   null,
   null,
   null,
-  null,
   0.1,
   0.09,
   0.17,
   0.29,
   0.35,
   0.48,
-  0.37
+  0.37,
+  0.15
  ]
 }

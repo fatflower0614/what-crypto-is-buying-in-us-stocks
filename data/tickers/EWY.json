@@ -2,28 +2,27 @@
  "rank": 27,
  "ticker": "EWY",
  "name": "iShares MSCI South Korea ETF",
- "total_yi": 0.3924,
- "contract_yi": 0.3892,
- "tokenized_yi": 0.0032,
- "rank_change_24h": -3,
+ "total_yi": 0.1656,
+ "contract_yi": 0.1649,
+ "tokenized_yi": 0.0007,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.529,
-  "short_share": 0.471
+  "long_share": 0.5263,
+  "short_share": 0.4737
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.38,
+ "share_pct": 0.39,
  "market_cap_yi": 184.0,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 9.93,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.15,
+ "change_24h_pct": 0.93,
  "change_venue": "Binance",
  "sector": "韩国与亚太",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   1.59,
   0.82,
   0.63,
-  0.39
+  0.39,
+  0.17
  ],
  "by_venue_yi": {
-  "Binance": 0.29,
-  "OKX": 0.01,
-  "Bitget": 0.02,
-  "trade.xyz": 0.06,
-  "Gate": 0.02
+  "Binance": 0.12,
+  "OKX": 0.0,
+  "Bitget": 0.01,
+  "trade.xyz": 0.02,
+  "Gate": 0.01
  },
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,9 +88,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 3.17519e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.0002540152,
    "max_leverage": 20
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 1.68435286269e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 1.68435286269e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   }
  ],
@@ -481,13 +481,13 @@
   null,
   null,
   null,
-  null,
   0.2,
   0.3,
   0.79,
   1.59,
   0.82,
   0.63,
-  0.39
+  0.39,
+  0.17
  ]
 }

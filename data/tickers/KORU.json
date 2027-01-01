@@ -2,28 +2,27 @@
  "rank": 10,
  "ticker": "KORU",
  "name": "Direxion Daily MSCI South Korea Bull 3X ETF",
- "total_yi": 1.9433,
- "contract_yi": 1.8852,
- "tokenized_yi": 0.0581,
- "rank_change_24h": -2,
+ "total_yi": 0.9988,
+ "contract_yi": 0.9521,
+ "tokenized_yi": 0.0467,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8187,
-  "short_share": 0.1813
+  "long_share": 0.8308,
+  "short_share": 0.1692
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.87,
+ "share_pct": 2.33,
  "market_cap_yi": 7.1,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 2.02,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
- "change_24h_pct": 0.36,
+ "change_24h_pct": 2.63,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   5.8,
   3.88,
   3.4,
-  1.94
+  1.94,
+  1.0
  ],
  "by_venue_yi": {
-  "Binance": 1.21,
-  "OKX": 0.21,
-  "Bitget": 0.28,
-  "trade.xyz": 0.19,
-  "Gate": 0.05
+  "Binance": 0.64,
+  "OKX": 0.09,
+  "Bitget": 0.16,
+  "trade.xyz": 0.08,
+  "Gate": 0.03
  },
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -95,16 +95,16 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0006623667791629,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0006623667791629,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 8.73e-07,
+   "rate_raw": 0.0001147458,
    "interval_hours": 1,
-   "rate_8h": 6.984e-06,
+   "rate_8h": 0.0009179664,
    "max_leverage": 10
   },
   {
@@ -125,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · KORU",
-   "headline": "KORU年初至今上涨236%，但单日交易中市值蒸发一半",
+   "headline": "KORU年初至今上涨236%，但一个交易日即跌去一半价值",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "06-07 23:30",
@@ -136,18 +136,18 @@
   },
   {
    "kicker": "个股 · KORU",
-   "headline": "KORU 2028年6月13.000看涨期权（KORU280616C00013000）股价、新闻、行情与历史",
+   "headline": "KORU 2028年6月29.000看跌期权（KORU280616P00029000）交互式股票图表",
    "dek": "",
    "source": "Yahoo Finance UK",
-   "time": "12-31 07:58",
+   "time": "01-01 07:11",
    "tickers": [
     "KORU"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DODEzRHk1amFhOEJUZ1VXajBFaU9JS3JFTldPZmZ3Njl2bXhNVHU5LUdwcmRLX2tfeWtUVEpmNnFJMWxkSzdWLVIwVlFkR2c0anhZME5UcXU5a00zUGpsZEg2aEtHUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIaml5WVp4RjdTa3hfclZZRTdYUDZZMEVxVC1oZ3ZSNTVTUFN2ejcxbFNVS3E2NnF4ZzlEZU14QkZ4OGw4LXlGT1lUbHFmalVaVzIzLWdQV3dkUzhjUnBpbU1BcHN3OE8xUWhNekVn?oc=5"
   },
   {
    "kicker": "个股 · KORU",
-   "headline": "KORU：为何韩国股市可能在2027年企稳（评级上调）（NYSEARCA:KORU）",
+   "headline": "KORU：韩国股市2027年为何可能企稳（评级上调）（NYSEARCA:KORU）",
    "dek": "",
    "source": "Seeking Alpha",
    "time": "12-21 16:00",
@@ -515,13 +515,13 @@
   null,
   null,
   null,
-  null,
   0.62,
   0.73,
   3.01,
   5.8,
   3.88,
   3.4,
-  1.94
+  1.94,
+  1.0
  ]
 }

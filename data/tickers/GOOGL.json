@@ -1,29 +1,28 @@
 {
- "rank": 15,
+ "rank": 17,
  "ticker": "GOOGL",
  "name": "Alphabet Inc. Class A",
- "total_yi": 1.1644,
- "contract_yi": 1.1063,
- "tokenized_yi": 0.0581,
+ "total_yi": 0.4036,
+ "contract_yi": 0.3746,
+ "tokenized_yi": 0.029,
  "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8095,
-  "short_share": 0.1905
+  "long_share": 0.8119,
+  "short_share": 0.1881
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.12,
- "market_cap_yi": 34272.7,
+ "share_pct": 0.94,
+ "market_cap_yi": 34179.9,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 58.68,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.47,
+ "change_24h_pct": 1.04,
  "change_venue": "Binance",
  "sector": "科技蓝筹",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   1.06,
   1.75,
   1.6,
-  1.16
+  1.16,
+  0.4
  ],
  "by_venue_yi": {
-  "Binance": 0.74,
-  "OKX": 0.12,
-  "Bitget": 0.08,
-  "trade.xyz": 0.16,
-  "Gate": 0.05
+  "Binance": 0.23,
+  "OKX": 0.04,
+  "Bitget": 0.03,
+  "trade.xyz": 0.07,
+  "Gate": 0.03
  },
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -95,20 +95,20 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 1.01601047563e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 1.01601047563e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
-   "venue": "Bitget",
+   "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
-   "venue": "Gate",
+   "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0,
@@ -481,13 +481,13 @@
   null,
   null,
   null,
-  null,
   0.28,
   0.25,
   0.59,
   1.06,
   1.75,
   1.6,
-  1.16
+  1.16,
+  0.4
  ]
 }

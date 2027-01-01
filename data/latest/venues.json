@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -18,26 +18,26 @@
   "okx_strip": "ok"
  },
  "basis": "前10合计口径",
- "top10_total_yi": 79.83,
+ "top10_total_yi": 32.87,
  "venues": [
   {
    "name": "Binance",
-   "share_pct": 57.5,
-   "turnover_yi": 45.87,
-   "total_turnover_yi": 60.9,
+   "share_pct": 55.5,
+   "turnover_yi": 18.25,
+   "total_turnover_yi": 24.14,
    "intro": "美股永续 + bStocks 代币化现货，量最大的一家。",
    "top_tickers": [
     {
      "ticker": "SOXL",
-     "turnover_yi": 14.12
+     "turnover_yi": 5.58
     },
     {
      "ticker": "ANT",
-     "turnover_yi": 9.97
+     "turnover_yi": 3.4
     },
     {
      "ticker": "SNDK",
-     "turnover_yi": 5.39
+     "turnover_yi": 2.11
     }
    ],
    "profile": {
@@ -51,22 +51,22 @@
   },
   {
    "name": "OKX",
-   "share_pct": 19.4,
-   "turnover_yi": 15.47,
-   "total_turnover_yi": 17.44,
+   "share_pct": 19.3,
+   "turnover_yi": 6.35,
+   "total_turnover_yi": 7.18,
    "intro": "美股永续 + X 前缀代币化现货。",
    "top_tickers": [
     {
      "ticker": "SOXL",
-     "turnover_yi": 5.32
+     "turnover_yi": 2.4
     },
     {
      "ticker": "ANT",
-     "turnover_yi": 4.15
+     "turnover_yi": 1.39
     },
     {
      "ticker": "SNDK",
-     "turnover_yi": 2.47
+     "turnover_yi": 1.01
     }
    ],
    "profile": {
@@ -80,22 +80,22 @@
   },
   {
    "name": "Bitget",
-   "share_pct": 9.9,
-   "turnover_yi": 7.9,
-   "total_turnover_yi": 10.64,
+   "share_pct": 10.4,
+   "turnover_yi": 3.41,
+   "total_turnover_yi": 4.74,
    "intro": "RWA 永续 + rToken 现货，rToken 只算平台成交。",
    "top_tickers": [
     {
      "ticker": "SOXL",
-     "turnover_yi": 3.48
+     "turnover_yi": 1.47
     },
     {
      "ticker": "ANT",
-     "turnover_yi": 1.96
+     "turnover_yi": 0.57
     },
     {
      "ticker": "SOXS",
-     "turnover_yi": 0.58
+     "turnover_yi": 0.29
     }
    ],
    "profile": {
@@ -109,22 +109,22 @@
   },
   {
    "name": "trade.xyz",
-   "share_pct": 7.0,
-   "turnover_yi": 5.55,
-   "total_turnover_yi": 8.21,
+   "share_pct": 8.4,
+   "turnover_yi": 2.78,
+   "total_turnover_yi": 3.97,
    "intro": "Hyperliquid 上的 HIP-3 市场，单独列。",
    "top_tickers": [
     {
      "ticker": "ANT",
-     "turnover_yi": 2.42
+     "turnover_yi": 1.19
     },
     {
      "ticker": "SOXL",
-     "turnover_yi": 1.26
+     "turnover_yi": 0.69
     },
     {
      "ticker": "SPCX",
-     "turnover_yi": 0.42
+     "turnover_yi": 0.3
     }
    ],
    "profile": {
@@ -138,22 +138,22 @@
   },
   {
    "name": "Gate",
-   "share_pct": 6.3,
-   "turnover_yi": 5.03,
-   "total_turnover_yi": 6.58,
+   "share_pct": 6.4,
+   "turnover_yi": 2.09,
+   "total_turnover_yi": 2.84,
    "intro": "美股永续 + gStocks/xStocks/Ondo 代币化现货。Bybit 把美国 IP 全拦了，连公开行情都不给看——行吧，我们换 Gate 了。",
    "top_tickers": [
     {
      "ticker": "SOXL",
-     "turnover_yi": 1.8
+     "turnover_yi": 0.67
     },
     {
      "ticker": "MU",
-     "turnover_yi": 1.0
+     "turnover_yi": 0.44
     },
     {
      "ticker": "ANT",
-     "turnover_yi": 0.7
+     "turnover_yi": 0.32
     }
    ],
    "profile": {
@@ -229,6 +229,15 @@
    "Gate": 6.58,
    "date": "2027-01-01",
    "total_yi": 103.77
+  },
+  {
+   "Binance": 24.14,
+   "OKX": 7.18,
+   "Bitget": 4.74,
+   "trade.xyz": 3.97,
+   "Gate": 2.84,
+   "date": "2027-01-02",
+   "total_yi": 42.87
   }
  ]
 }

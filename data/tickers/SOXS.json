@@ -2,28 +2,27 @@
  "rank": 6,
  "ticker": "SOXS",
  "name": "Direxion Daily Semiconductor Bear 3X ETF",
- "total_yi": 4.6182,
- "contract_yi": 4.4854,
- "tokenized_yi": 0.1328,
- "rank_change_24h": 1,
+ "total_yi": 1.9964,
+ "contract_yi": 1.9405,
+ "tokenized_yi": 0.0558,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5041,
-  "short_share": 0.4959
+  "long_share": 0.5026,
+  "short_share": 0.4974
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.45,
+ "share_pct": 4.66,
  "market_cap_yi": 12.6,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 29.73,
  "tradfi_sample": false,
  "etf_leverage": "3x空",
- "change_24h_pct": 1.94,
+ "change_24h_pct": -1.27,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   5.93,
   5.44,
   5.09,
-  4.62
+  4.62,
+  2.0
  ],
  "by_venue_yi": {
-  "Binance": 3.38,
-  "OKX": 0.5,
-  "Bitget": 0.58,
-  "trade.xyz": 0.07,
-  "Gate": 0.1
+  "Binance": 1.43,
+  "OKX": 0.19,
+  "Bitget": 0.29,
+  "trade.xyz": 0.04,
+  "Gate": 0.05
  },
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -109,9 +109,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 0.0001743639,
+   "rate_raw": -0.0001260585,
    "interval_hours": 1,
-   "rate_8h": 0.0013949112,
+   "rate_8h": -0.001008468,
    "max_leverage": 10
   }
  ],
@@ -125,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · SOXS",
-   "headline": "黄仁勋回归英伟达引发3万亿美元市值涨势，纳斯达克、道指、标普500期货上涨：SOXS、IBRX、HPE、TSM受关注",
+   "headline": "黄仁勋重返Nvidia激发3万亿美元市值涨势，纳斯达克、道指、标普500期货走高：SOXS、IBRX、HPE、TSM受关注",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "11-24 10:13",
@@ -136,7 +136,7 @@
   },
   {
    "kicker": "个股 · SOXS",
-   "headline": "美光因担忧中国存储芯片竞争加剧而下滑，SOXS大涨11%",
+   "headline": "中国存储芯片竞争加剧的担忧令Micron下滑，SOXS跳涨11%",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "07-16 00:33",
@@ -147,7 +147,7 @@
   },
   {
    "kicker": "个股 · SOXS",
-   "headline": "芯片股遭抛售，SOXS半导体看空ETF为何飙升？",
+   "headline": "芯片股遭抛售，SOXS半导体看空ETF为何大涨？",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "07-20 00:31",
@@ -515,13 +515,13 @@
   null,
   null,
   null,
-  null,
   0.55,
   0.3,
   2.45,
   5.93,
   5.44,
   5.09,
-  4.62
+  4.62,
+  2.0
  ]
 }

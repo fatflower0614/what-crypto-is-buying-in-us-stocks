@@ -2,28 +2,27 @@
  "rank": 7,
  "ticker": "SPCX",
  "name": "Space Exploration Technologies Corp",
- "total_yi": 3.1651,
- "contract_yi": 3.0755,
- "tokenized_yi": 0.0896,
- "rank_change_24h": -1,
+ "total_yi": 1.6603,
+ "contract_yi": 1.6048,
+ "tokenized_yi": 0.0556,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6274,
-  "short_share": 0.3726
+  "long_share": 0.6257,
+  "short_share": 0.3743
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 3.05,
- "market_cap_yi": 20507.4,
+ "share_pct": 3.87,
+ "market_cap_yi": 20689.4,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 85.14,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 1.14,
+ "change_24h_pct": 2.27,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   2.43,
   4.47,
   5.28,
-  3.17
+  3.17,
+  1.66
  ],
  "by_venue_yi": {
-  "Binance": 1.94,
-  "OKX": 0.51,
-  "Bitget": 0.16,
-  "trade.xyz": 0.42,
-  "Gate": 0.12
+  "Binance": 0.87,
+  "OKX": 0.3,
+  "Bitget": 0.11,
+  "trade.xyz": 0.3,
+  "Gate": 0.09
  },
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,18 +87,18 @@
    "max_leverage": 75
   },
   {
+   "venue": "trade.xyz",
+   "rate_raw": 1.66333e-05,
+   "interval_hours": 1,
+   "rate_8h": 0.0001330664,
+   "max_leverage": 20
+  },
+  {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
    "rate_8h": 0.0,
    "max_leverage": 75
-  },
-  {
-   "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
-   "interval_hours": 1,
-   "rate_8h": 5e-05,
-   "max_leverage": 20
   },
   {
    "venue": "Bitget",
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · SPCX",
-   "headline": "马斯克：Grok下一步是“动态循环”。这对SpaceX的发射账单是好消息",
+   "headline": "你的孩子现在持有2股SpaceX，你该为他们再买入吗？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 05:50",
+   "time": "01-01 23:20",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://www.tikr.com/blog/musk-dynamic-looping-is-next-for-grok-thats-good-news-for-spacexs-serving-bill?ref=yahoofinance&tlnk=yf-261231-xfgpfx8g&.tsrc=rss"
+   "url": "https://www.fool.com/investing/2027/01/01/your-child-now-owns-2-shares-of-spacex-should-you-buy-more-for-them/?.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "亚马逊的Starlink竞争对手已延误，其下一次发射将搭乘SpaceX火箭。",
+   "headline": "SpaceX以半价销售Grok 5，以追赶Claude和GPT",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 03:46",
+   "time": "01-01 21:18",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://finance.yahoo.com/technology/articles/amazon-starlink-rival-running-next-194617230.html?.tsrc=rss"
+   "url": "https://247wallst.com/investing/2027/01/01/spacex-is-selling-grok-5-at-half-price-to-chase-claude-and-gpt/?.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "如果星舰如摩根士丹利预测每5天发射一次，1万美元投资SpaceX到2030年可能值多少？",
+   "headline": "SpaceX投资者为什么应该考虑ETF？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 03:20",
+   "time": "01-01 20:07",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://www.fool.com/investing/2026/12/31/if-starship-launches-every-5-days-like-morgan-stanley-predicts-heres-what-a-10000-investment-in-spacex-could-be-worth-by-2030/?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-spacex-investors-could-sense-120724105.html?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -515,13 +515,13 @@
   null,
   null,
   null,
-  null,
   0.59,
   0.36,
   1.28,
   2.43,
   4.47,
   5.28,
-  3.17
+  3.17,
+  1.66
  ]
 }

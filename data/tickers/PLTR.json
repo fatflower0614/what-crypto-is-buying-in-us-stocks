@@ -1,29 +1,28 @@
 {
- "rank": 26,
+ "rank": 29,
  "ticker": "PLTR",
  "name": "Palantir Technologies Inc. Class A",
- "total_yi": 0.399,
- "contract_yi": 0.3885,
- "tokenized_yi": 0.0105,
- "rank_change_24h": -1,
+ "total_yi": 0.1562,
+ "contract_yi": 0.1497,
+ "tokenized_yi": 0.0065,
+ "rank_change_24h": -3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.3177,
-  "short_share": 0.6823
+  "long_share": 0.3166,
+  "short_share": 0.6834
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.38,
- "market_cap_yi": 5130.3,
+ "share_pct": 0.36,
+ "market_cap_yi": 5073.0,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 31.86,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.56,
+ "change_24h_pct": 0.35,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.21,
   0.29,
   0.61,
-  0.4
+  0.4,
+  0.16
  ],
  "by_venue_yi": {
-  "Binance": 0.25,
-  "OKX": 0.03,
-  "Bitget": 0.02,
-  "trade.xyz": 0.06,
-  "Gate": 0.04
+  "Binance": 0.09,
+  "OKX": 0.01,
+  "Bitget": 0.01,
+  "trade.xyz": 0.02,
+  "Gate": 0.02
  },
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,9 +88,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -1.06732e-05,
+   "rate_raw": 1.5851e-05,
    "interval_hours": 1,
-   "rate_8h": -8.53856e-05,
+   "rate_8h": 0.000126808,
    "max_leverage": 10
   },
   {
@@ -481,13 +481,13 @@
   null,
   null,
   null,
-  null,
   0.03,
   0.02,
   0.09,
   0.21,
   0.29,
   0.61,
-  0.4
+  0.4,
+  0.16
  ]
 }

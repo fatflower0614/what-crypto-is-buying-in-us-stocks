@@ -1,29 +1,28 @@
 {
- "rank": 5,
+ "rank": 4,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 5.1704,
- "contract_yi": 4.7861,
- "tokenized_yi": 0.3843,
- "rank_change_24h": -1,
+ "total_yi": 2.3203,
+ "contract_yi": 2.1054,
+ "tokenized_yi": 0.2148,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8146,
-  "short_share": 0.1854
+  "long_share": 0.8175,
+  "short_share": 0.1825
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.98,
- "market_cap_yi": 32800.8,
+ "share_pct": 5.41,
+ "market_cap_yi": 32364.0,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 190.56,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.52,
+ "change_24h_pct": 0.71,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   7.08,
   6.03,
   8.77,
-  5.17
+  5.17,
+  2.32
  ],
  "by_venue_yi": {
-  "Binance": 3.16,
-  "OKX": 0.95,
-  "Bitget": 0.43,
-  "trade.xyz": 0.41,
-  "Gate": 0.22
+  "Binance": 1.38,
+  "OKX": 0.39,
+  "Bitget": 0.23,
+  "trade.xyz": 0.22,
+  "Gate": 0.1
  },
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,16 +88,16 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 2.82893257927e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 2.82893257927e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -1.37438e-05,
+   "rate_raw": 2.38859e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0001099504,
+   "rate_8h": 0.0001910872,
    "max_leverage": 10
   },
   {
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · NVDA",
-   "headline": "博通、Marvell还是谷歌？Michael Burry在英伟达下跌中挑选赢家",
+   "headline": "Gil Luria称AI算力“实际上是两强之争”：Nvidia和Broadcom。那AMD还剩什么位置？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 10:30",
+   "time": "01-02 01:07",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-luria-so-where-does-that-leave-amd?ref=yahoofinance&tlnk=yf-270101-jqqv52pr&.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "Michael Burry认为AI最繁荣期已过——英伟达是其警告的核心",
+   "headline": "埃隆·马斯克称‘NVIDIA对定价一致性非常严格’。NVDA在2026年下跌27%。这对持有200,000美元NVIDIA股票的64岁老人意味着什么？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 09:30",
+   "time": "01-02 01:05",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss"
+   "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-nvda-sank-27-in-2026-heres-what-it-means-for-a-64-year-old-with-200000-in-nvidia/?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "据报道SpaceX是英伟达最大客户。这对SpaceX股票是好消息还是坏消息？",
+   "headline": "埃隆·马斯克刚刚为Nvidia股票投资者带来好消息",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 08:05",
+   "time": "01-02 00:20",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2027/01/01/elon-musk-just-delivered-fantastic-news-for-nvidia-stock-investors/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -515,13 +515,13 @@
   null,
   null,
   null,
-  null,
   1.68,
   1.49,
   5.26,
   7.08,
   6.03,
   8.77,
-  5.17
+  5.17,
+  2.32
  ]
 }

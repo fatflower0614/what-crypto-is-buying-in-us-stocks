@@ -1,29 +1,28 @@
 {
- "rank": 40,
+ "rank": 41,
  "ticker": "NVD",
  "name": "NVD",
- "total_yi": 0.2519,
- "contract_yi": 0.0322,
- "tokenized_yi": 0.2197,
- "rank_change_24h": 8,
+ "total_yi": 0.0926,
+ "contract_yi": 0.0202,
+ "tokenized_yi": 0.0723,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Bitget",
-  "long_share": 0.5241,
-  "short_share": 0.4759
+  "long_share": 0.512,
+  "short_share": 0.488
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.24,
+ "share_pct": 0.22,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x空",
- "change_24h_pct": 1.13,
+ "change_24h_pct": -1.25,
  "change_venue": "Bitget",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.43,
   0.19,
   0.2,
-  0.25
+  0.25,
+  0.09
  ],
  "by_venue_yi": {
-  "Binance": 0.03,
+  "Binance": 0.01,
   "OKX": 0.0,
-  "Bitget": 0.23,
+  "Bitget": 0.08,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -473,13 +473,13 @@
   null,
   null,
   null,
-  null,
   0.08,
   0.08,
   0.09,
   0.43,
   0.19,
   0.2,
-  0.25
+  0.25,
+  0.09
  ]
 }

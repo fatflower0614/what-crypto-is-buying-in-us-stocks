@@ -1,29 +1,28 @@
 {
- "rank": 29,
+ "rank": 38,
  "ticker": "USAR",
  "name": "USA Rare Earth, Inc. Class A",
- "total_yi": 0.3745,
- "contract_yi": 0.3678,
- "tokenized_yi": 0.0067,
- "rank_change_24h": 0,
+ "total_yi": 0.0982,
+ "contract_yi": 0.0963,
+ "tokenized_yi": 0.0019,
+ "rank_change_24h": -9,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6686,
-  "short_share": 0.3314
+  "long_share": 0.6529,
+  "short_share": 0.3471
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.36,
- "market_cap_yi": 28.6,
+ "share_pct": 0.23,
+ "market_cap_yi": 27.8,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 3.4,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -4.14,
+ "change_24h_pct": 4.29,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.81,
   0.8,
   0.45,
-  0.37
+  0.37,
+  0.1
  ],
  "by_venue_yi": {
-  "Binance": 0.19,
-  "OKX": 0.12,
-  "Bitget": 0.01,
-  "trade.xyz": 0.05,
-  "Gate": 0.01
+  "Binance": 0.05,
+  "OKX": 0.02,
+  "Bitget": 0.0,
+  "trade.xyz": 0.01,
+  "Gate": 0.0
  },
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,16 +88,16 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 2.72919400438e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 2.72919400438e-05,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.51319e-05,
+   "rate_raw": 2.1569e-05,
    "interval_hours": 1,
-   "rate_8h": 0.0001210552,
+   "rate_8h": 0.000172552,
    "max_leverage": 10
   },
   {
@@ -481,13 +481,13 @@
   null,
   null,
   null,
-  null,
   0.06,
   0.03,
   0.29,
   0.81,
   0.8,
   0.45,
-  0.37
+  0.37,
+  0.1
  ]
 }

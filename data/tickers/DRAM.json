@@ -2,28 +2,27 @@
  "rank": 18,
  "ticker": "DRAM",
  "name": "DRAM",
- "total_yi": 0.8844,
- "contract_yi": 0.882,
- "tokenized_yi": 0.0024,
- "rank_change_24h": -3,
+ "total_yi": 0.3744,
+ "contract_yi": 0.3716,
+ "tokenized_yi": 0.0028,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5805,
-  "short_share": 0.4195
+  "long_share": 0.5794,
+  "short_share": 0.4206
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.85,
+ "share_pct": 0.87,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.32,
+ "change_24h_pct": 1.02,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   1.7,
   4.58,
   1.43,
-  0.88
+  0.88,
+  0.37
  ],
  "by_venue_yi": {
-  "Binance": 0.39,
-  "OKX": 0.03,
-  "Bitget": 0.06,
-  "trade.xyz": 0.38,
-  "Gate": 0.03
+  "Binance": 0.19,
+  "OKX": 0.02,
+  "Bitget": 0.03,
+  "trade.xyz": 0.13,
+  "Gate": 0.01
  },
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,9 +88,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 4.47154e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.0003577232,
    "max_leverage": 20
   },
   {
@@ -102,9 +102,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001369935291156,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0001369935291156,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
@@ -481,13 +481,13 @@
   null,
   null,
   null,
-  null,
   0.08,
   0.06,
   0.47,
   1.7,
   4.58,
   1.43,
-  0.88
+  0.88,
+  0.37
  ]
 }

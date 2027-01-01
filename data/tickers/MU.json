@@ -1,29 +1,28 @@
 {
- "rank": 4,
+ "rank": 5,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 5.8177,
- "contract_yi": 5.7329,
- "tokenized_yi": 0.0847,
- "rank_change_24h": 1,
+ "total_yi": 2.1355,
+ "contract_yi": 2.0805,
+ "tokenized_yi": 0.055,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.746,
-  "short_share": 0.254
+  "long_share": 0.7481,
+  "short_share": 0.2519
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 5.61,
- "market_cap_yi": 7894.5,
+ "share_pct": 4.98,
+ "market_cap_yi": 7688.8,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 182.08,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.61,
+ "change_24h_pct": 0.14,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   5.99,
   7.82,
   7.98,
-  5.82
+  5.82,
+  2.14
  ],
  "by_venue_yi": {
-  "Binance": 3.5,
-  "OKX": 0.79,
-  "Bitget": 0.26,
-  "trade.xyz": 0.27,
-  "Gate": 1.0
+  "Binance": 1.14,
+  "OKX": 0.28,
+  "Bitget": 0.16,
+  "trade.xyz": 0.1,
+  "Gate": 0.44
  },
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,9 +88,9 @@
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0001232,
+   "rate_raw": 4.52e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0001232,
+   "rate_8h": 4.52e-05,
    "max_leverage": 100
   },
   {
@@ -101,18 +101,18 @@
    "max_leverage": 50
   },
   {
-   "venue": "trade.xyz",
-   "rate_raw": -1.39782e-05,
-   "interval_hours": 1,
-   "rate_8h": -0.0001118256,
-   "max_leverage": 10
-  },
-  {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 100
+  },
+  {
+   "venue": "trade.xyz",
+   "rate_raw": 4.74549e-05,
+   "interval_hours": 1,
+   "rate_8h": 0.0003796392,
+   "max_leverage": 10
   }
  ],
  "max_leverage_by_venue": {
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · MU",
-   "headline": "AI需求与出口限制是否刚刚改变了美光（MU）的投资叙事？",
+   "headline": "Micron 2026年飙升139%，AI需求带来创纪录营收，其高带宽内存2027年已售罄",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 13:09",
+   "time": "01-02 00:07",
    "tickers": [
     "MU"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/did-ai-demand-export-curbs-050900651.html?.tsrc=rss"
+   "url": "https://247wallst.com/investing/2027/01/01/micron-surged-139-in-2026-as-ai-demand-delivered-record-revenue-and-sold-out-its-high-bandwidth-memory-for-2027/?.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "美光遭遇2015年以来最长连跌后，该买入其股票吗？",
+   "headline": "Chamath Palihapitiya称‘存储芯片寡头垄断’是2026年最大赢家，Micron能保持住吗？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 13:01",
+   "time": "01-01 23:06",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.fool.com/investing/2026/12/31/should-you-buy-micron-stock-after-its-longest-losing-streak-since-2015/?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/the-memory-chip-oligopoly-was-2026s-biggest-winner-per-chamath-palihapitiya-can-micron-keep-it?ref=yahoofinance&tlnk=yf-270101-427cmmg2&.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "Matt Bryson称，除非美国买家取代中国，存储芯片可能“陷入下行周期”，美光无法幸免",
+   "headline": "SemiAnalysis称，Micron在第二座爱达荷州晶圆厂上已不再提“按计划推进”，这对Micron利润率是好消息",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 06:36",
+   "time": "01-01 22:50",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w&.tsrc=rss"
+   "url": "https://www.tikr.com/blog/micron-dropped-on-track-for-its-second-idaho-fab-per-semianalysis-thats-good-news-for-microns-margins?ref=yahoofinance&tlnk=yf-270101-8hfx4rq6&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -515,13 +515,13 @@
   null,
   null,
   null,
-  null,
   0.75,
   0.66,
   2.86,
   5.99,
   7.82,
   7.98,
-  5.82
+  5.82,
+  2.14
  ]
 }

@@ -1,29 +1,28 @@
 {
- "rank": 23,
+ "rank": 22,
  "ticker": "NBIS",
  "name": "Nebius Group N.V. Class A",
- "total_yi": 0.5187,
- "contract_yi": 0.5019,
- "tokenized_yi": 0.0167,
- "rank_change_24h": 0,
+ "total_yi": 0.2417,
+ "contract_yi": 0.231,
+ "tokenized_yi": 0.0106,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6207,
-  "short_share": 0.3793
+  "long_share": 0.6209,
+  "short_share": 0.3791
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.5,
- "market_cap_yi": 258.3,
+ "share_pct": 0.56,
+ "market_cap_yi": 251.7,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 11.29,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.17,
+ "change_24h_pct": 0.55,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.63,
   0.65,
   0.65,
-  0.52
+  0.52,
+  0.24
  ],
  "by_venue_yi": {
-  "Binance": 0.35,
-  "OKX": 0.01,
-  "Bitget": 0.04,
-  "trade.xyz": 0.07,
-  "Gate": 0.04
+  "Binance": 0.15,
+  "OKX": 0.0,
+  "Bitget": 0.02,
+  "trade.xyz": 0.05,
+  "Gate": 0.01
  },
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,20 +88,20 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.05e-07,
+   "rate_raw": 6.41364e-05,
    "interval_hours": 1,
-   "rate_8h": 8.4e-07,
+   "rate_8h": 0.0005130912,
    "max_leverage": 10
   },
   {
-   "venue": "Gate",
+   "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
-   "venue": "Bitget",
+   "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0,
@@ -481,13 +481,13 @@
   null,
   null,
   null,
-  null,
   0.07,
   0.07,
   0.34,
   0.63,
   0.65,
   0.65,
-  0.52
+  0.52,
+  0.24
  ]
 }

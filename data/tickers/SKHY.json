@@ -1,29 +1,28 @@
 {
- "rank": 16,
+ "rank": 14,
  "ticker": "SKHY",
  "name": "SKHY",
- "total_yi": 1.1275,
- "contract_yi": 1.1086,
- "tokenized_yi": 0.0189,
- "rank_change_24h": -4,
+ "total_yi": 0.5218,
+ "contract_yi": 0.5103,
+ "tokenized_yi": 0.0115,
+ "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6707,
-  "short_share": 0.3293
+  "long_share": 0.672,
+  "short_share": 0.328
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.09,
+ "share_pct": 1.22,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.0,
+ "change_24h_pct": 1.22,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   3.11,
   2.62,
   1.88,
-  1.13
+  1.13,
+  0.52
  ],
  "by_venue_yi": {
-  "Binance": 0.61,
-  "OKX": 0.11,
-  "Bitget": 0.09,
-  "trade.xyz": 0.14,
-  "Gate": 0.16
+  "Binance": 0.28,
+  "OKX": 0.06,
+  "Bitget": 0.05,
+  "trade.xyz": 0.07,
+  "Gate": 0.06
  },
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,25 +87,25 @@
    "max_leverage": 50
   },
   {
-   "venue": "Gate",
-   "rate_raw": 8.35e-05,
-   "interval_hours": 8.0,
-   "rate_8h": 8.35e-05,
-   "max_leverage": 100
-  },
-  {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 3.52332e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.0002818656,
    "max_leverage": 10
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0002774405399713,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0002774405399713,
+   "rate_8h": 0.0,
    "max_leverage": 50
+  },
+  {
+   "venue": "Gate",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 100
   },
   {
    "venue": "Bitget",
@@ -481,13 +481,13 @@
   null,
   null,
   null,
-  null,
   0.27,
   0.23,
   1.86,
   3.11,
   2.62,
   1.88,
-  1.13
+  1.13,
+  0.52
  ]
 }

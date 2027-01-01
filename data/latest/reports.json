@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -18,6 +18,17 @@
   "okx_strip": "ok"
  },
  "items": [
+  {
+   "type": "日报",
+   "date": "2027-01-02",
+   "headline": "芯片法案受关注，美股因地缘冲突收跌，币圈美股成交居前的是 SOXL、ANT",
+   "dek": "据 CBS News，芯片法案受关注；据 Bloomberg.com，美股因地缘冲突收跌。SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 42.9 亿 USDT，排第一的是 SOXL（10.81 亿），第二是 ANT（6.87 亿），前十只合计占 76.7%。",
+   "tickers": [
+    "SOXL",
+    "ANT",
+    "SNDK"
+   ]
+  },
   {
    "type": "日报",
    "date": "2027-01-01",

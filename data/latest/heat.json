@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 15:07 +08:00",
+ "generated_at": "2027-01-02 01:32 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -21,62 +21,62 @@
   {
    "rank": 1,
    "ticker": "SPY",
-   "mentions": 253,
+   "mentions": 129,
    "rank_change_24h": 0
   },
   {
    "rank": 2,
    "ticker": "MU",
-   "mentions": 113,
+   "mentions": 58,
    "rank_change_24h": 1
   },
   {
    "rank": 3,
    "ticker": "NVDA",
-   "mentions": 91,
+   "mentions": 46,
    "rank_change_24h": -1
   },
   {
    "rank": 4,
    "ticker": "QQQ",
-   "mentions": 83,
+   "mentions": 41,
    "rank_change_24h": 0
   },
   {
    "rank": 5,
-   "ticker": "TSLA",
-   "mentions": 40,
-   "rank_change_24h": 6
+   "ticker": "DTE",
+   "mentions": 20,
+   "rank_change_24h": 3
   },
   {
    "rank": 6,
-   "ticker": "ON",
-   "mentions": 35,
-   "rank_change_24h": 49
+   "ticker": "TSLA",
+   "mentions": 18,
+   "rank_change_24h": 7
   },
   {
    "rank": 7,
-   "ticker": "DTE",
-   "mentions": 31,
-   "rank_change_24h": 1
+   "ticker": "SOXL",
+   "mentions": 18,
+   "rank_change_24h": 20
   },
   {
    "rank": 8,
-   "ticker": "GOOG",
-   "mentions": 22,
-   "rank_change_24h": 1
+   "ticker": "ON",
+   "mentions": 14,
+   "rank_change_24h": 2
   },
   {
    "rank": 9,
    "ticker": "SPCX",
-   "mentions": 20,
-   "rank_change_24h": -4
+   "mentions": 14,
+   "rank_change_24h": -3
   },
   {
    "rank": 10,
-   "ticker": "SOXL",
-   "mentions": 19,
-   "rank_change_24h": 14
+   "ticker": "AMD",
+   "mentions": 10,
+   "rank_change_24h": 7
   }
  ],
  "tradfi_turnover": [
@@ -150,19 +150,19 @@
  "volume_compare": [
   {
    "ticker": "SOXL",
-   "crypto_yi": 25.98,
+   "crypto_yi": 10.81,
    "tradfi_yi_usd": 55.89,
    "sample": false
   },
   {
    "ticker": "ANT",
-   "crypto_yi": 19.2,
+   "crypto_yi": 6.87,
    "tradfi_yi_usd": 156.28,
    "sample": false
   },
   {
    "ticker": "SNDK",
-   "crypto_yi": 9.09,
+   "crypto_yi": 3.54,
    "tradfi_yi_usd": 57.86,
    "sample": false
   }
