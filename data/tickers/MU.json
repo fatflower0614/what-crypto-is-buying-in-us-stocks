@@ -1,25 +1,25 @@
 {
- "rank": 5,
+ "rank": 4,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 6.5884,
- "contract_yi": 6.4905,
- "tokenized_yi": 0.0979,
- "rank_change_24h": 0,
+ "total_yi": 5.8177,
+ "contract_yi": 5.7329,
+ "tokenized_yi": 0.0847,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.739,
-  "short_share": 0.261
+  "long_share": 0.746,
+  "short_share": 0.254
  },
- "funding_8h_pct": 0.0359,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 5.52,
+ "share_pct": 5.61,
  "market_cap_yi": 7894.5,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 181.37,
+ "tradfi_turnover_yi_usd": 182.08,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.92,
+ "change_24h_pct": -1.61,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   5.99,
   7.82,
   7.98,
-  6.59
+  5.82
  ],
  "by_venue_yi": {
-  "Binance": 3.95,
-  "OKX": 0.9,
-  "Bitget": 0.28,
-  "trade.xyz": 0.32,
-  "Gate": 1.14
+  "Binance": 3.5,
+  "OKX": 0.79,
+  "Bitget": 0.26,
+  "trade.xyz": 0.27,
+  "Gate": 1.0
  },
- "generated_at": "2027-01-01 07:41 +08:00",
+ "generated_at": "2027-01-01 15:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,37 +81,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00035907,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.00035907,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.00025,
+   "rate_raw": 0.0001232,
    "interval_hours": 8.0,
-   "rate_8h": 0.00025,
+   "rate_8h": 0.0001232,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.000325885268595,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.000325885268595,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.59959e-05,
+   "rate_raw": -1.39782e-05,
    "interval_hours": 1,
-   "rate_8h": 0.0001279672,
+   "rate_8h": -0.0001118256,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000143,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.000143,
+   "rate_8h": 0.0,
    "max_leverage": 100
   }
  ],
@@ -125,7 +125,29 @@
  "news": [
   {
    "kicker": "个股 · MU",
-   "headline": "Matt Bryson：除非美国买家取代中国，存储芯片可能“陷入下行周期”，美光无法幸免",
+   "headline": "AI需求与出口限制是否刚刚改变了美光（MU）的投资叙事？",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-01 13:09",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/articles/did-ai-demand-export-curbs-050900651.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "美光遭遇2015年以来最长连跌后，该买入其股票吗？",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-01 13:01",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/31/should-you-buy-micron-stock-after-its-longest-losing-streak-since-2015/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "Matt Bryson称，除非美国买家取代中国，存储芯片可能“陷入下行周期”，美光无法幸免",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-01 06:36",
@@ -133,28 +155,6 @@
     "MU"
    ],
    "url": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MU",
-   "headline": "SK海力士再订购70亿美元ASML设备，今年累计150亿美元；美光的供应紧张故事更难讲了",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "01-01 02:51",
-   "tickers": [
-    "MU"
-   ],
-   "url": "https://www.tikr.com/blog/sk-hynix-orders-another-7-billion-of-asml-machines-15-billion-this-year-microns-tight-supply-story-just-got-harder?ref=yahoofinance&tlnk=yf-261231-q498j9hg&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MU",
-   "headline": "美光的下一增长机会可能与数据中心无关",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "01-01 02:32",
-   "tickers": [
-    "MU"
-   ],
-   "url": "https://www.fool.com/investing/2026/12/31/micron-s-next-growth-opportunity-may-have-nothing-to-do-with-data-centers/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   5.99,
   7.82,
   7.98,
-  6.59
+  5.82
  ]
 }

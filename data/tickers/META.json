@@ -1,25 +1,25 @@
 {
- "rank": 28,
+ "rank": 25,
  "ticker": "META",
  "name": "Meta Platforms Inc Class A",
- "total_yi": 0.4342,
- "contract_yi": 0.4097,
- "tokenized_yi": 0.0245,
- "rank_change_24h": -2,
+ "total_yi": 0.4046,
+ "contract_yi": 0.3798,
+ "tokenized_yi": 0.0247,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4195,
-  "short_share": 0.5805
+  "long_share": 0.4349,
+  "short_share": 0.5651
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.36,
+ "share_pct": 0.39,
  "market_cap_yi": 18026.4,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 98.81,
+ "tradfi_turnover_yi_usd": 98.88,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.58,
+ "change_24h_pct": 0.47,
  "change_venue": "Binance",
  "sector": "科技蓝筹",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.35,
   0.38,
   0.55,
-  0.43
+  0.4
  ],
  "by_venue_yi": {
-  "Binance": 0.26,
+  "Binance": 0.24,
   "OKX": 0.02,
   "Bitget": 0.02,
-  "trade.xyz": 0.1,
+  "trade.xyz": 0.09,
   "Gate": 0.03
  },
- "generated_at": "2027-01-01 07:41 +08:00",
+ "generated_at": "2027-01-01 15:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,9 +88,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 4.6933e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 3.75464e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 20
   },
   {
@@ -488,6 +488,6 @@
   0.35,
   0.38,
   0.55,
-  0.43
+  0.4
  ]
 }

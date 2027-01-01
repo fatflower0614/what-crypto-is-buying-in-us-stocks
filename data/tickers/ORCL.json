@@ -1,25 +1,25 @@
 {
- "rank": 43,
+ "rank": 41,
  "ticker": "ORCL",
  "name": "Oracle Corporation",
- "total_yi": 0.2178,
- "contract_yi": 0.2125,
+ "total_yi": 0.1955,
+ "contract_yi": 0.1902,
  "tokenized_yi": 0.0053,
- "rank_change_24h": 3,
+ "rank_change_24h": 5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6598,
-  "short_share": 0.3402
+  "long_share": 0.6604,
+  "short_share": 0.3396
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.18,
+ "share_pct": 0.19,
  "market_cap_yi": 3560.8,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 21.63,
+ "tradfi_turnover_yi_usd": 21.68,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.46,
+ "change_24h_pct": -2.25,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.18,
   0.18,
   0.22,
-  0.22
+  0.2
  ],
  "by_venue_yi": {
-  "Binance": 0.12,
+  "Binance": 0.11,
   "OKX": 0.03,
   "Bitget": 0.01,
   "trade.xyz": 0.02,
   "Gate": 0.03
  },
- "generated_at": "2027-01-01 07:41 +08:00",
+ "generated_at": "2027-01-01 15:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,6 +87,13 @@
    "max_leverage": 20
   },
   {
+   "venue": "OKX",
+   "rate_raw": 0.0,
+   "interval_hours": 8,
+   "rate_8h": 0.0,
+   "max_leverage": 20
+  },
+  {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
@@ -94,24 +101,17 @@
    "max_leverage": 50
   },
   {
-   "venue": "OKX",
-   "rate_raw": 0.0002937008539246,
-   "interval_hours": 8,
-   "rate_8h": 0.0002937008539246,
-   "max_leverage": 20
-  },
-  {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 9.252e-07,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 7.4016e-06,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000139,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.000139,
+   "rate_8h": 0.0,
    "max_leverage": 20
   }
  ],
@@ -488,6 +488,6 @@
   0.18,
   0.18,
   0.22,
-  0.22
+  0.2
  ]
 }

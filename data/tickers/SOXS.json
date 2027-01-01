@@ -2,24 +2,24 @@
  "rank": 6,
  "ticker": "SOXS",
  "name": "Direxion Daily Semiconductor Bear 3X ETF",
- "total_yi": 5.4008,
- "contract_yi": 5.2458,
- "tokenized_yi": 0.155,
+ "total_yi": 4.6182,
+ "contract_yi": 4.4854,
+ "tokenized_yi": 0.1328,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5104,
-  "short_share": 0.4896
+  "long_share": 0.5041,
+  "short_share": 0.4959
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.52,
- "market_cap_yi": 13.3,
+ "share_pct": 4.45,
+ "market_cap_yi": 12.6,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 29.42,
+ "tradfi_turnover_yi_usd": 29.73,
  "tradfi_sample": false,
  "etf_leverage": "3x空",
- "change_24h_pct": 5.04,
+ "change_24h_pct": 1.94,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   5.93,
   5.44,
   5.09,
-  5.4
+  4.62
  ],
  "by_venue_yi": {
-  "Binance": 3.91,
-  "OKX": 0.56,
-  "Bitget": 0.69,
-  "trade.xyz": 0.09,
-  "Gate": 0.14
+  "Binance": 3.38,
+  "OKX": 0.5,
+  "Bitget": 0.58,
+  "trade.xyz": 0.07,
+  "Gate": 0.1
  },
- "generated_at": "2027-01-01 07:41 +08:00",
+ "generated_at": "2027-01-01 15:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,9 +88,9 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": -0.0001,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": -0.0001,
+   "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -1.19385e-05,
+   "rate_raw": 0.0001743639,
    "interval_hours": 1,
-   "rate_8h": -9.5508e-05,
+   "rate_8h": 0.0013949112,
    "max_leverage": 10
   }
  ],
@@ -125,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · SOXS",
-   "headline": "黄仁勋重返Nvidia引发3万亿美元市值飙升，纳指、道指、标普500期货上涨：SOXS、IBRX、HPE、TSM受关注",
+   "headline": "黄仁勋回归英伟达引发3万亿美元市值涨势，纳斯达克、道指、标普500期货上涨：SOXS、IBRX、HPE、TSM受关注",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "11-24 10:13",
@@ -136,7 +136,7 @@
   },
   {
    "kicker": "个股 · SOXS",
-   "headline": "美光因担忧中国存储芯片竞争加剧而下挫，SOXS跳涨11%",
+   "headline": "美光因担忧中国存储芯片竞争加剧而下滑，SOXS大涨11%",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "07-16 00:33",
@@ -147,7 +147,7 @@
   },
   {
    "kicker": "个股 · SOXS",
-   "headline": "芯片股遭抛售之际，SOXS半导体看空ETF为何飙升",
+   "headline": "芯片股遭抛售，SOXS半导体看空ETF为何飙升？",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "07-20 00:31",
@@ -522,6 +522,6 @@
   5.93,
   5.44,
   5.09,
-  5.4
+  4.62
  ]
 }

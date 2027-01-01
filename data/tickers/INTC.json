@@ -2,24 +2,24 @@
  "rank": 20,
  "ticker": "INTC",
  "name": "Intel Corporation",
- "total_yi": 0.7549,
- "contract_yi": 0.7215,
- "tokenized_yi": 0.0334,
+ "total_yi": 0.6398,
+ "contract_yi": 0.611,
+ "tokenized_yi": 0.0288,
  "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7724,
-  "short_share": 0.2276
+  "long_share": 0.7692,
+  "short_share": 0.2308
  },
- "funding_8h_pct": 0.0197,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.63,
+ "share_pct": 0.62,
  "market_cap_yi": 3006.7,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 31.92,
+ "tradfi_turnover_yi_usd": 31.99,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.04,
+ "change_24h_pct": -1.35,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.01,
   0.75,
   0.91,
-  0.75
+  0.64
  ],
  "by_venue_yi": {
-  "Binance": 0.51,
-  "OKX": 0.07,
-  "Bitget": 0.05,
-  "trade.xyz": 0.08,
-  "Gate": 0.05
+  "Binance": 0.44,
+  "OKX": 0.06,
+  "Bitget": 0.04,
+  "trade.xyz": 0.07,
+  "Gate": 0.03
  },
- "generated_at": "2027-01-01 07:41 +08:00",
+ "generated_at": "2027-01-01 15:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,23 +81,23 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00019666,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.00019666,
+   "rate_8h": 0.0,
    "max_leverage": 25
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.02553e-05,
+   "rate_raw": -3.25219e-05,
    "interval_hours": 1,
-   "rate_8h": 8.20424e-05,
+   "rate_8h": -0.0002601752,
    "max_leverage": 10
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001700598408765,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0001700598408765,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "Gate",
-   "rate_raw": 5.19e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 5.19e-05,
+   "rate_8h": 0.0,
    "max_leverage": 75
   }
  ],
@@ -488,6 +488,6 @@
   1.01,
   0.75,
   0.91,
-  0.75
+  0.64
  ]
 }

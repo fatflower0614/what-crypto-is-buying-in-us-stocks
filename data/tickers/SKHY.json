@@ -1,25 +1,25 @@
 {
- "rank": 14,
+ "rank": 16,
  "ticker": "SKHY",
  "name": "SKHY",
- "total_yi": 1.4016,
- "contract_yi": 1.3798,
- "tokenized_yi": 0.0218,
- "rank_change_24h": -2,
+ "total_yi": 1.1275,
+ "contract_yi": 1.1086,
+ "tokenized_yi": 0.0189,
+ "rank_change_24h": -4,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6655,
-  "short_share": 0.3345
+  "long_share": 0.6707,
+  "short_share": 0.3293
  },
- "funding_8h_pct": 0.0256,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.17,
+ "share_pct": 1.09,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.85,
+ "change_24h_pct": 0.0,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   3.11,
   2.62,
   1.88,
-  1.4
+  1.13
  ],
  "by_venue_yi": {
-  "Binance": 0.77,
-  "OKX": 0.16,
-  "Bitget": 0.11,
-  "trade.xyz": 0.16,
-  "Gate": 0.2
+  "Binance": 0.61,
+  "OKX": 0.11,
+  "Bitget": 0.09,
+  "trade.xyz": 0.14,
+  "Gate": 0.16
  },
- "generated_at": "2027-01-01 07:41 +08:00",
+ "generated_at": "2027-01-01 15:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,16 +81,16 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00025628,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.00025628,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0001495,
+   "rate_raw": 8.35e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0001495,
+   "rate_8h": 8.35e-05,
    "max_leverage": 100
   },
   {
@@ -102,16 +102,16 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0003408986543324,
+   "rate_raw": 0.0002774405399713,
    "interval_hours": 8,
-   "rate_8h": 0.0003408986543324,
+   "rate_8h": 0.0002774405399713,
    "max_leverage": 50
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000242,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.000242,
+   "rate_8h": 0.0,
    "max_leverage": 100
   }
  ],
@@ -488,6 +488,6 @@
   3.11,
   2.62,
   1.88,
-  1.4
+  1.13
  ]
 }

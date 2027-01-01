@@ -1,25 +1,25 @@
 {
- "rank": 11,
+ "rank": 13,
  "ticker": "CRCL",
  "name": "Circle Internet Group, Inc. Class A",
- "total_yi": 1.784,
- "contract_yi": 1.6449,
- "tokenized_yi": 0.1391,
- "rank_change_24h": 3,
+ "total_yi": 1.3365,
+ "contract_yi": 1.2427,
+ "tokenized_yi": 0.0938,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7965,
-  "short_share": 0.2035
+  "long_share": 0.8009,
+  "short_share": 0.1991
  },
- "funding_8h_pct": 0.0087,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.49,
+ "share_pct": 1.29,
  "market_cap_yi": 111.3,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 3.64,
+ "tradfi_turnover_yi_usd": 3.65,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.59,
+ "change_24h_pct": -1.99,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.89,
   0.91,
   1.47,
-  1.78
+  1.34
  ],
  "by_venue_yi": {
-  "Binance": 1.14,
-  "OKX": 0.28,
-  "Bitget": 0.12,
-  "trade.xyz": 0.19,
-  "Gate": 0.05
+  "Binance": 0.83,
+  "OKX": 0.21,
+  "Bitget": 0.09,
+  "trade.xyz": 0.16,
+  "Gate": 0.04
  },
- "generated_at": "2027-01-01 07:41 +08:00",
+ "generated_at": "2027-01-01 15:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,37 +81,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 8.674e-05,
-   "interval_hours": 8,
-   "rate_8h": 8.674e-05,
-   "max_leverage": 50
-  },
-  {
-   "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
    "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
+   "venue": "OKX",
+   "rate_raw": 0.0001425564336948,
+   "interval_hours": 8,
+   "rate_8h": 0.0001425564336948,
+   "max_leverage": 50
+  },
+  {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 7.37329e-05,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.0005898632,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.00011,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.00011,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 1.16e-05,
+   "rate_raw": 6.56e-05,
    "interval_hours": 8.0,
-   "rate_8h": 1.16e-05,
+   "rate_8h": 6.56e-05,
    "max_leverage": 50
   }
  ],
@@ -488,6 +488,6 @@
   0.89,
   0.91,
   1.47,
-  1.78
+  1.34
  ]
 }

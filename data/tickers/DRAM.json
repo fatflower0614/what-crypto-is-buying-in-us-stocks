@@ -1,25 +1,25 @@
 {
- "rank": 17,
+ "rank": 18,
  "ticker": "DRAM",
  "name": "DRAM",
- "total_yi": 1.0429,
- "contract_yi": 1.0401,
- "tokenized_yi": 0.0029,
- "rank_change_24h": -2,
+ "total_yi": 0.8844,
+ "contract_yi": 0.882,
+ "tokenized_yi": 0.0024,
+ "rank_change_24h": -3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5794,
-  "short_share": 0.4206
+  "long_share": 0.5805,
+  "short_share": 0.4195
  },
- "funding_8h_pct": 0.0215,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.87,
+ "share_pct": 0.85,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.17,
+ "change_24h_pct": -0.32,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.7,
   4.58,
   1.43,
-  1.04
+  0.88
  ],
  "by_venue_yi": {
-  "Binance": 0.47,
-  "OKX": 0.04,
+  "Binance": 0.39,
+  "OKX": 0.03,
   "Bitget": 0.06,
-  "trade.xyz": 0.44,
+  "trade.xyz": 0.38,
   "Gate": 0.03
  },
- "generated_at": "2027-01-01 07:41 +08:00",
+ "generated_at": "2027-01-01 15:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,37 +81,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00021465,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.00021465,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 8.2394e-06,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 6.59152e-05,
+   "rate_8h": 5e-05,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": 1.8e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 1.8e-05,
+   "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0001055233697003,
+   "rate_raw": 0.0001369935291156,
    "interval_hours": 8,
-   "rate_8h": 0.0001055233697003,
+   "rate_8h": 0.0001369935291156,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 5.18e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 5.18e-05,
+   "rate_8h": 0.0,
    "max_leverage": 100
   }
  ],
@@ -488,6 +488,6 @@
   1.7,
   4.58,
   1.43,
-  1.04
+  0.88
  ]
 }

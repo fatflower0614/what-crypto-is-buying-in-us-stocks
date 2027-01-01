@@ -1,25 +1,25 @@
 {
- "rank": 13,
+ "rank": 11,
  "ticker": "SNXX",
  "name": "SNXX",
- "total_yi": 1.6545,
- "contract_yi": 1.6272,
- "tokenized_yi": 0.0273,
- "rank_change_24h": -2,
+ "total_yi": 1.508,
+ "contract_yi": 1.4847,
+ "tokenized_yi": 0.0233,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7524,
-  "short_share": 0.2476
+  "long_share": 0.7474,
+  "short_share": 0.2526
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.39,
+ "share_pct": 1.45,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x多",
- "change_24h_pct": -4.64,
+ "change_24h_pct": -2.88,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   2.09,
   1.64,
   2.0,
-  1.65
+  1.51
  ],
  "by_venue_yi": {
-  "Binance": 1.13,
-  "OKX": 0.17,
-  "Bitget": 0.16,
+  "Binance": 1.04,
+  "OKX": 0.15,
+  "Bitget": 0.15,
   "trade.xyz": 0.03,
-  "Gate": 0.16
+  "Gate": 0.14
  },
- "generated_at": "2027-01-01 07:41 +08:00",
+ "generated_at": "2027-01-01 15:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,30 +88,30 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0002512284989529,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0002512284989529,
    "max_leverage": 25
   },
   {
    "venue": "Bitget",
-   "rate_raw": 3.1e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 3.1e-05,
+   "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0002158,
+   "rate_raw": 0.0002022,
    "interval_hours": 8.0,
-   "rate_8h": 0.0002158,
+   "rate_8h": 0.0002022,
    "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 4.5713e-06,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 3.65704e-05,
    "max_leverage": 10
   }
  ],
@@ -488,6 +488,6 @@
   2.09,
   1.64,
   2.0,
-  1.65
+  1.51
  ]
 }

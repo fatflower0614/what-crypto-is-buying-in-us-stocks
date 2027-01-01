@@ -1,25 +1,25 @@
 {
- "rank": 9,
+ "rank": 8,
  "ticker": "QQQ",
  "name": "Invesco QQQ Trust Series I",
- "total_yi": 2.9051,
- "contract_yi": 2.8283,
- "tokenized_yi": 0.0768,
- "rank_change_24h": 0,
+ "total_yi": 2.5555,
+ "contract_yi": 2.4842,
+ "tokenized_yi": 0.0713,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5775,
-  "short_share": 0.4225
+  "long_share": 0.5796,
+  "short_share": 0.4204
  },
- "funding_8h_pct": 0.0059,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.43,
- "market_cap_yi": 4756.6,
+ "share_pct": 2.46,
+ "market_cap_yi": 4746.4,
  "cap_kind": "基金规模",
- "tradfi_turnover_yi_usd": 226.91,
+ "tradfi_turnover_yi_usd": 227.29,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.18,
+ "change_24h_pct": -0.72,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   2.76,
   2.71,
   3.03,
-  2.91
+  2.56
  ],
  "by_venue_yi": {
-  "Binance": 1.91,
-  "OKX": 0.33,
-  "Bitget": 0.21,
+  "Binance": 1.67,
+  "OKX": 0.29,
+  "Bitget": 0.19,
   "trade.xyz": 0.0,
-  "Gate": 0.46
+  "Gate": 0.41
  },
- "generated_at": "2027-01-01 07:41 +08:00",
+ "generated_at": "2027-01-01 15:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,9 +81,9 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 5.913e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 5.913e-05,
+   "rate_8h": 0.0,
    "max_leverage": 25
   },
   {
@@ -95,9 +95,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 2.97513618808e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 2.97513618808e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
@@ -128,7 +128,7 @@
   },
   {
    "kicker": "个股 · QQQ",
-   "headline": "转换100万美元的QQQ？分散操作，省下89,000美元",
+   "headline": "转换100万美元QQQ？分散操作可省8.9万美元",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-01 00:15",
@@ -139,14 +139,14 @@
   },
   {
    "kicker": "个股 · QQQ",
-   "headline": "QQQ 2026年12月672.000看涨期权（QQQ261231C00672000）股价、新闻、报价及历史",
+   "headline": "QQQ 2027年1月688.000看涨期权（QQQ270104C00688000）股价、新闻、行情与历史",
    "dek": "",
    "source": "Yahoo! Finance Canada",
-   "time": "01-01 02:13",
+   "time": "01-01 10:22",
    "tickers": [
     "QQQ"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mZy1IYmtHcldKVHFKSGV5T2VWQmtzVVFTdTRvb1duejVkc2Q2MlhXVFhMQWJDZnd5QVhibmhJMHAzWWZac0xvdDRvNEpnTzl3RG1kbk1wYUZjR1NWRlJEbmNEbng?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWbWQ3UzlQMUpJUWQtbHplN3V0QlpJc0VMZURVY0EzQ2Jza0JweWNYREdzSnZxWDdaN0xHd0ZHNUtBZGtMeDZhbGhzT1AtYW5TU2UtN01lVGs2cVFreHQ1cmlpTDY?oc=5"
   }
  ],
  "turnover_history_yi": [
@@ -514,6 +514,6 @@
   2.76,
   2.71,
   3.03,
-  2.91
+  2.56
  ]
 }

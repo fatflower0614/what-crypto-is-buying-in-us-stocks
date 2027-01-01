@@ -2,24 +2,24 @@
  "rank": 23,
  "ticker": "NBIS",
  "name": "Nebius Group N.V. Class A",
- "total_yi": 0.6056,
- "contract_yi": 0.5848,
- "tokenized_yi": 0.0209,
+ "total_yi": 0.5187,
+ "contract_yi": 0.5019,
+ "tokenized_yi": 0.0167,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6347,
-  "short_share": 0.3653
+  "long_share": 0.6207,
+  "short_share": 0.3793
  },
- "funding_8h_pct": 0.043,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.51,
+ "share_pct": 0.5,
  "market_cap_yi": 258.3,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 11.22,
+ "tradfi_turnover_yi_usd": 11.29,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -3.09,
+ "change_24h_pct": -2.17,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.63,
   0.65,
   0.65,
-  0.61
+  0.52
  ],
  "by_venue_yi": {
-  "Binance": 0.4,
-  "OKX": 0.02,
-  "Bitget": 0.05,
-  "trade.xyz": 0.09,
-  "Gate": 0.05
+  "Binance": 0.35,
+  "OKX": 0.01,
+  "Bitget": 0.04,
+  "trade.xyz": 0.07,
+  "Gate": 0.04
  },
- "generated_at": "2027-01-01 07:41 +08:00",
+ "generated_at": "2027-01-01 15:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,37 +81,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00042987,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.00042987,
+   "rate_8h": 0.0,
    "max_leverage": 25
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.45096e-05,
+   "rate_raw": 1.05e-07,
    "interval_hours": 1,
-   "rate_8h": 0.0001160768,
+   "rate_8h": 8.4e-07,
    "max_leverage": 10
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.000117,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.000117,
+   "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000289,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.000289,
+   "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0002891326311602,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0002891326311602,
+   "rate_8h": 0.0,
    "max_leverage": 20
   }
  ],
@@ -488,6 +488,6 @@
   0.63,
   0.65,
   0.65,
-  0.61
+  0.52
  ]
 }

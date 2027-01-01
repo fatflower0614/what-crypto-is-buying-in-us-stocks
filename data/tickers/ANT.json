@@ -2,24 +2,24 @@
  "rank": 2,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 21.1786,
- "contract_yi": 20.9346,
- "tokenized_yi": 0.2439,
+ "total_yi": 19.2017,
+ "contract_yi": 19.0142,
+ "tokenized_yi": 0.1875,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.2401,
-  "short_share": 0.7599
+  "long_share": 0.2387,
+  "short_share": 0.7613
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 17.74,
+ "share_pct": 18.5,
  "market_cap_yi": 20500.4,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 155.75,
+ "tradfi_turnover_yi_usd": 156.28,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -6.88,
+ "change_24h_pct": -7.19,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   13.57,
   19.88,
   23.65,
-  21.18
+  19.2
  ],
  "by_venue_yi": {
-  "Binance": 11.24,
-  "OKX": 4.44,
-  "Bitget": 2.13,
-  "trade.xyz": 2.58,
-  "Gate": 0.79
+  "Binance": 9.97,
+  "OKX": 4.15,
+  "Bitget": 1.96,
+  "trade.xyz": 2.42,
+  "Gate": 0.7
  },
- "generated_at": "2027-01-01 07:41 +08:00",
+ "generated_at": "2027-01-01 15:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -95,9 +95,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -5.2309e-06,
+   "rate_raw": -4.08891e-05,
    "interval_hours": 1,
-   "rate_8h": -4.18472e-05,
+   "rate_8h": -0.0003271128,
    "max_leverage": 10
   },
   {
@@ -136,7 +136,7 @@
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Anthropic 2026年以抛售收官，但仍是难以击败的AI公司",
+   "headline": "Anthropic在2026年以抛售收官，但仍是其他AI公司需超越的对手",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-01 05:12",
@@ -147,14 +147,14 @@
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "埃隆·马斯克在Anthropic上押注巨大，如今已显现",
+   "headline": "马斯克发布Grok 5测试版，Amodei将安全列为“首要任务”，Anthropic下跌6%",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 07:17",
+   "time": "01-01 09:13",
    "tickers": [
     "ANT"
    ],
-   "url": "https://www.thestreet.com/investing/elon-musk-spacex-used-anthropic-claude-to-train-grok?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/anthropic-sinks-6-as-musk-ships-grok-5-beta-and-amodei-makes-security-its-top-priority?ref=yahoofinance&tlnk=yf-261231-xxcrh2gg&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   13.57,
   19.88,
   23.65,
-  21.18
+  19.2
  ]
 }

@@ -1,571 +1,571 @@
 {
-  "generated_at": "2027-01-01 07:41 +08:00",
-  "sample": false,
-  "source_status": {
-    "binance_perp": "ok",
-    "binance_bstocks": "ok",
-    "okx": "ok",
-    "bitget": "ok",
-    "gate": "ok",
-    "tradexyz": "ok",
-    "tradingview": "ok",
-    "apewisdom": "ok",
-    "binance_leverage": "ok:www.binance.com",
-    "events_cev": "ok",
-    "stock_news_rss": "ok",
-    "macro_news_rss": "ok",
-    "headline": "template",
-    "okx_strip": "ok"
-  },
-  "lead": {
-    "kicker": "头条 · 数据解读",
-    "headline": "芯片法案受关注，地缘局势受关注，币圈美股成交居前的是 SOXL、ANT",
-    "dek": "据 CBS News，芯片法案受关注；据 Yahoo Finance，地缘局势受关注。SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 119.4 亿 USDT，排第一的是 SOXL（29.66 亿），第二是 ANT（21.18 亿），前十只合计占 76.8%。",
-    "byline": "数据编辑部",
-    "time": "07:42",
-    "tickers": [
-      {
-        "ticker": "SOXL",
-        "turnover_yi": 29.66
-      },
-      {
-        "ticker": "ANT",
-        "turnover_yi": 21.18
-      },
-      {
-        "ticker": "SNDK",
-        "turnover_yi": 9.8
-      }
-    ],
-    "stat": {
-      "value": "42.6%",
-      "label": "SOXL + ANT 占全市场成交"
-    },
-    "url": null
-  },
-  "items": [
-    {
-      "kicker": "宏观",
-      "headline": "特朗普称不会签署的芯片法案包含什么？",
-      "dek": "",
-      "source": "CBS News",
-      "time": "12-31 05:40",
-      "tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTm51di1BTGU4b2xLSEUybENGQ2E1WEc5VEstQ3FMLUtWOUNoVkxNbGE2c09IZEhiWEdsWkozbXV1YXQ1OUFmTktzYmFQaldIbWdaVWJUUmNVRWE3U1dXTnVpcE5nX0xWTkQ3akRud3VlcWtsc1RUN21mZTUzdXlfSUwxcGI?oc=5"
-    },
-    {
-      "kicker": "宏观",
-      "headline": "2026年地缘政治成为投资者首要关注",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "01-01 03:31",
-      "tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5"
-    },
-    {
-      "kicker": "宏观",
-      "headline": "美国打击古巴后，特朗普鼓吹股市可能上涨15%",
-      "dek": "",
-      "source": "GV Wire",
-      "time": "12-30 10:13",
-      "tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1BiVVdmNW03cHVFRWRBYkk0aHZzeGFrZEl2dHAxcGd3VFFWYUl4ZUNyWVFFUWdCYTZydlM5dnVWOGZFY2w3T3F0QUZQeVI1UTV3STcyY251cVhWVElpTEFYMkNfZWNuZEZWZHpRQXYyWWk2NXhJUWRHQXoydmI5ZHEwOTVVMGxnakQ0bWgxRDJmXzktOVZ3anVyd2xQNDZj?oc=5"
-    },
-    {
-      "kicker": "宏观",
-      "headline": "铜价因美国关税飙升18%，油价因伊朗打击担忧上涨6%，华尔街下滑",
-      "dek": "",
-      "source": "Moneycontrol.com",
-      "time": "01-01 00:00",
-      "tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX1Z6WG1xTm53NlcwVHZaV1ByclVtZEZzb2tURU8yRDJtbnVHUmZDSi1vbURTa2llNTNzZ1hSNzM1SUpmallrRUhVbHJQa2k1cEdsb2NWcTFZTElUMGEyaFpMaUdSOWxSWVRXNUM2UzhpUkdzUFo2bUQwQkxUX3F2aWJQeGtlQW5nSnByVjhNMTVhQVBDdHF4NS1UR2doSEZmT0hWNFhJc1VvQU11Z2s5T2JIa0JlRk9MdFZWLXh5dzRnakZBdEh1TjZrby13SF9SaG85WEJGUXIzQdIB3wFBVV95cUxQTmJwN0M0QXFnY2dXTXFIdmZkbjgwYmtjQ0s5YkpFcnZhLVdidklJRjk4LXpHdUlnMGZHLTFXbm1qUDUtVHFLcGNSRENVQTVMR2t3cXJ4aUliQTg2WnNmQmxMem5BczU4RjdvR3IwSXVTTGFIbENUcFlHSGJYM2NLM05CQ1U1Tkc4MFJQLUo5WGwwVlQ4RHdicG5OX2M1Vk5UcHBTbkZwZW9xU2RuQTNuZXNXQW1QR21yNldzVnFsMF9pb3MzRWRxUTNUN2NTNS1SaWgzRFoyQ29BcFVUWDFv?oc=5"
-    },
-    {
-      "kicker": "个股 · SNDK",
-      "headline": "为什么SanDisk可能是2027年市场上最具上涨空间的股票",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-31 23:33",
-      "tickers": [
-        "SNDK"
-      ],
-      "url": "https://www.fool.com/investing/2026/12/31/here-s-why-sandisk-could-have-the-most-upside-of-any-stock-in-the-market-in-2027/?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · KORU",
-      "headline": "KORU 2028年6月13.000看涨期权（KORU280616C00013000）股价、新闻、报价及历史",
-      "dek": "",
-      "source": "Yahoo Finance UK",
-      "time": "12-31 07:58",
-      "tickers": [
-        "KORU"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DODEzRHk1amFhOEJUZ1VXajBFaU9JS3JFTldPZmZ3Njl2bXhNVHU5LUdwcmRLX2tfeWtUVEpmNnFJMWxkSzdWLVIwVlFkR2c0anhZME5UcXU5a00zUGpsZEg2aEtHUQ?oc=5"
-    },
-    {
-      "kicker": "个股 · QQQ",
-      "headline": "QQQ 2026年收官上涨10%——Martin Varsavsky解释该基金如何在9年内实现4.6倍回报",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-30 12:40",
-      "tickers": [
-        "QQQ"
-      ],
-      "url": "https://stocktwits.com/news-articles/markets/equity/qqq-is-ending-2026-up-10-martin-varsavsky-explains-how-the-fund-delivered-4-6x-returns-in-9-years/cNdynvhRafp?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · SOXL",
-      "headline": "SOXL自2021年以来已两次暴跌90%，卖出长期看跌期权仍有效吗？",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-28 20:00",
-      "tickers": [
-        "SOXL"
-      ],
-      "url": "https://www.barchart.com/story/news/9451463/soxl-has-crashed-90-twice-since-2021-can-selling-long-dated-puts-still-work?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · SOXL",
-      "headline": "Kash Patel披露文件显示其在特朗普称“买入好时机”当日大笔买入SOXL",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "12-10 20:07",
-      "tickers": [
-        "SOXL"
-      ],
-      "url": "https://247wallst.com/investing/2026/12/10/kash-patels-disclosure-shows-a-big-soxl-buy-the-day-trump-said-great-time-to-buy/?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · SOXS",
-      "headline": "黄仁勋重返Nvidia引发3万亿美元市值飙升，纳指、道指、标普500期货上涨：SOXS、IBRX、HPE、TSM受关注",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "11-24 10:13",
-      "tickers": [
-        "SOXS"
-      ],
-      "url": "https://stocktwits.com/news-articles/markets/equity/stock-market-today-nasdaq-dow-futures-rise-jensen-huang-returns-nvidia/cNbrsSNR9jM?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · SOXS",
-      "headline": "美光因担忧中国存储芯片竞争加剧而下挫，SOXS跳涨11%",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "07-16 00:33",
-      "tickers": [
-        "SOXS"
-      ],
-      "url": "https://247wallst.com/investing/etf/2026/07/15/soxs-jumps-11-as-micron-slides-on-fears-of-fiercer-chinese-memory-chip-competition/?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · KORU",
-      "headline": "KORU年初至今上涨236%，但一个交易日即跌去一半价值",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "06-07 23:30",
-      "tickers": [
-        "KORU"
-      ],
-      "url": "https://247wallst.com/investing/2026/06/07/koru-is-up-236-year-to-date-but-just-lost-half-its-value-in-a-single-trading-day/?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · NVDA",
-      "headline": "预测：Nvidia股价到2027年底将达到这个价位",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "01-01 06:53",
-      "tickers": [
-        "NVDA"
-      ],
-      "url": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-2027/?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · NVDA",
-      "headline": "12月31日股市：AI芯片调查余波中，Nvidia 2026年收跌",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "01-01 06:39",
-      "tickers": [
-        "NVDA"
-      ],
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · MU",
-      "headline": "Matt Bryson：除非美国买家取代中国，存储芯片可能“陷入下行周期”，美光无法幸免",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "01-01 06:36",
-      "tickers": [
-        "MU"
-      ],
-      "url": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w&.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · ANT",
-      "headline": "Anthropic的隐私问题刚刚冲击华尔街",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "01-01 06:07",
-      "tickers": [
-        "ANT"
-      ],
-      "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · SPCX",
-      "headline": "马斯克：Grok下一步是“动态循环”，这对SpaceX的发射账单是好消息",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "01-01 05:50",
-      "tickers": [
-        "SPCX"
-      ],
-      "url": "https://www.tikr.com/blog/musk-dynamic-looping-is-next-for-grok-thats-good-news-for-spacexs-serving-bill?ref=yahoofinance&tlnk=yf-261231-xfgpfx8g&.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · SNDK",
-      "headline": "SanDisk将于2027年1月28日公布2027财年第二季度业绩",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "01-01 05:30",
-      "tickers": [
-        "SNDK"
-      ],
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-report-second-quarter-fiscal-213000182.html?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · ANT",
-      "headline": "Anthropic 2026年以抛售收官，但仍是难以击败的AI公司",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "01-01 05:12",
-      "tickers": [
-        "ANT"
-      ],
-      "url": "https://finance.yahoo.com/video/anthropic-ends-2026-with-a-sell-off-but-remains-the-ai-company-to-beat-211229136.html?.tsrc=rss"
-    },
-    {
-      "kicker": "个股 · SPCX",
-      "headline": "亚马逊的Starlink竞争对手延误了，下一次搭载的是SpaceX火箭",
-      "dek": "",
-      "source": "Yahoo Finance",
-      "time": "01-01 03:46",
-      "tickers": [
-        "SPCX"
-      ],
-      "url": "https://finance.yahoo.com/technology/articles/amazon-starlink-rival-running-next-194617230.html?.tsrc=rss"
-    }
+ "generated_at": "2027-01-01 15:07 +08:00",
+ "sample": false,
+ "source_status": {
+  "binance_perp": "ok",
+  "binance_bstocks": "ok",
+  "okx": "ok",
+  "bitget": "ok",
+  "gate": "ok",
+  "tradexyz": "ok",
+  "tradingview": "ok",
+  "apewisdom": "ok",
+  "binance_leverage": "ok:www.binance.com",
+  "events_cev": "ok",
+  "stock_news_rss": "ok",
+  "macro_news_rss": "ok",
+  "headline": "template",
+  "okx_strip": "ok"
+ },
+ "lead": {
+  "kicker": "头条 · 数据解读",
+  "headline": "芯片法案受关注，地缘局势受关注，币圈美股成交居前的是 SOXL、ANT",
+  "dek": "据 CBS News，芯片法案受关注；据 Yahoo Finance，地缘局势受关注。SPY 在美股成交额榜靠前，却没进币圈前十；币圈 24 小时成交约 103.8 亿 USDT，排第一的是 SOXL（25.98 亿），第二是 ANT（19.20 亿），前十只合计占 76.9%。",
+  "byline": "数据编辑部",
+  "time": "15:07",
+  "tickers": [
+   {
+    "ticker": "SOXL",
+    "turnover_yi": 25.98
+   },
+   {
+    "ticker": "ANT",
+    "turnover_yi": 19.2
+   },
+   {
+    "ticker": "SNDK",
+    "turnover_yi": 9.09
+   }
   ],
-  "events": [
-    {
-      "date": "12-31",
-      "weekday": "周四",
-      "time": "05:40 北京时间",
-      "title": "特朗普称不会签署的芯片法案包含什么？",
-      "detail": "宏观 · CBS News 报道",
-      "tickers": [],
-      "today": false,
-      "macro_news": true
-    },
-    {
-      "date": "01-01",
-      "weekday": "周五",
-      "time": "03:31 北京时间",
-      "title": "2026年地缘政治成为投资者首要关注",
-      "detail": "宏观 · Yahoo Finance 报道",
-      "tickers": [],
-      "today": true,
-      "macro_news": true
-    },
-    {
-      "date": "12-30",
-      "weekday": "周三",
-      "time": "10:13 北京时间",
-      "title": "美国打击古巴后，特朗普鼓吹股市可能上涨15%",
-      "detail": "宏观 · GV Wire 报道",
-      "tickers": [],
-      "today": false,
-      "macro_news": true
-    },
-    {
-      "date": "01-01",
-      "weekday": "周五",
-      "time": "00:00 北京时间",
-      "title": "铜价因美国关税飙升18%，油价因伊朗打击担忧上涨6%，华尔街下滑",
-      "detail": "宏观 · Moneycontrol.com 报道",
-      "tickers": [],
-      "today": true,
-      "macro_news": true
-    },
-    {
-      "date": "01-01",
-      "weekday": "周五",
-      "time": "21:30 北京时间",
-      "title": "NEE 财报（预估日期）",
-      "detail": "公司财报发布",
-      "tickers": [
-        "NEE"
-      ],
-      "today": true
-    },
-    {
-      "date": "01-01",
-      "weekday": "周五",
-      "time": "21:30 北京时间",
-      "title": "TSLA 财报（预估日期）",
-      "detail": "公司财报发布",
-      "tickers": [
-        "TSLA"
-      ],
-      "today": true
-    },
-    {
-      "date": "01-01",
-      "weekday": "周五",
-      "time": "21:30 北京时间",
-      "title": "美股休市",
-      "detail": "元旦，纽交所休市",
-      "tickers": [],
-      "today": true
-    },
-    {
-      "date": "01-02",
-      "weekday": "周六",
-      "time": "21:30 北京时间",
-      "title": "美股休市",
-      "detail": "周末休市",
-      "tickers": [],
-      "today": false
-    },
-    {
-      "date": "01-03",
-      "weekday": "周日",
-      "time": "21:30 北京时间",
-      "title": "美股休市",
-      "detail": "周末休市",
-      "tickers": [],
-      "today": false
-    },
-    {
-      "date": "01-04",
-      "weekday": "周一",
-      "time": "21:30 北京时间",
-      "title": "MCHP 财报（预估日期）",
-      "detail": "公司财报发布",
-      "tickers": [
-        "MCHP"
-      ],
-      "today": false
-    },
-    {
-      "date": "01-06",
-      "weekday": "周三",
-      "time": "21:30 北京时间",
-      "title": "ABBV 财报（预估日期）",
-      "detail": "公司财报发布",
-      "tickers": [
-        "ABBV"
-      ],
-      "today": false
-    },
-    {
-      "date": "01-07",
-      "weekday": "周四",
-      "time": "21:30 北京时间",
-      "title": "美国初请失业金",
-      "detail": "DOL 发布；前值 188K",
-      "tickers": [],
-      "today": false
-    },
-    {
-      "date": "01-07",
-      "weekday": "周四",
-      "time": "21:30 北京时间",
-      "title": "GS 财报（预估日期）",
-      "detail": "公司财报发布",
-      "tickers": [
-        "GS"
-      ],
-      "today": false
-    },
-    {
-      "date": "01-08",
-      "weekday": "周五",
-      "time": "21:30 北京时间",
-      "title": "美国非农就业",
-      "detail": "BLS 发布；前值 -6K payrolls",
-      "tickers": [],
-      "today": false
-    }
-  ],
-  "voices": [
-    {
-      "side": "tradfi",
-      "author": "Charlie Bilello",
-      "handle": "@charliebilello",
-      "time": "01-01 06:15",
-      "excerpt": "The S&P 500 closed out the year with negative returns in September (-0.5%), October (-0.9%), November (-3.1%), and December (-1.1%). Going back to the inception of the index in 1957, we've never seen 4 straight down months to end a year. We've never even seen 3 straight.",
-      "replies": 37,
-      "reposts": 57,
-      "likes": 332,
-      "tickers": [
-        "SPY"
-      ],
-      "url": "https://x.com/charliebilello/status/2138761038682108289"
-    },
-    {
-      "side": "tradfi",
-      "author": "Beth Kindig",
-      "handle": "@Beth_Kindig",
-      "time": "01-01 03:33",
-      "excerpt": "Nvidia $NVDA is trading at a 13.9X forward P/E multiple, one-third that of Walmart's $WMT 42.5X multiple.",
-      "replies": 40,
-      "reposts": 20,
-      "likes": 269,
-      "tickers": [
-        "NVDA",
-        "WMT"
-      ],
-      "url": "https://x.com/Beth_Kindig/status/2138720310367342926"
-    },
-    {
-      "side": "tradfi",
-      "author": "The Kobeissi Letter",
-      "handle": "@KobeissiLetter",
-      "time": "01-01 03:32",
-      "excerpt": "Retail investors bought +$19.0B of Nvidia $NVDA in 2026 (more than the next 9 most-bought stocks combined at +$18.2B), and +$3.9B in SpaceX $SPCX and Anthropic $ANT following their IPOs this year.",
-      "replies": 95,
-      "reposts": 29,
-      "likes": 439,
-      "tickers": [
-        "NVDA",
-        "SPCX",
-        "ANT"
-      ],
-      "url": "https://x.com/KobeissiLetter/status/2138719931944374573"
-    },
-    {
-      "side": "tradfi",
-      "author": "Wall St Engine",
-      "handle": "@wallstengine",
-      "time": "12-31 23:38",
-      "excerpt": "$ANT -6% Following a report that Claude's desktop app was sending the titles of users' private chats to an outside fraud detection company. Note: Up to 303 million more Anthropic shares can also be sold starting Tuesday as another lockup ends.",
-      "replies": 38,
-      "reposts": 52,
-      "likes": 621,
-      "tickers": [
-        "ANT"
-      ],
-      "url": "https://x.com/wallstengine/status/2138661079320531083"
-    },
-    {
-      "side": "tradfi",
-      "author": "The Kobeissi Letter",
-      "handle": "@KobeissiLetter",
-      "time": "12-31 06:20",
-      "excerpt": "The backdrop looks increasingly favorable for a short squeeze in early-2027. Concerns around the Nvidia situation have eased, 52% of S&P 500 stocks are back above their 50-day moving average, and $QQQ short interest hit 11% of outstanding shares, the highest since 2023.",
-      "replies": 144,
-      "reposts": 102,
-      "likes": 1691,
-      "tickers": [
-        "QQQ",
-        "SPY",
-        "NVDA"
-      ],
-      "url": "https://x.com/KobeissiLetter/status/2138399943987445855"
-    },
-    {
-      "side": "tradfi",
-      "author": "Beth Kindig",
-      "handle": "@Beth_Kindig",
-      "time": "12-31 06:03",
-      "excerpt": "While the effectiveness of AI monetization remains a heated debate on Wall Street, it’s clear that Palantir has no such issues. This past quarter, Palantir’s $PLTR U.S. Commercial segment grew 148%, extending a 13-quarter winning streak.",
-      "replies": 11,
-      "reposts": 8,
-      "likes": 86,
-      "tickers": [
-        "PLTR"
-      ],
-      "url": "https://x.com/Beth_Kindig/status/2138395469172687167"
-    },
-    {
-      "side": "crypto",
-      "author": "Solomon",
-      "handle": "@situationist",
-      "time": "01-01 03:22",
-      "excerpt": "Hyperliquid wrapped — special thanks to @sershokunin and team for HIP-3 markets, commodities (oil) and equity perps on trade.xyz. Focus in 2027 will be back on frontier markets, compute and novel perps, and the all-consuming AI trade.",
-      "replies": 5,
-      "reposts": 0,
-      "likes": 38,
-      "tickers": [],
-      "url": "https://x.com/situationist/status/2138717547859955915"
-    },
-    {
-      "side": "crypto",
-      "author": "HassanNawaz 🐹",
-      "handle": "@HassanNawaz_1",
-      "time": "12-31 16:21",
-      "excerpt": "Bitquery tested 121 tokenized stock tokens across 17 weekends (while US exchanges close for 49h): Sunday token prices called Monday's open direction right 54% of the time vs 55% guessing up, and Friday's close beat them on move size 62% of the time. Stock perps track real prices much closer once US futures reopen at 6pm ET.",
-      "replies": 9,
-      "reposts": 1,
-      "likes": 23,
-      "tickers": [],
-      "url": "https://x.com/HassanNawaz_1/status/2138551000944517578"
-    },
-    {
-      "side": "crypto",
-      "author": "Roger波杰克",
-      "handle": "@roger9949",
-      "time": "12-31 15:02",
-      "excerpt": "2026 年的 Crypto 走出最魔幻的一幕：管道大胜，币价大败。稳定币逼近 3,000 亿美元，美股永续落地，但山寨彻底没了信仰。波动率被美股抽干、股币分家、AI 和量子又顶在安全防线上。",
-      "replies": 12,
-      "reposts": 0,
-      "likes": 45,
-      "tickers": [],
-      "url": "https://x.com/roger9949/status/2138531327490277807"
-    },
-    {
-      "side": "crypto",
-      "author": "The Smart Ape 🔥",
-      "handle": "@the_smart_ape",
-      "time": "12-31 15:00",
-      "excerpt": "Wall Street is closed from Dec 31 4pm to Jan 4 9:30am ET, while bStocks still trade 24/7: grew 21x in 6 months ($60M to $1.25B), total tokenized stocks went from $2.16B to $4.56B, median buy is $18.81, and 56% of bStocks volume already happens outside regular US hours.",
-      "replies": 12,
-      "reposts": 8,
-      "likes": 42,
-      "tickers": [],
-      "url": "https://x.com/the_smart_ape/status/2138530619202371916"
-    },
-    {
-      "side": "crypto",
-      "author": "jfab",
-      "handle": "@josefabregab",
-      "time": "12-31 00:15",
-      "excerpt": "DEX Wars Update — Tokenized Equities edition: for each of the last 7 days, @aeroxyz has processed over 50% of all spot DEX volume for tokenized stocks (up to 68% on peak days), trailing right behind Uniswap at 17% vs 21% of total spot DEX volume.",
-      "replies": 5,
-      "reposts": 3,
-      "likes": 25,
-      "tickers": [],
-      "url": "https://x.com/josefabregab/status/2138307877542731877"
-    },
-    {
-      "side": "crypto",
-      "author": "GOJO.base.eth",
-      "handle": "@gojo0204hm",
-      "time": "12-30 15:04",
-      "excerpt": "Tokenized equities on @base keep growing (140.5K holders, $75M supply, $29.25M in lending). Top tokenized stocks by holders: NVDAc 21.4K, GOOGLc 13.6K, AAPLc 12.6K, SPCXc 11K, ANTc 6.2K — and 76.8% of tokenized stock volume happens outside US market hours.",
-      "replies": 19,
-      "reposts": 1,
-      "likes": 46,
-      "tickers": [
-        "NVDA",
-        "GOOGL",
-        "AAPL",
-        "SPCX",
-        "ANT"
-      ],
-      "url": "https://x.com/gojo0204hm/status/2138169296450699760"
-    }
-  ]
+  "stat": {
+   "value": "43.5%",
+   "label": "SOXL + ANT 占全市场成交"
+  },
+  "url": null
+ },
+ "items": [
+  {
+   "kicker": "宏观",
+   "headline": "特朗普称不会签署的芯片法案包含什么？",
+   "dek": "",
+   "source": "CBS News",
+   "time": "12-31 05:40",
+   "tickers": [],
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTm51di1BTGU4b2xLSEUybENGQ2E1WEc5VEstQ3FMLUtWOUNoVkxNbGE2c09IZEhiWEdsWkozbXV1YXQ1OUFmTktzYmFQaldIbWdaVWJUUmNVRWE3U1dXTnVpcE5nX0xWTkQ3akRud3VlcWtsc1RUN21mZTUzdXlfSUwxcGI?oc=5"
+  },
+  {
+   "kicker": "宏观",
+   "headline": "2026年，地缘政治成为投资者首要关注",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-01 03:31",
+   "tickers": [],
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5"
+  },
+  {
+   "kicker": "宏观",
+   "headline": "古巴遭打击次日，美欧股市基本持平",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-30 02:54",
+   "tickers": [],
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3duSGU5cnNzUXBIV3VHSGg5ZzVBWUFlSmpqa0J3TnZsNzE3UkI3UlRTSTc5QmhQN3lSSDhybUhZWE5ESWZyZUJjSjE0OGdJV0NSU2lmRDRjMjVBaUxrd3VOZVVaS1Z2ZW9taG9YckNOSG1CLUJzNkwwb3AxRDR0SXY4S0psbkxFRDZ0blp3?oc=5"
+  },
+  {
+   "kicker": "宏观",
+   "headline": "美国关税推动铜价飙升18%，伊朗打击担忧令油价跳涨6%，华尔街股市下滑",
+   "dek": "",
+   "source": "Moneycontrol.com",
+   "time": "01-01 00:00",
+   "tickers": [],
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX1Z6WG1xTm53NlcwVHZaV1ByclVtZEZzb2tURU8yRDJtbnVHUmZDSi1vbURTa2llNTNzZ1hSNzM1SUpmallrRUhVbHJQa2k1cEdsb2NWcTFZTElUMGEyaFpMaUdSOWxSWVRXNUM2UzhpUkdzUFo2bUQwQkxUX3F2aWJQeGtlQW5nSnByVjhNMTVhQVBDdHF4NS1UR2doSEZmT0hWNFhJc1VvQU11Z2s5T2JIa0JlRk9MdFZWLXh5dzRnakZBdEh1TjZrby13SF9SaG85WEJGUXIzQdIB3wFBVV95cUxQTmJwN0M0QXFnY2dXTXFIdmZkbjgwYmtjQ0s5YkpFcnZhLVdidklJRjk4LXpHdUlnMGZHLTFXbm1qUDUtVHFLcGNSRENVQTVMR2t3cXJ4aUliQTg2WnNmQmxMem5BczU4RjdvR3IwSXVTTGFIbENUcFlHSGJYM2NLM05CQ1U1Tkc4MFJQLUo5WGwwVlQ4RHdicG5OX2M1Vk5UcHBTbkZwZW9xU2RuQTNuZXNXQW1QR21yNldzVnFsMF9pb3MzRWRxUTNUN2NTNS1SaWgzRFoyQ29BcFVUWDFv?oc=5"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "这就是为何Sandisk可能成为2027年市场上涨空间最大的股票",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-31 23:33",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/31/here-s-why-sandisk-could-have-the-most-upside-of-any-stock-in-the-market-in-2027/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · KORU",
+   "headline": "KORU 2028年6月13.000看涨期权（KORU280616C00013000）股价、新闻、行情与历史",
+   "dek": "",
+   "source": "Yahoo Finance UK",
+   "time": "12-31 07:58",
+   "tickers": [
+    "KORU"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DODEzRHk1amFhOEJUZ1VXajBFaU9JS3JFTldPZmZ3Njl2bXhNVHU5LUdwcmRLX2tfeWtUVEpmNnFJMWxkSzdWLVIwVlFkR2c0anhZME5UcXU5a00zUGpsZEg2aEtHUQ?oc=5"
+  },
+  {
+   "kicker": "个股 · QQQ",
+   "headline": "QQQ 2026年收官上涨10%——Martin Varsavsky解释该基金如何在9年内实现4.6倍回报",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-30 12:40",
+   "tickers": [
+    "QQQ"
+   ],
+   "url": "https://stocktwits.com/news-articles/markets/equity/qqq-is-ending-2026-up-10-martin-varsavsky-explains-how-the-fund-delivered-4-6x-returns-in-9-years/cNdynvhRafp?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SOXL",
+   "headline": "SOXL自2021年以来已两次暴跌90%，卖出长期看跌期权仍可行吗？",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-28 20:00",
+   "tickers": [
+    "SOXL"
+   ],
+   "url": "https://www.barchart.com/story/news/9451463/soxl-has-crashed-90-twice-since-2021-can-selling-long-dated-puts-still-work?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SOXL",
+   "headline": "Kash Patel的披露显示，在特朗普称“买入好时机”当天大举买入SOXL",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "12-10 20:07",
+   "tickers": [
+    "SOXL"
+   ],
+   "url": "https://247wallst.com/investing/2026/12/10/kash-patels-disclosure-shows-a-big-soxl-buy-the-day-trump-said-great-time-to-buy/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SOXS",
+   "headline": "黄仁勋回归英伟达引发3万亿美元市值涨势，纳斯达克、道指、标普500期货上涨：SOXS、IBRX、HPE、TSM受关注",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "11-24 10:13",
+   "tickers": [
+    "SOXS"
+   ],
+   "url": "https://stocktwits.com/news-articles/markets/equity/stock-market-today-nasdaq-dow-futures-rise-jensen-huang-returns-nvidia/cNbrsSNR9jM?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SOXS",
+   "headline": "美光因担忧中国存储芯片竞争加剧而下滑，SOXS大涨11%",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "07-16 00:33",
+   "tickers": [
+    "SOXS"
+   ],
+   "url": "https://247wallst.com/investing/etf/2026/07/15/soxs-jumps-11-as-micron-slides-on-fears-of-fiercer-chinese-memory-chip-competition/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · KORU",
+   "headline": "KORU年初至今上涨236%，但单日交易中市值蒸发一半",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "06-07 23:30",
+   "tickers": [
+    "KORU"
+   ],
+   "url": "https://247wallst.com/investing/2026/06/07/koru-is-up-236-year-to-date-but-just-lost-half-its-value-in-a-single-trading-day/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "AI需求与出口限制是否刚刚改变了美光（MU）的投资叙事？",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-01 13:09",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/articles/did-ai-demand-export-curbs-050900651.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "美光遭遇2015年以来最长连跌后，该买入其股票吗？",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-01 13:01",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://www.fool.com/investing/2026/12/31/should-you-buy-micron-stock-after-its-longest-losing-streak-since-2015/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "博通、Marvell还是谷歌？Michael Burry在英伟达下跌中挑选赢家",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-01 10:30",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · NVDA",
+   "headline": "Michael Burry认为AI最繁荣期已过——英伟达是其警告的核心",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-01 09:30",
+   "tickers": [
+    "NVDA"
+   ],
+   "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MSTR",
+   "headline": "MicroStrategy的新金融实验让MSTR股票面临风险",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-01 09:25",
+   "tickers": [
+    "MSTR"
+   ],
+   "url": "https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · ANT",
+   "headline": "Anthropic的隐私问题刚刚冲击华尔街",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-01 06:07",
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SPCX",
+   "headline": "马斯克：Grok下一步是“动态循环”。这对SpaceX的发射账单是好消息",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-01 05:50",
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://www.tikr.com/blog/musk-dynamic-looping-is-next-for-grok-thats-good-news-for-spacexs-serving-bill?ref=yahoofinance&tlnk=yf-261231-xfgpfx8g&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "Sandisk将于2027年1月28日公布2027财年第二季度业绩",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-01 05:30",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-report-second-quarter-fiscal-213000182.html?.tsrc=rss"
+  }
+ ],
+ "events": [
+  {
+   "date": "12-31",
+   "weekday": "周四",
+   "time": "05:40 北京时间",
+   "title": "特朗普称不会签署的芯片法案包含什么？",
+   "detail": "宏观 · CBS News 报道",
+   "tickers": [],
+   "today": false,
+   "macro_news": true
+  },
+  {
+   "date": "01-01",
+   "weekday": "周五",
+   "time": "03:31 北京时间",
+   "title": "2026年，地缘政治成为投资者首要关注",
+   "detail": "宏观 · Yahoo Finance 报道",
+   "tickers": [],
+   "today": true,
+   "macro_news": true
+  },
+  {
+   "date": "12-30",
+   "weekday": "周三",
+   "time": "02:54 北京时间",
+   "title": "古巴遭打击次日，美欧股市基本持平",
+   "detail": "宏观 · Yahoo Finance 报道",
+   "tickers": [],
+   "today": false,
+   "macro_news": true
+  },
+  {
+   "date": "01-01",
+   "weekday": "周五",
+   "time": "00:00 北京时间",
+   "title": "美国关税推动铜价飙升18%，伊朗打击担忧令油价跳涨6%，华尔街股市下滑",
+   "detail": "宏观 · Moneycontrol.com 报道",
+   "tickers": [],
+   "today": true,
+   "macro_news": true
+  },
+  {
+   "date": "01-01",
+   "weekday": "周五",
+   "time": "21:30 北京时间",
+   "title": "NEE 财报（预估日期）",
+   "detail": "公司财报发布",
+   "tickers": [
+    "NEE"
+   ],
+   "today": true
+  },
+  {
+   "date": "01-01",
+   "weekday": "周五",
+   "time": "21:30 北京时间",
+   "title": "TSLA 财报（预估日期）",
+   "detail": "公司财报发布",
+   "tickers": [
+    "TSLA"
+   ],
+   "today": true
+  },
+  {
+   "date": "01-01",
+   "weekday": "周五",
+   "time": "21:30 北京时间",
+   "title": "美股休市",
+   "detail": "元旦，纽交所休市",
+   "tickers": [],
+   "today": true
+  },
+  {
+   "date": "01-02",
+   "weekday": "周六",
+   "time": "21:30 北京时间",
+   "title": "美股休市",
+   "detail": "周末休市",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "01-03",
+   "weekday": "周日",
+   "time": "21:30 北京时间",
+   "title": "美股休市",
+   "detail": "周末休市",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "01-04",
+   "weekday": "周一",
+   "time": "21:30 北京时间",
+   "title": "MCHP 财报（预估日期）",
+   "detail": "公司财报发布",
+   "tickers": [
+    "MCHP"
+   ],
+   "today": false
+  },
+  {
+   "date": "01-06",
+   "weekday": "周三",
+   "time": "21:30 北京时间",
+   "title": "ABBV 财报（预估日期）",
+   "detail": "公司财报发布",
+   "tickers": [
+    "ABBV"
+   ],
+   "today": false
+  },
+  {
+   "date": "01-07",
+   "weekday": "周四",
+   "time": "21:30 北京时间",
+   "title": "美国初请失业金",
+   "detail": "DOL 发布；前值 188K",
+   "tickers": [],
+   "today": false
+  },
+  {
+   "date": "01-07",
+   "weekday": "周四",
+   "time": "21:30 北京时间",
+   "title": "GS 财报（预估日期）",
+   "detail": "公司财报发布",
+   "tickers": [
+    "GS"
+   ],
+   "today": false
+  },
+  {
+   "date": "01-08",
+   "weekday": "周五",
+   "time": "21:30 北京时间",
+   "title": "美国非农就业",
+   "detail": "BLS 发布；前值 -6K payrolls",
+   "tickers": [],
+   "today": false
+  }
+ ],
+ "voices": [
+  {
+   "side": "tradfi",
+   "author": "Charlie Bilello",
+   "handle": "@charliebilello",
+   "time": "01-01 06:15",
+   "excerpt": "The S&P 500 closed out the year with negative returns in September (-0.5%), October (-0.9%), November (-3.1%), and December (-1.1%). Going back to the inception of the index in 1957, we've never seen 4 straight down months to end a year. We've never even seen 3 straight.",
+   "replies": 37,
+   "reposts": 57,
+   "likes": 332,
+   "tickers": [
+    "SPY"
+   ],
+   "url": "https://x.com/charliebilello/status/2138761038682108289"
+  },
+  {
+   "side": "tradfi",
+   "author": "Beth Kindig",
+   "handle": "@Beth_Kindig",
+   "time": "01-01 03:33",
+   "excerpt": "Nvidia $NVDA is trading at a 13.9X forward P/E multiple, one-third that of Walmart's $WMT 42.5X multiple.",
+   "replies": 40,
+   "reposts": 20,
+   "likes": 269,
+   "tickers": [
+    "NVDA",
+    "WMT"
+   ],
+   "url": "https://x.com/Beth_Kindig/status/2138720310367342926"
+  },
+  {
+   "side": "tradfi",
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "time": "01-01 03:32",
+   "excerpt": "Retail investors bought +$19.0B of Nvidia $NVDA in 2026 (more than the next 9 most-bought stocks combined at +$18.2B), and +$3.9B in SpaceX $SPCX and Anthropic $ANT following their IPOs this year.",
+   "replies": 95,
+   "reposts": 29,
+   "likes": 439,
+   "tickers": [
+    "NVDA",
+    "SPCX",
+    "ANT"
+   ],
+   "url": "https://x.com/KobeissiLetter/status/2138719931944374573"
+  },
+  {
+   "side": "tradfi",
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "time": "12-31 23:38",
+   "excerpt": "$ANT -6% Following a report that Claude's desktop app was sending the titles of users' private chats to an outside fraud detection company. Note: Up to 303 million more Anthropic shares can also be sold starting Tuesday as another lockup ends.",
+   "replies": 38,
+   "reposts": 52,
+   "likes": 621,
+   "tickers": [
+    "ANT"
+   ],
+   "url": "https://x.com/wallstengine/status/2138661079320531083"
+  },
+  {
+   "side": "tradfi",
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "time": "12-31 06:20",
+   "excerpt": "The backdrop looks increasingly favorable for a short squeeze in early-2027. Concerns around the Nvidia situation have eased, 52% of S&P 500 stocks are back above their 50-day moving average, and $QQQ short interest hit 11% of outstanding shares, the highest since 2023.",
+   "replies": 144,
+   "reposts": 102,
+   "likes": 1691,
+   "tickers": [
+    "QQQ",
+    "SPY",
+    "NVDA"
+   ],
+   "url": "https://x.com/KobeissiLetter/status/2138399943987445855"
+  },
+  {
+   "side": "tradfi",
+   "author": "Beth Kindig",
+   "handle": "@Beth_Kindig",
+   "time": "12-31 06:03",
+   "excerpt": "While the effectiveness of AI monetization remains a heated debate on Wall Street, it’s clear that Palantir has no such issues. This past quarter, Palantir’s $PLTR U.S. Commercial segment grew 148%, extending a 13-quarter winning streak.",
+   "replies": 11,
+   "reposts": 8,
+   "likes": 86,
+   "tickers": [
+    "PLTR"
+   ],
+   "url": "https://x.com/Beth_Kindig/status/2138395469172687167"
+  },
+  {
+   "side": "crypto",
+   "author": "Solomon",
+   "handle": "@situationist",
+   "time": "01-01 03:22",
+   "excerpt": "Hyperliquid wrapped — special thanks to @sershokunin and team for HIP-3 markets, commodities (oil) and equity perps on trade.xyz. Focus in 2027 will be back on frontier markets, compute and novel perps, and the all-consuming AI trade.",
+   "replies": 5,
+   "reposts": 0,
+   "likes": 38,
+   "tickers": [],
+   "url": "https://x.com/situationist/status/2138717547859955915"
+  },
+  {
+   "side": "crypto",
+   "author": "HassanNawaz 🐹",
+   "handle": "@HassanNawaz_1",
+   "time": "12-31 16:21",
+   "excerpt": "Bitquery tested 121 tokenized stock tokens across 17 weekends (while US exchanges close for 49h): Sunday token prices called Monday's open direction right 54% of the time vs 55% guessing up, and Friday's close beat them on move size 62% of the time. Stock perps track real prices much closer once US futures reopen at 6pm ET.",
+   "replies": 9,
+   "reposts": 1,
+   "likes": 23,
+   "tickers": [],
+   "url": "https://x.com/HassanNawaz_1/status/2138551000944517578"
+  },
+  {
+   "side": "crypto",
+   "author": "Roger波杰克",
+   "handle": "@roger9949",
+   "time": "12-31 15:02",
+   "excerpt": "2026 年的 Crypto 走出最魔幻的一幕：管道大胜，币价大败。稳定币逼近 3,000 亿美元，美股永续落地，但山寨彻底没了信仰。波动率被美股抽干、股币分家、AI 和量子又顶在安全防线上。",
+   "replies": 12,
+   "reposts": 0,
+   "likes": 45,
+   "tickers": [],
+   "url": "https://x.com/roger9949/status/2138531327490277807"
+  },
+  {
+   "side": "crypto",
+   "author": "The Smart Ape 🔥",
+   "handle": "@the_smart_ape",
+   "time": "12-31 15:00",
+   "excerpt": "Wall Street is closed from Dec 31 4pm to Jan 4 9:30am ET, while bStocks still trade 24/7: grew 21x in 6 months ($60M to $1.25B), total tokenized stocks went from $2.16B to $4.56B, median buy is $18.81, and 56% of bStocks volume already happens outside regular US hours.",
+   "replies": 12,
+   "reposts": 8,
+   "likes": 42,
+   "tickers": [],
+   "url": "https://x.com/the_smart_ape/status/2138530619202371916"
+  },
+  {
+   "side": "crypto",
+   "author": "jfab",
+   "handle": "@josefabregab",
+   "time": "12-31 00:15",
+   "excerpt": "DEX Wars Update — Tokenized Equities edition: for each of the last 7 days, @aeroxyz has processed over 50% of all spot DEX volume for tokenized stocks (up to 68% on peak days), trailing right behind Uniswap at 17% vs 21% of total spot DEX volume.",
+   "replies": 5,
+   "reposts": 3,
+   "likes": 25,
+   "tickers": [],
+   "url": "https://x.com/josefabregab/status/2138307877542731877"
+  },
+  {
+   "side": "crypto",
+   "author": "GOJO.base.eth",
+   "handle": "@gojo0204hm",
+   "time": "12-30 15:04",
+   "excerpt": "Tokenized equities on @base keep growing (140.5K holders, $75M supply, $29.25M in lending). Top tokenized stocks by holders: NVDAc 21.4K, GOOGLc 13.6K, AAPLc 12.6K, SPCXc 11K, ANTc 6.2K — and 76.8% of tokenized stock volume happens outside US market hours.",
+   "replies": 19,
+   "reposts": 1,
+   "likes": 46,
+   "tickers": [
+    "NVDA",
+    "GOOGL",
+    "AAPL",
+    "SPCX",
+    "ANT"
+   ],
+   "url": "https://x.com/gojo0204hm/status/2138169296450699760"
+  }
+ ]
 }

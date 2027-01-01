@@ -1,25 +1,25 @@
 {
- "rank": 8,
+ "rank": 9,
  "ticker": "MSTR",
  "name": "Strategy Inc Class A",
- "total_yi": 3.2346,
- "contract_yi": 3.0617,
- "tokenized_yi": 0.1729,
- "rank_change_24h": 2,
+ "total_yi": 2.2918,
+ "contract_yi": 2.1677,
+ "tokenized_yi": 0.1241,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6982,
-  "short_share": 0.3018
+  "long_share": 0.704,
+  "short_share": 0.296
  },
- "funding_8h_pct": 0.0039,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 2.71,
+ "share_pct": 2.21,
  "market_cap_yi": 263.6,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 26.8,
+ "tradfi_turnover_yi_usd": 26.87,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.56,
+ "change_24h_pct": -3.51,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   1.77,
   2.0,
   2.64,
-  3.23
+  2.29
  ],
  "by_venue_yi": {
-  "Binance": 2.17,
-  "OKX": 0.4,
-  "Bitget": 0.32,
-  "trade.xyz": 0.19,
-  "Gate": 0.16
+  "Binance": 1.54,
+  "OKX": 0.29,
+  "Bitget": 0.24,
+  "trade.xyz": 0.11,
+  "Gate": 0.11
  },
- "generated_at": "2027-01-01 07:41 +08:00",
+ "generated_at": "2027-01-01 15:07 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,37 +81,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 3.917e-05,
-   "interval_hours": 8,
-   "rate_8h": 3.917e-05,
-   "max_leverage": 50
-  },
-  {
-   "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
    "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
+   "venue": "OKX",
+   "rate_raw": 0.0001658368422276,
+   "interval_hours": 8,
+   "rate_8h": 0.0001658368422276,
+   "max_leverage": 50
+  },
+  {
    "venue": "Bitget",
-   "rate_raw": 1.9e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 1.9e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -9.262e-06,
+   "rate_raw": 8.63593e-05,
    "interval_hours": 1,
-   "rate_8h": -7.4096e-05,
+   "rate_8h": 0.0006908744,
    "max_leverage": 10
   },
   {
    "venue": "Gate",
-   "rate_raw": 2.11e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 2.11e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   }
  ],
@@ -125,6 +125,17 @@
  "news": [
   {
    "kicker": "个股 · MSTR",
+   "headline": "MicroStrategy的新金融实验让MSTR股票面临风险",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-01 09:25",
+   "tickers": [
+    "MSTR"
+   ],
+   "url": "https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MSTR",
    "headline": "Strategy增持Snowflake（SNOW），视为高上行空间的企业AI受益者",
    "dek": "",
    "source": "Yahoo Finance",
@@ -136,7 +147,7 @@
   },
   {
    "kicker": "个股 · MSTR",
-   "headline": "Strategy在GPU和软件护城河扩大之际增持英伟达（NVDA）",
+   "headline": "Strategy增持英伟达（NVDA），GPU与软件护城河扩大",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-01 00:30",
@@ -144,17 +155,6 @@
     "MSTR"
    ],
    "url": "https://finance.yahoo.com/technology/ai/articles/strategy-increased-nvidia-corp-nvda-163052555.html?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MSTR",
-   "headline": "Strategy的真正风险：自2024年以来比特币波动高达1.5倍",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "01-01 00:30",
-   "tickers": [
-    "MSTR"
-   ],
-   "url": "https://www.trefis.com/stock/mstr/articles/640866/strategy-s-real-risk-even-1-5x-bitcoin-swings-since-2024/2026-12-31?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   1.77,
   2.0,
   2.64,
-  3.23
+  2.29
  ]
 }

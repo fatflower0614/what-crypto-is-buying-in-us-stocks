@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 07:41 +08:00",
+ "generated_at": "2027-01-01 15:07 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -21,8 +21,8 @@
   {
    "company": "OpenAI",
    "code": "OPENAI",
-   "turnover_usd": 14647824.54,
-   "turnover_yi": 0.15,
+   "turnover_usd": 13665915.7,
+   "turnover_yi": 0.14,
    "venues": [
     "Binance",
     "Bitget",
@@ -33,9 +33,20 @@
    "note": "ChatGPT 背后公司，头部通用大模型厂商"
   },
   {
+   "company": "Anduril",
+   "code": "ANDURIL",
+   "turnover_usd": 103693.44,
+   "turnover_yi": 0.0,
+   "venues": [
+    "Gate",
+    "trade.xyz"
+   ],
+   "note": "美国国防科技与自主无人机系统公司"
+  },
+  {
    "company": "Moonshot AI",
    "code": "MOONSHOT",
-   "turnover_usd": 138704.65,
+   "turnover_usd": 73739.55,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -48,7 +59,7 @@
   {
    "company": "Kalshi",
    "code": "KALSHI",
-   "turnover_usd": 112441.94,
+   "turnover_usd": 54153.77,
    "turnover_yi": 0.0,
    "venues": [
     "Gate",
@@ -57,30 +68,9 @@
    "note": "美国受 CFTC 监管的合规事件预测市场"
   },
   {
-   "company": "Anduril",
-   "code": "ANDURIL",
-   "turnover_usd": 100366.2,
-   "turnover_yi": 0.0,
-   "venues": [
-    "Gate",
-    "trade.xyz"
-   ],
-   "note": "美国国防科技与自主无人机系统公司"
-  },
-  {
-   "company": "DeepSeek",
-   "code": "DEEPSEEK",
-   "turnover_usd": 60819.0,
-   "turnover_yi": 0.0,
-   "venues": [
-    "Gate"
-   ],
-   "note": "深度求索，中国开源大模型研究公司"
-  },
-  {
    "company": "Oura",
    "code": "OURA",
-   "turnover_usd": 38684.92,
+   "turnover_usd": 33163.3,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -91,9 +81,19 @@
    "note": "芬兰智能健康监测戒指硬件厂商"
   },
   {
+   "company": "DeepSeek",
+   "code": "DEEPSEEK",
+   "turnover_usd": 9637.0,
+   "turnover_yi": 0.0,
+   "venues": [
+    "Gate"
+   ],
+   "note": "深度求索，中国开源大模型研究公司"
+  },
+  {
    "company": "Polymarket",
    "code": "POLYMARKET",
-   "turnover_usd": 13461.76,
+   "turnover_usd": 7346.59,
    "turnover_yi": 0.0,
    "venues": [
     "Bitget",
@@ -104,7 +104,7 @@
   {
    "company": "Stripe",
    "code": "STRIPE",
-   "turnover_usd": 4772.02,
+   "turnover_usd": 1847.89,
    "turnover_yi": 0.0,
    "venues": [
     "trade.xyz"
@@ -114,7 +114,7 @@
   {
    "company": "Neuralink",
    "code": "NEURALINK",
-   "turnover_usd": 3806.0,
+   "turnover_usd": 867.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -124,7 +124,7 @@
   {
    "company": "Dangote",
    "code": "DANGOTE",
-   "turnover_usd": 308.0,
+   "turnover_usd": 159.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
