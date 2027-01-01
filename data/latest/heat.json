@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 01:32 +08:00",
+ "generated_at": "2027-01-02 07:48 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -21,62 +21,62 @@
   {
    "rank": 1,
    "ticker": "SPY",
-   "mentions": 129,
+   "mentions": 53,
    "rank_change_24h": 0
   },
   {
    "rank": 2,
-   "ticker": "MU",
-   "mentions": 58,
+   "ticker": "NVDA",
+   "mentions": 26,
    "rank_change_24h": 1
   },
   {
    "rank": 3,
-   "ticker": "NVDA",
-   "mentions": 46,
+   "ticker": "MU",
+   "mentions": 17,
    "rank_change_24h": -1
   },
   {
    "rank": 4,
    "ticker": "QQQ",
-   "mentions": 41,
+   "mentions": 15,
    "rank_change_24h": 0
   },
   {
    "rank": 5,
-   "ticker": "DTE",
-   "mentions": 20,
-   "rank_change_24h": 3
+   "ticker": "JD",
+   "mentions": 10,
+   "rank_change_24h": 309
   },
   {
    "rank": 6,
-   "ticker": "TSLA",
-   "mentions": 18,
-   "rank_change_24h": 7
+   "ticker": "DTE",
+   "mentions": 9,
+   "rank_change_24h": 1
   },
   {
    "rank": 7,
-   "ticker": "SOXL",
-   "mentions": 18,
-   "rank_change_24h": 20
+   "ticker": "SPCX",
+   "mentions": 7,
+   "rank_change_24h": 5
   },
   {
    "rank": 8,
-   "ticker": "ON",
-   "mentions": 14,
-   "rank_change_24h": 2
+   "ticker": "EU",
+   "mentions": 7,
+   "rank_change_24h": 41
   },
   {
    "rank": 9,
-   "ticker": "SPCX",
-   "mentions": 14,
-   "rank_change_24h": -3
+   "ticker": "RDDT",
+   "mentions": 7,
+   "rank_change_24h": 33
   },
   {
    "rank": 10,
-   "ticker": "AMD",
-   "mentions": 10,
-   "rank_change_24h": 7
+   "ticker": "ICE",
+   "mentions": 6,
+   "rank_change_24h": 157
   }
  ],
  "tradfi_turnover": [
@@ -150,19 +150,19 @@
  "volume_compare": [
   {
    "ticker": "SOXL",
-   "crypto_yi": 10.81,
+   "crypto_yi": 5.21,
    "tradfi_yi_usd": 55.89,
    "sample": false
   },
   {
    "ticker": "ANT",
-   "crypto_yi": 6.87,
+   "crypto_yi": 3.92,
    "tradfi_yi_usd": 156.28,
    "sample": false
   },
   {
    "ticker": "SNDK",
-   "crypto_yi": 3.54,
+   "crypto_yi": 2.43,
    "tradfi_yi_usd": 57.86,
    "sample": false
   }

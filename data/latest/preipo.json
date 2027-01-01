@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 01:32 +08:00",
+ "generated_at": "2027-01-02 07:48 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -21,8 +21,8 @@
   {
    "company": "OpenAI",
    "code": "OPENAI",
-   "turnover_usd": 8892153.32,
-   "turnover_yi": 0.09,
+   "turnover_usd": 6497519.58,
+   "turnover_yi": 0.06,
    "venues": [
     "Binance",
     "Bitget",
@@ -35,7 +35,7 @@
   {
    "company": "Moonshot AI",
    "code": "MOONSHOT",
-   "turnover_usd": 50710.0,
+   "turnover_usd": 44359.9,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -48,7 +48,7 @@
   {
    "company": "Anduril",
    "code": "ANDURIL",
-   "turnover_usd": 46361.79,
+   "turnover_usd": 38473.67,
    "turnover_yi": 0.0,
    "venues": [
     "Gate",
@@ -57,9 +57,19 @@
    "note": "美国国防科技与自主无人机系统公司"
   },
   {
+   "company": "Stripe",
+   "code": "STRIPE",
+   "turnover_usd": 30666.26,
+   "turnover_yi": 0.0,
+   "venues": [
+    "trade.xyz"
+   ],
+   "note": "全球头部在线支付与商户结算基础设施"
+  },
+  {
    "company": "Kalshi",
    "code": "KALSHI",
-   "turnover_usd": 25023.96,
+   "turnover_usd": 13940.3,
    "turnover_yi": 0.0,
    "venues": [
     "Gate",
@@ -70,7 +80,7 @@
   {
    "company": "Oura",
    "code": "OURA",
-   "turnover_usd": 14768.45,
+   "turnover_usd": 11431.11,
    "turnover_yi": 0.0,
    "venues": [
     "Binance",
@@ -83,7 +93,7 @@
   {
    "company": "DeepSeek",
    "code": "DEEPSEEK",
-   "turnover_usd": 5994.0,
+   "turnover_usd": 4793.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
@@ -93,7 +103,7 @@
   {
    "company": "Polymarket",
    "code": "POLYMARKET",
-   "turnover_usd": 3306.08,
+   "turnover_usd": 4041.7,
    "turnover_yi": 0.0,
    "venues": [
     "Bitget",
@@ -102,34 +112,24 @@
    "note": "基于区块链的全球事件预测市场"
   },
   {
-   "company": "Stripe",
-   "code": "STRIPE",
-   "turnover_usd": 1355.67,
-   "turnover_yi": 0.0,
-   "venues": [
-    "trade.xyz"
-   ],
-   "note": "全球头部在线支付与商户结算基础设施"
-  },
-  {
-   "company": "Neuralink",
-   "code": "NEURALINK",
-   "turnover_usd": 538.0,
-   "turnover_yi": 0.0,
-   "venues": [
-    "Gate"
-   ],
-   "note": "马斯克旗下植入式脑机接口公司"
-  },
-  {
    "company": "Dangote",
    "code": "DANGOTE",
-   "turnover_usd": 61.0,
+   "turnover_usd": 396.0,
    "turnover_yi": 0.0,
    "venues": [
     "Gate"
    ],
    "note": "尼日利亚大型工业、水泥与炼油集团"
+  },
+  {
+   "company": "Neuralink",
+   "code": "NEURALINK",
+   "turnover_usd": 350.0,
+   "turnover_yi": 0.0,
+   "venues": [
+    "Gate"
+   ],
+   "note": "马斯克旗下植入式脑机接口公司"
   }
  ]
 }

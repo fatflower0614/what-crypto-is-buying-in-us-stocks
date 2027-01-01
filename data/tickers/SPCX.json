@@ -2,24 +2,24 @@
  "rank": 7,
  "ticker": "SPCX",
  "name": "Space Exploration Technologies Corp",
- "total_yi": 1.6603,
- "contract_yi": 1.6048,
- "tokenized_yi": 0.0556,
+ "total_yi": 1.2398,
+ "contract_yi": 1.1985,
+ "tokenized_yi": 0.0413,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6257,
-  "short_share": 0.3743
+  "long_share": 0.6322,
+  "short_share": 0.3678
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 3.87,
+ "share_pct": 4.43,
  "market_cap_yi": 20689.4,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 85.14,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 2.27,
+ "change_24h_pct": -0.65,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   4.47,
   5.28,
   3.17,
-  1.66
+  1.24
  ],
  "by_venue_yi": {
-  "Binance": 0.87,
-  "OKX": 0.3,
-  "Bitget": 0.11,
-  "trade.xyz": 0.3,
-  "Gate": 0.09
+  "Binance": 0.54,
+  "OKX": 0.27,
+  "Bitget": 0.09,
+  "trade.xyz": 0.27,
+  "Gate": 0.07
  },
- "generated_at": "2027-01-02 01:32 +08:00",
+ "generated_at": "2027-01-02 07:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,9 +88,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 1.66333e-05,
+   "rate_raw": -0.0001356145,
    "interval_hours": 1,
-   "rate_8h": 0.0001330664,
+   "rate_8h": -0.001084916,
    "max_leverage": 20
   },
   {
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · SPCX",
-   "headline": "你的孩子现在持有2股SpaceX，你该为他们再买入吗？",
+   "headline": "SpaceX庆祝2026年“五次星舰飞行”；瑞银$230目标价意味着到2031年每年需1,500次",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 23:20",
+   "time": "01-02 04:16",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://www.fool.com/investing/2027/01/01/your-child-now-owns-2-shares-of-spacex-should-you-buy-more-for-them/?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/spacex-celebrates-five-starship-flights-in-2026-ubss-230-target-needs-1500-a-year-by-2031?ref=yahoofinance&tlnk=yf-270101-jhqc6h3j&.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "SpaceX以半价销售Grok 5，以追赶Claude和GPT",
+   "headline": "SpaceX股价低于$160时值得买入吗？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 21:18",
+   "time": "01-02 02:20",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://247wallst.com/investing/2027/01/01/spacex-is-selling-grok-5-at-half-price-to-chase-claude-and-gpt/?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2027/01/01/is-spacex-stock-a-buy-below-160/?.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "SpaceX投资者为什么应该考虑ETF？",
+   "headline": "SpaceX数据中心计划重新引发关注，Bloom Energy（BE）是否被低估？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 20:07",
+   "time": "01-02 02:07",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-spacex-investors-could-sense-120724105.html?.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-undervalued-spacex-data-180706576.html?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   4.47,
   5.28,
   3.17,
-  1.66
+  1.24
  ]
 }

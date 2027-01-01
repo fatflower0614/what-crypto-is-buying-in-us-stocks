@@ -1,25 +1,25 @@
 {
- "rank": 43,
+ "rank": 41,
  "ticker": "ORCL",
  "name": "Oracle Corporation",
- "total_yi": 0.0758,
- "contract_yi": 0.0705,
- "tokenized_yi": 0.0052,
- "rank_change_24h": -2,
+ "total_yi": 0.0664,
+ "contract_yi": 0.0609,
+ "tokenized_yi": 0.0055,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6612,
-  "short_share": 0.3388
+  "long_share": 0.6558,
+  "short_share": 0.3442
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.18,
+ "share_pct": 0.24,
  "market_cap_yi": 3486.0,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 21.68,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.67,
+ "change_24h_pct": -0.98,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.18,
   0.22,
   0.2,
-  0.08
+  0.07
  ],
  "by_venue_yi": {
-  "Binance": 0.05,
+  "Binance": 0.04,
   "OKX": 0.01,
   "Bitget": 0.01,
   "trade.xyz": 0.01,
   "Gate": 0.01
  },
- "generated_at": "2027-01-02 01:32 +08:00",
+ "generated_at": "2027-01-02 07:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,10 +87,17 @@
    "max_leverage": 20
   },
   {
+   "venue": "Bitget",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 20
+  },
+  {
    "venue": "trade.xyz",
-   "rate_raw": 1.05634e-05,
+   "rate_raw": -0.0001559804,
    "interval_hours": 1,
-   "rate_8h": 8.45072e-05,
+   "rate_8h": -0.0012478432,
    "max_leverage": 10
   },
   {
@@ -99,13 +106,6 @@
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 50
-  },
-  {
-   "venue": "Bitget",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 20
   },
   {
    "venue": "OKX",
@@ -488,6 +488,6 @@
   0.18,
   0.22,
   0.2,
-  0.08
+  0.07
  ]
 }

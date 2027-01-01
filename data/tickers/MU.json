@@ -2,24 +2,24 @@
  "rank": 5,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 2.1355,
- "contract_yi": 2.0805,
- "tokenized_yi": 0.055,
+ "total_yi": 1.5747,
+ "contract_yi": 1.5276,
+ "tokenized_yi": 0.0471,
  "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7481,
-  "short_share": 0.2519
+  "long_share": 0.7534,
+  "short_share": 0.2466
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.98,
+ "share_pct": 5.63,
  "market_cap_yi": 7688.8,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 182.08,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.14,
+ "change_24h_pct": -0.88,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   7.82,
   7.98,
   5.82,
-  2.14
+  1.57
  ],
  "by_venue_yi": {
-  "Binance": 1.14,
-  "OKX": 0.28,
-  "Bitget": 0.16,
-  "trade.xyz": 0.1,
-  "Gate": 0.44
+  "Binance": 0.77,
+  "OKX": 0.22,
+  "Bitget": 0.13,
+  "trade.xyz": 0.08,
+  "Gate": 0.37
  },
- "generated_at": "2027-01-02 01:32 +08:00",
+ "generated_at": "2027-01-02 07:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,30 +88,30 @@
   },
   {
    "venue": "Gate",
-   "rate_raw": 4.52e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 4.52e-05,
+   "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": -0.0003205686601589,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -0.0003205686601589,
    "max_leverage": 50
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": -4.3e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": -4.3e-05,
    "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 4.74549e-05,
+   "rate_raw": -0.0001605801,
    "interval_hours": 1,
-   "rate_8h": 0.0003796392,
+   "rate_8h": -0.0012846408,
    "max_leverage": 10
   }
  ],
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · MU",
-   "headline": "Micron 2026年飙升139%，AI需求带来创纪录营收，其高带宽内存2027年已售罄",
+   "headline": "美光CEO：美国$250B建厂计划“将创造超过90,000个岗位”，华盛顿有理由保护其利润率",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-02 00:07",
+   "time": "01-02 02:50",
    "tickers": [
     "MU"
    ],
-   "url": "https://247wallst.com/investing/2027/01/01/micron-surged-139-in-2026-as-ai-demand-delivered-record-revenue-and-sold-out-its-high-bandwidth-memory-for-2027/?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/microns-250-billion-us-build-will-create-90000-plus-jobs-says-its-ceo-washington-has-reason-to-protect-its-margins?ref=yahoofinance&tlnk=yf-270101-7r5wp9g2&.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "Chamath Palihapitiya称‘存储芯片寡头垄断’是2026年最大赢家，Micron能保持住吗？",
+   "headline": "观点：据Bryn Talkington，博通、美光、英伟达“明年应表现非常好”，市场盈利增长就在于此",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 23:06",
+   "time": "01-02 02:36",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.tikr.com/blog/the-memory-chip-oligopoly-was-2026s-biggest-winner-per-chamath-palihapitiya-can-micron-keep-it?ref=yahoofinance&tlnk=yf-270101-427cmmg2&.tsrc=rss"
+   "url": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq&.tsrc=rss"
   },
   {
    "kicker": "个股 · MU",
-   "headline": "SemiAnalysis称，Micron在第二座爱达荷州晶圆厂上已不再提“按计划推进”，这对Micron利润率是好消息",
+   "headline": "Chamath Palihapitiya：存储厂商的涨幅“超过Anthropic创造的市值总和”，美光利润佐证其观点",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 22:50",
+   "time": "01-02 02:06",
    "tickers": [
     "MU"
    ],
-   "url": "https://www.tikr.com/blog/micron-dropped-on-track-for-its-second-idaho-fab-per-semianalysis-thats-good-news-for-microns-margins?ref=yahoofinance&tlnk=yf-270101-8hfx4rq6&.tsrc=rss"
+   "url": "https://www.tikr.com/blog/memory-makers-gains-exceed-the-total-market-cap-creation-of-anthropic-per-chamath-palihapitiya-microns-profits-back-him-up?ref=yahoofinance&tlnk=yf-270101-fv8r25cv&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   7.82,
   7.98,
   5.82,
-  2.14
+  1.57
  ]
 }

@@ -1,25 +1,25 @@
 {
- "rank": 36,
+ "rank": 39,
  "ticker": "CRWV",
  "name": "CoreWeave, Inc. Class A",
- "total_yi": 0.1048,
- "contract_yi": 0.1032,
- "tokenized_yi": 0.0016,
- "rank_change_24h": -2,
+ "total_yi": 0.069,
+ "contract_yi": 0.0676,
+ "tokenized_yi": 0.0015,
+ "rank_change_24h": -5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5525,
-  "short_share": 0.4475
+  "long_share": 0.5626,
+  "short_share": 0.4374
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.24,
+ "share_pct": 0.25,
  "market_cap_yi": 290.4,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 13.59,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.35,
+ "change_24h_pct": -1.74,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.61,
   0.4,
   0.33,
-  0.1
+  0.07
  ],
  "by_venue_yi": {
-  "Binance": 0.07,
-  "OKX": 0.01,
+  "Binance": 0.05,
+  "OKX": 0.0,
   "Bitget": 0.01,
   "trade.xyz": 0.01,
   "Gate": 0.0
  },
- "generated_at": "2027-01-02 01:32 +08:00",
+ "generated_at": "2027-01-02 07:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,17 +88,10 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 5.39333e-05,
+   "rate_raw": -0.0001785468,
    "interval_hours": 1,
-   "rate_8h": 0.0004314664,
+   "rate_8h": -0.0014283744,
    "max_leverage": 10
-  },
-  {
-   "venue": "OKX",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
-   "rate_8h": 0.0,
-   "max_leverage": 20
   },
   {
    "venue": "Bitget",
@@ -113,6 +106,13 @@
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 50
+  },
+  {
+   "venue": "OKX",
+   "rate_raw": -0.0002282127526628,
+   "interval_hours": 8,
+   "rate_8h": -0.0002282127526628,
+   "max_leverage": 20
   }
  ],
  "max_leverage_by_venue": {
@@ -488,6 +488,6 @@
   0.61,
   0.4,
   0.33,
-  0.1
+  0.07
  ]
 }

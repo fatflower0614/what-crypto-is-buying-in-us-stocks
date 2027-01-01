@@ -1,25 +1,25 @@
 {
- "rank": 14,
+ "rank": 15,
  "ticker": "SKHY",
  "name": "SKHY",
- "total_yi": 0.5218,
- "contract_yi": 0.5103,
- "tokenized_yi": 0.0115,
- "rank_change_24h": 2,
+ "total_yi": 0.3698,
+ "contract_yi": 0.3602,
+ "tokenized_yi": 0.0097,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.672,
-  "short_share": 0.328
+  "long_share": 0.6806,
+  "short_share": 0.3194
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.22,
+ "share_pct": 1.32,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 1.22,
+ "change_24h_pct": -0.65,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   2.62,
   1.88,
   1.13,
-  0.52
+  0.37
  ],
  "by_venue_yi": {
-  "Binance": 0.28,
-  "OKX": 0.06,
+  "Binance": 0.18,
+  "OKX": 0.05,
   "Bitget": 0.05,
-  "trade.xyz": 0.07,
-  "Gate": 0.06
+  "trade.xyz": 0.04,
+  "Gate": 0.04
  },
- "generated_at": "2027-01-02 01:32 +08:00",
+ "generated_at": "2027-01-02 07:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,18 +87,18 @@
    "max_leverage": 50
   },
   {
-   "venue": "trade.xyz",
-   "rate_raw": 3.52332e-05,
-   "interval_hours": 1,
-   "rate_8h": 0.0002818656,
-   "max_leverage": 10
+   "venue": "OKX",
+   "rate_raw": -4.30231556436e-05,
+   "interval_hours": 8,
+   "rate_8h": -4.30231556436e-05,
+   "max_leverage": 50
   },
   {
-   "venue": "OKX",
-   "rate_raw": 0.0,
-   "interval_hours": 8,
-   "rate_8h": 0.0,
-   "max_leverage": 50
+   "venue": "Bitget",
+   "rate_raw": -1.4e-05,
+   "interval_hours": 8.0,
+   "rate_8h": -1.4e-05,
+   "max_leverage": 100
   },
   {
    "venue": "Gate",
@@ -108,11 +108,11 @@
    "max_leverage": 100
   },
   {
-   "venue": "Bitget",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 100
+   "venue": "trade.xyz",
+   "rate_raw": -0.0001568059,
+   "interval_hours": 1,
+   "rate_8h": -0.0012544472,
+   "max_leverage": 10
   }
  ],
  "max_leverage_by_venue": {
@@ -488,6 +488,6 @@
   2.62,
   1.88,
   1.13,
-  0.52
+  0.37
  ]
 }

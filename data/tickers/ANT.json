@@ -2,24 +2,24 @@
  "rank": 2,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 6.8673,
- "contract_yi": 6.8035,
- "tokenized_yi": 0.0638,
+ "total_yi": 3.916,
+ "contract_yi": 3.874,
+ "tokenized_yi": 0.042,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.2401,
-  "short_share": 0.7599
+  "long_share": 0.238,
+  "short_share": 0.762
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 16.02,
+ "share_pct": 14.01,
  "market_cap_yi": 19341.5,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 156.28,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.2,
+ "change_24h_pct": -1.05,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   19.88,
   23.65,
   19.2,
-  6.87
+  3.92
  ],
  "by_venue_yi": {
-  "Binance": 3.4,
-  "OKX": 1.39,
-  "Bitget": 0.57,
-  "trade.xyz": 1.19,
-  "Gate": 0.32
+  "Binance": 1.62,
+  "OKX": 0.76,
+  "Bitget": 0.51,
+  "trade.xyz": 0.83,
+  "Gate": 0.19
  },
- "generated_at": "2027-01-02 01:32 +08:00",
+ "generated_at": "2027-01-02 07:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,18 +87,18 @@
    "max_leverage": 20
   },
   {
+   "venue": "trade.xyz",
+   "rate_raw": -0.0001093527,
+   "interval_hours": 1,
+   "rate_8h": -0.0008748216,
+   "max_leverage": 10
+  },
+  {
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
    "rate_8h": 0.0,
    "max_leverage": 50
-  },
-  {
-   "venue": "trade.xyz",
-   "rate_raw": 2.4133e-05,
-   "interval_hours": 1,
-   "rate_8h": 0.000193064,
-   "max_leverage": 10
   },
   {
    "venue": "Bitget",
@@ -125,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · ANT",
-   "headline": "Nvidia、Tesla、Anthropic和加密货币教会我的5条新年投资心得",
+   "headline": "英伟达、特斯拉、Anthropic和加密货币教会我5条新年投资经验",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-01 21:00",
@@ -136,25 +136,25 @@
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Bill Ackman称Dario Amodei“需要坦白交代”。银行可能对Anthropic的追踪工具三思而行",
+   "headline": "Cipher Digital才是Anthropic下滑6%的真正输家：$5.2B就是原因",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 22:10",
+   "time": "01-02 05:51",
    "tickers": [
     "ANT"
    ],
-   "url": "https://www.tikr.com/blog/bill-ackman-says-dario-amodei-needs-to-come-clean-banks-could-think-twice-about-anthropics-tracking-tool?ref=yahoofinance&tlnk=yf-270101-vq98cv4r&.tsrc=rss"
+   "url": "https://www.tikr.com/blog/cipher-digital-is-the-real-loser-in-anthropics-6-slide-heres-the-5-2-billion-reason?ref=yahoofinance&tlnk=yf-270101-636qmcr3&.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Anthropic自IPO以来上涨74%，而Amazon几乎未动，Amazon持有的Anthropic 15%股份被忽视了吗？",
+   "headline": "Anthropic（ANT）出于安全原因放缓AI开发，释放什么信号？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-01 19:50",
+   "time": "01-02 05:07",
    "tickers": [
     "ANT"
    ],
-   "url": "https://www.tikr.com/blog/anthropic-is-up-74-since-its-ipo-while-amazon-has-barely-moved-is-amazons-15-of-anthropic-being-ignored?ref=yahoofinance&tlnk=yf-270101-jfw2mg24&.tsrc=rss"
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-signaling-slowing-ai-210722986.html?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   19.88,
   23.65,
   19.2,
-  6.87
+  3.92
  ]
 }

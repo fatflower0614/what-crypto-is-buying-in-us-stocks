@@ -1,15 +1,15 @@
 {
- "rank": 26,
+ "rank": 29,
  "ticker": "MRVL",
  "name": "Marvell Technology, Inc.",
- "total_yi": 0.1713,
- "contract_yi": 0.1675,
- "tokenized_yi": 0.0037,
- "rank_change_24h": 2,
+ "total_yi": 0.1131,
+ "contract_yi": 0.1077,
+ "tokenized_yi": 0.0054,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6212,
-  "short_share": 0.3788
+  "long_share": 0.625,
+  "short_share": 0.375
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -19,7 +19,7 @@
  "tradfi_turnover_yi_usd": 19.01,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.7,
+ "change_24h_pct": -1.02,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.38,
   0.38,
   0.38,
-  0.17
+  0.11
  ],
  "by_venue_yi": {
-  "Binance": 0.13,
+  "Binance": 0.08,
   "OKX": 0.01,
   "Bitget": 0.01,
   "trade.xyz": 0.01,
   "Gate": 0.01
  },
- "generated_at": "2027-01-02 01:32 +08:00",
+ "generated_at": "2027-01-02 07:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,13 +87,6 @@
    "max_leverage": 50
   },
   {
-   "venue": "Gate",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 50
-  },
-  {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
@@ -101,17 +94,24 @@
    "max_leverage": 50
   },
   {
+   "venue": "Gate",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 50
+  },
+  {
    "venue": "trade.xyz",
-   "rate_raw": 4.82616e-05,
+   "rate_raw": -0.0001798972,
    "interval_hours": 1,
-   "rate_8h": 0.0003860928,
+   "rate_8h": -0.0014391776,
    "max_leverage": 10
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": -0.0001119261169236,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -0.0001119261169236,
    "max_leverage": 50
   }
  ],
@@ -488,6 +488,6 @@
   0.38,
   0.38,
   0.38,
-  0.17
+  0.11
  ]
 }

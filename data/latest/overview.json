@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 01:32 +08:00",
+ "generated_at": "2027-01-02 07:48 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -17,81 +17,81 @@
   "headline": "template",
   "okx_strip": "ok"
  },
- "headline_answer": "芯片法案受关注，美股因地缘冲突收跌。美股那边成交最热的名单里有 SPY，币圈却没跟，币圈成交最多的是 SOXL、ANT、SNDK，前十只合计占了全市场约 77%。",
- "total_yi": 42.87,
+ "headline_answer": "芯片法案受关注，古巴打击受关注。美股那边成交最热的名单里有 SPY，币圈却没跟，币圈成交最多的是 SOXL、ANT、SNDK，前十只合计占了全市场约 74%。",
+ "total_yi": 27.96,
  "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，USD1 不计；含 rToken/bStocks/Gate gStocks/xStocks 与 Ondo/X 前缀代币化现货",
- "top10_share_pct": 76.7,
+ "top10_share_pct": 74.3,
  "ticker_count": 3128,
  "compare_mode": "stocks_side_by_side",
  "ticker_strip": [
   {
    "symbol": "BTC",
    "label": "BTC 永续",
-   "turnover_yi": 142.5,
+   "turnover_yi": 184.3,
    "kind": "crypto"
   },
   {
    "symbol": "ETH",
    "label": "ETH 永续",
-   "turnover_yi": 114.9,
+   "turnover_yi": 143.0,
    "kind": "crypto"
   },
   {
    "symbol": "HYPE",
    "label": "HYPE 永续",
-   "turnover_yi": 7.9,
+   "turnover_yi": 8.4,
    "kind": "crypto"
   },
   {
    "symbol": "SOXL",
    "label": "SOXL",
-   "turnover_yi": 10.81,
+   "turnover_yi": 5.21,
    "kind": "stock"
   },
   {
    "symbol": "ANT",
    "label": "ANT",
-   "turnover_yi": 6.87,
+   "turnover_yi": 3.92,
    "kind": "stock"
   },
   {
    "symbol": "SNDK",
    "label": "SNDK",
-   "turnover_yi": 3.54,
+   "turnover_yi": 2.43,
    "kind": "stock"
   },
   {
    "symbol": "NVDA",
    "label": "NVDA",
-   "turnover_yi": 2.32,
+   "turnover_yi": 2.25,
    "kind": "stock"
   },
   {
    "symbol": "MU",
    "label": "MU",
-   "turnover_yi": 2.14,
+   "turnover_yi": 1.57,
    "kind": "stock"
   },
   {
-   "symbol": "SOXS",
-   "label": "SOXS",
-   "turnover_yi": 2.0,
+   "symbol": "QQQ",
+   "label": "QQQ",
+   "turnover_yi": 1.35,
    "kind": "stock"
   },
   {
    "symbol": "XAU",
    "label": "黄金",
-   "turnover_yi": 2.6,
+   "turnover_yi": 1.4,
    "kind": "commodity"
   },
   {
    "symbol": "WTI",
    "label": "石油",
-   "turnover_yi": 1.8,
+   "turnover_yi": 6.2,
    "kind": "commodity"
   }
  ],
- "leveraged_etf_yi": 15.93,
- "leveraged_etf_share_pct": 37.2,
- "leveraged_etf_count": 55
+ "leveraged_etf_yi": 8.27,
+ "leveraged_etf_share_pct": 29.6,
+ "leveraged_etf_count": 42
 }

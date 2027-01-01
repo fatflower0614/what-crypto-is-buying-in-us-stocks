@@ -1,15 +1,15 @@
 {
- "rank": 45,
+ "rank": 44,
  "ticker": "BE",
  "name": "Bloom Energy Corporation Class A",
- "total_yi": 0.0644,
- "contract_yi": 0.0632,
- "tokenized_yi": 0.0011,
- "rank_change_24h": -1,
+ "total_yi": 0.043,
+ "contract_yi": 0.0414,
+ "tokenized_yi": 0.0016,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5716,
-  "short_share": 0.4284
+  "long_share": 0.5849,
+  "short_share": 0.4151
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -19,7 +19,7 @@
  "tradfi_turnover_yi_usd": 11.29,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.97,
+ "change_24h_pct": -1.47,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.24,
   0.25,
   0.18,
-  0.06
+  0.04
  ],
  "by_venue_yi": {
-  "Binance": 0.04,
+  "Binance": 0.03,
   "OKX": 0.0,
   "Bitget": 0.01,
-  "trade.xyz": 0.01,
+  "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2027-01-02 01:32 +08:00",
+ "generated_at": "2027-01-02 07:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,13 +87,6 @@
    "max_leverage": 25
   },
   {
-   "venue": "trade.xyz",
-   "rate_raw": 4.36603e-05,
-   "interval_hours": 1,
-   "rate_8h": 0.0003492824,
-   "max_leverage": 10
-  },
-  {
    "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
@@ -106,6 +99,13 @@
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 50
+  },
+  {
+   "venue": "trade.xyz",
+   "rate_raw": -0.0001732812,
+   "interval_hours": 1,
+   "rate_8h": -0.0013862496,
+   "max_leverage": 10
   },
   {
    "venue": "OKX",
@@ -488,6 +488,6 @@
   0.24,
   0.25,
   0.18,
-  0.06
+  0.04
  ]
 }

@@ -1,25 +1,25 @@
 {
- "rank": 39,
+ "rank": 33,
  "ticker": "HOOD",
  "name": "Robinhood Markets, Inc. Class A",
- "total_yi": 0.096,
- "contract_yi": 0.0939,
- "tokenized_yi": 0.0021,
- "rank_change_24h": 4,
+ "total_yi": 0.0908,
+ "contract_yi": 0.0885,
+ "tokenized_yi": 0.0023,
+ "rank_change_24h": 10,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5909,
-  "short_share": 0.4091
+  "long_share": 0.6042,
+  "short_share": 0.3958
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": -0.0186,
  "funding_venue": "Binance",
- "share_pct": 0.22,
+ "share_pct": 0.32,
  "market_cap_yi": 630.0,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 9.28,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.82,
+ "change_24h_pct": -2.39,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.23,
   0.22,
   0.19,
-  0.1
+  0.09
  ],
  "by_venue_yi": {
-  "Binance": 0.07,
+  "Binance": 0.06,
   "OKX": 0.0,
   "Bitget": 0.01,
   "trade.xyz": 0.01,
   "Gate": 0.0
  },
- "generated_at": "2027-01-02 01:32 +08:00",
+ "generated_at": "2027-01-02 07:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": -0.00018562,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -0.00018562,
+   "max_leverage": 20
+  },
+  {
+   "venue": "Bitget",
+   "rate_raw": -0.000278,
+   "interval_hours": 8.0,
+   "rate_8h": -0.000278,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 9.53081e-05,
+   "rate_raw": -0.0002653839,
    "interval_hours": 1,
-   "rate_8h": 0.0007624648,
+   "rate_8h": -0.0021230712,
    "max_leverage": 10
   },
   {
-   "venue": "Bitget",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 20
-  },
-  {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": -0.0009646418891816,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -0.0009646418891816,
    "max_leverage": 20
   },
   {
@@ -488,6 +488,6 @@
   0.23,
   0.22,
   0.19,
-  0.1
+  0.09
  ]
 }

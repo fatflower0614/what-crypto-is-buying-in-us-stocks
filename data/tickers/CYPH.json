@@ -1,25 +1,25 @@
 {
- "rank": 49,
+ "rank": 48,
  "ticker": "CYPH",
  "name": "Cypherpunk Technologies Inc.",
- "total_yi": 0.0529,
- "contract_yi": 0.0521,
- "tokenized_yi": 0.0008,
- "rank_change_24h": -4,
+ "total_yi": 0.0318,
+ "contract_yi": 0.0314,
+ "tokenized_yi": 0.0004,
+ "rank_change_24h": -3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4098,
-  "short_share": 0.5902
+  "long_share": 0.4087,
+  "short_share": 0.5913
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": -0.0205,
  "funding_venue": "Binance",
- "share_pct": 0.12,
+ "share_pct": 0.11,
  "market_cap_yi": 2.9,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 0.51,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.4,
+ "change_24h_pct": -5.85,
  "change_venue": "Binance",
  "sector": "其他",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.17,
   0.33,
   0.18,
-  0.05
+  0.03
  ],
  "by_venue_yi": {
-  "Binance": 0.02,
+  "Binance": 0.01,
   "OKX": 0.01,
-  "Bitget": 0.01,
+  "Bitget": 0.0,
   "trade.xyz": 0.0,
-  "Gate": 0.01
+  "Gate": 0.0
  },
- "generated_at": "2027-01-02 01:32 +08:00",
+ "generated_at": "2027-01-02 07:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,16 +81,23 @@
  "funding": [
   {
    "venue": "Binance",
+   "rate_raw": -0.00020473,
+   "interval_hours": 8,
+   "rate_8h": -0.00020473,
+   "max_leverage": 20
+  },
+  {
+   "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
    "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
-   "venue": "OKX",
-   "rate_raw": 8.70231417284e-05,
-   "interval_hours": 8,
-   "rate_8h": 8.70231417284e-05,
+   "venue": "Bitget",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
@@ -99,13 +106,6 @@
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 25
-  },
-  {
-   "venue": "Bitget",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
-   "rate_8h": 0.0,
-   "max_leverage": 20
   }
  ],
  "max_leverage_by_venue": {
@@ -480,6 +480,6 @@
   0.17,
   0.33,
   0.18,
-  0.05
+  0.03
  ]
 }

@@ -1,25 +1,25 @@
 {
- "rank": 9,
+ "rank": 8,
  "ticker": "MSTR",
  "name": "Strategy Inc Class A",
- "total_yi": 1.0614,
- "contract_yi": 0.9719,
- "tokenized_yi": 0.0895,
- "rank_change_24h": 0,
+ "total_yi": 1.1048,
+ "contract_yi": 1.0157,
+ "tokenized_yi": 0.0891,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7715,
-  "short_share": 0.2285
+  "long_share": 0.7646,
+  "short_share": 0.2354
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": -0.0728,
  "funding_venue": "Binance",
- "share_pct": 2.48,
+ "share_pct": 3.95,
  "market_cap_yi": 270.7,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 26.87,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 1.0,
+ "change_24h_pct": -4.57,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   2.0,
   2.64,
   2.29,
-  1.06
+  1.1
  ],
  "by_venue_yi": {
-  "Binance": 0.72,
-  "OKX": 0.11,
-  "Bitget": 0.14,
-  "trade.xyz": 0.04,
+  "Binance": 0.74,
+  "OKX": 0.1,
+  "Bitget": 0.16,
+  "trade.xyz": 0.05,
   "Gate": 0.05
  },
- "generated_at": "2027-01-02 01:32 +08:00",
+ "generated_at": "2027-01-02 07:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,37 +81,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": -0.00072775,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -0.00072775,
    "max_leverage": 50
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": -0.000941,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": -0.000941,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": -0.0016577193405223,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -0.0016577193405223,
    "max_leverage": 50
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0003886,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": 0.0003886,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 0.0001595824,
+   "rate_raw": -0.0003722108,
    "interval_hours": 1,
-   "rate_8h": 0.0012766592,
+   "rate_8h": -0.0029776864,
    "max_leverage": 10
   }
  ],
@@ -125,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · MSTR",
-   "headline": "比特币跌45%后，Strategy（MSTR）算是便宜货吗？",
+   "headline": "比特币下跌45%后，Strategy（MSTR）是便宜货吗？",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-02 01:08",
@@ -136,7 +136,7 @@
   },
   {
    "kicker": "个股 · MSTR",
-   "headline": "Michael Saylor称‘我在每个价位都买入比特币’。Strategy股价2026年暴跌58%，比特币下滑拖累MSTR",
+   "headline": "Michael Saylor称“我在每个价位都买比特币”，2026年Strategy股价暴跌58%，比特币下跌拖累MSTR",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-01 23:09",
@@ -147,7 +147,7 @@
   },
   {
    "kicker": "个股 · MSTR",
-   "headline": "观点：Jason Calacanis称比特币‘永远不会再创历史新高’，Strategy持有者风险最大",
+   "headline": "观点：Jason Calacanis称比特币“永远不会再创历史新高”，Strategy持有者风险最大",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-01 22:21",
@@ -522,6 +522,6 @@
   2.0,
   2.64,
   2.29,
-  1.06
+  1.1
  ]
 }

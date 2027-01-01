@@ -2,24 +2,24 @@
  "rank": 4,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 2.3203,
- "contract_yi": 2.1054,
- "tokenized_yi": 0.2148,
+ "total_yi": 2.2528,
+ "contract_yi": 2.0764,
+ "tokenized_yi": 0.1764,
  "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8175,
-  "short_share": 0.1825
+  "long_share": 0.8209,
+  "short_share": 0.1791
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": -0.0002,
  "funding_venue": "Binance",
- "share_pct": 5.41,
+ "share_pct": 8.06,
  "market_cap_yi": 32364.0,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 190.56,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 0.71,
+ "change_24h_pct": -1.08,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   6.03,
   8.77,
   5.17,
-  2.32
+  2.25
  ],
  "by_venue_yi": {
-  "Binance": 1.38,
+  "Binance": 1.35,
   "OKX": 0.39,
-  "Bitget": 0.23,
+  "Bitget": 0.2,
   "trade.xyz": 0.22,
   "Gate": 0.1
  },
- "generated_at": "2027-01-02 01:32 +08:00",
+ "generated_at": "2027-01-02 07:48 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": -2.28e-06,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -2.28e-06,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": -0.0004502585354635,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -0.0004502585354635,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 2.38859e-05,
+   "rate_raw": -0.0002261941,
    "interval_hours": 1,
-   "rate_8h": 0.0001910872,
+   "rate_8h": -0.0018095528,
    "max_leverage": 10
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": -9.7e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": -9.7e-05,
    "max_leverage": 100
   },
   {
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · NVDA",
-   "headline": "Gil Luria称AI算力“实际上是两强之争”：Nvidia和Broadcom。那AMD还剩什么位置？",
+   "headline": "预测：英伟达将在2027年头几个月内下调业绩指引",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-02 01:07",
+   "time": "01-02 06:53",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.tikr.com/blog/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-luria-so-where-does-that-leave-amd?ref=yahoofinance&tlnk=yf-270101-jqqv52pr&.tsrc=rss"
+   "url": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "埃隆·马斯克称‘NVIDIA对定价一致性非常严格’。NVDA在2026年下跌27%。这对持有200,000美元NVIDIA股票的64岁老人意味着什么？",
+   "headline": "英伟达投资者警告：据Cameron Dawson，“没有一位分析师”下调其2028年营收预测",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-02 01:05",
+   "time": "01-02 06:50",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-nvda-sank-27-in-2026-heres-what-it-means-for-a-64-year-old-with-200000-in-nvidia/?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/warning-for-nvidia-investors-not-a-single-analyst-has-cut-its-2028-revenue-forecast-per-cameron-dawson?ref=yahoofinance&tlnk=yf-270101-5h2mh6hg&.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "埃隆·马斯克刚刚为Nvidia股票投资者带来好消息",
+   "headline": "独家：云计算CEO称“过去全靠英伟达”，但AI客户开始寻求替代方案",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-02 00:20",
+   "time": "01-02 03:00",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.fool.com/investing/2027/01/01/elon-musk-just-delivered-fantastic-news-for-nvidia-stock-investors/?.tsrc=rss"
+   "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-ai-customers-starting-190008788.html?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   6.03,
   8.77,
   5.17,
-  2.32
+  2.25
  ]
 }
