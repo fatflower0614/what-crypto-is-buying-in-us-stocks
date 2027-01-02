@@ -1,25 +1,25 @@
 {
- "rank": 49,
+ "rank": 44,
  "ticker": "UVXY",
  "name": "UVXY",
- "total_yi": 0.0316,
- "contract_yi": 0.0312,
- "tokenized_yi": 0.0004,
- "rank_change_24h": -2,
+ "total_yi": 0.067,
+ "contract_yi": 0.0659,
+ "tokenized_yi": 0.0011,
+ "rank_change_24h": 3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6254,
-  "short_share": 0.3746
+  "long_share": 0.6181,
+  "short_share": 0.3819
  },
- "funding_8h_pct": 0.0498,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.11,
+ "share_pct": 0.19,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "1.5x多",
- "change_24h_pct": 2.82,
+ "change_24h_pct": 6.9,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.08,
   0.12,
   0.16,
-  0.03
+  0.07
  ],
  "by_venue_yi": {
-  "Binance": 0.02,
-  "OKX": 0.0,
+  "Binance": 0.04,
+  "OKX": 0.01,
   "Bitget": 0.01,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2027-01-02 07:48 +08:00",
+ "generated_at": "2027-01-02 14:38 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,23 +81,23 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.00049776,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.00049776,
-   "max_leverage": 20
-  },
-  {
-   "venue": "Bitget",
-   "rate_raw": 0.000609,
-   "interval_hours": 8.0,
-   "rate_8h": 0.000609,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0008721040102017,
+   "rate_raw": 5.20551227951e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0008721040102017,
+   "rate_8h": 5.20551227951e-05,
+   "max_leverage": 20
+  },
+  {
+   "venue": "Bitget",
+   "rate_raw": 0.000113,
+   "interval_hours": 8.0,
+   "rate_8h": 0.000113,
    "max_leverage": 20
   },
   {
@@ -480,6 +480,6 @@
   0.08,
   0.12,
   0.16,
-  0.03
+  0.07
  ]
 }

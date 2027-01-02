@@ -2,24 +2,24 @@
  "rank": 7,
  "ticker": "SPCX",
  "name": "Space Exploration Technologies Corp",
- "total_yi": 1.2398,
- "contract_yi": 1.1985,
- "tokenized_yi": 0.0413,
+ "total_yi": 1.5188,
+ "contract_yi": 1.4726,
+ "tokenized_yi": 0.0462,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6322,
-  "short_share": 0.3678
+  "long_share": 0.6436,
+  "short_share": 0.3564
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.43,
+ "share_pct": 4.23,
  "market_cap_yi": 20689.4,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 85.14,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.65,
+ "change_24h_pct": -1.84,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   4.47,
   5.28,
   3.17,
-  1.24
+  1.52
  ],
  "by_venue_yi": {
-  "Binance": 0.54,
-  "OKX": 0.27,
-  "Bitget": 0.09,
-  "trade.xyz": 0.27,
-  "Gate": 0.07
+  "Binance": 0.69,
+  "OKX": 0.31,
+  "Bitget": 0.11,
+  "trade.xyz": 0.32,
+  "Gate": 0.09
  },
- "generated_at": "2027-01-02 07:48 +08:00",
+ "generated_at": "2027-01-02 14:38 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,9 +88,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -0.0001356145,
+   "rate_raw": -9.0519e-06,
    "interval_hours": 1,
-   "rate_8h": -0.001084916,
+   "rate_8h": -7.24152e-05,
    "max_leverage": 20
   },
   {
@@ -125,7 +125,29 @@
  "news": [
   {
    "kicker": "个股 · SPCX",
-   "headline": "SpaceX庆祝2026年“五次星舰飞行”；瑞银$230目标价意味着到2031年每年需1,500次",
+   "headline": "SpaceX全力押注轨道AI数据中心，但前高管质疑马斯克愿景：“很难让它们具备成本竞争力”",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-02 10:30",
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://finance.yahoo.com/technology/ai/articles/spacex-orbital-ai-data-centers-023004615.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SPCX",
+   "headline": "Hochul要求OpenAI、谷歌和马斯克的SpaceX在72小时内报告AI灾难——但该法律大部分触发条款要求损害先已发生",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-02 06:37",
+   "tickers": [
+    "SPCX"
+   ],
+   "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SPCX",
+   "headline": "SpaceX庆祝2026年完成“五次星舰飞行”，瑞银230美元目标需要到2031年每年飞行1,500次",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-02 04:16",
@@ -133,28 +155,6 @@
     "SPCX"
    ],
    "url": "https://www.tikr.com/blog/spacex-celebrates-five-starship-flights-in-2026-ubss-230-target-needs-1500-a-year-by-2031?ref=yahoofinance&tlnk=yf-270101-jhqc6h3j&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SPCX",
-   "headline": "SpaceX股价低于$160时值得买入吗？",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "01-02 02:20",
-   "tickers": [
-    "SPCX"
-   ],
-   "url": "https://www.fool.com/investing/2027/01/01/is-spacex-stock-a-buy-below-160/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SPCX",
-   "headline": "SpaceX数据中心计划重新引发关注，Bloom Energy（BE）是否被低估？",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "01-02 02:07",
-   "tickers": [
-    "SPCX"
-   ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-undervalued-spacex-data-180706576.html?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   4.47,
   5.28,
   3.17,
-  1.24
+  1.52
  ]
 }

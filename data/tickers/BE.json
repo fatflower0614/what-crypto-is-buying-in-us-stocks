@@ -1,25 +1,25 @@
 {
- "rank": 44,
+ "rank": 40,
  "ticker": "BE",
  "name": "Bloom Energy Corporation Class A",
- "total_yi": 0.043,
- "contract_yi": 0.0414,
- "tokenized_yi": 0.0016,
- "rank_change_24h": 0,
+ "total_yi": 0.1022,
+ "contract_yi": 0.099,
+ "tokenized_yi": 0.0032,
+ "rank_change_24h": 4,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5849,
-  "short_share": 0.4151
+  "long_share": 0.6121,
+  "short_share": 0.3879
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": -0.0069,
  "funding_venue": "Binance",
- "share_pct": 0.15,
+ "share_pct": 0.28,
  "market_cap_yi": 607.7,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 11.29,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.47,
+ "change_24h_pct": -4.97,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.24,
   0.25,
   0.18,
-  0.04
+  0.1
  ],
  "by_venue_yi": {
-  "Binance": 0.03,
-  "OKX": 0.0,
-  "Bitget": 0.01,
-  "trade.xyz": 0.0,
-  "Gate": 0.0
+  "Binance": 0.06,
+  "OKX": 0.01,
+  "Bitget": 0.02,
+  "trade.xyz": 0.01,
+  "Gate": 0.01
  },
- "generated_at": "2027-01-02 07:48 +08:00",
+ "generated_at": "2027-01-02 14:38 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,9 +81,9 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": -6.931e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -6.931e-05,
    "max_leverage": 25
   },
   {
@@ -94,6 +94,13 @@
    "max_leverage": 20
   },
   {
+   "venue": "trade.xyz",
+   "rate_raw": -0.0003753717,
+   "interval_hours": 1,
+   "rate_8h": -0.0030029736,
+   "max_leverage": 10
+  },
+  {
    "venue": "Gate",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
@@ -101,17 +108,10 @@
    "max_leverage": 50
   },
   {
-   "venue": "trade.xyz",
-   "rate_raw": -0.0001732812,
-   "interval_hours": 1,
-   "rate_8h": -0.0013862496,
-   "max_leverage": 10
-  },
-  {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": -0.0001176981060488,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -0.0001176981060488,
    "max_leverage": 20
   }
  ],
@@ -488,6 +488,6 @@
   0.24,
   0.25,
   0.18,
-  0.04
+  0.1
  ]
 }

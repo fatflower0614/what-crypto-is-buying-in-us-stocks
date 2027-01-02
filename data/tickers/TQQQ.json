@@ -1,25 +1,25 @@
 {
- "rank": 14,
+ "rank": 13,
  "ticker": "TQQQ",
  "name": "ProShares UltraPro QQQ",
- "total_yi": 0.4038,
- "contract_yi": 0.3895,
- "tokenized_yi": 0.0142,
- "rank_change_24h": -2,
+ "total_yi": 0.6052,
+ "contract_yi": 0.5866,
+ "tokenized_yi": 0.0187,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7007,
-  "short_share": 0.2993
+  "long_share": 0.7001,
+  "short_share": 0.2999
  },
- "funding_8h_pct": -0.0258,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.44,
+ "share_pct": 1.69,
  "market_cap_yi": 326.4,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 33.57,
  "tradfi_sample": false,
  "etf_leverage": "3x多",
- "change_24h_pct": -2.66,
+ "change_24h_pct": -5.03,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.91,
   1.21,
   1.49,
-  0.4
+  0.61
  ],
  "by_venue_yi": {
-  "Binance": 0.31,
-  "OKX": 0.03,
-  "Bitget": 0.05,
+  "Binance": 0.45,
+  "OKX": 0.05,
+  "Bitget": 0.09,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2027-01-02 07:48 +08:00",
+ "generated_at": "2027-01-02 14:38 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,30 +81,30 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.00025835,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": -0.00025835,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": -0.000379,
+   "rate_raw": -4.5e-05,
    "interval_hours": 8.0,
-   "rate_8h": -0.000379,
+   "rate_8h": -4.5e-05,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0004461175310954,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": -0.0004461175310954,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -0.000416022,
+   "rate_raw": -0.000130734,
    "interval_hours": 1,
-   "rate_8h": -0.003328176,
+   "rate_8h": -0.001045872,
    "max_leverage": 10
   }
  ],
@@ -480,6 +480,6 @@
   0.91,
   1.21,
   1.49,
-  0.4
+  0.61
  ]
 }

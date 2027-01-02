@@ -2,28 +2,27 @@
  "rank": 50,
  "ticker": "WDC",
  "name": "Western Digital Corporation",
- "total_yi": 0.1435,
- "contract_yi": 0.1425,
- "tokenized_yi": 0.001,
- "rank_change_24h": 4,
+ "total_yi": 0.0385,
+ "contract_yi": 0.0324,
+ "tokenized_yi": 0.0061,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5595,
-  "short_share": 0.4405
+  "long_share": 0.5455,
+  "short_share": 0.4545
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.12,
- "market_cap_yi": 1320.7,
+ "share_pct": 0.11,
+ "market_cap_yi": 1295.3,
  "cap_kind": "市值",
- "tradfi_turnover_yi_usd": 15.88,
+ "tradfi_turnover_yi_usd": 15.89,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.71,
+ "change_24h_pct": -2.58,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.12,
   0.13,
   0.14,
-  0.14
+  0.12,
+  0.04
  ],
  "by_venue_yi": {
-  "Binance": 0.1,
-  "OKX": 0.01,
-  "Bitget": 0.0,
-  "trade.xyz": 0.02,
-  "Gate": 0.01
+  "Binance": 0.02,
+  "OKX": 0.0,
+  "Bitget": 0.01,
+  "trade.xyz": 0.0,
+  "Gate": 0.0
  },
- "generated_at": "2027-01-01 07:41 +08:00",
+ "generated_at": "2027-01-02 14:38 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -87,10 +87,17 @@
    "max_leverage": 20
   },
   {
+   "venue": "Bitget",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 20
+  },
+  {
    "venue": "trade.xyz",
-   "rate_raw": -2.13509e-05,
+   "rate_raw": -3.76553e-05,
    "interval_hours": 1,
-   "rate_8h": -0.0001708072,
+   "rate_8h": -0.0003012424,
    "max_leverage": 10
   },
   {
@@ -104,13 +111,6 @@
    "venue": "OKX",
    "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": 0.0,
-   "max_leverage": 20
-  },
-  {
-   "venue": "Bitget",
-   "rate_raw": 0.0,
-   "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 20
   }
@@ -481,13 +481,13 @@
   null,
   null,
   null,
-  null,
   0.01,
   0.01,
   0.1,
   0.12,
   0.13,
   0.14,
-  0.14
+  0.12,
+  0.04
  ]
 }

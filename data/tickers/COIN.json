@@ -2,24 +2,24 @@
  "rank": 18,
  "ticker": "COIN",
  "name": "Coinbase Global, Inc. Class A",
- "total_yi": 0.2545,
- "contract_yi": 0.2405,
- "tokenized_yi": 0.014,
+ "total_yi": 0.3593,
+ "contract_yi": 0.341,
+ "tokenized_yi": 0.0183,
  "rank_change_24h": 4,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6238,
-  "short_share": 0.3762
+  "long_share": 0.6267,
+  "short_share": 0.3733
  },
- "funding_8h_pct": -0.0372,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.91,
+ "share_pct": 1.0,
  "market_cap_yi": 250.1,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 7.17,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -3.14,
+ "change_24h_pct": -4.54,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.62,
   0.69,
   0.54,
-  0.25
+  0.36
  ],
  "by_venue_yi": {
-  "Binance": 0.16,
+  "Binance": 0.24,
   "OKX": 0.01,
-  "Bitget": 0.05,
-  "trade.xyz": 0.02,
-  "Gate": 0.01
+  "Bitget": 0.06,
+  "trade.xyz": 0.04,
+  "Gate": 0.02
  },
- "generated_at": "2027-01-02 07:48 +08:00",
+ "generated_at": "2027-01-02 14:38 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,37 +81,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -0.00037203,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": -0.00037203,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "Bitget",
-   "rate_raw": -0.000512,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": -0.000512,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -0.0002810832,
+   "rate_raw": -4.7826e-06,
    "interval_hours": 1,
-   "rate_8h": -0.0022486656,
+   "rate_8h": -3.82608e-05,
    "max_leverage": 10
   },
   {
    "venue": "Gate",
-   "rate_raw": -4.96e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": -4.96e-05,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0010629484307261,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": -0.0010629484307261,
+   "rate_8h": 0.0,
    "max_leverage": 20
   }
  ],
@@ -488,6 +488,6 @@
   0.62,
   0.69,
   0.54,
-  0.25
+  0.36
  ]
 }

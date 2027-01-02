@@ -1,25 +1,25 @@
 {
- "rank": 30,
+ "rank": 27,
  "ticker": "BZ",
  "name": "BZ",
- "total_yi": 0.1121,
- "contract_yi": 0.1121,
+ "total_yi": 0.189,
+ "contract_yi": 0.189,
  "tokenized_yi": 0.0,
- "rank_change_24h": 35,
+ "rank_change_24h": 38,
  "long_short_accounts": {
   "venue": "Bitget",
-  "long_share": 0.3973,
-  "short_share": 0.6027
+  "long_share": 0.504,
+  "short_share": 0.496
  },
- "funding_8h_pct": 0.03,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Bitget",
- "share_pct": 0.4,
+ "share_pct": 0.53,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": 3.67,
+ "change_24h_pct": 7.11,
  "change_venue": "Bitget",
  "sector": "其他",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.05,
   0.07,
   0.07,
-  0.11
+  0.19
  ],
  "by_venue_yi": {
   "Binance": 0.0,
   "OKX": 0.0,
-  "Bitget": 0.11,
+  "Bitget": 0.19,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2027-01-02 07:48 +08:00",
+ "generated_at": "2027-01-02 14:38 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,9 +81,9 @@
  "funding": [
   {
    "venue": "Bitget",
-   "rate_raw": 0.00015,
+   "rate_raw": 0.0,
    "interval_hours": 4.0,
-   "rate_8h": 0.0003,
+   "rate_8h": 0.0,
    "max_leverage": 200
   }
  ],
@@ -456,6 +456,6 @@
   0.05,
   0.07,
   0.07,
-  0.11
+  0.19
  ]
 }

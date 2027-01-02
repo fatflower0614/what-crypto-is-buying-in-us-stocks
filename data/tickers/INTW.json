@@ -2,14 +2,14 @@
  "rank": 48,
  "ticker": "INTW",
  "name": "INTW",
- "total_yi": 0.0664,
- "contract_yi": 0.0645,
- "tokenized_yi": 0.0019,
- "rank_change_24h": 0,
+ "total_yi": 0.0421,
+ "contract_yi": 0.0412,
+ "tokenized_yi": 0.001,
+ "rank_change_24h": 8,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6984,
-  "short_share": 0.3016
+  "long_share": 0.7087,
+  "short_share": 0.2913
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
@@ -19,7 +19,7 @@
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x多",
- "change_24h_pct": -3.31,
+ "change_24h_pct": -6.28,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
@@ -45,23 +45,23 @@
   null,
   null,
   null,
-  null,
-  null,
-  null,
-  null,
-  null,
   0.02,
   0.02,
-  0.07
+  0.07,
+  0.14,
+  0.12,
+  0.1,
+  0.09,
+  0.04
  ],
  "by_venue_yi": {
-  "Binance": 0.05,
+  "Binance": 0.03,
   "OKX": 0.0,
   "Bitget": 0.01,
   "trade.xyz": 0.0,
   "Gate": 0.0
  },
- "generated_at": "2026-12-28 14:51 +08:00",
+ "generated_at": "2027-01-02 14:38 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -74,7 +74,8 @@
   "binance_leverage": "ok:www.binance.com",
   "events_cev": "ok",
   "stock_news_rss": "ok",
-  "headline": "llm:deepseek-v4-flash-0731",
+  "macro_news_rss": "ok",
+  "headline": "template",
   "okx_strip": "ok"
  },
  "funding": [
@@ -87,9 +88,9 @@
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": -2.4e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": -2.4e-05,
    "max_leverage": 20
   },
   {
@@ -472,13 +473,13 @@
   null,
   null,
   null,
-  null,
-  null,
-  null,
-  null,
-  null,
   0.02,
   0.02,
-  0.07
+  0.07,
+  0.14,
+  0.12,
+  0.1,
+  0.09,
+  0.04
  ]
 }

@@ -1,25 +1,25 @@
 {
- "rank": 3,
+ "rank": 4,
  "ticker": "SNDK",
  "name": "Sandisk Corporation",
- "total_yi": 2.4331,
- "contract_yi": 2.3839,
- "tokenized_yi": 0.0492,
- "rank_change_24h": 0,
+ "total_yi": 2.7235,
+ "contract_yi": 2.6666,
+ "tokenized_yi": 0.0569,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8058,
-  "short_share": 0.1942
+  "long_share": 0.8081,
+  "short_share": 0.1919
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 8.7,
+ "share_pct": 7.58,
  "market_cap_yi": 953.6,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 57.86,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.31,
+ "change_24h_pct": -3.55,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   9.06,
   11.41,
   9.09,
-  2.43
+  2.72
  ],
  "by_venue_yi": {
-  "Binance": 1.21,
-  "OKX": 0.86,
-  "Bitget": 0.12,
-  "trade.xyz": 0.12,
-  "Gate": 0.12
+  "Binance": 1.35,
+  "OKX": 0.95,
+  "Bitget": 0.14,
+  "trade.xyz": 0.13,
+  "Gate": 0.14
  },
- "generated_at": "2027-01-02 07:48 +08:00",
+ "generated_at": "2027-01-02 14:38 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,17 +88,10 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0004595826609681,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": -0.0004595826609681,
+   "rate_8h": 0.0,
    "max_leverage": 75
-  },
-  {
-   "venue": "trade.xyz",
-   "rate_raw": -0.0002052325,
-   "interval_hours": 1,
-   "rate_8h": -0.00164186,
-   "max_leverage": 10
   },
   {
    "venue": "Gate",
@@ -108,10 +101,17 @@
    "max_leverage": 100
   },
   {
+   "venue": "trade.xyz",
+   "rate_raw": -7.517e-05,
+   "interval_hours": 1,
+   "rate_8h": -0.00060136,
+   "max_leverage": 10
+  },
+  {
    "venue": "Bitget",
-   "rate_raw": -0.000122,
+   "rate_raw": 0.0,
    "interval_hours": 8.0,
-   "rate_8h": -0.000122,
+   "rate_8h": 0.0,
    "max_leverage": 100
   }
  ],
@@ -125,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · SNDK",
-   "headline": "Sandisk或美光：存储价格下跌时，我认为这只股票更有保护",
+   "headline": "SanDisk还是美光：如果存储价格下跌，我认为这只股票更有保护",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-01 22:51",
@@ -136,7 +136,7 @@
   },
   {
    "kicker": "个股 · SNDK",
-   "headline": "美光vs.Sandisk：AI存储热潮2027年面临大考，哪只股票可能大赢？",
+   "headline": "美光vs. SanDisk：AI存储热潮在2027年面临重大考验，哪只股票可能大获全胜？",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-01 19:11",
@@ -147,7 +147,7 @@
   },
   {
    "kicker": "个股 · SNDK",
-   "headline": "Sandisk将于2027年1月28日公布2027财年第二季度业绩",
+   "headline": "SanDisk将于2027年1月28日公布2027财年第二季度业绩",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-01 05:30",
@@ -522,6 +522,6 @@
   9.06,
   11.41,
   9.09,
-  2.43
+  2.72
  ]
 }

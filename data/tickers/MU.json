@@ -2,24 +2,24 @@
  "rank": 5,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 1.5747,
- "contract_yi": 1.5276,
- "tokenized_yi": 0.0471,
+ "total_yi": 1.9792,
+ "contract_yi": 1.9298,
+ "tokenized_yi": 0.0494,
  "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7534,
-  "short_share": 0.2466
+  "long_share": 0.7494,
+  "short_share": 0.2506
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 5.63,
+ "share_pct": 5.51,
  "market_cap_yi": 7688.8,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 182.08,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.88,
+ "change_24h_pct": -3.3,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   7.82,
   7.98,
   5.82,
-  1.57
+  1.98
  ],
  "by_venue_yi": {
-  "Binance": 0.77,
-  "OKX": 0.22,
-  "Bitget": 0.13,
-  "trade.xyz": 0.08,
-  "Gate": 0.37
+  "Binance": 1.04,
+  "OKX": 0.27,
+  "Bitget": 0.15,
+  "trade.xyz": 0.13,
+  "Gate": 0.39
  },
- "generated_at": "2027-01-02 07:48 +08:00",
+ "generated_at": "2027-01-02 14:38 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -95,24 +95,24 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0003205686601589,
+   "rate_raw": -0.0001462879655462,
    "interval_hours": 8,
-   "rate_8h": -0.0003205686601589,
+   "rate_8h": -0.0001462879655462,
    "max_leverage": 50
   },
   {
-   "venue": "Bitget",
-   "rate_raw": -4.3e-05,
-   "interval_hours": 8.0,
-   "rate_8h": -4.3e-05,
-   "max_leverage": 100
+   "venue": "trade.xyz",
+   "rate_raw": -0.0001121123,
+   "interval_hours": 1,
+   "rate_8h": -0.0008968984,
+   "max_leverage": 10
   },
   {
-   "venue": "trade.xyz",
-   "rate_raw": -0.0001605801,
-   "interval_hours": 1,
-   "rate_8h": -0.0012846408,
-   "max_leverage": 10
+   "venue": "Bitget",
+   "rate_raw": 0.0,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0,
+   "max_leverage": 100
   }
  ],
  "max_leverage_by_venue": {
@@ -125,7 +125,18 @@
  "news": [
   {
    "kicker": "个股 · MU",
-   "headline": "美光CEO：美国$250B建厂计划“将创造超过90,000个岗位”，华盛顿有理由保护其利润率",
+   "headline": "微软、好市多和美光已几十年未拆股，我认为最先拆股的会是这家",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-02 09:41",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "美光CEO称250亿美元美国建厂“将创造超过9万个岗位”，华盛顿有理由保护其利润率",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-02 02:50",
@@ -136,7 +147,7 @@
   },
   {
    "kicker": "个股 · MU",
-   "headline": "观点：据Bryn Talkington，博通、美光、英伟达“明年应表现非常好”，市场盈利增长就在于此",
+   "headline": "观点：Bryn Talkington称博通、美光和英伟达“明年应该会表现很好”，市场盈利增长就在那里",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-02 02:36",
@@ -144,17 +155,6 @@
     "MU"
    ],
    "url": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MU",
-   "headline": "Chamath Palihapitiya：存储厂商的涨幅“超过Anthropic创造的市值总和”，美光利润佐证其观点",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "01-02 02:06",
-   "tickers": [
-    "MU"
-   ],
-   "url": "https://www.tikr.com/blog/memory-makers-gains-exceed-the-total-market-cap-creation-of-anthropic-per-chamath-palihapitiya-microns-profits-back-him-up?ref=yahoofinance&tlnk=yf-270101-fv8r25cv&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -522,6 +522,6 @@
   7.82,
   7.98,
   5.82,
-  1.57
+  1.98
  ]
 }

@@ -1,25 +1,25 @@
 {
- "rank": 34,
+ "rank": 30,
  "ticker": "AMZN",
  "name": "Amazon.com, Inc.",
- "total_yi": 0.0898,
- "contract_yi": 0.077,
- "tokenized_yi": 0.0128,
- "rank_change_24h": 4,
+ "total_yi": 0.1602,
+ "contract_yi": 0.1519,
+ "tokenized_yi": 0.0083,
+ "rank_change_24h": 8,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4239,
-  "short_share": 0.5761
+  "long_share": 0.422,
+  "short_share": 0.578
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.32,
+ "share_pct": 0.45,
  "market_cap_yi": 29197.6,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 66.92,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -0.97,
+ "change_24h_pct": -1.93,
  "change_venue": "Binance",
  "sector": "科技蓝筹",
  "turnover_30d_yi": [
@@ -52,16 +52,16 @@
   0.19,
   0.24,
   0.27,
-  0.09
+  0.16
  ],
  "by_venue_yi": {
-  "Binance": 0.05,
+  "Binance": 0.09,
   "OKX": 0.0,
   "Bitget": 0.01,
-  "trade.xyz": 0.02,
+  "trade.xyz": 0.05,
   "Gate": 0.01
  },
- "generated_at": "2027-01-02 07:48 +08:00",
+ "generated_at": "2027-01-02 14:38 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,9 +88,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -0.000139129,
+   "rate_raw": -2.07242e-05,
    "interval_hours": 1,
-   "rate_8h": -0.001113032,
+   "rate_8h": -0.0001657936,
    "max_leverage": 20
   },
   {
@@ -102,9 +102,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": -2.9413522431e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": -2.9413522431e-05,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
@@ -488,6 +488,6 @@
   0.19,
   0.24,
   0.27,
-  0.09
+  0.16
  ]
 }
