@@ -1,29 +1,28 @@
 {
- "rank": 8,
+ "rank": 9,
  "ticker": "MSTR",
  "name": "Strategy Inc Class A",
- "total_yi": 1.422,
- "contract_yi": 1.3155,
- "tokenized_yi": 0.1065,
- "rank_change_24h": 1,
+ "total_yi": 1.6215,
+ "contract_yi": 1.5225,
+ "tokenized_yi": 0.0989,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7624,
-  "short_share": 0.2376
+  "long_share": 0.7575,
+  "short_share": 0.2425
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 3.96,
+ "share_pct": 3.06,
  "market_cap_yi": 270.7,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 26.87,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -6.19,
+ "change_24h_pct": -7.27,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   2.0,
   2.64,
   2.29,
-  1.42
+  1.42,
+  1.62
  ],
  "by_venue_yi": {
-  "Binance": 0.95,
-  "OKX": 0.15,
-  "Bitget": 0.19,
-  "trade.xyz": 0.07,
-  "Gate": 0.06
+  "Binance": 1.06,
+  "OKX": 0.19,
+  "Bitget": 0.22,
+  "trade.xyz": 0.08,
+  "Gate": 0.07
  },
- "generated_at": "2027-01-02 14:38 +08:00",
+ "generated_at": "2027-01-03 00:22 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -102,16 +102,16 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -3.296e-06,
+   "rate_raw": 0.0002678133,
    "interval_hours": 1,
-   "rate_8h": -2.6368e-05,
+   "rate_8h": 0.0021425064,
    "max_leverage": 10
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": 2.96e-05,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 2.96e-05,
    "max_leverage": 50
   }
  ],
@@ -125,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · MSTR",
-   "headline": "比特币下跌45%后，Strategy（MSTR）是否已具性价比？",
+   "headline": "比特币下跌45%后，Strategy（MSTR）是便宜货吗？",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-02 01:08",
@@ -136,7 +136,7 @@
   },
   {
    "kicker": "个股 · MSTR",
-   "headline": "Michael Saylor称“我在每次回调都买比特币”，Strategy股价2026年暴跌58%，比特币下滑拖累MSTR",
+   "headline": "迈克尔·塞勒称“我在每个支撑位买入比特币”。2026年Strategy股价暴跌58%，比特币下滑拖累MSTR",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-01 23:09",
@@ -147,7 +147,7 @@
   },
   {
    "kicker": "个股 · MSTR",
-   "headline": "观点：Jason Calacanis称比特币“不会再创历史新高”，Strategy持有者风险最大",
+   "headline": "观点：Jason Calacanis称比特币“永远不会再创历史新高”，Strategy持有者面临最大风险",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-01 22:21",
@@ -514,7 +514,6 @@
   null,
   null,
   null,
-  null,
   1.57,
   1.0,
   2.05,
@@ -522,6 +521,7 @@
   2.0,
   2.64,
   2.29,
-  1.42
+  1.42,
+  1.62
  ]
 }

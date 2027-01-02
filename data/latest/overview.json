@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 14:38 +08:00",
+ "generated_at": "2027-01-03 00:22 +08:00",
  "sample": false,
  "source_status": {
   "binance_perp": "ok",
@@ -17,81 +17,81 @@
   "headline": "template",
   "okx_strip": "ok"
  },
- "headline_answer": "芯片法案受关注，地缘冲突受关注。美股那边成交最热的名单里有 SPY，币圈却没跟，币圈成交最多的是 SOXL、ANT、NVDA，前十只合计占了全市场约 71%。",
- "total_yi": 35.91,
+ "headline_answer": "芯片法案受关注，伊朗冲突受关注。美股那边成交最热的名单里有 SPY，币圈却没跟，币圈成交最多的是 SOXL、ANT、NVDA，前十只合计占了全市场约 71%。",
+ "total_yi": 53.03,
  "total_note": "五家合计（缺失的源见 source_status）；USDC 按 1:1 计入，USD1 不计；含 rToken/bStocks/Gate gStocks/xStocks 与 Ondo/X 前缀代币化现货",
- "top10_share_pct": 71.0,
+ "top10_share_pct": 70.8,
  "ticker_count": 3128,
  "compare_mode": "stocks_side_by_side",
  "ticker_strip": [
   {
    "symbol": "BTC",
    "label": "BTC 永续",
-   "turnover_yi": 218.7,
+   "turnover_yi": 246.5,
    "kind": "crypto"
   },
   {
    "symbol": "ETH",
    "label": "ETH 永续",
-   "turnover_yi": 176.8,
+   "turnover_yi": 210.0,
    "kind": "crypto"
   },
   {
    "symbol": "HYPE",
    "label": "HYPE 永续",
-   "turnover_yi": 10.0,
+   "turnover_yi": 10.2,
    "kind": "crypto"
   },
   {
    "symbol": "SOXL",
    "label": "SOXL",
-   "turnover_yi": 7.02,
+   "turnover_yi": 11.93,
    "kind": "stock"
   },
   {
    "symbol": "ANT",
    "label": "ANT",
-   "turnover_yi": 3.92,
+   "turnover_yi": 5.24,
    "kind": "stock"
   },
   {
    "symbol": "NVDA",
    "label": "NVDA",
-   "turnover_yi": 3.02,
+   "turnover_yi": 4.25,
    "kind": "stock"
   },
   {
    "symbol": "SNDK",
    "label": "SNDK",
-   "turnover_yi": 2.72,
+   "turnover_yi": 3.7,
    "kind": "stock"
   },
   {
    "symbol": "MU",
    "label": "MU",
-   "turnover_yi": 1.98,
+   "turnover_yi": 3.12,
    "kind": "stock"
   },
   {
    "symbol": "QQQ",
    "label": "QQQ",
-   "turnover_yi": 1.84,
+   "turnover_yi": 2.46,
    "kind": "stock"
   },
   {
    "symbol": "XAU",
    "label": "黄金",
-   "turnover_yi": 4.3,
+   "turnover_yi": 6.0,
    "kind": "commodity"
   },
   {
    "symbol": "WTI",
    "label": "石油",
-   "turnover_yi": 10.7,
+   "turnover_yi": 19.9,
    "kind": "commodity"
   }
  ],
- "leveraged_etf_yi": 10.98,
- "leveraged_etf_share_pct": 30.6,
+ "leveraged_etf_yi": 18.1,
+ "leveraged_etf_share_pct": 34.1,
  "leveraged_etf_count": 39
 }

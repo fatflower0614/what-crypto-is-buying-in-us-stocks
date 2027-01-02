@@ -2,28 +2,27 @@
  "rank": 3,
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "total_yi": 3.02,
- "contract_yi": 2.7968,
- "tokenized_yi": 0.2232,
- "rank_change_24h": 2,
+ "total_yi": 4.2548,
+ "contract_yi": 3.9795,
+ "tokenized_yi": 0.2753,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8214,
-  "short_share": 0.1786
+  "long_share": 0.8234,
+  "short_share": 0.1766
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 8.41,
+ "share_pct": 8.02,
  "market_cap_yi": 32364.0,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 190.56,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -2.93,
+ "change_24h_pct": -3.42,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   6.03,
   8.77,
   5.17,
-  3.02
+  3.02,
+  4.25
  ],
  "by_venue_yi": {
-  "Binance": 1.8,
-  "OKX": 0.55,
-  "Bitget": 0.25,
-  "trade.xyz": 0.29,
-  "Gate": 0.13
+  "Binance": 2.49,
+  "OKX": 0.78,
+  "Bitget": 0.36,
+  "trade.xyz": 0.47,
+  "Gate": 0.16
  },
- "generated_at": "2027-01-02 14:38 +08:00",
+ "generated_at": "2027-01-03 00:22 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -95,9 +95,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -0.0001101232,
+   "rate_raw": 0.0001301062,
    "interval_hours": 1,
-   "rate_8h": -0.0008809856,
+   "rate_8h": 0.0010408496,
    "max_leverage": 10
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0001212,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0001212,
    "max_leverage": 100
   }
  ],
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · NVDA",
-   "headline": "预测：黄仁勋将在2027年底前再次卸任英伟达CEO",
+   "headline": "丹·艾夫斯：每1美元AI资本支出带来“5至6美元乘数效应”，英伟达并非唯一赢家",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-02 13:20",
+   "time": "01-02 23:42",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.fool.com/investing/2027/01/02/prediction-jensen-huang-will-be-out-as-nvidia-s-ceo-again-by-the-end-of-2027/?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/every-dollar-of-ai-capex-brings-a-five-six-dollar-multiply-per-dan-ives-nvidia-isnt-the-only-winner?ref=yahoofinance&tlnk=yf-270102-gfvj65x8&.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "英伟达2026年下跌28%，历史数据这样说下跌次年走势（提示：是买入良机）",
+   "headline": "亚马逊和英伟达股价都曾从约90%跌幅中回升，The Trade Desk也能做到吗？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-02 11:20",
+   "time": "01-02 23:13",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.fool.com/investing/2027/01/01/nvidia-is-down-28-for-2026-heres-what-history-says-about-the-year-after-a-down-year/?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2027/01/02/amazon-and-nvidia-stock-both-came-back-from-drops-of-about-90-can-the-trade-desk-do-it-too/?.tsrc=rss"
   },
   {
    "kicker": "个股 · NVDA",
-   "headline": "预测：英伟达将在2027年头几个月内下调业绩指引",
+   "headline": "预测：在最佳情景下，现在向英伟达投资1万美元，到2027年底将值这么多",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-02 06:53",
+   "time": "01-02 20:50",
    "tickers": [
     "NVDA"
    ],
-   "url": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2027/01/02/prediction-a-10-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -514,7 +514,6 @@
   null,
   null,
   null,
-  null,
   1.68,
   1.49,
   5.26,
@@ -522,6 +521,7 @@
   6.03,
   8.77,
   5.17,
-  3.02
+  3.02,
+  4.25
  ]
 }

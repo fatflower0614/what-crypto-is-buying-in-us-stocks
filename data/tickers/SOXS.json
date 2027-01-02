@@ -1,29 +1,28 @@
 {
- "rank": 9,
+ "rank": 7,
  "ticker": "SOXS",
  "name": "Direxion Daily Semiconductor Bear 3X ETF",
- "total_yi": 1.1804,
- "contract_yi": 1.1502,
- "tokenized_yi": 0.0302,
- "rank_change_24h": -3,
+ "total_yi": 2.0105,
+ "contract_yi": 1.9464,
+ "tokenized_yi": 0.0641,
+ "rank_change_24h": 2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4774,
-  "short_share": 0.5226
+  "long_share": 0.4923,
+  "short_share": 0.5077
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": 0.0024,
  "funding_venue": "Binance",
- "share_pct": 3.29,
+ "share_pct": 3.79,
  "market_cap_yi": 12.6,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 29.73,
  "tradfi_sample": false,
  "etf_leverage": "3x空",
- "change_24h_pct": 7.61,
+ "change_24h_pct": 9.86,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   5.44,
   5.09,
   4.62,
-  1.18
+  1.18,
+  2.01
  ],
  "by_venue_yi": {
-  "Binance": 0.74,
-  "OKX": 0.15,
-  "Bitget": 0.23,
-  "trade.xyz": 0.02,
-  "Gate": 0.04
+  "Binance": 1.32,
+  "OKX": 0.26,
+  "Bitget": 0.33,
+  "trade.xyz": 0.03,
+  "Gate": 0.07
  },
- "generated_at": "2027-01-02 14:38 +08:00",
+ "generated_at": "2027-01-03 00:22 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,23 +81,23 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": 2.399e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 2.399e-05,
    "max_leverage": 25
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.000104,
+   "rate_raw": 0.00014,
    "interval_hours": 8.0,
-   "rate_8h": 0.000104,
+   "rate_8h": 0.00014,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0004550773164499,
+   "rate_raw": 0.000507050062976,
    "interval_hours": 8,
-   "rate_8h": 0.0004550773164499,
+   "rate_8h": 0.000507050062976,
    "max_leverage": 20
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 0.0002465154,
+   "rate_raw": 6.25e-06,
    "interval_hours": 1,
-   "rate_8h": 0.0019721232,
+   "rate_8h": 5e-05,
    "max_leverage": 10
   }
  ],
@@ -125,7 +125,7 @@
  "news": [
   {
    "kicker": "个股 · SOXS",
-   "headline": "纳斯达克、道指、标普500期货上涨，黄仁勋回归英伟达引爆3万亿美元市值行情：SOXS、IBRX、HPE、TSM受关注",
+   "headline": "黄仁勋回归英伟达引发3万亿美元涨势，纳斯达克、道指、标普500期货走高：SOXS、IBRX、HPE、TSM受关注",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "11-24 10:13",
@@ -136,7 +136,7 @@
   },
   {
    "kicker": "个股 · SOXS",
-   "headline": "SOXS大涨11%，美光因中国存储芯片竞争加剧担忧而下挫",
+   "headline": "SOXS上涨11%，美光因担忧中国存储芯片竞争加剧而下滑",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "07-16 00:33",
@@ -147,7 +147,7 @@
   },
   {
    "kicker": "个股 · SOXS",
-   "headline": "为什么SOXS半导体看空ETF在芯片股抛售中飙升",
+   "headline": "芯片股抛售之际，SOXS半导体做空ETF为何飙升？",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "07-20 00:31",
@@ -514,7 +514,6 @@
   null,
   null,
   null,
-  null,
   0.55,
   0.3,
   2.45,
@@ -522,6 +521,7 @@
   5.44,
   5.09,
   4.62,
-  1.18
+  1.18,
+  2.01
  ]
 }

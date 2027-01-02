@@ -2,28 +2,27 @@
  "rank": 17,
  "ticker": "SNXX",
  "name": "SNXX",
- "total_yi": 0.433,
- "contract_yi": 0.4258,
- "tokenized_yi": 0.0072,
- "rank_change_24h": -6,
+ "total_yi": 0.6198,
+ "contract_yi": 0.6114,
+ "tokenized_yi": 0.0084,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7561,
-  "short_share": 0.2439
+  "long_share": 0.755,
+  "short_share": 0.245
  },
- "funding_8h_pct": -0.0011,
+ "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 1.21,
+ "share_pct": 1.17,
  "market_cap_yi": null,
  "cap_kind": null,
  "tradfi_turnover_yi_usd": null,
  "tradfi_sample": false,
  "etf_leverage": "2x多",
- "change_24h_pct": -7.02,
+ "change_24h_pct": -8.38,
  "change_venue": "Binance",
  "sector": "杠杆 ETF",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   1.64,
   2.0,
   1.51,
-  0.43
+  0.43,
+  0.62
  ],
  "by_venue_yi": {
-  "Binance": 0.24,
-  "OKX": 0.06,
-  "Bitget": 0.06,
-  "trade.xyz": 0.01,
-  "Gate": 0.06
+  "Binance": 0.32,
+  "OKX": 0.09,
+  "Bitget": 0.08,
+  "trade.xyz": 0.02,
+  "Gate": 0.11
  },
- "generated_at": "2027-01-02 14:38 +08:00",
+ "generated_at": "2027-01-03 00:22 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,37 +81,37 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": -1.129e-05,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": -1.129e-05,
+   "rate_8h": 0.0,
    "max_leverage": 25
   },
   {
    "venue": "Gate",
+   "rate_raw": 0.0017203,
+   "interval_hours": 8.0,
+   "rate_8h": 0.0017203,
+   "max_leverage": 100
+  },
+  {
+   "venue": "OKX",
+   "rate_raw": 0.0,
+   "interval_hours": 8,
+   "rate_8h": 0.0,
+   "max_leverage": 25
+  },
+  {
+   "venue": "Bitget",
    "rate_raw": 0.0,
    "interval_hours": 8.0,
    "rate_8h": 0.0,
    "max_leverage": 100
   },
   {
-   "venue": "Bitget",
-   "rate_raw": -0.000161,
-   "interval_hours": 8.0,
-   "rate_8h": -0.000161,
-   "max_leverage": 100
-  },
-  {
-   "venue": "OKX",
-   "rate_raw": -0.0002859250194238,
-   "interval_hours": 8,
-   "rate_8h": -0.0002859250194238,
-   "max_leverage": 25
-  },
-  {
    "venue": "trade.xyz",
-   "rate_raw": -0.0001779742,
+   "rate_raw": 0.0003540678,
    "interval_hours": 1,
-   "rate_8h": -0.0014237936,
+   "rate_8h": 0.0028325424,
    "max_leverage": 10
   }
  ],
@@ -480,7 +480,6 @@
   null,
   null,
   null,
-  null,
   0.16,
   0.12,
   0.96,
@@ -488,6 +487,7 @@
   1.64,
   2.0,
   1.51,
-  0.43
+  0.43,
+  0.62
  ]
 }

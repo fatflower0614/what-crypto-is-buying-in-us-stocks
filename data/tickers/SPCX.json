@@ -1,29 +1,28 @@
 {
- "rank": 7,
+ "rank": 8,
  "ticker": "SPCX",
  "name": "Space Exploration Technologies Corp",
- "total_yi": 1.5188,
- "contract_yi": 1.4726,
- "tokenized_yi": 0.0462,
- "rank_change_24h": 0,
+ "total_yi": 1.9523,
+ "contract_yi": 1.9003,
+ "tokenized_yi": 0.052,
+ "rank_change_24h": -1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6436,
-  "short_share": 0.3564
+  "long_share": 0.6383,
+  "short_share": 0.3617
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 4.23,
+ "share_pct": 3.68,
  "market_cap_yi": 20689.4,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 85.14,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.84,
+ "change_24h_pct": -2.7,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   4.47,
   5.28,
   3.17,
-  1.52
+  1.52,
+  1.95
  ],
  "by_venue_yi": {
-  "Binance": 0.69,
-  "OKX": 0.31,
-  "Bitget": 0.11,
-  "trade.xyz": 0.32,
-  "Gate": 0.09
+  "Binance": 0.9,
+  "OKX": 0.39,
+  "Bitget": 0.15,
+  "trade.xyz": 0.41,
+  "Gate": 0.11
  },
- "generated_at": "2027-01-02 14:38 +08:00",
+ "generated_at": "2027-01-03 00:22 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,9 +88,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -9.0519e-06,
+   "rate_raw": 0.0001370148,
    "interval_hours": 1,
-   "rate_8h": -7.24152e-05,
+   "rate_8h": 0.0010961184,
    "max_leverage": 20
   },
   {
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · SPCX",
-   "headline": "SpaceX全力押注轨道AI数据中心，但前高管质疑马斯克愿景：“很难让它们具备成本竞争力”",
+   "headline": "五角大楼与SpaceX的28.4亿美元AI交易被列为“实验性采购”",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-02 10:30",
+   "time": "01-02 22:37",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/spacex-orbital-ai-data-centers-023004615.html?.tsrc=rss"
+   "url": "https://247wallst.com/investing/2027/01/02/the-pentagons-2-84-billion-spacex-ai-deal-is-listed-as-experimental-purchases/?.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "Hochul要求OpenAI、谷歌和马斯克的SpaceX在72小时内报告AI灾难——但该法律大部分触发条款要求损害先已发生",
+   "headline": "仅有约八分之一家庭领取了孩子的免费SpaceX股票。18年后2股可能值多少？",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-02 06:37",
+   "time": "01-02 21:28",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss"
+   "url": "https://www.fool.com/investing/2027/01/02/only-about-1-in-8-families-has-claimed-their-kids-free-spacex-shares-heres-what-2-shares-could-be-worth-in-18-years/?.tsrc=rss"
   },
   {
    "kicker": "个股 · SPCX",
-   "headline": "SpaceX庆祝2026年完成“五次星舰飞行”，瑞银230美元目标需要到2031年每年飞行1,500次",
+   "headline": "马斯克：“月球上的城市”需要通信。Lunarlink或成SpaceX下一个Starlink",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-02 04:16",
+   "time": "01-02 20:39",
    "tickers": [
     "SPCX"
    ],
-   "url": "https://www.tikr.com/blog/spacex-celebrates-five-starship-flights-in-2026-ubss-230-target-needs-1500-a-year-by-2031?ref=yahoofinance&tlnk=yf-270101-jhqc6h3j&.tsrc=rss"
+   "url": "https://www.tikr.com/blog/musk-the-cities-on-the-moon-will-need-communications-lunarlink-could-be-spacexs-next-starlink?ref=yahoofinance&tlnk=yf-270102-4rw8mcrm&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -514,7 +514,6 @@
   null,
   null,
   null,
-  null,
   0.59,
   0.36,
   1.28,
@@ -522,6 +521,7 @@
   4.47,
   5.28,
   3.17,
-  1.52
+  1.52,
+  1.95
  ]
 }

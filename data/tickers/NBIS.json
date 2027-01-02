@@ -1,29 +1,28 @@
 {
- "rank": 19,
+ "rank": 18,
  "ticker": "NBIS",
  "name": "Nebius Group N.V. Class A",
- "total_yi": 0.2909,
- "contract_yi": 0.2738,
- "tokenized_yi": 0.017,
- "rank_change_24h": 4,
+ "total_yi": 0.4724,
+ "contract_yi": 0.4509,
+ "tokenized_yi": 0.0215,
+ "rank_change_24h": 1,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6442,
-  "short_share": 0.3558
+  "long_share": 0.6566,
+  "short_share": 0.3434
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.81,
+ "share_pct": 0.89,
  "market_cap_yi": 251.7,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 11.29,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -4.48,
+ "change_24h_pct": -5.54,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.65,
   0.65,
   0.52,
-  0.29
+  0.29,
+  0.47
  ],
  "by_venue_yi": {
-  "Binance": 0.14,
+  "Binance": 0.23,
   "OKX": 0.01,
-  "Bitget": 0.04,
-  "trade.xyz": 0.08,
-  "Gate": 0.02
+  "Bitget": 0.06,
+  "trade.xyz": 0.15,
+  "Gate": 0.03
  },
- "generated_at": "2027-01-02 14:38 +08:00",
+ "generated_at": "2027-01-03 00:22 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,9 +88,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -0.0001212451,
+   "rate_raw": 0.0001516095,
    "interval_hours": 1,
-   "rate_8h": -0.0009699608,
+   "rate_8h": 0.001212876,
    "max_leverage": 10
   },
   {
@@ -102,16 +102,16 @@
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0001753,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0001753,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.000176093576849,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": -0.000176093576849,
+   "rate_8h": 0.0,
    "max_leverage": 20
   }
  ],
@@ -480,7 +480,6 @@
   null,
   null,
   null,
-  null,
   0.07,
   0.07,
   0.34,
@@ -488,6 +487,7 @@
   0.65,
   0.65,
   0.52,
-  0.29
+  0.29,
+  0.47
  ]
 }

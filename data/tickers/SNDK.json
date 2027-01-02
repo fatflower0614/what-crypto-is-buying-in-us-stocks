@@ -2,28 +2,27 @@
  "rank": 4,
  "ticker": "SNDK",
  "name": "Sandisk Corporation",
- "total_yi": 2.7235,
- "contract_yi": 2.6666,
- "tokenized_yi": 0.0569,
- "rank_change_24h": -1,
+ "total_yi": 3.6986,
+ "contract_yi": 3.6275,
+ "tokenized_yi": 0.0711,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.8081,
-  "short_share": 0.1919
+  "long_share": 0.8201,
+  "short_share": 0.1799
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 7.58,
+ "share_pct": 6.97,
  "market_cap_yi": 953.6,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 57.86,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -3.55,
+ "change_24h_pct": -4.18,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   9.06,
   11.41,
   9.09,
-  2.72
+  2.72,
+  3.7
  ],
  "by_venue_yi": {
-  "Binance": 1.35,
-  "OKX": 0.95,
-  "Bitget": 0.14,
-  "trade.xyz": 0.13,
-  "Gate": 0.14
+  "Binance": 1.87,
+  "OKX": 1.25,
+  "Bitget": 0.19,
+  "trade.xyz": 0.19,
+  "Gate": 0.2
  },
- "generated_at": "2027-01-02 14:38 +08:00",
+ "generated_at": "2027-01-03 00:22 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -95,16 +95,16 @@
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0003241,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0003241,
    "max_leverage": 100
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -7.517e-05,
+   "rate_raw": 0.0001597314,
    "interval_hours": 1,
-   "rate_8h": -0.00060136,
+   "rate_8h": 0.0012778512,
    "max_leverage": 10
   },
   {
@@ -125,7 +125,29 @@
  "news": [
   {
    "kicker": "个股 · SNDK",
-   "headline": "SanDisk还是美光：如果存储价格下跌，我认为这只股票更有保护",
+   "headline": "西部数据和闪迪较高点下跌超50%，哪个更值得买入？",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-02 20:23",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://www.tikr.com/blog/western-digital-and-sandisk-are-down-50-from-their-highs-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-r73367w6&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "闪迪近940亿美元合同收入或预示存储芯片股新时代",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-02 16:00",
+   "tickers": [
+    "SNDK"
+   ],
+   "url": "https://www.fool.com/investing/2027/01/02/sandisk-s-nearly-usd94-billion-in-contracted-revenue-could-signal-a-new-era-for-memory-stocks/?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · SNDK",
+   "headline": "闪迪还是美光：若存储芯片价格下跌，我认为这只股票更具防御性",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-01 22:51",
@@ -133,28 +155,6 @@
     "SNDK"
    ],
    "url": "https://www.fool.com/investing/2027/01/01/sandisk-or-micron-here-s-the-stock-i-think-is-better-protected-if-memory-prices-fall/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SNDK",
-   "headline": "美光vs. SanDisk：AI存储热潮在2027年面临重大考验，哪只股票可能大获全胜？",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "01-01 19:11",
-   "tickers": [
-    "SNDK"
-   ],
-   "url": "https://www.fool.com/coverage/better-buy/2027/01/01/micron-vs-sandisk-which-stock-could-win-big-as-the-ai-memory-boom-faces-a-major-test-in-2027/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · SNDK",
-   "headline": "SanDisk将于2027年1月28日公布2027财年第二季度业绩",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "01-01 05:30",
-   "tickers": [
-    "SNDK"
-   ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-report-second-quarter-fiscal-213000182.html?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -514,7 +514,6 @@
   null,
   null,
   null,
-  null,
   0.89,
   0.57,
   3.42,
@@ -522,6 +521,7 @@
   9.06,
   11.41,
   9.09,
-  2.72
+  2.72,
+  3.7
  ]
 }

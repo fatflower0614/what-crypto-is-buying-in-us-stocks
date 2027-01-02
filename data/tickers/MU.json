@@ -2,28 +2,27 @@
  "rank": 5,
  "ticker": "MU",
  "name": "Micron Technology, Inc.",
- "total_yi": 1.9792,
- "contract_yi": 1.9298,
- "tokenized_yi": 0.0494,
- "rank_change_24h": -1,
+ "total_yi": 3.1185,
+ "contract_yi": 3.0596,
+ "tokenized_yi": 0.0588,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.7494,
-  "short_share": 0.2506
+  "long_share": 0.7584,
+  "short_share": 0.2416
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 5.51,
+ "share_pct": 5.88,
  "market_cap_yi": 7688.8,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 182.08,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -3.3,
+ "change_24h_pct": -3.98,
  "change_venue": "Binance",
  "sector": "半导体与存储",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   7.82,
   7.98,
   5.82,
-  1.98
+  1.98,
+  3.12
  ],
  "by_venue_yi": {
-  "Binance": 1.04,
-  "OKX": 0.27,
-  "Bitget": 0.15,
-  "trade.xyz": 0.13,
-  "Gate": 0.39
+  "Binance": 1.67,
+  "OKX": 0.43,
+  "Bitget": 0.2,
+  "trade.xyz": 0.24,
+  "Gate": 0.57
  },
- "generated_at": "2027-01-02 14:38 +08:00",
+ "generated_at": "2027-01-03 00:22 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,23 +88,23 @@
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0004894,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0004894,
    "max_leverage": 100
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0001462879655462,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": -0.0001462879655462,
+   "rate_8h": 0.0,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -0.0001121123,
+   "rate_raw": 0.0001844143,
    "interval_hours": 1,
-   "rate_8h": -0.0008968984,
+   "rate_8h": 0.0014753144,
    "max_leverage": 10
   },
   {
@@ -125,7 +125,29 @@
  "news": [
   {
    "kicker": "个股 · MU",
-   "headline": "微软、好市多和美光已几十年未拆股，我认为最先拆股的会是这家",
+   "headline": "截至12月30日美光下跌近10%：是市场、板块还是美光自身？",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-02 23:46",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://www.trefis.com/stock/mu/articles/640885/micron-fell-nearly-10-market-sector-or-micron/2027-01-02?.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "2026年超微电脑下跌12%，美光上涨138%，哪个更值得买入？",
+   "dek": "",
+   "source": "Yahoo Finance",
+   "time": "01-02 23:20",
+   "tickers": [
+    "MU"
+   ],
+   "url": "https://www.tikr.com/blog/super-micro-computer-fell-16-in-2026-while-micron-rose-123-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-v47hq5jx&.tsrc=rss"
+  },
+  {
+   "kicker": "个股 · MU",
+   "headline": "微软、好市多和美光几十年未拆股。我认为会率先拆股的是这只。",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-02 09:41",
@@ -133,28 +155,6 @@
     "MU"
    ],
    "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/?.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MU",
-   "headline": "美光CEO称250亿美元美国建厂“将创造超过9万个岗位”，华盛顿有理由保护其利润率",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "01-02 02:50",
-   "tickers": [
-    "MU"
-   ],
-   "url": "https://www.tikr.com/blog/microns-250-billion-us-build-will-create-90000-plus-jobs-says-its-ceo-washington-has-reason-to-protect-its-margins?ref=yahoofinance&tlnk=yf-270101-7r5wp9g2&.tsrc=rss"
-  },
-  {
-   "kicker": "个股 · MU",
-   "headline": "观点：Bryn Talkington称博通、美光和英伟达“明年应该会表现很好”，市场盈利增长就在那里",
-   "dek": "",
-   "source": "Yahoo Finance",
-   "time": "01-02 02:36",
-   "tickers": [
-    "MU"
-   ],
-   "url": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq&.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -514,7 +514,6 @@
   null,
   null,
   null,
-  null,
   0.75,
   0.66,
   2.86,
@@ -522,6 +521,7 @@
   7.82,
   7.98,
   5.82,
-  1.98
+  1.98,
+  3.12
  ]
 }

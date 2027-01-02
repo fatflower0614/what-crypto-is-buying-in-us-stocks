@@ -2,28 +2,27 @@
  "rank": 2,
  "ticker": "ANT",
  "name": "Anthropic, PBC Class A",
- "total_yi": 3.9152,
- "contract_yi": 3.874,
- "tokenized_yi": 0.0413,
+ "total_yi": 5.2417,
+ "contract_yi": 5.1844,
+ "tokenized_yi": 0.0573,
  "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.2305,
-  "short_share": 0.7695
+  "long_share": 0.2266,
+  "short_share": 0.7734
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 10.9,
+ "share_pct": 9.88,
  "market_cap_yi": 19341.5,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 156.28,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.84,
+ "change_24h_pct": -1.06,
  "change_venue": "Binance",
  "sector": "AI 与大模型",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   19.88,
   23.65,
   19.2,
-  3.92
+  3.92,
+  5.24
  ],
  "by_venue_yi": {
-  "Binance": 1.7,
-  "OKX": 0.77,
-  "Bitget": 0.57,
-  "trade.xyz": 0.68,
-  "Gate": 0.2
+  "Binance": 2.48,
+  "OKX": 0.98,
+  "Bitget": 0.69,
+  "trade.xyz": 0.86,
+  "Gate": 0.24
  },
- "generated_at": "2027-01-02 14:38 +08:00",
+ "generated_at": "2027-01-03 00:22 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,16 +88,16 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0007643604145419,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0007643604145419,
    "max_leverage": 50
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": 6.25e-06,
+   "rate_raw": 0.0005896898,
    "interval_hours": 1,
-   "rate_8h": 5e-05,
+   "rate_8h": 0.0047175184,
    "max_leverage": 10
   },
   {
@@ -109,9 +109,9 @@
   },
   {
    "venue": "Gate",
-   "rate_raw": 0.0,
+   "rate_raw": 0.0008381,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": 0.0008381,
    "max_leverage": 100
   }
  ],
@@ -125,36 +125,36 @@
  "news": [
   {
    "kicker": "个股 · ANT",
-   "headline": "Anthropic股价下跌6%，Cipher Digital才是真正的输家，这是52亿美元的原因",
+   "headline": "Anthropic为何希望监管AI——加州计划如何助力其2万亿美元股票：今日图表",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-02 05:51",
+   "time": "01-02 22:00",
    "tickers": [
     "ANT"
    ],
-   "url": "https://www.tikr.com/blog/cipher-digital-is-the-real-loser-in-anthropics-6-slide-heres-the-5-2-billion-reason?ref=yahoofinance&tlnk=yf-270101-636qmcr3&.tsrc=rss"
+   "url": "https://finance.yahoo.com/markets/article/why-anthropic-wants-ai-regulation--and-how-californias-plan-could-help-its-2-trillion-stock-chart-of-the-day-140000306.html?.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "Anthropic（ANT）出于安全考虑放缓AI开发，这释放了什么信号？",
+   "headline": "马斯克因“受污染数据”切断与Anthropic合作，随后特斯拉签约。SpaceX每月30亿美元租赁看起来更安全",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-02 05:07",
+   "time": "01-02 22:07",
    "tickers": [
     "ANT"
    ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-signaling-slowing-ai-210722986.html?.tsrc=rss"
+   "url": "https://www.tikr.com/blog/musk-cut-off-anthropic-over-tainted-data-then-tesla-signed-a-deal-spacexs-3-billion-a-month-lease-looks-safer?ref=yahoofinance&tlnk=yf-270102-xxcmx6qf&.tsrc=rss"
   },
   {
    "kicker": "个股 · ANT",
-   "headline": "“人们正在去云化”：Anthropic下跌6%后，TeraWulf押注Anthropic的190亿美元面临风险",
+   "headline": "Anthropic账面欠款达9000亿美元",
    "dek": "",
    "source": "Yahoo Finance",
-   "time": "01-02 04:41",
+   "time": "01-02 21:52",
    "tickers": [
     "ANT"
    ],
-   "url": "https://www.tikr.com/blog/people-are-declauding-terawulf-has-19-billion-riding-on-anthropic-after-anthropics-6-drop?ref=yahoofinance&tlnk=yf-270101-v68rw2mp&.tsrc=rss"
+   "url": "https://247wallst.com/investing/2027/01/02/anthropic-has-900-billion-of-bills-on-the-books/?.tsrc=rss"
   }
  ],
  "turnover_history_yi": [
@@ -514,7 +514,6 @@
   null,
   null,
   null,
-  null,
   1.93,
   1.63,
   6.02,
@@ -522,6 +521,7 @@
   19.88,
   23.65,
   19.2,
-  3.92
+  3.92,
+  5.24
  ]
 }

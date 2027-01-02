@@ -1,29 +1,28 @@
 {
- "rank": 36,
+ "rank": 41,
  "ticker": "HOOD",
  "name": "Robinhood Markets, Inc. Class A",
- "total_yi": 0.1192,
- "contract_yi": 0.1162,
- "tokenized_yi": 0.0031,
- "rank_change_24h": 7,
+ "total_yi": 0.1661,
+ "contract_yi": 0.1621,
+ "tokenized_yi": 0.004,
+ "rank_change_24h": -5,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5913,
-  "short_share": 0.4087
+  "long_share": 0.6047,
+  "short_share": 0.3953
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.33,
+ "share_pct": 0.31,
  "market_cap_yi": 630.0,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 9.28,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -3.65,
+ "change_24h_pct": -4.89,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.23,
   0.22,
   0.19,
-  0.12
+  0.12,
+  0.17
  ],
  "by_venue_yi": {
-  "Binance": 0.08,
-  "OKX": 0.0,
-  "Bitget": 0.02,
-  "trade.xyz": 0.01,
-  "Gate": 0.0
+  "Binance": 0.11,
+  "OKX": 0.01,
+  "Bitget": 0.03,
+  "trade.xyz": 0.02,
+  "Gate": 0.01
  },
- "generated_at": "2027-01-02 14:38 +08:00",
+ "generated_at": "2027-01-03 00:22 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -95,16 +95,16 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -7.19079e-05,
+   "rate_raw": 0.0001339986,
    "interval_hours": 1,
-   "rate_8h": -0.0005752632,
+   "rate_8h": 0.0010719888,
    "max_leverage": 10
   },
   {
    "venue": "OKX",
-   "rate_raw": 0.0,
+   "rate_raw": -2.42348593317e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -2.42348593317e-05,
    "max_leverage": 20
   },
   {
@@ -480,7 +480,6 @@
   null,
   null,
   null,
-  null,
   0.09,
   0.06,
   0.15,
@@ -488,6 +487,7 @@
   0.23,
   0.22,
   0.19,
-  0.12
+  0.12,
+  0.17
  ]
 }

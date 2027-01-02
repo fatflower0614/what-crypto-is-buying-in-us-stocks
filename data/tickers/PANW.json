@@ -1,29 +1,28 @@
 {
- "rank": 47,
+ "rank": 49,
  "ticker": "PANW",
  "name": "Palo Alto Networks, Inc.",
- "total_yi": 0.0451,
- "contract_yi": 0.0451,
+ "total_yi": 0.0626,
+ "contract_yi": 0.0626,
  "tokenized_yi": 0.0,
- "rank_change_24h": -1,
+ "rank_change_24h": -2,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.4608,
-  "short_share": 0.5392
+  "long_share": 0.4507,
+  "short_share": 0.5493
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 0.13,
+ "share_pct": 0.12,
  "market_cap_yi": 4221.3,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 29.44,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.84,
+ "change_24h_pct": -1.29,
  "change_venue": "Binance",
  "sector": "其他",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.09,
   0.24,
   0.17,
-  0.05
+  0.05,
+  0.06
  ],
  "by_venue_yi": {
-  "Binance": 0.03,
-  "OKX": 0.0,
-  "Bitget": 0.0,
+  "Binance": 0.04,
+  "OKX": 0.01,
+  "Bitget": 0.01,
   "trade.xyz": 0.01,
   "Gate": 0.0
  },
- "generated_at": "2027-01-02 14:38 +08:00",
+ "generated_at": "2027-01-03 00:22 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -88,9 +88,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -0.000115878,
+   "rate_raw": 1.29229e-05,
    "interval_hours": 1,
-   "rate_8h": -0.000927024,
+   "rate_8h": 0.0001033832,
    "max_leverage": 10
   },
   {
@@ -102,9 +102,9 @@
   },
   {
    "venue": "OKX",
-   "rate_raw": -0.0001878948105235,
+   "rate_raw": 0.0,
    "interval_hours": 8,
-   "rate_8h": -0.0001878948105235,
+   "rate_8h": 0.0,
    "max_leverage": 20
   },
   {
@@ -480,7 +480,6 @@
   null,
   null,
   null,
-  null,
   0.01,
   0.01,
   0.04,
@@ -488,6 +487,7 @@
   0.09,
   0.24,
   0.17,
-  0.05
+  0.05,
+  0.06
  ]
 }

@@ -2,28 +2,27 @@
  "rank": 6,
  "ticker": "QQQ",
  "name": "Invesco QQQ Trust Series I",
- "total_yi": 1.8443,
- "contract_yi": 1.7979,
- "tokenized_yi": 0.0463,
- "rank_change_24h": 2,
+ "total_yi": 2.4616,
+ "contract_yi": 2.4132,
+ "tokenized_yi": 0.0484,
+ "rank_change_24h": 0,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.6319,
-  "short_share": 0.3681
+  "long_share": 0.6282,
+  "short_share": 0.3718
  },
  "funding_8h_pct": 0.0,
  "funding_venue": "Binance",
- "share_pct": 5.14,
+ "share_pct": 4.64,
  "market_cap_yi": 4746.4,
  "cap_kind": "基金规模",
  "tradfi_turnover_yi_usd": 227.29,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -1.68,
+ "change_24h_pct": -1.84,
  "change_venue": "Binance",
  "sector": "大盘与稀缺",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   2.71,
   3.03,
   2.56,
-  1.84
+  1.84,
+  2.46
  ],
  "by_venue_yi": {
-  "Binance": 1.3,
-  "OKX": 0.23,
-  "Bitget": 0.16,
+  "Binance": 1.68,
+  "OKX": 0.29,
+  "Bitget": 0.26,
   "trade.xyz": 0.0,
-  "Gate": 0.16
+  "Gate": 0.23
  },
- "generated_at": "2027-01-02 14:38 +08:00",
+ "generated_at": "2027-01-03 00:22 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -117,7 +117,7 @@
  "news": [
   {
    "kicker": "个股 · QQQ",
-   "headline": "景顺QQQ最不走运的买家等了近15年才回本，从同一天开始每月定投100美元现在值多少？",
+   "headline": "Invesco QQQ最不走运的买家等了近15年才回本。从同一天开始每月投入100美元，现在价值几何？",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-02 07:40",
@@ -128,7 +128,7 @@
   },
   {
    "kicker": "个股 · QQQ",
-   "headline": "转换100万美元的QQQ？分散配置，节省89,000美元",
+   "headline": "转换100万美元QQQ？分批操作可节省8.9万美元",
    "dek": "",
    "source": "Yahoo Finance",
    "time": "01-01 00:15",
@@ -506,7 +506,6 @@
   null,
   null,
   null,
-  null,
   0.47,
   0.29,
   1.86,
@@ -514,6 +513,7 @@
   2.71,
   3.03,
   2.56,
-  1.84
+  1.84,
+  2.46
  ]
 }

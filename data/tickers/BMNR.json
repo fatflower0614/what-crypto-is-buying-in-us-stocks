@@ -1,29 +1,28 @@
 {
- "rank": 25,
+ "rank": 28,
  "ticker": "BMNR",
  "name": "BitMine Immersion Technologies Inc",
- "total_yi": 0.2161,
- "contract_yi": 0.2031,
- "tokenized_yi": 0.013,
- "rank_change_24h": 5,
+ "total_yi": 0.2725,
+ "contract_yi": 0.2558,
+ "tokenized_yi": 0.0167,
+ "rank_change_24h": -3,
  "long_short_accounts": {
   "venue": "Binance",
-  "long_share": 0.5954,
-  "short_share": 0.4046
+  "long_share": 0.6016,
+  "short_share": 0.3984
  },
- "funding_8h_pct": 0.0,
+ "funding_8h_pct": -0.0044,
  "funding_venue": "Binance",
- "share_pct": 0.6,
+ "share_pct": 0.51,
  "market_cap_yi": 79.6,
  "cap_kind": "市值",
  "tradfi_turnover_yi_usd": 5.01,
  "tradfi_sample": false,
  "etf_leverage": null,
- "change_24h_pct": -5.86,
+ "change_24h_pct": -9.09,
  "change_venue": "Binance",
  "sector": "加密概念",
  "turnover_30d_yi": [
-  null,
   null,
   null,
   null,
@@ -52,16 +51,17 @@
   0.35,
   0.48,
   0.37,
-  0.22
+  0.22,
+  0.27
  ],
  "by_venue_yi": {
-  "Binance": 0.15,
+  "Binance": 0.18,
   "OKX": 0.02,
-  "Bitget": 0.04,
+  "Bitget": 0.05,
   "trade.xyz": 0.01,
-  "Gate": 0.0
+  "Gate": 0.01
  },
- "generated_at": "2027-01-02 14:38 +08:00",
+ "generated_at": "2027-01-03 00:22 +08:00",
  "source_status": {
   "binance_perp": "ok",
   "binance_bstocks": "ok",
@@ -81,16 +81,16 @@
  "funding": [
   {
    "venue": "Binance",
-   "rate_raw": 0.0,
+   "rate_raw": -4.425e-05,
    "interval_hours": 8,
-   "rate_8h": 0.0,
+   "rate_8h": -4.425e-05,
    "max_leverage": 25
   },
   {
    "venue": "Bitget",
-   "rate_raw": 0.0,
+   "rate_raw": -0.000126,
    "interval_hours": 8.0,
-   "rate_8h": 0.0,
+   "rate_8h": -0.000126,
    "max_leverage": 20
   },
   {
@@ -102,9 +102,9 @@
   },
   {
    "venue": "trade.xyz",
-   "rate_raw": -2.21173e-05,
+   "rate_raw": 0.0001023539,
    "interval_hours": 1,
-   "rate_8h": -0.0001769384,
+   "rate_8h": 0.0008188312,
    "max_leverage": 10
   },
   {
@@ -480,7 +480,6 @@
   null,
   null,
   null,
-  null,
   0.1,
   0.09,
   0.17,
@@ -488,6 +487,7 @@
   0.35,
   0.48,
   0.37,
-  0.22
+  0.22,
+  0.27
  ]
 }
